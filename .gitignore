@@ -7,5 +7,6 @@ test-results/
 image-verification-report.json
 .DS_Store
 .cache/
+__pycache__/
 official-image-candidates.json
 retailer-image-candidates.json
