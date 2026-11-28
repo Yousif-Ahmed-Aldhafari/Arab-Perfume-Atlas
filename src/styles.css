@@ -435,11 +435,17 @@ h3 {
   font-weight: 600;
 }
 
-.showcase-meta strong {
-  font-family: var(--font-display);
+.showcase-meta .showcase-name-ar {
+  font-family: var(--font-display-ar);
   font-size: var(--text-base);
   color: var(--text-primary);
-  direction: ltr;
+  text-align: start;
+}
+
+.showcase-meta .showcase-name-en {
+  font-family: var(--font-body-en);
+  font-size: var(--text-xs);
+  color: var(--text-muted);
   text-align: start;
 }
 
@@ -644,14 +650,46 @@ h3 {
 }
 
 .card-name {
-  display: block;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
   line-height: 1.35;
   color: var(--text-primary);
   margin-bottom: var(--space-1);
-  direction: auto;
+  text-align: start;
+}
+
+.card-name .name-ar {
+  font-family: var(--font-display-ar);
+}
+
+.name-en {
+  display: block;
+  font-family: var(--font-body-en);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  color: var(--text-muted);
+  text-align: start;
+}
+
+.alt-name-ar,
+.compare-name-ar {
+  font-family: var(--font-display-ar);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.35;
+  text-align: start;
+  margin-bottom: 2px;
+}
+
+.viewer-en-sub {
+  margin: 2px 0 4px;
+  font-family: var(--font-body-en);
+  font-size: var(--text-xs);
+  color: #d0c8bc;
   text-align: start;
 }
 
@@ -1144,8 +1182,11 @@ h3 {
 .alternative-item h3 {
   font-size: 1.2rem;
   font-weight: 700;
-  direction: ltr;
   text-align: start;
+}
+
+.alternative-item h3 {
+  direction: ltr;
 }
 
 .alternative-item small {
@@ -1189,7 +1230,6 @@ h3 {
   font-size: 1.25rem;
   font-weight: 700;
   margin-top: var(--space-1);
-  direction: ltr;
   text-align: start;
 }
 

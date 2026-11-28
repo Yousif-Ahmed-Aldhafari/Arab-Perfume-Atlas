@@ -330,7 +330,12 @@ function Home(ctx: Ctx) {
             </div>
             <div className="showcase-meta">
               <small>{heroPool[0].brand}</small>
-              <strong>{heroPool[0].nameEn}</strong>
+              {heroPool[0].nameAr && (
+                <strong className="showcase-name-ar">{heroPool[0].nameAr}</strong>
+              )}
+              <span className="showcase-name-en" dir="ltr">
+                {heroPool[0].nameEn}
+              </span>
             </div>
           </Link>
           <div className="showcase-stack">
@@ -350,7 +355,12 @@ function Home(ctx: Ctx) {
                 </div>
                 <div className="showcase-meta">
                   <small>{item.brand}</small>
-                  <strong>{item.nameEn}</strong>
+                  {item.nameAr && (
+                    <strong className="showcase-name-ar">{item.nameAr}</strong>
+                  )}
+                  <span className="showcase-name-en" dir="ltr">
+                    {item.nameEn}
+                  </span>
                 </div>
               </Link>
             ))}
@@ -636,7 +646,10 @@ function Card({
           {f.brand}
         </Link>
         <Link className="card-name" to={`/fragrance/${f.id}`}>
-          {ctx.locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}
+          {f.nameAr && <span className="name-ar">{f.nameAr}</span>}
+          <span className="name-en" dir="ltr">
+            {f.nameEn}
+          </span>
         </Link>
         <small className="card-sub">
           {gLabel[f.gender]}
@@ -725,7 +738,7 @@ function Detail(ctx: Ctx) {
           >
             {f.brand}
           </Link>
-          <h1>{ctx.locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}</h1>
+          <h1>{f.nameAr || f.nameEn}</h1>
           {f.nameAr && (
             <p className="detail-en-sub" dir="ltr">
               {f.nameEn}
@@ -942,7 +955,12 @@ function Viewer({
       <div className="viewer-bar">
         <div>
           <span>{f.brand}</span>
-          <h2>{locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}</h2>
+          <h2>{f.nameAr || f.nameEn}</h2>
+          {f.nameAr && (
+            <p className="viewer-en-sub" dir="ltr">
+              {f.nameEn}
+            </p>
+          )}
           <strong>{priceLabel(f.prices[0])}</strong>
         </div>
         <button
@@ -1029,7 +1047,10 @@ function Alternatives(ctx: Ctx) {
                 </div>
                 <div>
                   <span className="overline">{f.brand}</span>
-                  <h2>{ctx.locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}</h2>
+                  {f.nameAr && <h2 className="alt-name-ar">{f.nameAr}</h2>}
+                  <span className="name-en" dir="ltr">
+                    {f.nameEn}
+                  </span>
                 </div>
               </Link>
               <ArrowLeftRight size={18} aria-hidden="true" />
@@ -1090,7 +1111,10 @@ function Compare(ctx: Ctx) {
               />
               <Link to={`/fragrance/${f.id}`}>
                 <span className="overline">{f.brand}</span>
-                <h2>{f.nameEn}</h2>
+                {f.nameAr && <h2 className="compare-name-ar">{f.nameAr}</h2>}
+                <span className="name-en" dir="ltr">
+                  {f.nameEn}
+                </span>
               </Link>
               <CompareRow label={t.compare.price} value={priceLabel(f.prices[0])} />
               <CompareRow
