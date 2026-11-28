@@ -30,7 +30,7 @@ import {
 } from "react-router-dom";
 import { brands, fragrances } from "./data/catalog";
 import { copy, genderLabel, type Locale } from "./i18n";
-import { imagePath, priceLabel, searchText } from "./lib";
+import { brandLogo, imagePath, priceLabel, searchText } from "./lib";
 import type { Fragrance } from "./types";
 import { useStoredList } from "./useStoredList";
 
@@ -969,15 +969,29 @@ function Brands(ctx: Ctx) {
       <div className="brand-grid">
         {brands.map((b) => {
           const n = fragrances.filter((x) => x.brand === b).length;
+          const logo = brandLogo(b);
+          const slug = b.toLowerCase().replace(/\s+/g, "-");
           return (
             <Link
               className="brand-card"
               to={`/brand/${encodeURIComponent(b)}`}
               key={b}
             >
-              <span className="brand-monogram" aria-hidden="true">
-                {b.slice(0, 2).toUpperCase()}
-              </span>
+              <div className={`brand-logo-box brand-logo-${slug}`}>
+                {logo ? (
+                  <img
+                    src={logo}
+                    alt={`${b} logo`}
+                    width={140}
+                    height={56}
+                    loading="lazy"
+                  />
+                ) : (
+                  <span className="brand-monogram" aria-hidden="true">
+                    {b.slice(0, 2).toUpperCase()}
+                  </span>
+                )}
+              </div>
               <h2>{b}</h2>
               <p>{t.brands.perfumeCount(n)}</p>
             </Link>

@@ -4,6 +4,17 @@ const perfumeImages = import.meta.glob(
   "./assets/perfumes/**/*.{jpg,jpeg,png,webp,avif}",
   { eager: true, query: "?url", import: "default" },
 ) as Record<string, string>;
+const brandLogos = import.meta.glob(
+  "./assets/brands/*.{png,jpg,jpeg,webp,svg}",
+  { eager: true, query: "?url", import: "default" },
+) as Record<string, string>;
+export const brandLogo = (brand: string): string | null => {
+  const slug = brand.toLowerCase().replace(/\s+/g, "-");
+  const entry = Object.entries(brandLogos).find(([k]) =>
+    k.includes(`/${slug}.`),
+  );
+  return entry ? entry[1] : null;
+};
 export const genderAr = {
   Men: "رجالي",
   Women: "نسائي",

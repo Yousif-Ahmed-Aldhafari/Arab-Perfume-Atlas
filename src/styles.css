@@ -851,6 +851,30 @@ h3 {
   transform: translateY(-2px);
 }
 
+.brand-logo-box {
+  height: 76px;
+  padding: var(--space-3) var(--space-4);
+  background: var(--bg-pedestal);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.brand-logo-box img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+.brand-logo-afnan img {
+  filter: brightness(0);
+}
+
 .brand-monogram {
   width: 48px;
   height: 48px;
