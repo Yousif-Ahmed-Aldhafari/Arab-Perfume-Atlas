@@ -1055,9 +1055,7 @@ function Alternatives(ctx: Ctx) {
               </Link>
               <ArrowLeftRight size={18} aria-hidden="true" />
               <div>
-                <span className="overline">{t.alternatives.circulated}</span>
                 <h3>{f.similar[0].name}</h3>
-                <small>{t.card.unverified}</small>
               </div>
               <button
                 type="button"
