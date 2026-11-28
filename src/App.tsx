@@ -672,12 +672,6 @@ function Card({
             <span>{isCompare ? t.card.compareAdded : t.card.compareAdd}</span>
           </button>
         </div>
-        {f.similar[0] && (
-          <p className="similar">
-            {t.card.similarPrefix} <b>{f.similar[0].name}</b>{" "}
-            <i>{t.card.unverified}</i>
-          </p>
-        )}
       </div>
     </article>
   );
