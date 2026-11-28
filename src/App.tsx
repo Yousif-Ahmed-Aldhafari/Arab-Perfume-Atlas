@@ -1017,9 +1017,20 @@ function Alternatives(ctx: Ctx) {
           const isCompare = ctx.compare.includes(f.id);
           return (
             <article className="alternative-item" key={f.id}>
-              <Link to={`/fragrance/${f.id}`}>
-                <span className="overline">{f.brand}</span>
-                <h2>{f.nameEn}</h2>
+              <Link className="alternative-source" to={`/fragrance/${f.id}`}>
+                <div className="alternative-thumb">
+                  <img
+                    src={imagePath(f)}
+                    alt={f.nameEn}
+                    width={72}
+                    height={84}
+                    loading="lazy"
+                  />
+                </div>
+                <div>
+                  <span className="overline">{f.brand}</span>
+                  <h2>{ctx.locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}</h2>
+                </div>
               </Link>
               <ArrowLeftRight size={18} aria-hidden="true" />
               <div>
