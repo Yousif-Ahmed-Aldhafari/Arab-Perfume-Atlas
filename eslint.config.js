@@ -4,7 +4,7 @@ import tseslint from "typescript-eslint";
 import hooks from "eslint-plugin-react-hooks";
 import refresh from "eslint-plugin-react-refresh";
 export default tseslint.config(
-  { ignores: ["dist", "coverage", "playwright-report"] },
+  { ignores: ["dist", "coverage", "playwright-report", ".agents", "plans", "docs"] },
   js.configs.recommended,
   ...tseslint.configs.recommended,
   {

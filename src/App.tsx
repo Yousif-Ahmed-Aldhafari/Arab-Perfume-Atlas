@@ -1,16 +1,21 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
+  ArrowLeft,
   ArrowLeftRight,
+  ArrowRight,
   Check,
   ChevronLeft,
   ChevronRight,
   Download,
+  ExternalLink,
   Heart,
-  ImageOff,
   Languages,
   Menu,
+  Moon,
   Search,
   Share2,
+  ShieldCheck,
+  Sun,
   Upload,
   X,
 } from "lucide-react";
@@ -24,190 +29,377 @@ import {
   useSearchParams,
 } from "react-router-dom";
 import { brands, fragrances } from "./data/catalog";
-import { genderAr, imagePath, priceLabel, searchText } from "./lib";
+import { copy, genderLabel, type Locale } from "./i18n";
+import { imagePath, priceLabel, searchText } from "./lib";
 import type { Fragrance } from "./types";
 import { useStoredList } from "./useStoredList";
 
-const AppContext = ({
-  children,
-}: {
-  children: (v: {
-    favorites: string[];
-    toggleFavorite: (id: string) => void;
-    compare: string[];
-    toggleCompare: (id: string) => void;
-    setFavorites: (v: string[]) => void;
-  }) => React.ReactNode;
-}) => {
-  const [favorites, setFavorites, toggleFavorite] =
-    useStoredList("apa-favorites-v1");
-  const [compare, , toggleCompare] = useStoredList("apa-compare-v1");
-  return children({
-    favorites,
-    toggleFavorite,
-    compare,
-    toggleCompare: (id) => {
-      if (!compare.includes(id) && compare.length >= 4) return;
-      toggleCompare(id);
-    },
-    setFavorites,
-  });
-};
-export default function App() {
-  const [menu, setMenu] = useState(false);
-  return (
-    <AppContext>
-      {(ctx) => (
-        <div className="app">
-          <a className="skip" href="#content">
-            انتقل للمحتوى
-          </a>
-          <header>
-            <Link className="brand" to="/">
-              <span className="mark">أ</span>
-              <span>
-                أطلس العطور<small>ARAB PERFUME ATLAS</small>
-              </span>
-            </Link>
-            <button
-              className="icon mobile"
-              onClick={() => setMenu(!menu)}
-              aria-label="القائمة"
-            >
-              <Menu />
-            </button>
-            <nav className={menu ? "open" : ""} onClick={() => setMenu(false)}>
-              <NavLink to="/catalog">العطور</NavLink>
-              <NavLink to="/brands">العلامات</NavLink>
-              <NavLink to="/alternatives">البدائل</NavLink>
-              <NavLink to="/compare">
-                المقارنة {ctx.compare.length > 0 && <b>{ctx.compare.length}</b>}
-              </NavLink>
-              <NavLink to="/favorites">
-                المفضلة{" "}
-                {ctx.favorites.length > 0 && <b>{ctx.favorites.length}</b>}
-              </NavLink>
-            </nav>
-            <button
-              className="lang"
-              disabled
-              title="الواجهة الإنجليزية قيد الإعداد"
-            >
-              <Languages size={18} /> AR
-            </button>
-          </header>
-          <main id="content">
-            <Routes>
-              <Route path="/" element={<Home />} />
-              <Route path="/catalog" element={<Catalog {...ctx} />} />
-              <Route path="/brands" element={<Brands />} />
-              <Route path="/brand/:brand" element={<Catalog {...ctx} />} />
-              <Route path="/fragrance/:id" element={<Detail {...ctx} />} />
-              <Route path="/alternatives" element={<Alternatives {...ctx} />} />
-              <Route path="/compare" element={<Compare {...ctx} />} />
-              <Route path="/favorites" element={<Favorites {...ctx} />} />
-              <Route path="*" element={<NotFound />} />
-            </Routes>
-          </main>
-          <footer>
-            <div>
-              <strong>أطلس العطور العربية</strong>
-              <p>مشروع مستقل للتوثيق والاكتشاف. لا نتبع أي علامة تجارية.</p>
-            </div>
-            <div>
-              <Link to="/catalog">الكتالوج</Link>
-              <Link to="/brands">العلامات</Link>
-              <Link to="/compare">المقارنة</Link>
-            </div>
-            <small>
-              البيانات غير الموثقة موسومة بوضوح. لا تُعد الأسعار عروض بيع.
-            </small>
-          </footer>
-        </div>
-      )}
-    </AppContext>
-  );
-}
-
-function Home() {
-  return (
-    <>
-      <section className="hero">
-        <div>
-          <span className="eyebrow">اكتشف عطرك القادم</span>
-          <h1>
-            العطر ليس مجرد رائحة.
-            <br />
-            <em>إنه ذاكرة تُروى.</em>
-          </h1>
-          <p>
-            استكشف مجموعة منتقاة من العطور العربية، قارن المكونات والأسعار،
-            واعثر على الروائح الأقرب إلى ذوقك.
-          </p>
-          <div className="actions">
-            <Link className="primary" to="/catalog">
-              استكشف العطور <ChevronLeft />
-            </Link>
-            <Link className="secondary" to="/alternatives">
-              اكتشف البدائل
-            </Link>
-          </div>
-          <div className="stats">
-            <span>
-              <b>{fragrances.length}</b> عطر
-            </span>
-            <span>
-              <b>{brands.length}</b> علامة عربية
-            </span>
-            <span>
-              <b>{fragrances.filter((x) => x.similar.length).length}</b> مقارنة
-              أولية
-            </span>
-          </div>
-        </div>
-        <div className="hero-art">
-          <span>نفحات عربية</span>
-          <div className="bottle">عطر</div>
-        </div>
-      </section>
-      <section className="section">
-        <header className="section-title">
-          <div>
-            <span className="eyebrow">مختارات الأطلس</span>
-            <h2>عطور تستحق الاكتشاف</h2>
-          </div>
-          <Link to="/catalog">
-            عرض الكل <ChevronLeft size={18} />
-          </Link>
-        </header>
-        <div className="cards">
-          {fragrances.slice(0, 4).map((f) => (
-            <StaticCard key={f.id} fragrance={f} />
-          ))}
-        </div>
-      </section>
-      <section className="trust">
-        <span>
-          <Check /> بيانات صريحة المصدر
-        </span>
-        <span>
-          <ImageOff /> لا صور مصطنعة
-        </span>
-        <span>
-          <Share2 /> مقارنة قابلة للتتبع
-        </span>
-      </section>
-    </>
-  );
-}
+type Theme = "light" | "dark";
 
 type Ctx = {
+  locale: Locale;
+  toggleLocale: () => void;
+  theme: Theme;
+  toggleTheme: () => void;
   favorites: string[];
   toggleFavorite: (id: string) => void;
   compare: string[];
   toggleCompare: (id: string) => void;
   setFavorites: (v: string[]) => void;
+  notify: (msg: string) => void;
 };
+
+const PAGE_SIZE = 24;
+
+function getInitialLocale(): Locale {
+  try {
+    const saved = localStorage.getItem("apa-locale-v1");
+    return saved === "en" ? "en" : "ar";
+  } catch {
+    return "ar";
+  }
+}
+
+function getInitialTheme(): Theme {
+  try {
+    const saved = localStorage.getItem("apa-theme-v1");
+    if (saved === "dark" || saved === "light") return saved;
+  } catch {
+    // ignore storage errors
+  }
+  return "light";
+}
+
+function hostLabel(url: string) {
+  try {
+    const u = new URL(url);
+    const host = u.hostname.replace(/^www\./, "");
+    const seg = u.pathname.split("/").filter(Boolean).pop();
+    return seg ? `${host} / ${seg.slice(0, 22)}` : host;
+  } catch {
+    return url;
+  }
+}
+
+export default function App() {
+  const [menu, setMenu] = useState(false);
+  const [locale, setLocale] = useState<Locale>(getInitialLocale);
+  const [theme, setTheme] = useState<Theme>(getInitialTheme);
+  const [toast, setToast] = useState<string | null>(null);
+  const toastTimer = useRef<number | null>(null);
+
+  const [favorites, setFavorites, toggleFavorite] =
+    useStoredList("apa-favorites-v1");
+  const [compare, , toggleCompareRaw] = useStoredList("apa-compare-v1");
+
+  const t = copy[locale];
+
+  useEffect(() => {
+    document.documentElement.lang = locale;
+    document.documentElement.dir = locale === "ar" ? "rtl" : "ltr";
+    try {
+      localStorage.setItem("apa-locale-v1", locale);
+    } catch {
+      // ignore
+    }
+  }, [locale]);
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme);
+    try {
+      localStorage.setItem("apa-theme-v1", theme);
+    } catch {
+      // ignore
+    }
+  }, [theme]);
+
+  const notify = (msg: string) => {
+    setToast(msg);
+    if (toastTimer.current) window.clearTimeout(toastTimer.current);
+    toastTimer.current = window.setTimeout(() => setToast(null), 2800);
+  };
+
+  const ctx: Ctx = {
+    locale,
+    toggleLocale: () => setLocale((l) => (l === "ar" ? "en" : "ar")),
+    theme,
+    toggleTheme: () => setTheme((th) => (th === "light" ? "dark" : "light")),
+    favorites,
+    toggleFavorite,
+    compare,
+    toggleCompare: (id) => {
+      if (!compare.includes(id) && compare.length >= 4) {
+        notify(t.compare.limitReached);
+        return;
+      }
+      toggleCompareRaw(id);
+    },
+    setFavorites,
+    notify,
+  };
+
+  return (
+    <div className="app">
+      <a className="skip" href="#content">
+        {t.skip}
+      </a>
+      <header className="site-header">
+        <div className="header-inner">
+          <Link className="brand" to="/" onClick={() => setMenu(false)}>
+            <span className="mark" aria-hidden="true">
+              أ
+            </span>
+            <span className="brand-text">
+              <strong>{t.brandTitle}</strong>
+              <small>{t.brandSub}</small>
+            </span>
+          </Link>
+
+          <nav
+            id="primary-nav"
+            className={`site-nav ${menu ? "open" : ""}`}
+            onClick={() => setMenu(false)}
+          >
+            <NavLink to="/catalog">{t.nav.catalog}</NavLink>
+            <NavLink to="/brands">{t.nav.brands}</NavLink>
+            <NavLink to="/alternatives">{t.nav.alternatives}</NavLink>
+            <NavLink to="/compare">
+              {t.nav.compare}{" "}
+              {compare.length > 0 && (
+                <b className="nav-badge">{compare.length}</b>
+              )}
+            </NavLink>
+            <NavLink to="/favorites">
+              {t.nav.favorites}{" "}
+              {favorites.length > 0 && (
+                <b className="nav-badge">{favorites.length}</b>
+              )}
+            </NavLink>
+          </nav>
+
+          <div className="header-controls">
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={ctx.toggleLocale}
+              aria-label={t.langToggle}
+              title={t.langToggle}
+            >
+              <Languages size={17} aria-hidden="true" />
+              <span>{locale === "ar" ? "EN" : "AR"}</span>
+            </button>
+
+            <button
+              type="button"
+              className="icon-btn"
+              onClick={ctx.toggleTheme}
+              aria-label={theme === "light" ? t.themeDark : t.themeLight}
+              title={theme === "light" ? t.themeDark : t.themeLight}
+            >
+              {theme === "light" ? (
+                <Moon size={17} aria-hidden="true" />
+              ) : (
+                <Sun size={17} aria-hidden="true" />
+              )}
+            </button>
+
+            <button
+              type="button"
+              className="icon-btn mobile-menu-btn"
+              onClick={() => setMenu((m) => !m)}
+              aria-expanded={menu}
+              aria-controls="primary-nav"
+              aria-label={menu ? t.menuClose : t.menuOpen}
+            >
+              {menu ? (
+                <X size={19} aria-hidden="true" />
+              ) : (
+                <Menu size={19} aria-hidden="true" />
+              )}
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="content">
+        <Routes>
+          <Route path="/" element={<Home {...ctx} />} />
+          <Route path="/catalog" element={<Catalog {...ctx} />} />
+          <Route path="/brands" element={<Brands {...ctx} />} />
+          <Route path="/brand/:brand" element={<Catalog {...ctx} />} />
+          <Route path="/fragrance/:id" element={<Detail {...ctx} />} />
+          <Route path="/alternatives" element={<Alternatives {...ctx} />} />
+          <Route path="/compare" element={<Compare {...ctx} />} />
+          <Route path="/favorites" element={<Favorites {...ctx} />} />
+          <Route path="*" element={<NotFound {...ctx} />} />
+        </Routes>
+      </main>
+
+      <footer className="site-footer">
+        <div className="footer-inner">
+          <div>
+            <strong>{t.footer.title}</strong>
+            <p>{t.footer.desc}</p>
+          </div>
+          <div className="footer-links">
+            <Link to="/catalog">{t.nav.catalog}</Link>
+            <Link to="/brands">{t.nav.brands}</Link>
+            <Link to="/alternatives">{t.nav.alternatives}</Link>
+            <Link to="/compare">{t.nav.compare}</Link>
+          </div>
+          <small>{t.footer.disclaimer}</small>
+        </div>
+      </footer>
+
+      {toast && (
+        <div className="toast" role="status" aria-live="polite">
+          {toast}
+        </div>
+      )}
+    </div>
+  );
+}
+
+function Home(ctx: Ctx) {
+  const t = copy[ctx.locale];
+  const isRtl = ctx.locale === "ar";
+  const heroPool = useMemo(() => {
+    const picks = [
+      "lattafa-khamrah",
+      "afnan-supremacy-in-oud",
+      "rasasi-hawas-for-him",
+    ]
+      .map((id) => fragrances.find((f) => f.id === id))
+      .filter(Boolean) as Fragrance[];
+    return picks.length === 3 ? picks : fragrances.slice(0, 3);
+  }, []);
+
+  const featured = useMemo(() => fragrances.slice(0, 4), []);
+
+  return (
+    <>
+      <section className="hero">
+        <div className="hero-copy">
+          <span className="eyebrow">{t.hero.eyebrow}</span>
+          <h1>
+            {t.hero.titleLine1}
+            <span>{t.hero.titleLine2}</span>
+          </h1>
+          <p className="hero-subtitle">{t.hero.subtitle}</p>
+          <div className="actions">
+            <Link className="primary" to="/catalog">
+              {t.hero.ctaPrimary}
+              {isRtl ? (
+                <ChevronLeft size={18} aria-hidden="true" />
+              ) : (
+                <ChevronRight size={18} aria-hidden="true" />
+              )}
+            </Link>
+            <Link className="secondary" to="/alternatives">
+              {t.hero.ctaSecondary}
+            </Link>
+          </div>
+          <div className="stats">
+            <div className="stat-item">
+              <b>{fragrances.length}</b>
+              <span>{t.hero.statFragrances}</span>
+            </div>
+            <div className="stat-item">
+              <b>{brands.length}</b>
+              <span>{t.hero.statBrands}</span>
+            </div>
+            <div className="stat-item">
+              <b>{fragrances.filter((x) => x.similar.length).length}</b>
+              <span>{t.hero.statSimilar}</span>
+            </div>
+          </div>
+        </div>
+
+        <div className="hero-showcase" aria-label={t.hero.featuredTitle}>
+          <Link
+            className="showcase-feature"
+            to={`/fragrance/${heroPool[0].id}`}
+          >
+            <div className="showcase-media">
+              <img
+                src={imagePath(heroPool[0])}
+                alt={heroPool[0].nameEn}
+                width={260}
+                height={260}
+              />
+            </div>
+            <div className="showcase-meta">
+              <small>{heroPool[0].brand}</small>
+              <strong>{heroPool[0].nameEn}</strong>
+            </div>
+          </Link>
+          <div className="showcase-stack">
+            {heroPool.slice(1, 3).map((item) => (
+              <Link
+                key={item.id}
+                className="showcase-tile"
+                to={`/fragrance/${item.id}`}
+              >
+                <div className="showcase-media">
+                  <img
+                    src={imagePath(item)}
+                    alt={item.nameEn}
+                    width={140}
+                    height={140}
+                  />
+                </div>
+                <div className="showcase-meta">
+                  <small>{item.brand}</small>
+                  <strong>{item.nameEn}</strong>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section-band">
+        <div className="section-inner">
+          <header className="section-title">
+            <div>
+              <span className="eyebrow">{t.hero.featuredEyebrow}</span>
+              <h2>{t.hero.featuredTitle}</h2>
+            </div>
+            <Link className="section-link" to="/catalog">
+              {t.hero.viewAll}
+              {isRtl ? (
+                <ChevronLeft size={18} aria-hidden="true" />
+              ) : (
+                <ChevronRight size={18} aria-hidden="true" />
+              )}
+            </Link>
+          </header>
+          <div className="cards">
+            {featured.map((f) => (
+              <Card key={f.id} fragrance={f} {...ctx} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="trust">
+        <div className="trust-item">
+          <Check size={18} aria-hidden="true" />
+          <span>{t.hero.trust1}</span>
+        </div>
+        <div className="trust-item">
+          <ShieldCheck size={18} aria-hidden="true" />
+          <span>{t.hero.trust2}</span>
+        </div>
+        <div className="trust-item">
+          <Share2 size={18} aria-hidden="true" />
+          <span>{t.hero.trust3}</span>
+        </div>
+      </section>
+    </>
+  );
+}
+
 function Catalog(ctx: Ctx) {
   const { brand } = useParams();
   const [params, setParams] = useSearchParams();
@@ -216,6 +408,10 @@ function Catalog(ctx: Ctx) {
   const accord = params.get("accord") || "";
   const sort = params.get("sort") || "name";
   const [viewer, setViewer] = useState<Fragrance | null>(null);
+  const [limit, setLimit] = useState(PAGE_SIZE);
+  const t = copy[ctx.locale];
+  const gLabel = genderLabel[ctx.locale];
+
   const list = useMemo(
     () =>
       fragrances
@@ -235,44 +431,61 @@ function Catalog(ctx: Ctx) {
         ),
     [brand, q, gender, accord, sort],
   );
+
   const set = (k: string, v: string) => {
     const n = new URLSearchParams(params);
     if (v) n.set(k, v);
     else n.delete(k);
     setParams(n);
+    setLimit(PAGE_SIZE);
   };
+
+  const hasFilters = Boolean(q || gender || accord || sort !== "name");
+  const visible = list.slice(0, limit);
+
   return (
     <section className="page">
       <PageHead
-        eyebrow={brand ? "العلامة التجارية" : "كتالوج الأطلس"}
-        title={brand || "كل العطور"}
-        text={`${list.length} عطر — المعلومات الناقصة معروضة بصراحة دون تخمين.`}
+        eyebrow={brand ? t.catalog.eyebrowBrand : t.catalog.eyebrowAll}
+        title={brand || t.catalog.titleAll}
+        text={`${list.length} ${t.catalog.countSuffix}`}
       />
       <div className="toolbar">
         <label className="search">
-          <Search />
+          <Search size={18} aria-hidden="true" />
           <input
             value={q}
             onChange={(e) => set("q", e.target.value)}
-            placeholder="ابحث بالعربية أو الإنجليزية…"
+            placeholder={t.catalog.searchPlaceholder}
+            aria-label={t.catalog.searchPlaceholder}
           />
+          {q && (
+            <button
+              type="button"
+              className="search-clear"
+              onClick={() => set("q", "")}
+              aria-label={t.viewer.close}
+            >
+              <X size={16} aria-hidden="true" />
+            </button>
+          )}
         </label>
         <select
-          aria-label="الجنس"
+          aria-label={t.detail.classification}
           value={gender}
           onChange={(e) => set("gender", e.target.value)}
         >
-          <option value="">كل التصنيفات</option>
-          <option value="Men">رجالي</option>
-          <option value="Women">نسائي</option>
-          <option value="Unisex">للجنسين</option>
+          <option value="">{t.catalog.allGenders}</option>
+          <option value="Men">{gLabel.Men}</option>
+          <option value="Women">{gLabel.Women}</option>
+          <option value="Unisex">{gLabel.Unisex}</option>
         </select>
         <select
-          aria-label="النغمة"
+          aria-label={t.detail.mainAccords}
           value={accord}
           onChange={(e) => set("accord", e.target.value)}
         >
-          <option value="">كل النغمات</option>
+          <option value="">{t.catalog.allAccords}</option>
           {[
             "عود",
             "فانيليا",
@@ -285,28 +498,68 @@ function Catalog(ctx: Ctx) {
             "قهوة",
             "قرفة",
           ].map((x) => (
-            <option key={x}>{x}</option>
+            <option key={x} value={x}>
+              {x}
+            </option>
           ))}
         </select>
         <select
-          aria-label="الترتيب"
+          aria-label={t.catalog.sortLabel}
           value={sort}
           onChange={(e) => set("sort", e.target.value)}
         >
-          <option value="name">الاسم</option>
-          <option value="price">السعر</option>
-          <option value="brand">العلامة</option>
+          <option value="name">{t.catalog.sortName}</option>
+          <option value="price">{t.catalog.sortPrice}</option>
+          <option value="brand">{t.catalog.sortBrand}</option>
         </select>
+        {hasFilters && (
+          <button
+            type="button"
+            className="secondary"
+            onClick={() => {
+              setParams(new URLSearchParams());
+              setLimit(PAGE_SIZE);
+            }}
+          >
+            {t.catalog.clearFilters}
+          </button>
+        )}
       </div>
-      {list.length ? (
-        <div className="cards">
-          {list.map((f) => (
-            <Card key={f.id} fragrance={f} {...ctx} open={() => setViewer(f)} />
-          ))}
+
+      {list.length > 0 && (
+        <div className="catalog-status">
+          <span>{t.catalog.showingOf(visible.length, list.length)}</span>
         </div>
-      ) : (
-        <Empty text="لا توجد نتائج مطابقة. جرّب إزالة بعض المرشحات." />
       )}
+
+      {list.length ? (
+        <>
+          <div className="cards">
+            {visible.map((f) => (
+              <Card
+                key={f.id}
+                fragrance={f}
+                {...ctx}
+                open={() => setViewer(f)}
+              />
+            ))}
+          </div>
+          {visible.length < list.length && (
+            <div className="load-more-wrap">
+              <button
+                type="button"
+                className="secondary"
+                onClick={() => setLimit((n) => n + PAGE_SIZE)}
+              >
+                {t.catalog.showMore} ({list.length - visible.length})
+              </button>
+            </div>
+          )}
+        </>
+      ) : (
+        <Empty text={t.catalog.empty} locale={ctx.locale} />
+      )}
+
       {viewer && (
         <Viewer
           fragrance={viewer}
@@ -322,47 +575,71 @@ function Catalog(ctx: Ctx) {
 
 function Card({
   fragrance: f,
-  favorites,
-  toggleFavorite,
-  compare,
-  toggleCompare,
   open,
-}: Ctx & { fragrance: Fragrance; open: () => void }) {
+  ...ctx
+}: Ctx & { fragrance: Fragrance; open?: () => void }) {
   const p = f.prices[0];
+  const t = copy[ctx.locale];
+  const gLabel = genderLabel[ctx.locale];
+  const isFav = ctx.favorites.includes(f.id);
+  const isCompare = ctx.compare.includes(f.id);
+  const hasImage = Boolean(f.image.localPath);
+
   return (
     <article className="card">
       <div className="photo">
-        <button onClick={open} aria-label={`تكبير صورة ${f.nameEn}`}>
-          <img
-            loading="lazy"
-            src={imagePath(f)}
-            alt={
-              f.image.verified
-                ? `عبوة ${f.nameEn}`
-                : `الصورة الأصلية غير متوفرة لـ ${f.nameEn}`
-            }
+        {open ? (
+          <button
+            type="button"
+            onClick={open}
+            aria-label={`${t.card.zoomPrefix} ${f.nameEn}`}
+          >
+            <img
+              loading="lazy"
+              width={320}
+              height={340}
+              src={imagePath(f)}
+              alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
+            />
+          </button>
+        ) : (
+          <Link to={`/fragrance/${f.id}`}>
+            <img
+              loading="lazy"
+              width={320}
+              height={340}
+              src={imagePath(f)}
+              alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
+            />
+          </Link>
+        )}
+        <button
+          type="button"
+          className={`heart ${isFav ? "on" : ""}`}
+          onClick={() => ctx.toggleFavorite(f.id)}
+          aria-label={isFav ? t.card.favRemove : t.card.favAdd}
+          aria-pressed={isFav}
+        >
+          <Heart
+            size={18}
+            fill={isFav ? "currentColor" : "none"}
+            aria-hidden="true"
           />
         </button>
-        <button
-          className={`heart ${favorites.includes(f.id) ? "on" : ""}`}
-          onClick={() => toggleFavorite(f.id)}
-          aria-label="إضافة للمفضلة"
-        >
-          <Heart fill={favorites.includes(f.id) ? "currentColor" : "none"} />
-        </button>
-        {!f.image.verified && (
-          <span className="unavailable">صورة غير متوفرة</span>
-        )}
+        {!hasImage && <span className="unavailable">{t.card.unavailable}</span>}
       </div>
       <div className="card-body">
-        <Link to={`/brand/${encodeURIComponent(f.brand)}`} className="overline">
+        <Link
+          to={`/brand/${encodeURIComponent(f.brand)}`}
+          className="overline"
+        >
           {f.brand}
         </Link>
         <Link className="card-name" to={`/fragrance/${f.id}`}>
-          {f.nameAr || f.nameEn}
+          {ctx.locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}
         </Link>
-        <small>
-          {genderAr[f.gender]}
+        <small className="card-sub">
+          {gLabel[f.gender]}
           {f.concentration ? ` · ${f.concentration}` : ""}
         </small>
         <div className="chips">
@@ -373,39 +650,21 @@ function Card({
         <div className="price-row">
           <strong>{priceLabel(p)}</strong>
           <button
-            className={compare.includes(f.id) ? "selected" : ""}
-            onClick={() => toggleCompare(f.id)}
+            type="button"
+            className={`compare-toggle ${isCompare ? "selected" : ""}`}
+            onClick={() => ctx.toggleCompare(f.id)}
+            aria-pressed={isCompare}
           >
-            <ArrowLeftRight /> {compare.includes(f.id) ? "مضاف" : "قارن"}
+            <ArrowLeftRight size={15} aria-hidden="true" />
+            <span>{isCompare ? t.card.compareAdded : t.card.compareAdd}</span>
           </button>
         </div>
         {f.similar[0] && (
           <p className="similar">
-            يشابه تداولًا: <b>{f.similar[0].name}</b> <i>غير موثق</i>
+            {t.card.similarPrefix} <b>{f.similar[0].name}</b>{" "}
+            <i>{t.card.unverified}</i>
           </p>
         )}
-      </div>
-    </article>
-  );
-}
-function StaticCard({ fragrance: f }: { fragrance: Fragrance }) {
-  return (
-    <article className="card">
-      <div className="photo">
-        <Link to={`/fragrance/${f.id}`}>
-          <img src={imagePath(f)} alt="الصورة الأصلية غير متوفرة" />
-        </Link>
-        <span className="unavailable">صورة غير متوفرة</span>
-      </div>
-      <div className="card-body">
-        <span className="overline">{f.brand}</span>
-        <Link className="card-name" to={`/fragrance/${f.id}`}>
-          {f.nameEn}
-        </Link>
-        <small>{genderAr[f.gender]}</small>
-        <div className="price-row">
-          <strong>{priceLabel(f.prices[0])}</strong>
-        </div>
       </div>
     </article>
   );
@@ -415,105 +674,192 @@ function Detail(ctx: Ctx) {
   const { id } = useParams();
   const f = fragrances.find((x) => x.id === id);
   const [viewer, setViewer] = useState(false);
-  if (!f) return <NotFound />;
+  const t = copy[ctx.locale];
+  const gLabel = genderLabel[ctx.locale];
+
+  if (!f) return <NotFound {...ctx} />;
+
   const p = f.prices[0];
+  const hasImage = Boolean(f.image.localPath);
+  const isFav = ctx.favorites.includes(f.id);
+  const isCompare = ctx.compare.includes(f.id);
+  const hasNotes =
+    f.notes.top.length > 0 ||
+    f.notes.middle.length > 0 ||
+    f.notes.base.length > 0;
+
   return (
-    <article className="detail">
-      <div className="detail-photo">
-        <button onClick={() => setViewer(true)}>
-          <img
-            src={imagePath(f)}
-            alt={
-              f.image.verified
-                ? `عبوة ${f.nameEn}`
-                : "الصورة الأصلية غير متوفرة"
-            }
-          />
-        </button>
-        <span>الصورة الأصلية غير متوفرة قانونيًا أو تقنيًا</span>
-      </div>
-      <div>
-        <Link className="overline" to={`/brand/${encodeURIComponent(f.brand)}`}>
-          {f.brand}
-        </Link>
-        <h1>{f.nameAr || f.nameEn}</h1>
-        {f.nameAr && <p dir="ltr">{f.nameEn}</p>}
-        <div className="detail-actions">
-          <button className="primary" onClick={() => ctx.toggleFavorite(f.id)}>
-            <Heart
-              fill={ctx.favorites.includes(f.id) ? "currentColor" : "none"}
-            />{" "}
-            {ctx.favorites.includes(f.id) ? "محفوظ" : "أضف للمفضلة"}
+    <div className="detail-wrap">
+      <Link className="breadcrumb" to="/catalog">
+        {ctx.locale === "ar" ? (
+          <ArrowRight size={16} aria-hidden="true" />
+        ) : (
+          <ArrowLeft size={16} aria-hidden="true" />
+        )}
+        <span>{t.detail.backToCatalog}</span>
+      </Link>
+
+      <article className="detail">
+        <div className="detail-photo">
+          <button
+            type="button"
+            onClick={() => setViewer(true)}
+            aria-label={`${t.card.zoomPrefix} ${f.nameEn}`}
+          >
+            <img
+              width={480}
+              height={480}
+              src={imagePath(f)}
+              alt={hasImage ? f.nameEn : t.detail.unavailableNote}
+            />
           </button>
-          <button className="secondary" onClick={() => ctx.toggleCompare(f.id)}>
-            <ArrowLeftRight /> أضف للمقارنة
-          </button>
+          <span>
+            {hasImage ? t.detail.zoomHint : t.detail.unavailableNote}
+          </span>
         </div>
-        <dl>
-          <div>
-            <dt>التصنيف</dt>
-            <dd>{genderAr[f.gender]}</dd>
+
+        <div className="detail-info">
+          <Link
+            className="overline"
+            to={`/brand/${encodeURIComponent(f.brand)}`}
+          >
+            {f.brand}
+          </Link>
+          <h1>{ctx.locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}</h1>
+          {f.nameAr && (
+            <p className="detail-en-sub" dir="ltr">
+              {f.nameEn}
+            </p>
+          )}
+
+          <div className="detail-actions">
+            <button
+              type="button"
+              className="primary"
+              onClick={() => ctx.toggleFavorite(f.id)}
+              aria-pressed={isFav}
+            >
+              <Heart
+                size={18}
+                fill={isFav ? "currentColor" : "none"}
+                aria-hidden="true"
+              />
+              <span>{isFav ? t.detail.savedFav : t.detail.addFav}</span>
+            </button>
+            <button
+              type="button"
+              className="secondary"
+              onClick={() => ctx.toggleCompare(f.id)}
+              aria-pressed={isCompare}
+            >
+              <ArrowLeftRight size={18} aria-hidden="true" />
+              <span>
+                {isCompare ? t.detail.addedCompare : t.detail.addCompare}
+              </span>
+            </button>
           </div>
-          <div>
-            <dt>التركيز</dt>
-            <dd>{f.concentration || "غير معروف"}</dd>
-          </div>
-          <div>
-            <dt>سنة الإصدار</dt>
-            <dd>{f.releaseYear || "غير معروفة"}</dd>
-          </div>
-          <div>
-            <dt>السعر</dt>
-            <dd>
-              {priceLabel(p)}{" "}
-              <small>({p.type === "estimated" ? "تقديري" : "موثق"})</small>
-            </dd>
-          </div>
-        </dl>
-        <h2>النغمات الرئيسية</h2>
-        <div className="chips">
-          {f.mainAccords.map((x) => (
-            <span key={x}>{x}</span>
-          ))}
-        </div>
-        <h2>المقارنات العطرية</h2>
-        {f.similar.length ? (
-          f.similar.map((x) => (
-            <div className="notice" key={x.name}>
-              <b>{x.name}</b>
-              <p>
-                مقارنة متداولة غير موثقة بمصدر مستقل؛ لا تعني تطابق الرائحة.
-              </p>
+
+          <dl className="detail-specs">
+            <div>
+              <dt>{t.detail.classification}</dt>
+              <dd>{gLabel[f.gender]}</dd>
             </div>
-          ))
-        ) : (
-          <p className="muted">لا توجد مقارنة موثقة.</p>
+            <div>
+              <dt>{t.detail.concentration}</dt>
+              <dd>{f.concentration || t.detail.unknown}</dd>
+            </div>
+            <div>
+              <dt>{t.detail.releaseYear}</dt>
+              <dd>{f.releaseYear || t.detail.unknownFem}</dd>
+            </div>
+            <div>
+              <dt>{t.detail.price}</dt>
+              <dd>
+                <span dir="ltr">{priceLabel(p)}</span>{" "}
+                <small>
+                  ({p.type === "estimated" ? t.detail.estimated : t.detail.verified})
+                </small>
+              </dd>
+            </div>
+          </dl>
+
+          {f.mainAccords.length > 0 && (
+            <>
+              <h2 className="detail-section-title">{t.detail.mainAccords}</h2>
+              <div className="chips">
+                {f.mainAccords.map((x) => (
+                  <span key={x}>{x}</span>
+                ))}
+              </div>
+            </>
+          )}
+
+          {hasNotes && (
+            <>
+              <h2 className="detail-section-title">{t.detail.notesPyramid}</h2>
+              <div className="pyramid-grid">
+                {f.notes.top.length > 0 && (
+                  <div className="pyramid-tier">
+                    <small>{t.detail.notesTop}</small>
+                    <p>{f.notes.top.join("، ")}</p>
+                  </div>
+                )}
+                {f.notes.middle.length > 0 && (
+                  <div className="pyramid-tier">
+                    <small>{t.detail.notesMiddle}</small>
+                    <p>{f.notes.middle.join("، ")}</p>
+                  </div>
+                )}
+                {f.notes.base.length > 0 && (
+                  <div className="pyramid-tier">
+                    <small>{t.detail.notesBase}</small>
+                    <p>{f.notes.base.join("، ")}</p>
+                  </div>
+                )}
+              </div>
+            </>
+          )}
+
+          <h2 className="detail-section-title">{t.detail.comparisons}</h2>
+          {f.similar.length ? (
+            f.similar.map((x) => (
+              <div className="notice" key={x.name}>
+                <b>{x.name}</b>
+                <p>{t.detail.comparisonNote}</p>
+              </div>
+            ))
+          ) : (
+            <p className="muted">{t.detail.noComparisons}</p>
+          )}
+
+          <h2 className="detail-section-title">{t.detail.sources}</h2>
+          {f.sources.length ? (
+            <ul className="source-list">
+              {f.sources.map((x) => (
+                <li key={x}>
+                  <a href={x} target="_blank" rel="noreferrer">
+                    <ExternalLink size={14} aria-hidden="true" />
+                    <span>{hostLabel(x)}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p className="muted">{t.detail.noSources}</p>
+          )}
+        </div>
+
+        {viewer && (
+          <Viewer
+            fragrance={f}
+            list={[f]}
+            onChange={() => {}}
+            close={() => setViewer(false)}
+            {...ctx}
+          />
         )}
-        <h2>المصادر</h2>
-        {f.sources.length ? (
-          <ul>
-            {f.sources.map((x) => (
-              <li key={x}>
-                <a href={x} target="_blank" rel="noreferrer">
-                  فتح المصدر
-                </a>
-              </li>
-            ))}
-          </ul>
-        ) : (
-          <p className="muted">لم يُربط مصدر موثوق بهذا السجل بعد.</p>
-        )}
-      </div>
-      {viewer && (
-        <Viewer
-          fragrance={f}
-          list={[f]}
-          onChange={() => {}}
-          close={() => setViewer(false)}
-          {...ctx}
-        />
-      )}
-    </article>
+      </article>
+    </div>
   );
 }
 
@@ -524,6 +870,7 @@ function Viewer({
   close,
   favorites,
   toggleFavorite,
+  locale,
 }: Ctx & {
   fragrance: Fragrance;
   list: Fragrance[];
@@ -534,6 +881,9 @@ function Viewer({
   const index = list.findIndex((x) => x.id === f.id);
   const move = (n: number) =>
     onChange(list[(index + n + list.length) % list.length]);
+  const t = copy[locale];
+  const isFav = favorites.includes(f.id);
+
   useEffect(() => {
     const old = document.body.style.overflow;
     document.body.style.overflow = "hidden";
@@ -548,75 +898,88 @@ function Viewer({
       document.body.style.overflow = old;
       removeEventListener("keydown", key);
     };
-    // Rebind when the active image changes so keyboard navigation uses its index.
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [f.id]);
+
   return (
     <div
       className="viewer"
       role="dialog"
       aria-modal="true"
-      aria-label={`صورة ${f.nameEn}`}
+      aria-label={f.nameEn}
       tabIndex={-1}
       ref={ref}
     >
-      <button className="viewer-close" onClick={close} aria-label="إغلاق">
-        <X />
+      <button
+        type="button"
+        className="viewer-close"
+        onClick={close}
+        aria-label={t.viewer.close}
+      >
+        <X aria-hidden="true" />
       </button>
       {list.length > 1 && (
         <>
           <button
+            type="button"
             className="viewer-prev"
             onClick={() => move(-1)}
-            aria-label="السابق"
+            aria-label={t.viewer.prev}
           >
-            <ChevronRight />
+            <ChevronRight aria-hidden="true" />
           </button>
           <button
+            type="button"
             className="viewer-next"
             onClick={() => move(1)}
-            aria-label="التالي"
+            aria-label={t.viewer.next}
           >
-            <ChevronLeft />
+            <ChevronLeft aria-hidden="true" />
           </button>
         </>
       )}
-      <img
-        src={imagePath(f)}
-        alt={
-          f.image.verified ? `عبوة ${f.nameEn}` : "الصورة الأصلية غير متوفرة"
-        }
-      />
+      <img src={imagePath(f)} alt={f.nameEn} />
       <div className="viewer-bar">
         <div>
           <span>{f.brand}</span>
-          <h2>{f.nameAr || f.nameEn}</h2>
+          <h2>{locale === "ar" ? f.nameAr || f.nameEn : f.nameEn}</h2>
           <strong>{priceLabel(f.prices[0])}</strong>
         </div>
-        <button onClick={() => toggleFavorite(f.id)} aria-label="المفضلة">
-          <Heart fill={favorites.includes(f.id) ? "currentColor" : "none"} />
+        <button
+          type="button"
+          onClick={() => toggleFavorite(f.id)}
+          aria-label={isFav ? t.card.favRemove : t.card.favAdd}
+        >
+          <Heart fill={isFav ? "currentColor" : "none"} aria-hidden="true" />
         </button>
       </div>
     </div>
   );
 }
 
-function Brands() {
+function Brands(ctx: Ctx) {
+  const t = copy[ctx.locale];
   return (
     <section className="page">
       <PageHead
-        eyebrow="دليل العلامات"
-        title="البيوت العربية"
-        text={`${brands.length} علامة محفوظة من الكتالوج الأصلي.`}
+        eyebrow={t.brands.eyebrow}
+        title={t.brands.title}
+        text={t.brands.subtitle(brands.length)}
       />
       <div className="brand-grid">
         {brands.map((b) => {
           const n = fragrances.filter((x) => x.brand === b).length;
           return (
-            <Link to={`/brand/${encodeURIComponent(b)}`} key={b}>
-              <span>{b.slice(0, 2)}</span>
+            <Link
+              className="brand-card"
+              to={`/brand/${encodeURIComponent(b)}`}
+              key={b}
+            >
+              <span className="brand-monogram" aria-hidden="true">
+                {b.slice(0, 2).toUpperCase()}
+              </span>
               <h2>{b}</h2>
-              <p>{n} عطر</p>
+              <p>{t.brands.perfumeCount(n)}</p>
             </Link>
           );
         })}
@@ -624,47 +987,60 @@ function Brands() {
     </section>
   );
 }
+
 function Alternatives(ctx: Ctx) {
   const list = fragrances.filter((x) => x.similar.length);
+  const t = copy[ctx.locale];
   return (
     <section className="page">
       <PageHead
-        eyebrow="دليل التشابه"
-        title="بدائل ومقارنات عطرية"
-        text="العلاقات أدناه آراء متداولة من الكتالوج الموروث، وليست ادعاءات تطابق أو إلهام رسمي. ستبقى غير موثقة حتى إضافة مصادر موثوقة."
+        eyebrow={t.alternatives.eyebrow}
+        title={t.alternatives.title}
+        text={t.alternatives.subtitle}
       />
       <div className="alternative-list">
-        {list.map((f) => (
-          <article key={f.id}>
-            <Link to={`/fragrance/${f.id}`}>
-              <b>{f.brand}</b>
-              <h2>{f.nameEn}</h2>
-            </Link>
-            <ArrowLeftRight />
-            <div>
-              <span>مقارنة متداولة</span>
-              <h3>{f.similar[0].name}</h3>
-              <small>غير موثقة</small>
-            </div>
-            <button onClick={() => ctx.toggleCompare(f.id)}>
-              أضف للمقارنة
-            </button>
-          </article>
-        ))}
+        {list.map((f) => {
+          const isCompare = ctx.compare.includes(f.id);
+          return (
+            <article className="alternative-item" key={f.id}>
+              <Link to={`/fragrance/${f.id}`}>
+                <span className="overline">{f.brand}</span>
+                <h2>{f.nameEn}</h2>
+              </Link>
+              <ArrowLeftRight size={18} aria-hidden="true" />
+              <div>
+                <span className="overline">{t.alternatives.circulated}</span>
+                <h3>{f.similar[0].name}</h3>
+                <small>{t.card.unverified}</small>
+              </div>
+              <button
+                type="button"
+                className={`secondary ${isCompare ? "selected" : ""}`}
+                onClick={() => ctx.toggleCompare(f.id)}
+              >
+                {isCompare ? t.card.compareAdded : t.detail.addCompare}
+              </button>
+            </article>
+          );
+        })}
       </div>
     </section>
   );
 }
+
 function Compare(ctx: Ctx) {
   const list = ctx.compare
     .map((id) => fragrances.find((x) => x.id === id))
     .filter(Boolean) as Fragrance[];
+  const t = copy[ctx.locale];
+  const gLabel = genderLabel[ctx.locale];
+
   return (
     <section className="page">
       <PageHead
-        eyebrow="حتى أربعة عطور"
-        title="المقارنة"
-        text="قارن البيانات المتاحة جنبًا إلى جنب. الخانات غير المعروفة لا تُستنتج."
+        eyebrow={t.compare.eyebrow}
+        title={t.compare.title}
+        text={t.compare.subtitle}
       />
       {list.length ? (
         <div
@@ -674,56 +1050,70 @@ function Compare(ctx: Ctx) {
           {list.map((f) => (
             <article key={f.id}>
               <button
+                type="button"
                 className="remove"
                 onClick={() => ctx.toggleCompare(f.id)}
-                aria-label="إزالة"
+                aria-label={t.compare.remove}
               >
-                <X />
+                <X size={16} aria-hidden="true" />
               </button>
-              <img src={imagePath(f)} alt="الصورة غير متوفرة" />
+              <img
+                width={240}
+                height={190}
+                src={imagePath(f)}
+                alt={f.nameEn}
+              />
               <Link to={`/fragrance/${f.id}`}>
-                <b>{f.brand}</b>
+                <span className="overline">{f.brand}</span>
                 <h2>{f.nameEn}</h2>
               </Link>
-              <CompareRow label="السعر" value={priceLabel(f.prices[0])} />
+              <CompareRow label={t.compare.price} value={priceLabel(f.prices[0])} />
               <CompareRow
-                label="السعر/مل"
+                label={t.compare.pricePerMl}
                 value={
                   f.prices[0].sizeMl
                     ? `${(f.prices[0].min / f.prices[0].sizeMl).toFixed(2)} ${f.prices[0].currency}`
-                    : "غير معروف"
+                    : t.detail.unknown
                 }
               />
-              <CompareRow label="التصنيف" value={genderAr[f.gender]} />
               <CompareRow
-                label="التركيز"
-                value={f.concentration || "غير معروف"}
+                label={t.compare.classification}
+                value={gLabel[f.gender]}
               />
               <CompareRow
-                label="الأحجام"
+                label={t.compare.concentration}
+                value={f.concentration || t.detail.unknown}
+              />
+              <CompareRow
+                label={t.compare.sizes}
                 value={
                   f.bottleSizesMl.length
                     ? f.bottleSizesMl.join("، ")
-                    : "غير معروفة"
+                    : t.detail.unknownFem
                 }
               />
               <CompareRow
-                label="النغمات"
-                value={f.mainAccords.join("، ") || "غير معروفة"}
+                label={t.compare.accords}
+                value={f.mainAccords.join("، ") || t.detail.unknownFem}
               />
               <CompareRow
-                label="المشابه"
-                value={f.similar[0]?.name || "غير موثق"}
+                label={t.compare.similar}
+                value={f.similar[0]?.name || t.compare.notDocumented}
               />
             </article>
           ))}
         </div>
       ) : (
-        <Empty text="لم تضف عطورًا للمقارنة بعد." action="تصفح العطور" />
+        <Empty
+          text={t.compare.empty}
+          action={t.compare.emptyAction}
+          locale={ctx.locale}
+        />
       )}
     </section>
   );
 }
+
 function CompareRow({ label, value }: { label: string; value: string }) {
   return (
     <div className="compare-row">
@@ -732,9 +1122,12 @@ function CompareRow({ label, value }: { label: string; value: string }) {
     </div>
   );
 }
+
 function Favorites(ctx: Ctx) {
   const list = fragrances.filter((x) => ctx.favorites.includes(x.id));
   const input = useRef<HTMLInputElement>(null);
+  const t = copy[ctx.locale];
+
   const download = () => {
     const blob = new Blob(
       [JSON.stringify({ version: 1, favorites: ctx.favorites }, null, 2)],
@@ -746,6 +1139,7 @@ function Favorites(ctx: Ctx) {
     a.click();
     URL.revokeObjectURL(a.href);
   };
+
   const upload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (!file) return;
@@ -758,23 +1152,31 @@ function Favorites(ctx: Ctx) {
             typeof id === "string" && fragrances.some((x) => x.id === id),
         ),
       );
+      ctx.notify(t.favorites.importSuccess);
     } catch {
-      alert("ملف المفضلة غير صالح");
+      ctx.notify(t.favorites.importError);
     }
   };
+
   return (
     <section className="page">
       <PageHead
-        eyebrow="محفوظ محليًا"
-        title="المفضلة"
-        text="تُحفظ اختياراتك في هذا المتصفح ولا تحتاج إلى حساب."
+        eyebrow={t.favorites.eyebrow}
+        title={t.favorites.title}
+        text={t.favorites.subtitle}
       />
       <div className="favorite-tools">
-        <button onClick={download}>
-          <Download /> تصدير
+        <button type="button" className="secondary" onClick={download}>
+          <Download size={16} aria-hidden="true" />
+          <span>{t.favorites.exportBtn}</span>
         </button>
-        <button onClick={() => input.current?.click()}>
-          <Upload /> استيراد
+        <button
+          type="button"
+          className="secondary"
+          onClick={() => input.current?.click()}
+        >
+          <Upload size={16} aria-hidden="true" />
+          <span>{t.favorites.importBtn}</span>
         </button>
         <input
           ref={input}
@@ -787,15 +1189,20 @@ function Favorites(ctx: Ctx) {
       {list.length ? (
         <div className="cards">
           {list.map((f) => (
-            <Card key={f.id} fragrance={f} open={() => {}} {...ctx} />
+            <Card key={f.id} fragrance={f} {...ctx} />
           ))}
         </div>
       ) : (
-        <Empty text="لا توجد عطور محفوظة بعد." action="استكشف الكتالوج" />
+        <Empty
+          text={t.favorites.empty}
+          action={t.favorites.emptyAction}
+          locale={ctx.locale}
+        />
       )}
     </section>
   );
 }
+
 function PageHead({
   eyebrow,
   title,
@@ -813,10 +1220,18 @@ function PageHead({
     </div>
   );
 }
-function Empty({ text, action }: { text: string; action?: string }) {
+
+function Empty({
+  text,
+  action,
+}: {
+  text: string;
+  action?: string;
+  locale: Locale;
+}) {
   return (
     <div className="empty">
-      <Search />
+      <Search size={32} aria-hidden="true" />
       <h2>{text}</h2>
       {action && (
         <Link className="primary" to="/catalog">
@@ -826,15 +1241,19 @@ function Empty({ text, action }: { text: string; action?: string }) {
     </div>
   );
 }
-function NotFound() {
+
+function NotFound(ctx: Ctx) {
   const nav = useNavigate();
+  const t = copy[ctx.locale];
   return (
-    <div className="empty">
-      <h1>404</h1>
-      <p>الصفحة غير موجودة.</p>
-      <button className="primary" onClick={() => nav("/")}>
-        العودة للرئيسية
-      </button>
-    </div>
+    <section className="page">
+      <div className="empty">
+        <h1>{t.notFound.title}</h1>
+        <p>{t.notFound.text}</p>
+        <button type="button" className="primary" onClick={() => nav("/")}>
+          {t.notFound.back}
+        </button>
+      </div>
+    </section>
   );
 }

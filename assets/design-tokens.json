@@ -1,0 +1,104 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "name": "Arab Perfume Atlas Design System",
+  "version": "2.0.0",
+  "primitive": {
+    "color": {
+      "alabaster-50": "#FAF8F4",
+      "alabaster-100": "#F3EFE7",
+      "alabaster-200": "#E6DFD3",
+      "alabaster-300": "#D2C8B8",
+      "oud-950": "#12100E",
+      "oud-900": "#1A1714",
+      "oud-800": "#26221D",
+      "oud-700": "#38322B",
+      "ink-900": "#181512",
+      "ink-700": "#433D36",
+      "ink-500": "#5E564D",
+      "brass-700": "#7A5D28",
+      "brass-600": "#8E6D31",
+      "brass-400": "#C9A86A",
+      "brass-300": "#DEC491",
+      "crimson-600": "#9E2A3B",
+      "crimson-400": "#E06C7D",
+      "emerald-700": "#1F6E4A",
+      "emerald-400": "#4ADE80",
+      "amber-700": "#92400E",
+      "white": "#FFFFFF"
+    },
+    "fontFamily": {
+      "arabicDisplay": "'Noto Naskh Arabic', Georgia, serif",
+      "arabicBody": "'Noto Kufi Arabic', system-ui, -apple-system, sans-serif",
+      "latinDisplay": "'Cormorant Garamond', Georgia, serif",
+      "latinBody": "'Plus Jakarta Sans', system-ui, -apple-system, sans-serif"
+    },
+    "space": {
+      "1": "0.25rem",
+      "2": "0.5rem",
+      "3": "0.75rem",
+      "4": "1rem",
+      "5": "1.25rem",
+      "6": "1.5rem",
+      "8": "2rem",
+      "10": "2.5rem",
+      "12": "3rem",
+      "16": "4rem",
+      "20": "5rem",
+      "24": "6rem"
+    },
+    "radius": {
+      "none": "0px",
+      "xs": "2px",
+      "sm": "4px",
+      "md": "8px",
+      "lg": "12px",
+      "full": "9999px"
+    },
+    "motion": {
+      "durationFast": "150ms",
+      "durationNormal": "240ms",
+      "durationSlow": "380ms",
+      "easingStandard": "cubic-bezier(0.2, 0, 0, 1)"
+    }
+  },
+  "semantic": {
+    "light": {
+      "bgCanvas": "{primitive.color.alabaster-50}",
+      "bgSurface": "{primitive.color.white}",
+      "bgSurfaceSubtle": "{primitive.color.alabaster-100}",
+      "bgPedestal": "#F1ECE2",
+      "bgInverse": "{primitive.color.oud-900}",
+      "textPrimary": "{primitive.color.ink-900}",
+      "textSecondary": "{primitive.color.ink-700}",
+      "textMuted": "{primitive.color.ink-500}",
+      "textInverse": "{primitive.color.alabaster-50}",
+      "accent": "{primitive.color.brass-700}",
+      "accentHover": "{primitive.color.brass-600}",
+      "accentSubtle": "#F5EFE2",
+      "border": "{primitive.color.alabaster-200}",
+      "borderStrong": "{primitive.color.alabaster-300}",
+      "danger": "{primitive.color.crimson-600}",
+      "success": "{primitive.color.emerald-700}",
+      "warning": "{primitive.color.amber-700}"
+    },
+    "dark": {
+      "bgCanvas": "{primitive.color.oud-950}",
+      "bgSurface": "{primitive.color.oud-900}",
+      "bgSurfaceSubtle": "{primitive.color.oud-800}",
+      "bgPedestal": "#211D18",
+      "bgInverse": "{primitive.color.alabaster-50}",
+      "textPrimary": "#F5F1EA",
+      "textSecondary": "#D0C8BC",
+      "textMuted": "#A59B8D",
+      "textInverse": "{primitive.color.oud-950}",
+      "accent": "{primitive.color.brass-400}",
+      "accentHover": "{primitive.color.brass-300}",
+      "accentSubtle": "#292319",
+      "border": "{primitive.color.oud-700}",
+      "borderStrong": "#4B4339",
+      "danger": "{primitive.color.crimson-400}",
+      "success": "{primitive.color.emerald-400}",
+      "warning": "#FBBF24"
+    }
+  }
+}
