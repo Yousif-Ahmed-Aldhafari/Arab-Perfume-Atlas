@@ -7,7 +7,7 @@ export const copy = {
     brandSub: "ARAB PERFUME ATLAS",
     nav: {
       catalog: "العطور",
-      brands: "العلامات",
+      brands: "البراندات",
       alternatives: "البدائل",
       compare: "المقارنة",
       favorites: "المفضلة",
@@ -91,7 +91,7 @@ export const copy = {
       zoomHint: "انقر لتكبير العبوة",
     },
     brands: {
-      eyebrow: "دليل العلامات",
+      eyebrow: "دليل البراندات",
       title: "البيوت العربية",
       subtitle: (n: number) => `${n} علامة محفوظة من الكتالوج الأصلي.`,
       perfumeCount: (n: number) => `${n} عطر`,
@@ -153,7 +153,7 @@ export const copy = {
     brandSub: "ARAB PERFUME ATLAS",
     nav: {
       catalog: "Fragrances",
-      brands: "Houses",
+      brands: "Brands",
       alternatives: "Alternatives",
       compare: "Compare",
       favorites: "Favorites",
@@ -172,7 +172,7 @@ export const copy = {
       ctaPrimary: "Explore Fragrances",
       ctaSecondary: "Browse Alternatives",
       statFragrances: "Fragrances",
-      statBrands: "Perfume Houses",
+      statBrands: "Perfume Brands",
       statSimilar: "Comparisons",
       featuredEyebrow: "Atlas Selection",
       featuredTitle: "Fragrances Worth Exploring",
@@ -237,8 +237,8 @@ export const copy = {
       zoomHint: "Click to enlarge bottle",
     },
     brands: {
-      eyebrow: "Houses Directory",
-      title: "Arabian Houses",
+      eyebrow: "Brands Directory",
+      title: "Arabian Brands",
       subtitle: (n: number) => `${n} perfume houses preserved from the catalog.`,
       perfumeCount: (n: number) => `${n} fragrances`,
     },
