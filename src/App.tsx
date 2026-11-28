@@ -4,6 +4,7 @@ import {
   ArrowLeftRight,
   ArrowRight,
   Check,
+  ChevronDown,
   ChevronLeft,
   ChevronRight,
   Download,
@@ -480,48 +481,47 @@ function Catalog(ctx: Ctx) {
             </button>
           )}
         </label>
-        <select
-          aria-label={t.detail.classification}
+        <FilterSelect
+          label={t.detail.classification}
           value={gender}
-          onChange={(e) => set("gender", e.target.value)}
-        >
-          <option value="">{t.catalog.allGenders}</option>
-          <option value="Men">{gLabel.Men}</option>
-          <option value="Women">{gLabel.Women}</option>
-          <option value="Unisex">{gLabel.Unisex}</option>
-        </select>
-        <select
-          aria-label={t.detail.mainAccords}
+          onChange={(v) => set("gender", v)}
+          options={[
+            { value: "", label: t.catalog.allGenders },
+            { value: "Men", label: gLabel.Men },
+            { value: "Women", label: gLabel.Women },
+            { value: "Unisex", label: gLabel.Unisex },
+          ]}
+        />
+        <FilterSelect
+          label={t.detail.mainAccords}
           value={accord}
-          onChange={(e) => set("accord", e.target.value)}
-        >
-          <option value="">{t.catalog.allAccords}</option>
-          {[
-            "عود",
-            "فانيليا",
-            "عنبر",
-            "جلد",
-            "بخور",
-            "مسك",
-            "ورد",
-            "حمضيات",
-            "قهوة",
-            "قرفة",
-          ].map((x) => (
-            <option key={x} value={x}>
-              {x}
-            </option>
-          ))}
-        </select>
-        <select
-          aria-label={t.catalog.sortLabel}
+          onChange={(v) => set("accord", v)}
+          options={[
+            { value: "", label: t.catalog.allAccords },
+            ...[
+              "عود",
+              "فانيليا",
+              "عنبر",
+              "جلد",
+              "بخور",
+              "مسك",
+              "ورد",
+              "حمضيات",
+              "قهوة",
+              "قرفة",
+            ].map((x) => ({ value: x, label: x })),
+          ]}
+        />
+        <FilterSelect
+          label={t.catalog.sortLabel}
           value={sort}
-          onChange={(e) => set("sort", e.target.value)}
-        >
-          <option value="name">{t.catalog.sortName}</option>
-          <option value="price">{t.catalog.sortPrice}</option>
-          <option value="brand">{t.catalog.sortBrand}</option>
-        </select>
+          onChange={(v) => set("sort", v)}
+          options={[
+            { value: "name", label: t.catalog.sortName },
+            { value: "price", label: t.catalog.sortPrice },
+            { value: "brand", label: t.catalog.sortBrand },
+          ]}
+        />
         {hasFilters && (
           <button
             type="button"
@@ -1241,6 +1241,86 @@ function Favorites(ctx: Ctx) {
         />
       )}
     </section>
+  );
+}
+
+function FilterSelect({
+  label,
+  value,
+  options,
+  onChange,
+}: {
+  label: string;
+  value: string;
+  options: { value: string; label: string }[];
+  onChange: (value: string) => void;
+}) {
+  const [open, setOpen] = useState(false);
+  const containerRef = useRef<HTMLDivElement>(null);
+  const selected = options.find((o) => o.value === value) || options[0];
+
+  useEffect(() => {
+    if (!open) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (!containerRef.current?.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("pointerdown", onPointerDown);
+      document.removeEventListener("keydown", onKeyDown);
+    };
+  }, [open]);
+
+  return (
+    <div className="filter-select" ref={containerRef}>
+      <button
+        type="button"
+        className="filter-select-trigger"
+        aria-label={label}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => setOpen((o) => !o)}
+      >
+        <span>{selected.label}</span>
+        <ChevronDown
+          size={16}
+          className={open ? "rotated" : ""}
+          aria-hidden="true"
+        />
+      </button>
+      {open && (
+        <ul className="filter-select-menu" role="listbox" aria-label={label}>
+          {options.map((opt) => {
+            const active = opt.value === value;
+            return (
+              <li
+                key={opt.value || "__all__"}
+                role="option"
+                aria-selected={active}
+                className={active ? "active" : ""}
+              >
+                <button
+                  type="button"
+                  onClick={() => {
+                    onChange(opt.value);
+                    setOpen(false);
+                  }}
+                >
+                  <span>{opt.label}</span>
+                  {active && <Check size={14} aria-hidden="true" />}
+                </button>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </div>
   );
 }
 
