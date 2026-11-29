@@ -943,12 +943,47 @@ h3 {
   color: var(--text-muted);
 }
 
-.load-more-wrap {
+.pagination {
   display: flex;
-  flex-direction: column;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-3);
+  justify-content: center;
+  gap: var(--space-2);
   margin-top: var(--space-10);
+}
+
+.pagination-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-1);
+}
+
+.pagination-page {
+  min-width: 42px;
+  min-height: 42px;
+  padding: var(--space-2) var(--space-3);
+}
+
+.pagination-nav {
+  min-height: 42px;
+  padding: var(--space-2) var(--space-4);
+}
+
+.pagination-nav:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.pagination-ellipsis {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 28px;
+  height: 42px;
+  color: var(--text-muted);
+  font-weight: 600;
 }
 
 /* Brands Grid */

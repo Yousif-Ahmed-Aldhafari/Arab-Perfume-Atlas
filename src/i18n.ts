@@ -60,6 +60,12 @@ export const copy = {
       empty: "لا توجد نتائج مطابقة. جرّب إزالة بعض المرشحات.",
       showMore: "عرض المزيد",
       showingOf: (shown: number, total: number) => `عرض ${shown} من ${total}`,
+      showingRange: (start: number, end: number, total: number) =>
+        `عرض ${start}–${end} من ${total}`,
+      prevPage: "السابق",
+      nextPage: "التالي",
+      paginationLabel: "ترقيم الصفحات",
+      pageOf: (page: number, totalPages: number) => `صفحة ${page} من ${totalPages}`,
     },
     card: {
       zoomPrefix: "تكبير صورة",
@@ -259,6 +265,12 @@ export const copy = {
       empty: "No matching fragrances found. Try clearing some filters.",
       showMore: "Load more",
       showingOf: (shown: number, total: number) => `Showing ${shown} of ${total}`,
+      showingRange: (start: number, end: number, total: number) =>
+        `Showing ${start}–${end} of ${total}`,
+      prevPage: "Previous",
+      nextPage: "Next",
+      paginationLabel: "Pagination",
+      pageOf: (page: number, totalPages: number) => `Page ${page} of ${totalPages}`,
     },
     card: {
       zoomPrefix: "Zoom image of",

@@ -445,6 +445,21 @@ function Home(ctx: Ctx) {
   );
 }
 
+function getPageItems(current: number, total: number): Array<number | "ellipsis"> {
+  if (total <= 7) {
+    return Array.from({ length: total }, (_, i) => i + 1);
+  }
+  const items: Array<number | "ellipsis"> = [1];
+  const left = Math.max(2, current - 1);
+  const right = Math.min(total - 1, current + 1);
+
+  if (left > 2) items.push("ellipsis");
+  for (let p = left; p <= right; p += 1) items.push(p);
+  if (right < total - 1) items.push("ellipsis");
+  items.push(total);
+  return items;
+}
+
 function Catalog(ctx: Ctx) {
   const { brand } = useParams();
   const [params, setParams] = useSearchParams();
@@ -454,7 +469,6 @@ function Catalog(ctx: Ctx) {
   const country = params.get("country") || "";
   const sort = params.get("sort") || "name";
   const [viewer, setViewer] = useState<Fragrance | null>(null);
-  const [limit, setLimit] = useState(PAGE_SIZE);
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
 
@@ -491,12 +505,28 @@ function Catalog(ctx: Ctx) {
     const n = new URLSearchParams(params);
     if (v) n.set(k, v);
     else n.delete(k);
+    n.delete("page");
     setParams(n);
-    setLimit(PAGE_SIZE);
+  };
+
+  const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+  const rawPage = Number.parseInt(params.get("page") || "1", 10);
+  const page = Number.isFinite(rawPage)
+    ? Math.min(Math.max(1, rawPage), totalPages)
+    : 1;
+  const start = (page - 1) * PAGE_SIZE;
+
+  const goToPage = (nextPage: number) => {
+    const clamped = Math.min(Math.max(1, nextPage), totalPages);
+    const n = new URLSearchParams(params);
+    if (clamped <= 1) n.delete("page");
+    else n.set("page", String(clamped));
+    setParams(n);
+    window.scrollTo({ top: 0, behavior: "smooth" });
   };
 
   const hasFilters = Boolean(q || gender || accord || country || sort !== "name");
-  const visible = list.slice(0, limit);
+  const visible = list.slice(start, start + PAGE_SIZE);
 
   return (
     <section className="page">
@@ -588,10 +618,7 @@ function Catalog(ctx: Ctx) {
           <button
             type="button"
             className="secondary"
-            onClick={() => {
-              setParams(new URLSearchParams());
-              setLimit(PAGE_SIZE);
-            }}
+            onClick={() => setParams(new URLSearchParams())}
           >
             {t.catalog.clearFilters}
           </button>
@@ -600,7 +627,12 @@ function Catalog(ctx: Ctx) {
 
       {list.length > 0 && (
         <div className="catalog-status">
-          <span>{t.catalog.showingOf(visible.length, list.length)}</span>
+          <span>
+            {t.catalog.showingRange(start + 1, start + visible.length, list.length)}
+          </span>
+          {totalPages > 1 && (
+            <span>{t.catalog.pageOf(page, totalPages)}</span>
+          )}
         </div>
       )}
 
@@ -616,16 +648,67 @@ function Catalog(ctx: Ctx) {
               />
             ))}
           </div>
-          {visible.length < list.length && (
-            <div className="load-more-wrap">
+          {totalPages > 1 && (
+            <nav
+              className="pagination"
+              aria-label={t.catalog.paginationLabel}
+            >
               <button
                 type="button"
-                className="secondary"
-                onClick={() => setLimit((n) => n + PAGE_SIZE)}
+                className="secondary pagination-nav"
+                disabled={page <= 1}
+                onClick={() => goToPage(page - 1)}
               >
-                {t.catalog.showMore} ({list.length - visible.length})
+                {ctx.locale === "ar" ? (
+                  <ChevronRight size={16} aria-hidden="true" />
+                ) : (
+                  <ChevronLeft size={16} aria-hidden="true" />
+                )}
+                <span>{t.catalog.prevPage}</span>
               </button>
-            </div>
+
+              <div className="pagination-pages">
+                {getPageItems(page, totalPages).map((item, idx) =>
+                  item === "ellipsis" ? (
+                    <span
+                      key={`ellipsis-${idx}`}
+                      className="pagination-ellipsis"
+                      aria-hidden="true"
+                    >
+                      …
+                    </span>
+                  ) : (
+                    <button
+                      key={item}
+                      type="button"
+                      className={
+                        item === page
+                          ? "primary pagination-page"
+                          : "secondary pagination-page"
+                      }
+                      aria-current={item === page ? "page" : undefined}
+                      onClick={() => goToPage(item)}
+                    >
+                      {item}
+                    </button>
+                  ),
+                )}
+              </div>
+
+              <button
+                type="button"
+                className="secondary pagination-nav"
+                disabled={page >= totalPages}
+                onClick={() => goToPage(page + 1)}
+              >
+                <span>{t.catalog.nextPage}</span>
+                {ctx.locale === "ar" ? (
+                  <ChevronLeft size={16} aria-hidden="true" />
+                ) : (
+                  <ChevronRight size={16} aria-hidden="true" />
+                )}
+              </button>
+            </nav>
           )}
         </>
       ) : (
