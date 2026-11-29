@@ -1,0 +1,658 @@
+[
+  {
+    "arabianFragranceId": "afnan-supremacy-incense",
+    "referenceFragranceId": "amouage-interlude-man",
+    "referenceNameEn": "Amouage Interlude Man",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-supremacy-silver",
+    "referenceFragranceId": "creed-aventus",
+    "referenceNameEn": "Creed Aventus",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-supremacy-not-only-intense",
+    "referenceFragranceId": "nishane-hacivat",
+    "referenceNameEn": "Nishane Hacivat",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-supremacy-in-oud",
+    "referenceFragranceId": "initio-oud-for-greatness",
+    "referenceNameEn": "Initio Oud for Greatness",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-supremacy-in-heaven",
+    "referenceFragranceId": "creed-silver-mountain-water",
+    "referenceNameEn": "Creed Silver Mountain Water",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-9pm",
+    "referenceFragranceId": "jpg-ultra-male",
+    "referenceNameEn": "JPG Ultra Male",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-9am-dive",
+    "referenceFragranceId": "ysl-y-edp",
+    "referenceNameEn": "YSL Y EDP",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-turathi-blue",
+    "referenceFragranceId": "bvlgari-tygar",
+    "referenceNameEn": "Bvlgari Tygar",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-turathi-brown",
+    "referenceFragranceId": "ysl-tuxedo",
+    "referenceNameEn": "YSL Tuxedo",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-turathi-electric",
+    "referenceFragranceId": "ex-nihilo-blue-talisman",
+    "referenceNameEn": "Ex Nihilo Blue Talisman",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-rare-carbon",
+    "referenceFragranceId": "tom-ford-ombr-leather",
+    "referenceNameEn": "Tom Ford Ombré Leather",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-rare-reef",
+    "referenceFragranceId": "louis-vuitton-pacific-chill",
+    "referenceNameEn": "Louis Vuitton Pacific Chill",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-tobacco-rush",
+    "referenceFragranceId": "mancera-red-tobacco",
+    "referenceNameEn": "Mancera Red Tobacco",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-historic-sahara",
+    "referenceFragranceId": "pdm-althair",
+    "referenceNameEn": "PDM Althair",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-mystique-bouquet",
+    "referenceFragranceId": "pdm-valaya",
+    "referenceNameEn": "PDM Valaya",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-cherry-bouquet",
+    "referenceFragranceId": "tom-ford-lost-cherry",
+    "referenceNameEn": "Tom Ford Lost Cherry",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-souvenir-floral-bouquet",
+    "referenceFragranceId": "pdm-delina",
+    "referenceNameEn": "PDM Delina",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-modest-une",
+    "referenceFragranceId": "dior-sauvage",
+    "referenceNameEn": "Dior Sauvage",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-khamrah",
+    "referenceFragranceId": "kilian-angels-share",
+    "referenceNameEn": "Kilian Angels’ Share",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-asad",
+    "referenceFragranceId": "dior-sauvage-elixir",
+    "referenceNameEn": "Dior Sauvage Elixir",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-badee-al-oud-oud-for-glory",
+    "referenceFragranceId": "initio-oud-for-greatness",
+    "referenceNameEn": "Initio Oud for Greatness",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-qaaed-intense",
+    "referenceFragranceId": "givenchy-gentleman-reserve-privee",
+    "referenceNameEn": "Givenchy Gentleman Reserve Privee",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "al-haramain-amber-oud-tobacco-edition",
+    "referenceFragranceId": "tom-ford-tobacco-vanille",
+    "referenceNameEn": "Tom Ford Tobacco Vanille",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "al-haramain-amber-oud-gold-edition",
+    "referenceFragranceId": "xerjoff-erba-pura",
+    "referenceNameEn": "Xerjoff Erba Pura",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-tabac",
+    "referenceFragranceId": "dior-tobacolor",
+    "referenceNameEn": "Dior Tobacolor",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-tobacco-touch",
+    "referenceFragranceId": "tom-ford-tobacco-vanille",
+    "referenceNameEn": "Tom Ford Tobacco Vanille",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-lovely-cherie",
+    "referenceFragranceId": "tom-ford-lost-cherry",
+    "referenceNameEn": "Tom Ford Lost Cherry",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-the-tux",
+    "referenceFragranceId": "ysl-tuxedo",
+    "referenceNameEn": "YSL Tuxedo",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "paris-corner-charuto-tobacco-vanille",
+    "referenceFragranceId": "tom-ford-tobacco-vanille",
+    "referenceNameEn": "Tom Ford Tobacco Vanille",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "paris-corner-killer-oud",
+    "referenceFragranceId": "amouage-interlude-man",
+    "referenceNameEn": "Amouage Interlude Man",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "french-avenue-after-effect",
+    "referenceFragranceId": "initio-side-effect",
+    "referenceNameEn": "Initio Side Effect",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "french-avenue-liquid-brun",
+    "referenceFragranceId": "pdm-althair",
+    "referenceNameEn": "PDM Althair",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "rasasi-hawas-for-him",
+    "referenceFragranceId": "rabanne-invictus-aqua",
+    "referenceNameEn": "Rabanne Invictus Aqua",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "rasasi-la-yuqawam-homme",
+    "referenceFragranceId": "tom-ford-tuscan-leather",
+    "referenceNameEn": "Tom Ford Tuscan Leather",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-supremacy-collectors-edition",
+    "referenceFragranceId": "creed-absolu-aventus",
+    "referenceNameEn": "Creed Absolu Aventus",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-la-fleur-bouquet",
+    "referenceFragranceId": "ex-nihilo-fleur-narcotique",
+    "referenceNameEn": "Ex Nihilo Fleur Narcotique",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-violet-bouquet",
+    "referenceFragranceId": "mfk-baccarat-rouge-540",
+    "referenceNameEn": "MFK Baccarat Rouge 540",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-fakhar-black",
+    "referenceFragranceId": "ysl-y-edp",
+    "referenceNameEn": "YSL Y EDP",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-ana-abiyedh-rouge",
+    "referenceFragranceId": "mfk-baccarat-rouge-540",
+    "referenceNameEn": "MFK Baccarat Rouge 540",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-the-kingdom-for-men",
+    "referenceFragranceId": "jpg-le-male-elixir",
+    "referenceNameEn": "JPG Le Male Elixir",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-ramz-silver",
+    "referenceFragranceId": "jpg-ultra-male",
+    "referenceNameEn": "JPG Ultra Male",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-maahir-legacy",
+    "referenceFragranceId": "pdm-sedley",
+    "referenceNameEn": "PDM Sedley",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-eternal-oud",
+    "referenceFragranceId": "mfk-grand-soir",
+    "referenceNameEn": "MFK Grand Soir",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-eclaire",
+    "referenceFragranceId": "giardini-di-toscana-bianco-latte",
+    "referenceNameEn": "Giardini di Toscana Bianco Latte",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-emaan",
+    "referenceFragranceId": "armani-my-way",
+    "referenceNameEn": "Armani My Way",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-suqraat",
+    "referenceFragranceId": "armani-acqua-di-gio-profumo",
+    "referenceNameEn": "Armani Acqua di Gio Profumo",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "armaf-club-de-nuit-intense-man",
+    "referenceFragranceId": "creed-aventus",
+    "referenceNameEn": "Creed Aventus",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "armaf-club-de-nuit-untold",
+    "referenceFragranceId": "mfk-baccarat-rouge-540",
+    "referenceNameEn": "MFK Baccarat Rouge 540",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "armaf-club-de-nuit-woman",
+    "referenceFragranceId": "chanel-coco-mademoiselle",
+    "referenceNameEn": "Chanel Coco Mademoiselle",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "armaf-club-de-nuit-sillage",
+    "referenceFragranceId": "creed-silver-mountain-water",
+    "referenceNameEn": "Creed Silver Mountain Water",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "armaf-ventana",
+    "referenceFragranceId": "dior-sauvage",
+    "referenceNameEn": "Dior Sauvage",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "armaf-legesi-homme",
+    "referenceFragranceId": "chanel-platinum-egoiste",
+    "referenceNameEn": "Chanel Platinum Egoiste",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-salvo",
+    "referenceFragranceId": "dior-sauvage",
+    "referenceNameEn": "Dior Sauvage",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-delilah",
+    "referenceFragranceId": "pdm-delina",
+    "referenceNameEn": "PDM Delina",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-jean-lowe-azure",
+    "referenceFragranceId": "louis-vuitton-afternoon-swim",
+    "referenceNameEn": "Louis Vuitton Afternoon Swim",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-jean-lowe-immortal",
+    "referenceFragranceId": "louis-vuitton-limmensit",
+    "referenceNameEn": "Louis Vuitton L’Immensité",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-woody-oud",
+    "referenceFragranceId": "tom-ford-oud-wood",
+    "referenceNameEn": "Tom Ford Oud Wood",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-hercules",
+    "referenceFragranceId": "pdm-herod",
+    "referenceNameEn": "PDM Herod",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "maison-alhambra-glacier-le-noir",
+    "referenceFragranceId": "jpg-le-male-le-parfum",
+    "referenceNameEn": "JPG Le Male Le Parfum",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "french-avenue-spectre-ghost",
+    "referenceFragranceId": "nishane-ani",
+    "referenceNameEn": "Nishane Ani",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "french-avenue-royal-blend",
+    "referenceFragranceId": "kilian-angels-share",
+    "referenceNameEn": "Kilian Angels’ Share",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "french-avenue-vulcan-feu",
+    "referenceFragranceId": "shl-god-of-fire",
+    "referenceNameEn": "SHL God of Fire",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "al-haramain-laventure",
+    "referenceFragranceId": "creed-aventus",
+    "referenceNameEn": "Creed Aventus",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "al-haramain-detour-noir",
+    "referenceFragranceId": "pdm-layton",
+    "referenceNameEn": "PDM Layton",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "al-haramain-amber-oud-aqua-dubai",
+    "referenceFragranceId": "louis-vuitton-imagination",
+    "referenceNameEn": "Louis Vuitton Imagination",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "paris-corner-killer-oud-ethic",
+    "referenceFragranceId": "amouage-epic-man",
+    "referenceNameEn": "Amouage Epic Man",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "fragrance-world-suits",
+    "referenceFragranceId": "ysl-tuxedo",
+    "referenceNameEn": "YSL Tuxedo",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "fragrance-world-divin-asylum",
+    "referenceFragranceId": "roja-elysium",
+    "referenceNameEn": "Roja Elysium",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "ajmal-evoke-gold-for-him",
+    "referenceFragranceId": "prada-lhomme",
+    "referenceNameEn": "Prada L’Homme",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "khadlaj-shiyaaka-for-men",
+    "referenceFragranceId": "amouage-reflection-man",
+    "referenceNameEn": "Amouage Reflection Man",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "ard-al-zaafaran-midnight-oud",
+    "referenceFragranceId": "amouage-interlude-man",
+    "referenceNameEn": "Amouage Interlude Man",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "rayhaan-obsidian",
+    "referenceFragranceId": "dior-homme-intense",
+    "referenceNameEn": "Dior Homme Intense",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "afnan-modest-deux",
+    "referenceFragranceId": "lanc-me-la-nuit-tr-sor",
+    "referenceNameEn": "Lancôme La Nuit Trésor",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-angham",
+    "referenceFragranceId": "burberry-goddess",
+    "referenceNameEn": "Burberry Goddess",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-vintage-radio",
+    "referenceFragranceId": "initio-paragon",
+    "referenceNameEn": "Initio Paragon",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-art-of-universe",
+    "referenceFragranceId": "ex-nihilo-blue-talisman",
+    "referenceNameEn": "Ex Nihilo Blue Talisman",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-liam-grey",
+    "referenceFragranceId": "bdk-gris-charnel",
+    "referenceNameEn": "BDK Gris Charnel",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-nebras",
+    "referenceFragranceId": "billie-eilish-eilish",
+    "referenceNameEn": "Billie Eilish Eilish",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-badee-al-oud-sublime",
+    "referenceFragranceId": "kayali-eden-juicy-apple",
+    "referenceNameEn": "Kayali Eden Juicy Apple",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-badee-al-oud-amethyst",
+    "referenceFragranceId": "initio-atomic-rose",
+    "referenceNameEn": "Initio Atomic Rose",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-ameer-al-oud-intense-oud",
+    "referenceFragranceId": "maison-margiela-by-the-fireplace",
+    "referenceNameEn": "Maison Margiela By the Fireplace",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  },
+  {
+    "arabianFragranceId": "lattafa-fakhar-rose",
+    "referenceFragranceId": "givenchy-linterdit",
+    "referenceNameEn": "Givenchy L’Interdit",
+    "relationshipCategory": "commonly-reported",
+    "confidence": "community-reported",
+    "sources": []
+  }
+]

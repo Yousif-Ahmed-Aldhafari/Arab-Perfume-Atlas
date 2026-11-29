@@ -1,0 +1,1217 @@
+{
+  "generatedAt": "2026-11-29T01:11:54.893Z",
+  "totalBrandsProbed": 151,
+  "brandsWithAcquiredCatalogs": 45,
+  "totalPerfumesAcquired": 13116,
+  "totalAncillarySeparated": 2283,
+  "brands": [
+    {
+      "brandId": "lattafa",
+      "nameEn": "Lattafa",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 590,
+      "ancillary": 155
+    },
+    {
+      "brandId": "lattafa-pride",
+      "nameEn": "Lattafa Pride",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "maison-alhambra",
+      "nameEn": "Maison Alhambra",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "afnan",
+      "nameEn": "Afnan",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 91,
+      "ancillary": 30
+    },
+    {
+      "brandId": "zimaya",
+      "nameEn": "Zimaya",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 112,
+      "ancillary": 0
+    },
+    {
+      "brandId": "rue-broca",
+      "nameEn": "Rue Broca",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 91,
+      "ancillary": 30
+    },
+    {
+      "brandId": "rasasi",
+      "nameEn": "Rasasi",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "rayhaan",
+      "nameEn": "Rayhaan",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 46,
+      "ancillary": 0
+    },
+    {
+      "brandId": "armaf",
+      "nameEn": "Armaf",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 389,
+      "ancillary": 133
+    },
+    {
+      "brandId": "sterling-parfums",
+      "nameEn": "Sterling Parfums",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "hamidi",
+      "nameEn": "Hamidi",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 981,
+      "ancillary": 329
+    },
+    {
+      "brandId": "flavia",
+      "nameEn": "Flavia",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "jenny-glow",
+      "nameEn": "Jenny Glow",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-haramain",
+      "nameEn": "Al Haramain",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "orientica",
+      "nameEn": "Orientica",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 189,
+      "ancillary": 60
+    },
+    {
+      "brandId": "swiss-arabian",
+      "nameEn": "Swiss Arabian",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 162,
+      "ancillary": 17
+    },
+    {
+      "brandId": "ajmal",
+      "nameEn": "Ajmal",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 999,
+      "ancillary": 108
+    },
+    {
+      "brandId": "paris-corner",
+      "nameEn": "Paris Corner",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 256,
+      "ancillary": 0
+    },
+    {
+      "brandId": "emir",
+      "nameEn": "Emir",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 256,
+      "ancillary": 0
+    },
+    {
+      "brandId": "pendora-scents",
+      "nameEn": "Pendora Scents",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 256,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ministry-of-oud",
+      "nameEn": "Ministry of Oud",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 256,
+      "ancillary": 0
+    },
+    {
+      "brandId": "north-stag",
+      "nameEn": "North Stag",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 256,
+      "ancillary": 0
+    },
+    {
+      "brandId": "fragrance-world",
+      "nameEn": "Fragrance World",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "french-avenue",
+      "nameEn": "French Avenue",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 170,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ard-al-zaafaran",
+      "nameEn": "Ard Al Zaafaran",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 141,
+      "ancillary": 53
+    },
+    {
+      "brandId": "asdaaf",
+      "nameEn": "Asdaaf",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 141,
+      "ancillary": 53
+    },
+    {
+      "brandId": "ahmed-al-maghribi",
+      "nameEn": "Ahmed Al Maghribi",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "khadlaj",
+      "nameEn": "Khadlaj",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 547,
+      "ancillary": 121
+    },
+    {
+      "brandId": "gulf-orchid",
+      "nameEn": "Gulf Orchid",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "maison-asrar",
+      "nameEn": "Maison Asrar",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 123,
+      "ancillary": 18
+    },
+    {
+      "brandId": "arabiyat",
+      "nameEn": "Arabiyat",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "arabiyat-prestige",
+      "nameEn": "Arabiyat Prestige",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 106,
+      "ancillary": 0
+    },
+    {
+      "brandId": "my-perfumes",
+      "nameEn": "My Perfumes",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 191,
+      "ancillary": 15
+    },
+    {
+      "brandId": "al-wataniah",
+      "nameEn": "Al Wataniah",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 90,
+      "ancillary": 37
+    },
+    {
+      "brandId": "dumont",
+      "nameEn": "Dumont",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 177,
+      "ancillary": 0
+    },
+    {
+      "brandId": "nabeel",
+      "nameEn": "Nabeel",
+      "countryCode": "AE",
+      "status": "empty",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "the-spirit-of-dubai",
+      "nameEn": "The Spirit of Dubai",
+      "countryCode": "AE",
+      "status": "empty",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "naseem",
+      "nameEn": "Naseem",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "riiffs",
+      "nameEn": "RiiFFS",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "nusuk",
+      "nameEn": "Nusuk",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 23,
+      "ancillary": 0
+    },
+    {
+      "brandId": "emper",
+      "nameEn": "Emper",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 240,
+      "ancillary": 26
+    },
+    {
+      "brandId": "le-chameau",
+      "nameEn": "Le Chameau",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 240,
+      "ancillary": 26
+    },
+    {
+      "brandId": "khalis",
+      "nameEn": "Khalis",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 452,
+      "ancillary": 32
+    },
+    {
+      "brandId": "surrati",
+      "nameEn": "Surrati",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "volar",
+      "nameEn": "Volaré",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-absar",
+      "nameEn": "Al Absar",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "atralia",
+      "nameEn": "Atralia",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "adyan",
+      "nameEn": "Adyan",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "oudh-al-anfar",
+      "nameEn": "Oudh Al Anfar",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 460,
+      "ancillary": 32
+    },
+    {
+      "brandId": "bait-al-bakhoor",
+      "nameEn": "Bait Al Bakhoor",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "mamlakat-al-oud",
+      "nameEn": "Mamlakat Al Oud",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "asten",
+      "nameEn": "Asten",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-ambra",
+      "nameEn": "Al Ambra",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-fares",
+      "nameEn": "Al Fares",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 240,
+      "ancillary": 26
+    },
+    {
+      "brandId": "ithra-dubai",
+      "nameEn": "Ithra Dubai",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 141,
+      "ancillary": 53
+    },
+    {
+      "brandId": "niche-emarati",
+      "nameEn": "Niche Emarati",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "maison-anthony-marmin",
+      "nameEn": "Maison Anthony Marmin",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 147,
+      "ancillary": 9
+    },
+    {
+      "brandId": "maison-des-parfums",
+      "nameEn": "Maison Des Parfums",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ghawali",
+      "nameEn": "Ghawali",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "emirates-pride",
+      "nameEn": "Emirates Pride",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "hind-al-oud",
+      "nameEn": "Hind Al Oud",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "khaltat",
+      "nameEn": "Khaltat",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 98,
+      "ancillary": 25
+    },
+    {
+      "brandId": "anfasic-dokhoon",
+      "nameEn": "Anfasic Dokhoon",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 708,
+      "ancillary": 126
+    },
+    {
+      "brandId": "yas-perfumes",
+      "nameEn": "Yas Perfumes",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 212,
+      "ancillary": 6
+    },
+    {
+      "brandId": "lootah",
+      "nameEn": "Lootah",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 138,
+      "ancillary": 28
+    },
+    {
+      "brandId": "taif-al-emarat",
+      "nameEn": "Taif Al Emarat",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ramasat",
+      "nameEn": "Ramasat",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "widian",
+      "nameEn": "Widian",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "kayali",
+      "nameEn": "Kayali",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "oud-factory",
+      "nameEn": "Oud Factory",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "oudera",
+      "nameEn": "Oudera",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "le-falcone",
+      "nameEn": "Le Falcone",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "maison-milan",
+      "nameEn": "Maison Milan",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "blends-of-dubai",
+      "nameEn": "Blends of Dubai",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "jaber-kindi",
+      "nameEn": "Jaber & Kindi",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "shaikh-saeed",
+      "nameEn": "Shaikh Saeed",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "shmoukh-perfumes",
+      "nameEn": "Shmoukh Perfumes",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "anfas",
+      "nameEn": "Anfas",
+      "countryCode": "AE",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "bespoke-emirates",
+      "nameEn": "Bespoke Emirates",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "sapil",
+      "nameEn": "Sapil",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 64,
+      "ancillary": 0
+    },
+    {
+      "brandId": "estiara",
+      "nameEn": "Estiara",
+      "countryCode": "AE",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "khadlaj-niche",
+      "nameEn": "Khadlaj Niche",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 547,
+      "ancillary": 121
+    },
+    {
+      "brandId": "grandeur",
+      "nameEn": "Grandeur",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "aromatic-scents-lab",
+      "nameEn": "Aromatic Scents Lab",
+      "countryCode": "AE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "arcadia",
+      "nameEn": "Arcadia",
+      "countryCode": "AE",
+      "status": "acquired",
+      "perfumes": 24,
+      "ancillary": 6
+    },
+    {
+      "brandId": "oud-elite-uae",
+      "nameEn": "Oud Elite UAE",
+      "countryCode": "SA",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "arabian-oud",
+      "nameEn": "Arabian Oud",
+      "countryCode": "SA",
+      "status": "empty",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "abdul-samad-al-qurashi",
+      "nameEn": "Abdul Samad Al Qurashi",
+      "countryCode": "SA",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ibraq",
+      "nameEn": "IBRAQ",
+      "countryCode": "SA",
+      "status": "acquired",
+      "perfumes": 84,
+      "ancillary": 14
+    },
+    {
+      "brandId": "al-majed-oud",
+      "nameEn": "Al Majed Oud",
+      "countryCode": "SA",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-dakheel-oud",
+      "nameEn": "Al Dakheel Oud",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "deraah",
+      "nameEn": "Deraah",
+      "countryCode": "SA",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-musbah",
+      "nameEn": "Al Musbah",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "assaf",
+      "nameEn": "Assaf",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "laverne",
+      "nameEn": "Laverne",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "reef-perfumes",
+      "nameEn": "Reef Perfumes",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "rasees",
+      "nameEn": "Rasees",
+      "countryCode": "SA",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "faisal-al-dayel",
+      "nameEn": "Faisal Al Dayel",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "dkhoon-alemiratia",
+      "nameEn": "Dkhoon AlEmiratia",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "arabian-eagle",
+      "nameEn": "Arabian Eagle",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-rehab",
+      "nameEn": "Al Rehab",
+      "countryCode": "SA",
+      "status": "acquired",
+      "perfumes": 105,
+      "ancillary": 18
+    },
+    {
+      "brandId": "banafa-for-oud",
+      "nameEn": "Banafa for Oud",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "faan-perfumes",
+      "nameEn": "Faan Perfumes",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "alezz",
+      "nameEn": "Alezz",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "atyab-al-saeed",
+      "nameEn": "Atyab Al Saeed",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "match-perfumes",
+      "nameEn": "Match Perfumes",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "sarib",
+      "nameEn": "Sarib",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "stevano",
+      "nameEn": "Stevano",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ghalati",
+      "nameEn": "Ghalati",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "cavalier-perfumes",
+      "nameEn": "Cavalier Perfumes",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ibrahim-fuhaid",
+      "nameEn": "Ibrahim Fuhaid",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "komodo-perfume",
+      "nameEn": "Komodo Perfume",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "le-bonheur",
+      "nameEn": "Le Bonheur",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "samam",
+      "nameEn": "Samam",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "thnyan",
+      "nameEn": "Thnyan",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "two-mark",
+      "nameEn": "Two Mark",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "vemont",
+      "nameEn": "Vemont",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "khozam",
+      "nameEn": "Khozam",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "osma",
+      "nameEn": "Osma",
+      "countryCode": "SA",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "almas-perfumes",
+      "nameEn": "Almas Perfumes",
+      "countryCode": "SA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "amouage",
+      "nameEn": "Amouage",
+      "countryCode": "OM",
+      "status": "acquired",
+      "perfumes": 1688,
+      "ancillary": 465
+    },
+    {
+      "brandId": "omanluxury",
+      "nameEn": "Omanluxury",
+      "countryCode": "OM",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ojar",
+      "nameEn": "Ojar",
+      "countryCode": "OM",
+      "status": "acquired",
+      "perfumes": 252,
+      "ancillary": 8
+    },
+    {
+      "brandId": "raydan-perfumes",
+      "nameEn": "Raydan Perfumes",
+      "countryCode": "OM",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "arawnaq",
+      "nameEn": "Arawnaq",
+      "countryCode": "OM",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "dar-sulaiman",
+      "nameEn": "Dar Sulaiman",
+      "countryCode": "OM",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "oud-muscat",
+      "nameEn": "Oud Muscat",
+      "countryCode": "OM",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "gissah",
+      "nameEn": "Gissah",
+      "countryCode": "KW",
+      "status": "empty",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "atyab-al-marshoud",
+      "nameEn": "Atyab Al Marshoud",
+      "countryCode": "KW",
+      "status": "acquired",
+      "perfumes": 136,
+      "ancillary": 26
+    },
+    {
+      "brandId": "dar-al-teeb",
+      "nameEn": "Dar Al Teeb",
+      "countryCode": "KW",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "sedra-perfumes",
+      "nameEn": "Sedra Perfumes",
+      "countryCode": "KW",
+      "status": "no-product-sitemaps",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "marly-oud",
+      "nameEn": "Marly Oud",
+      "countryCode": "KW",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ecstopia",
+      "nameEn": "Ecstopia",
+      "countryCode": "KW",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "czars",
+      "nameEn": "Czars",
+      "countryCode": "KW",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-jazeera-perfumes",
+      "nameEn": "Al Jazeera Perfumes",
+      "countryCode": "QA",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "junaid-perfumes",
+      "nameEn": "Junaid Perfumes",
+      "countryCode": "BH",
+      "status": "acquired",
+      "perfumes": 501,
+      "ancillary": 77
+    },
+    {
+      "brandId": "designer-shaik",
+      "nameEn": "Designer Shaik",
+      "countryCode": "BH",
+      "status": "empty",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "asgharali",
+      "nameEn": "Asgharali",
+      "countryCode": "BH",
+      "status": "empty",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-majlis-perfumes",
+      "nameEn": "Al Majlis Perfumes",
+      "countryCode": "QA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "qatari-oud",
+      "nameEn": "Qatari Oud",
+      "countryCode": "QA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "arabian-peninsula-perfumes",
+      "nameEn": "Arabian Peninsula Perfumes",
+      "countryCode": "QA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "nilafar-du-nil",
+      "nameEn": "Nilafar du Nil",
+      "countryCode": "EG",
+      "status": "sitemap-unavailable",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "shabrawishi",
+      "nameEn": "Shabrawishi",
+      "countryCode": "EG",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "kesma",
+      "nameEn": "Kesma",
+      "countryCode": "EG",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-haramain-yemen-attars",
+      "nameEn": "Al-Haramain Yemen Attars",
+      "countryCode": "YE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "sanaa-oud-attar",
+      "nameEn": "Sanaa Oud & Attar",
+      "countryCode": "YE",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "yanoor",
+      "nameEn": "Yanoor",
+      "countryCode": "MA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "ciel-dazur",
+      "nameEn": "Ciel d'Azur",
+      "countryCode": "MA",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "beirut-perfumery",
+      "nameEn": "Beirut Perfumery",
+      "countryCode": "LB",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "al-attar-amman",
+      "nameEn": "Al Attar Amman",
+      "countryCode": "JO",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    },
+    {
+      "brandId": "baghdad-heritage-scents",
+      "nameEn": "Baghdad Heritage Scents",
+      "countryCode": "IQ",
+      "status": "no-official-url",
+      "perfumes": 0,
+      "ancillary": 0
+    }
+  ]
+}

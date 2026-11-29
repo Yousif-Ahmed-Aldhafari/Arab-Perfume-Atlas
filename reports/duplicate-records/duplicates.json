@@ -1,0 +1,255 @@
+{
+  "totalDuplicatesRemoved": 6650,
+  "sample": [
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-24",
+      "title": "%d8%b0%d9%87%d8%a8 %d8%ae%d8%a7%d9%84%d8%b5 %d8%b9%d9%8a%d8%a7%d8%b1 24 %d9%82%d9%8a%d8%b1%d8%a7%d8%b7"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-ana-abiyedh-rouge",
+      "title": "ana abiyedh rouge"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "oud-thameen",
+      "title": "oud thameen"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-antique",
+      "title": "antique"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "pisa",
+      "title": "pisa"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-eternal-oud",
+      "title": "eternal oud"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "leen",
+      "title": "leen"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-la-affrican-drummer",
+      "title": "la affrican drummer"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-la-african-drummer",
+      "title": "la african drummer"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "embrace",
+      "title": "embrace"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-leen-20-ml",
+      "title": "leen 20 ml"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9",
+      "title": "%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9 %d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1 %d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9 %d9%a1%d9%a8%d9%a8%d9%a6 %d9%a2%d9%a0 %d9%85%d9%84"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-la-collection-d-antiquites-1505-20ml",
+      "title": "la collection d antiquites 1505 20ml"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9",
+      "title": "%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9 %d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1 %d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9 %d9%a1%d9%a9%d9%a1%d9%a0 %d9%a2%d9%a0 %d9%85%d9%84"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-gharam-20ml",
+      "title": "gharam 20ml"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-affection-20ml",
+      "title": "affection 20ml"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-breeze",
+      "title": "breeze"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-masa",
+      "title": "masa"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-2",
+      "title": "%d8%b1%d8%a7%d8%af%d9%8a%d9%88 %d8%ae%d9%85%d8%b1 2"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-vintage-radio",
+      "title": "vintage radio"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9",
+      "title": "%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9 %d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1 %d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9 %d9%a1%d9%a8%d9%a8%d9%a6"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-nebras",
+      "title": "nebras"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "ajwad-pink-to-pink",
+      "title": "ajwad pink to pink"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "hayatim",
+      "title": "hayatim"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%b1%d8%ba%d8%a8%d8%a9 %d9%84%d9%84%d8%b1%d8%ac%d8%a7%d9%84 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%b1%d8%ba%d8%a8%d8%a9 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%b9%d9%88%d8%af %d9%85%d9%88%d8%af %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%86%d8%ac%d8%af%d9%8a%d8%a9 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%85%d8%ad%d8%a7%d8%b3%d9%86 %d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84 %d9%81%d8%a7%d9%8a%d9%88%d9%84%d8%aa %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-250",
+      "title": "%d9%85%d8%ad%d8%a7%d8%b3%d9%86 %d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 250 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%a8%d9%84%d9%88 %d8%b9%d9%88%d8%af %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%a3%d9%86%d8%a7 %d8%a3%d8%a8%d9%8a%d8%b6 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%81%d9%8a%d9%84%d9%81%d9%8a%d8%aa %d8%b1%d9%88%d8%b2 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%85%d9%87%d8%b1%d8%a9 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%a3%d8%ac%d9%88%d8%af %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%81%d9%84%d9%81%d8%aa %d8%b9%d9%88%d8%af %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%8a%d8%a7%d8%b1%d8%a7 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d9%88%d8%b4%d9%88%d8%b4%d8%a9 %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "duplicate-id-skipped",
+      "id": "lattafa-200",
+      "title": "%d8%a8%d8%af%d9%8a%d8%b9 %d8%a7%d9%84%d8%b9%d9%88%d8%af %d9%85%d8%b2%d9%8a%d9%84 %d8%b9%d8%b1%d9%82 200 %d9%85%d9%84"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-eclaire",
+      "title": "eclaire"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-maahir-legacy",
+      "title": "maahir legacy"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "raed-luxe",
+      "title": "raed luxe"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-asad",
+      "title": "asad"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-badee-al-oud-oud-for-glory",
+      "title": "badee al oud oud for glory"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-khamrah",
+      "title": "khamrah"
+    },
+    {
+      "reason": "duplicate-canonical-url",
+      "id": "suqaraat",
+      "title": "suqaraat"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-badee-al-oud-sublime",
+      "title": "badee al oud sublime"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-emaan",
+      "title": "emaan"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-khamrah-qahwa",
+      "title": "khamrah qahwa"
+    },
+    {
+      "reason": "variant-or-title-match-merged",
+      "id": "lattafa-teriaq",
+      "title": "teriaq"
+    }
+  ]
+}

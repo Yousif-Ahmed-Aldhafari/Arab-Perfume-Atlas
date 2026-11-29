@@ -29,10 +29,10 @@ import {
   useParams,
   useSearchParams,
 } from "react-router-dom";
-import { brands, fragrances } from "./data/catalog";
 import { copy, genderLabel, type Locale } from "./i18n";
 import { alternativeImage, brandLogo, imagePath, priceLabel, searchText } from "./lib";
-import type { Fragrance } from "./types";
+import type { AtlasBrand, Fragrance } from "./types";
+import { useAtlasCatalog } from "./useAtlasCatalog";
 import { useStoredList } from "./useStoredList";
 
 type Theme = "light" | "dark";
@@ -42,12 +42,36 @@ type Ctx = {
   toggleLocale: () => void;
   theme: Theme;
   toggleTheme: () => void;
+  fragrances: Fragrance[];
+  brands: AtlasBrand[];
   favorites: string[];
   toggleFavorite: (id: string) => void;
   compare: string[];
   toggleCompare: (id: string) => void;
   setFavorites: (v: string[]) => void;
   notify: (msg: string) => void;
+};
+
+const FALLBACK_IMG = `${import.meta.env.BASE_URL}images/image-unavailable.svg`;
+const onImgError = (e: React.SyntheticEvent<HTMLImageElement>) => {
+  if (!e.currentTarget.src.endsWith("image-unavailable.svg")) {
+    e.currentTarget.src = FALLBACK_IMG;
+  }
+};
+
+const COUNTRY_NAMES: Record<string, { ar: string; en: string }> = {
+  AE: { ar: "الإمارات", en: "UAE" },
+  SA: { ar: "السعودية", en: "Saudi Arabia" },
+  OM: { ar: "عُمان", en: "Oman" },
+  KW: { ar: "الكويت", en: "Kuwait" },
+  BH: { ar: "البحرين", en: "Bahrain" },
+  QA: { ar: "قطر", en: "Qatar" },
+  EG: { ar: "مصر", en: "Egypt" },
+  YE: { ar: "اليمن", en: "Yemen" },
+  MA: { ar: "المغرب", en: "Morocco" },
+  LB: { ar: "لبنان", en: "Lebanon" },
+  JO: { ar: "الأردن", en: "Jordan" },
+  IQ: { ar: "العراق", en: "Iraq" },
 };
 
 const PAGE_SIZE = 24;
@@ -89,6 +113,7 @@ export default function App() {
   const [toast, setToast] = useState<string | null>(null);
   const toastTimer = useRef<number | null>(null);
 
+  const { fragrances, brands } = useAtlasCatalog();
   const [favorites, setFavorites, toggleFavorite] =
     useStoredList("apa-favorites-v1");
   const [compare, , toggleCompareRaw] = useStoredList("apa-compare-v1");
@@ -125,6 +150,8 @@ export default function App() {
     toggleLocale: () => setLocale((l) => (l === "ar" ? "en" : "ar")),
     theme,
     toggleTheme: () => setTheme((th) => (th === "light" ? "dark" : "light")),
+    fragrances,
+    brands,
     favorites,
     toggleFavorite,
     compare,
@@ -270,12 +297,12 @@ function Home(ctx: Ctx) {
       "afnan-supremacy-in-oud",
       "rasasi-hawas-for-him",
     ]
-      .map((id) => fragrances.find((f) => f.id === id))
+      .map((id) => ctx.fragrances.find((f) => f.id === id))
       .filter(Boolean) as Fragrance[];
-    return picks.length === 3 ? picks : fragrances.slice(0, 3);
-  }, []);
+    return picks.length === 3 ? picks : ctx.fragrances.slice(0, 3);
+  }, [ctx.fragrances]);
 
-  const featured = useMemo(() => fragrances.slice(0, 4), []);
+  const featured = useMemo(() => ctx.fragrances.slice(0, 4), [ctx.fragrances]);
 
   return (
     <>
@@ -302,15 +329,15 @@ function Home(ctx: Ctx) {
           </div>
           <div className="stats">
             <div className="stat-item">
-              <b>{fragrances.length}</b>
+              <b>{ctx.fragrances.length}</b>
               <span>{t.hero.statFragrances}</span>
             </div>
             <div className="stat-item">
-              <b>{brands.length}</b>
+              <b>{ctx.brands.length}</b>
               <span>{t.hero.statBrands}</span>
             </div>
             <div className="stat-item">
-              <b>{fragrances.filter((x) => x.similar.length).length}</b>
+              <b>{ctx.fragrances.filter((x) => x.similar.length).length}</b>
               <span>{t.hero.statSimilar}</span>
             </div>
           </div>
@@ -417,6 +444,7 @@ function Catalog(ctx: Ctx) {
   const q = params.get("q") || "";
   const gender = params.get("gender") || "";
   const accord = params.get("accord") || "";
+  const country = params.get("country") || "";
   const sort = params.get("sort") || "name";
   const [viewer, setViewer] = useState<Fragrance | null>(null);
   const [limit, setLimit] = useState(PAGE_SIZE);
@@ -425,22 +453,23 @@ function Catalog(ctx: Ctx) {
 
   const list = useMemo(
     () =>
-      fragrances
+      ctx.fragrances
         .filter(
           (f) =>
             (!brand || f.brand === brand) &&
             (!q || searchText(f).includes(q.toLocaleLowerCase("ar"))) &&
             (!gender || f.gender === gender) &&
+            (!country || f.countryCode === country) &&
             (!accord || f.mainAccords.some((x) => x.includes(accord))),
         )
         .sort((a, b) =>
           sort === "price"
-            ? a.prices[0].min - b.prices[0].min
+            ? (a.prices[0]?.min ?? 999999) - (b.prices[0]?.min ?? 999999)
             : sort === "brand"
               ? a.brand.localeCompare(b.brand)
               : a.nameEn.localeCompare(b.nameEn),
         ),
-    [brand, q, gender, accord, sort],
+    [ctx.fragrances, brand, q, gender, country, accord, sort],
   );
 
   const set = (k: string, v: string) => {
@@ -451,7 +480,7 @@ function Catalog(ctx: Ctx) {
     setLimit(PAGE_SIZE);
   };
 
-  const hasFilters = Boolean(q || gender || accord || sort !== "name");
+  const hasFilters = Boolean(q || gender || accord || country || sort !== "name");
   const visible = list.slice(0, limit);
 
   return (
@@ -510,6 +539,18 @@ function Catalog(ctx: Ctx) {
               "قهوة",
               "قرفة",
             ].map((x) => ({ value: x, label: x })),
+          ]}
+        />
+        <FilterSelect
+          label={t.catalog.countryLabel}
+          value={country}
+          onChange={(v) => set("country", v)}
+          options={[
+            { value: "", label: t.catalog.allCountries },
+            ...Object.entries(COUNTRY_NAMES).map(([code, names]) => ({
+              value: code,
+              label: ctx.locale === "ar" ? names.ar : names.en,
+            })),
           ]}
         />
         <FilterSelect
@@ -593,7 +634,7 @@ function Card({
   const gLabel = genderLabel[ctx.locale];
   const isFav = ctx.favorites.includes(f.id);
   const isCompare = ctx.compare.includes(f.id);
-  const hasImage = Boolean(f.image.localPath);
+  const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
 
   return (
     <article className="card">
@@ -609,6 +650,7 @@ function Card({
               width={320}
               height={340}
               src={imagePath(f)}
+              onError={onImgError}
               alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
             />
           </button>
@@ -619,6 +661,7 @@ function Card({
               width={320}
               height={340}
               src={imagePath(f)}
+              onError={onImgError}
               alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
             />
           </Link>
@@ -661,7 +704,7 @@ function Card({
           ))}
         </div>
         <div className="price-row">
-          <strong>{priceLabel(p)}</strong>
+          <strong>{priceLabel(p, ctx.locale)}</strong>
           <button
             type="button"
             className={`compare-toggle ${isCompare ? "selected" : ""}`}
@@ -679,7 +722,7 @@ function Card({
 
 function Detail(ctx: Ctx) {
   const { id } = useParams();
-  const f = fragrances.find((x) => x.id === id);
+  const f = ctx.fragrances.find((x) => x.id === id);
   const [viewer, setViewer] = useState(false);
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
@@ -687,7 +730,7 @@ function Detail(ctx: Ctx) {
   if (!f) return <NotFound {...ctx} />;
 
   const p = f.prices[0];
-  const hasImage = Boolean(f.image.localPath);
+  const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
   const isFav = ctx.favorites.includes(f.id);
   const isCompare = ctx.compare.includes(f.id);
   const hasNotes =
@@ -717,6 +760,7 @@ function Detail(ctx: Ctx) {
               width={480}
               height={480}
               src={imagePath(f)}
+              onError={onImgError}
               alt={hasImage ? f.nameEn : t.detail.unavailableNote}
             />
           </button>
@@ -782,10 +826,12 @@ function Detail(ctx: Ctx) {
             <div>
               <dt>{t.detail.price}</dt>
               <dd>
-                <span dir="ltr">{priceLabel(p)}</span>{" "}
-                <small>
-                  ({p.type === "estimated" ? t.detail.estimated : t.detail.verified})
-                </small>
+                <span dir="ltr">{priceLabel(p, ctx.locale)}</span>{" "}
+                {p && (
+                  <small>
+                    ({p.type === "estimated" ? t.detail.estimated : t.detail.verified})
+                  </small>
+                )}
               </dd>
             </div>
           </dl>
@@ -945,7 +991,7 @@ function Viewer({
           </button>
         </>
       )}
-      <img src={imagePath(f)} alt={f.nameEn} />
+      <img src={imagePath(f)} onError={onImgError} alt={f.nameEn} />
       <div className="viewer-bar">
         <div>
           <span>{f.brand}</span>
@@ -955,7 +1001,7 @@ function Viewer({
               {f.nameEn}
             </p>
           )}
-          <strong>{priceLabel(f.prices[0])}</strong>
+          <strong>{priceLabel(f.prices[0], locale)}</strong>
         </div>
         <button
           type="button"
@@ -971,41 +1017,103 @@ function Viewer({
 
 function Brands(ctx: Ctx) {
   const t = copy[ctx.locale];
+  const [params, setParams] = useSearchParams();
+  const country = params.get("country") || "";
+  const q = params.get("q") || "";
+
+  const filteredBrands = useMemo(() => {
+    const ql = q.toLowerCase().trim();
+    return ctx.brands.filter(
+      (b) =>
+        (!country || b.countryCode === country) &&
+        (!ql ||
+          b.nameEn.toLowerCase().includes(ql) ||
+          b.nameAr.toLowerCase().includes(ql)),
+    );
+  }, [ctx.brands, country, q]);
+
+  const set = (k: string, v: string) => {
+    const n = new URLSearchParams(params);
+    if (v) n.set(k, v);
+    else n.delete(k);
+    setParams(n);
+  };
+
   return (
     <section className="page">
       <PageHead
         eyebrow={t.brands.eyebrow}
         title={t.brands.title}
-        text={t.brands.subtitle(brands.length)}
+        text={t.brands.subtitle(filteredBrands.length)}
       />
+      <div className="toolbar toolbar-brands">
+        <label className="search">
+          <Search size={18} aria-hidden="true" />
+          <input
+            value={q}
+            onChange={(e) => set("q", e.target.value)}
+            placeholder={t.catalog.searchPlaceholder}
+            aria-label={t.catalog.searchPlaceholder}
+          />
+          {q && (
+            <button
+              type="button"
+              className="search-clear"
+              onClick={() => set("q", "")}
+              aria-label={t.viewer.close}
+            >
+              <X size={16} aria-hidden="true" />
+            </button>
+          )}
+        </label>
+        <FilterSelect
+          label={t.catalog.countryLabel}
+          value={country}
+          onChange={(v) => set("country", v)}
+          options={[
+            { value: "", label: t.catalog.allCountries },
+            ...Object.entries(COUNTRY_NAMES).map(([code, names]) => ({
+              value: code,
+              label: ctx.locale === "ar" ? names.ar : names.en,
+            })),
+          ]}
+        />
+      </div>
       <div className="brand-grid">
-        {brands.map((b) => {
-          const n = fragrances.filter((x) => x.brand === b).length;
-          const logo = brandLogo(b);
-          const slug = b.toLowerCase().replace(/\s+/g, "-");
+        {filteredBrands.map((b) => {
+          const logo = brandLogo(b.nameEn);
+          const slug = b.nameEn.toLowerCase().replace(/\s+/g, "-");
+          const cName = COUNTRY_NAMES[b.countryCode];
           return (
             <Link
               className="brand-card"
-              to={`/brand/${encodeURIComponent(b)}`}
-              key={b}
+              to={`/brand/${encodeURIComponent(b.nameEn)}`}
+              key={b.id}
             >
               <div className={`brand-logo-box brand-logo-${slug}`}>
                 {logo ? (
                   <img
                     src={logo}
-                    alt={`${b} logo`}
+                    alt={`${b.nameEn} logo`}
                     width={140}
                     height={56}
                     loading="lazy"
                   />
                 ) : (
                   <span className="brand-monogram" aria-hidden="true">
-                    {b.slice(0, 2).toUpperCase()}
+                    {b.nameEn.slice(0, 2).toUpperCase()}
                   </span>
                 )}
               </div>
-              <h2>{b}</h2>
-              <p>{t.brands.perfumeCount(n)}</p>
+              <div className="brand-card-head">
+                <h2>{b.nameEn}</h2>
+                {cName && (
+                  <span className="country-pill">
+                    {ctx.locale === "ar" ? cName.ar : cName.en}
+                  </span>
+                )}
+              </div>
+              <p>{t.brands.perfumeCount(b.totalFragrances)}</p>
             </Link>
           );
         })}
@@ -1015,7 +1123,7 @@ function Brands(ctx: Ctx) {
 }
 
 function Alternatives(ctx: Ctx) {
-  const list = fragrances.filter((x) => x.similar.length);
+  const list = ctx.fragrances.filter((x) => x.similar.length);
   const t = copy[ctx.locale];
   return (
     <section className="page">
@@ -1091,7 +1199,7 @@ function Alternatives(ctx: Ctx) {
 
 function Compare(ctx: Ctx) {
   const list = ctx.compare
-    .map((id) => fragrances.find((x) => x.id === id))
+    .map((id) => ctx.fragrances.find((x) => x.id === id))
     .filter(Boolean) as Fragrance[];
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
@@ -1122,6 +1230,7 @@ function Compare(ctx: Ctx) {
                 width={240}
                 height={190}
                 src={imagePath(f)}
+                onError={onImgError}
                 alt={f.nameEn}
               />
               <Link to={`/fragrance/${f.id}`}>
@@ -1131,11 +1240,14 @@ function Compare(ctx: Ctx) {
                   {f.nameEn}
                 </span>
               </Link>
-              <CompareRow label={t.compare.price} value={priceLabel(f.prices[0])} />
+              <CompareRow
+                label={t.compare.price}
+                value={priceLabel(f.prices[0], ctx.locale)}
+              />
               <CompareRow
                 label={t.compare.pricePerMl}
                 value={
-                  f.prices[0].sizeMl
+                  f.prices[0]?.sizeMl
                     ? `${(f.prices[0].min / f.prices[0].sizeMl).toFixed(2)} ${f.prices[0].currency}`
                     : t.detail.unknown
                 }
@@ -1188,7 +1300,7 @@ function CompareRow({ label, value }: { label: string; value: string }) {
 }
 
 function Favorites(ctx: Ctx) {
-  const list = fragrances.filter((x) => ctx.favorites.includes(x.id));
+  const list = ctx.fragrances.filter((x) => ctx.favorites.includes(x.id));
   const input = useRef<HTMLInputElement>(null);
   const t = copy[ctx.locale];
 
@@ -1213,7 +1325,7 @@ function Favorites(ctx: Ctx) {
       ctx.setFavorites(
         data.favorites.filter(
           (id: unknown) =>
-            typeof id === "string" && fragrances.some((x) => x.id === id),
+            typeof id === "string" && ctx.fragrances.some((x) => x.id === id),
         ),
       );
       ctx.notify(t.favorites.importSuccess);

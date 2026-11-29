@@ -18,9 +18,26 @@ export type Similar = {
   status: "verified" | "unverified";
   sources: string[];
 };
+export type AtlasBrand = {
+  id: string;
+  nameEn: string;
+  nameAr: string;
+  countryCode: string;
+  countryEn: string;
+  countryAr: string;
+  region: "gcc" | "arab-world";
+  parentCompany: string | null;
+  category: string;
+  officialUrl: string | null;
+  totalFragrances: number;
+  coverageStatus: string;
+};
+
 export type Fragrance = {
   id: string;
   brand: string;
+  brandId?: string;
+  countryCode?: string;
   nameEn: string;
   nameAr: string | null;
   gender: Gender;

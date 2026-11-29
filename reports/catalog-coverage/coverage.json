@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-11-29T01:19:08.488Z",
+  "totalBrands": 151,
+  "brandsWithFragrances": 46,
+  "totalUniqueFragrances": 6574,
+  "coreValidatedFragrances": 112,
+  "referenceFragrances": 61,
+  "alternativeRelationships": 82,
+  "duplicatesMergedOrRemoved": 6650,
+  "missingImageUrls": 207
+}

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "amouage-interlude-man",
+    "nameEn": "Amouage Interlude Man",
+    "imageLocalPath": "src/assets/alternatives/amouage-interlude-man.jpg"
+  },
+  {
+    "id": "creed-aventus",
+    "nameEn": "Creed Aventus",
+    "imageLocalPath": "src/assets/alternatives/creed-aventus.jpg"
+  },
+  {
+    "id": "nishane-hacivat",
+    "nameEn": "Nishane Hacivat",
+    "imageLocalPath": "src/assets/alternatives/nishane-hacivat.jpg"
+  },
+  {
+    "id": "initio-oud-for-greatness",
+    "nameEn": "Initio Oud for Greatness",
+    "imageLocalPath": "src/assets/alternatives/initio-oud-for-greatness.jpg"
+  },
+  {
+    "id": "creed-silver-mountain-water",
+    "nameEn": "Creed Silver Mountain Water",
+    "imageLocalPath": "src/assets/alternatives/creed-silver-mountain-water.jpg"
+  },
+  {
+    "id": "jpg-ultra-male",
+    "nameEn": "JPG Ultra Male",
+    "imageLocalPath": "src/assets/alternatives/jpg-ultra-male.jpg"
+  },
+  {
+    "id": "ysl-y-edp",
+    "nameEn": "YSL Y EDP",
+    "imageLocalPath": "src/assets/alternatives/ysl-y-edp.jpg"
+  },
+  {
+    "id": "bvlgari-tygar",
+    "nameEn": "Bvlgari Tygar",
+    "imageLocalPath": "src/assets/alternatives/bvlgari-tygar.jpg"
+  },
+  {
+    "id": "ysl-tuxedo",
+    "nameEn": "YSL Tuxedo",
+    "imageLocalPath": "src/assets/alternatives/ysl-tuxedo.jpg"
+  },
+  {
+    "id": "ex-nihilo-blue-talisman",
+    "nameEn": "Ex Nihilo Blue Talisman",
+    "imageLocalPath": "src/assets/alternatives/ex-nihilo-blue-talisman.jpg"
+  },
+  {
+    "id": "tom-ford-ombr-leather",
+    "nameEn": "Tom Ford Ombré Leather",
+    "imageLocalPath": "src/assets/alternatives/tom-ford-ombr-leather.jpg"
+  },
+  {
+    "id": "louis-vuitton-pacific-chill",
+    "nameEn": "Louis Vuitton Pacific Chill",
+    "imageLocalPath": "src/assets/alternatives/louis-vuitton-pacific-chill.jpg"
+  },
+  {
+    "id": "mancera-red-tobacco",
+    "nameEn": "Mancera Red Tobacco",
+    "imageLocalPath": "src/assets/alternatives/mancera-red-tobacco.jpg"
+  },
+  {
+    "id": "pdm-althair",
+    "nameEn": "PDM Althair",
+    "imageLocalPath": "src/assets/alternatives/pdm-althair.jpg"
+  },
+  {
+    "id": "pdm-valaya",
+    "nameEn": "PDM Valaya",
+    "imageLocalPath": "src/assets/alternatives/pdm-valaya.jpg"
+  },
+  {
+    "id": "tom-ford-lost-cherry",
+    "nameEn": "Tom Ford Lost Cherry",
+    "imageLocalPath": "src/assets/alternatives/tom-ford-lost-cherry.jpg"
+  },
+  {
+    "id": "pdm-delina",
+    "nameEn": "PDM Delina",
+    "imageLocalPath": "src/assets/alternatives/pdm-delina.jpg"
+  },
+  {
+    "id": "dior-sauvage",
+    "nameEn": "Dior Sauvage",
+    "imageLocalPath": "src/assets/alternatives/dior-sauvage.png"
+  },
+  {
+    "id": "kilian-angels-share",
+    "nameEn": "Kilian Angels’ Share",
+    "imageLocalPath": "src/assets/alternatives/kilian-angels-share.jpg"
+  },
+  {
+    "id": "dior-sauvage-elixir",
+    "nameEn": "Dior Sauvage Elixir",
+    "imageLocalPath": "src/assets/alternatives/dior-sauvage-elixir.jpg"
+  },
+  {
+    "id": "givenchy-gentleman-reserve-privee",
+    "nameEn": "Givenchy Gentleman Reserve Privee",
+    "imageLocalPath": "src/assets/alternatives/givenchy-gentleman-reserve-privee.jpg"
+  },
+  {
+    "id": "tom-ford-tobacco-vanille",
+    "nameEn": "Tom Ford Tobacco Vanille",
+    "imageLocalPath": "src/assets/alternatives/tom-ford-tobacco-vanille.jpg"
+  },
+  {
+    "id": "xerjoff-erba-pura",
+    "nameEn": "Xerjoff Erba Pura",
+    "imageLocalPath": "src/assets/alternatives/xerjoff-erba-pura.jpg"
+  },
+  {
+    "id": "dior-tobacolor",
+    "nameEn": "Dior Tobacolor",
+    "imageLocalPath": "src/assets/alternatives/dior-tobacolor.png"
+  },
+  {
+    "id": "initio-side-effect",
+    "nameEn": "Initio Side Effect",
+    "imageLocalPath": "src/assets/alternatives/initio-side-effect.jpg"
+  },
+  {
+    "id": "rabanne-invictus-aqua",
+    "nameEn": "Rabanne Invictus Aqua",
+    "imageLocalPath": "src/assets/alternatives/rabanne-invictus-aqua.jpg"
+  },
+  {
+    "id": "tom-ford-tuscan-leather",
+    "nameEn": "Tom Ford Tuscan Leather",
+    "imageLocalPath": "src/assets/alternatives/tom-ford-tuscan-leather.jpg"
+  },
+  {
+    "id": "creed-absolu-aventus",
+    "nameEn": "Creed Absolu Aventus",
+    "imageLocalPath": "src/assets/alternatives/creed-absolu-aventus.jpg"
+  },
+  {
+    "id": "ex-nihilo-fleur-narcotique",
+    "nameEn": "Ex Nihilo Fleur Narcotique",
+    "imageLocalPath": "src/assets/alternatives/ex-nihilo-fleur-narcotique.jpg"
+  },
+  {
+    "id": "mfk-baccarat-rouge-540",
+    "nameEn": "MFK Baccarat Rouge 540",
+    "imageLocalPath": "src/assets/alternatives/mfk-baccarat-rouge-540.jpg"
+  },
+  {
+    "id": "jpg-le-male-elixir",
+    "nameEn": "JPG Le Male Elixir",
+    "imageLocalPath": "src/assets/alternatives/jpg-le-male-elixir.jpg"
+  },
+  {
+    "id": "pdm-sedley",
+    "nameEn": "PDM Sedley",
+    "imageLocalPath": "src/assets/alternatives/pdm-sedley.jpg"
+  },
+  {
+    "id": "mfk-grand-soir",
+    "nameEn": "MFK Grand Soir",
+    "imageLocalPath": "src/assets/alternatives/mfk-grand-soir.jpg"
+  },
+  {
+    "id": "giardini-di-toscana-bianco-latte",
+    "nameEn": "Giardini di Toscana Bianco Latte",
+    "imageLocalPath": "src/assets/alternatives/giardini-di-toscana-bianco-latte.jpg"
+  },
+  {
+    "id": "armani-my-way",
+    "nameEn": "Armani My Way",
+    "imageLocalPath": "src/assets/alternatives/armani-my-way.png"
+  },
+  {
+    "id": "armani-acqua-di-gio-profumo",
+    "nameEn": "Armani Acqua di Gio Profumo",
+    "imageLocalPath": "src/assets/alternatives/armani-acqua-di-gio-profumo.png"
+  },
+  {
+    "id": "chanel-coco-mademoiselle",
+    "nameEn": "Chanel Coco Mademoiselle",
+    "imageLocalPath": "src/assets/alternatives/chanel-coco-mademoiselle.jpg"
+  },
+  {
+    "id": "chanel-platinum-egoiste",
+    "nameEn": "Chanel Platinum Egoiste",
+    "imageLocalPath": "src/assets/alternatives/chanel-platinum-egoiste.jpg"
+  },
+  {
+    "id": "louis-vuitton-afternoon-swim",
+    "nameEn": "Louis Vuitton Afternoon Swim",
+    "imageLocalPath": "src/assets/alternatives/louis-vuitton-afternoon-swim.jpg"
+  },
+  {
+    "id": "louis-vuitton-limmensit",
+    "nameEn": "Louis Vuitton L’Immensité",
+    "imageLocalPath": "src/assets/alternatives/louis-vuitton-limmensit.jpg"
+  },
+  {
+    "id": "tom-ford-oud-wood",
+    "nameEn": "Tom Ford Oud Wood",
+    "imageLocalPath": "src/assets/alternatives/tom-ford-oud-wood.jpg"
+  },
+  {
+    "id": "pdm-herod",
+    "nameEn": "PDM Herod",
+    "imageLocalPath": "src/assets/alternatives/pdm-herod.jpg"
+  },
+  {
+    "id": "jpg-le-male-le-parfum",
+    "nameEn": "JPG Le Male Le Parfum",
+    "imageLocalPath": "src/assets/alternatives/jpg-le-male-le-parfum.jpg"
+  },
+  {
+    "id": "nishane-ani",
+    "nameEn": "Nishane Ani",
+    "imageLocalPath": "src/assets/alternatives/nishane-ani.jpg"
+  },
+  {
+    "id": "shl-god-of-fire",
+    "nameEn": "SHL God of Fire",
+    "imageLocalPath": "src/assets/alternatives/shl-god-of-fire.jpg"
+  },
+  {
+    "id": "pdm-layton",
+    "nameEn": "PDM Layton",
+    "imageLocalPath": "src/assets/alternatives/pdm-layton.jpg"
+  },
+  {
+    "id": "louis-vuitton-imagination",
+    "nameEn": "Louis Vuitton Imagination",
+    "imageLocalPath": "src/assets/alternatives/louis-vuitton-imagination.jpg"
+  },
+  {
+    "id": "amouage-epic-man",
+    "nameEn": "Amouage Epic Man",
+    "imageLocalPath": "src/assets/alternatives/amouage-epic-man.jpg"
+  },
+  {
+    "id": "roja-elysium",
+    "nameEn": "Roja Elysium",
+    "imageLocalPath": "src/assets/alternatives/roja-elysium.jpg"
+  },
+  {
+    "id": "prada-lhomme",
+    "nameEn": "Prada L’Homme",
+    "imageLocalPath": "src/assets/alternatives/prada-lhomme.jpg"
+  },
+  {
+    "id": "amouage-reflection-man",
+    "nameEn": "Amouage Reflection Man",
+    "imageLocalPath": "src/assets/alternatives/amouage-reflection-man.jpg"
+  },
+  {
+    "id": "dior-homme-intense",
+    "nameEn": "Dior Homme Intense",
+    "imageLocalPath": "src/assets/alternatives/dior-homme-intense.jpg"
+  },
+  {
+    "id": "lanc-me-la-nuit-tr-sor",
+    "nameEn": "Lancôme La Nuit Trésor",
+    "imageLocalPath": "src/assets/alternatives/lanc-me-la-nuit-tr-sor.jpg"
+  },
+  {
+    "id": "burberry-goddess",
+    "nameEn": "Burberry Goddess",
+    "imageLocalPath": "src/assets/alternatives/burberry-goddess.jpg"
+  },
+  {
+    "id": "initio-paragon",
+    "nameEn": "Initio Paragon",
+    "imageLocalPath": "src/assets/alternatives/initio-paragon.jpg"
+  },
+  {
+    "id": "bdk-gris-charnel",
+    "nameEn": "BDK Gris Charnel",
+    "imageLocalPath": "src/assets/alternatives/bdk-gris-charnel.jpg"
+  },
+  {
+    "id": "billie-eilish-eilish",
+    "nameEn": "Billie Eilish Eilish",
+    "imageLocalPath": "src/assets/alternatives/billie-eilish-eilish.jpg"
+  },
+  {
+    "id": "kayali-eden-juicy-apple",
+    "nameEn": "Kayali Eden Juicy Apple",
+    "imageLocalPath": "src/assets/alternatives/kayali-eden-juicy-apple.jpg"
+  },
+  {
+    "id": "initio-atomic-rose",
+    "nameEn": "Initio Atomic Rose",
+    "imageLocalPath": "src/assets/alternatives/initio-atomic-rose.jpg"
+  },
+  {
+    "id": "maison-margiela-by-the-fireplace",
+    "nameEn": "Maison Margiela By the Fireplace",
+    "imageLocalPath": "src/assets/alternatives/maison-margiela-by-the-fireplace.jpg"
+  },
+  {
+    "id": "givenchy-linterdit",
+    "nameEn": "Givenchy L’Interdit",
+    "imageLocalPath": "src/assets/alternatives/givenchy-linterdit.png"
+  }
+]

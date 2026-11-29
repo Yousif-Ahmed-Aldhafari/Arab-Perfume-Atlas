@@ -1,0 +1,61 @@
+import { useEffect, useState } from "react";
+import { brands as coreBrands, fragrances as coreFragrances } from "./data/catalog";
+import type { AtlasBrand, Fragrance } from "./types";
+
+const CORE_BRANDS: AtlasBrand[] = coreBrands.map((b) => ({
+  id: b.toLowerCase().replace(/\s+/g, "-"),
+  nameEn: b,
+  nameAr: b,
+  countryCode: b === "IBRAQ" ? "SA" : "AE",
+  countryEn: b === "IBRAQ" ? "Saudi Arabia" : "United Arab Emirates",
+  countryAr: b === "IBRAQ" ? "السعودية" : "الإمارات",
+  region: "gcc",
+  parentCompany: null,
+  category: "mid-range",
+  officialUrl: null,
+  totalFragrances: coreFragrances.filter((f) => f.brand === b).length,
+  coverageStatus: "verified-catalog",
+}));
+
+export function useAtlasCatalog() {
+  const [fragrances, setFragrances] = useState<Fragrance[]>(coreFragrances);
+  const [brands, setBrands] = useState<AtlasBrand[]>(CORE_BRANDS);
+  const [expandedLoaded, setExpandedLoaded] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    const base = import.meta.env.BASE_URL;
+    Promise.all([
+      fetch(`${base}data/atlas-catalog.json`).then((r) =>
+        r.ok ? (r.json() as Promise<Fragrance[]>) : [],
+      ),
+      fetch(`${base}data/atlas-brands.json`).then((r) =>
+        r.ok ? (r.json() as Promise<AtlasBrand[]>) : [],
+      ),
+    ])
+      .then(([extraFragrances, fullBrands]) => {
+        if (cancelled) return;
+        if (Array.isArray(extraFragrances) && extraFragrances.length > 0) {
+          const coreIds = new Set(coreFragrances.map((f) => f.id));
+          const merged = [
+            ...coreFragrances,
+            ...extraFragrances.filter((f) => !coreIds.has(f.id)),
+          ];
+          setFragrances(merged);
+        }
+        if (Array.isArray(fullBrands) && fullBrands.length > 0) {
+          setBrands(fullBrands);
+        }
+        setExpandedLoaded(true);
+      })
+      .catch(() => {
+        if (!cancelled) setExpandedLoaded(true);
+      });
+
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  return { fragrances, brands, expandedLoaded };
+}

@@ -1,0 +1,505 @@
+{
+  "totalMissing": 207,
+  "items": [
+    {
+      "id": "lattafa-shop",
+      "brand": "Lattafa",
+      "nameEn": "shop"
+    },
+    {
+      "id": "lattafa-d9-84-d9-88-d9-83-d8-b3-d9-88-d8-b1-d9-85-d8-a7-d9-86",
+      "brand": "Lattafa",
+      "nameEn": "%d9%84%d9%88%d9%83%d8%b3%d9%88%d8%b1 %d9%85%d8%a7%d9%86"
+    },
+    {
+      "id": "lattafa-test",
+      "brand": "Lattafa",
+      "nameEn": "test"
+    },
+    {
+      "id": "lattafa-newtest",
+      "brand": "Lattafa",
+      "nameEn": "newtest"
+    },
+    {
+      "id": "lattafa-pride-lattafa-pride-assorted-free-gifts",
+      "brand": "Lattafa Pride",
+      "nameEn": "lattafa pride assorted free gifts"
+    },
+    {
+      "id": "lattafa-uncategorized",
+      "brand": "Lattafa",
+      "nameEn": "uncategorized"
+    },
+    {
+      "id": "lattafa-all-over-spray",
+      "brand": "Lattafa",
+      "nameEn": "all over spray"
+    },
+    {
+      "id": "lattafa-asdaaf",
+      "brand": "Lattafa",
+      "nameEn": "asdaaf"
+    },
+    {
+      "id": "lattafa-asdaaf-perfumes",
+      "brand": "Lattafa",
+      "nameEn": "asdaaf perfumes"
+    },
+    {
+      "id": "lattafa-concentrated-oil",
+      "brand": "Lattafa",
+      "nameEn": "concentrated oil"
+    },
+    {
+      "id": "lattafa-eclaire-perfume",
+      "brand": "Lattafa",
+      "nameEn": "eclaire perfume"
+    },
+    {
+      "id": "lattafa-eclaire-pistache-eclaire-bonaffi",
+      "brand": "Lattafa",
+      "nameEn": "eclaire pistache eclaire bonaffi"
+    },
+    {
+      "id": "lattafa-gift-sets",
+      "brand": "Lattafa",
+      "nameEn": "gift sets"
+    },
+    {
+      "id": "lattafa-give-me-gourmand",
+      "brand": "Lattafa",
+      "nameEn": "give me gourmand"
+    },
+    {
+      "id": "lattafa-lattaa-perfumes",
+      "brand": "Lattafa",
+      "nameEn": "lattaa perfumes"
+    },
+    {
+      "id": "lattafa-lattafa",
+      "brand": "Lattafa",
+      "nameEn": "lattafa"
+    },
+    {
+      "id": "lattafa-lattafa-all-over-spray",
+      "brand": "Lattafa",
+      "nameEn": "lattafa all over spray"
+    },
+    {
+      "id": "lattafa-lattafa-concentrated-oil",
+      "brand": "Lattafa",
+      "nameEn": "lattafa concentrated oil"
+    },
+    {
+      "id": "lattafa-lattafa-perfume-mist",
+      "brand": "Lattafa",
+      "nameEn": "lattafa perfume mist"
+    },
+    {
+      "id": "lattafa-lattafa-perfumes",
+      "brand": "Lattafa",
+      "nameEn": "lattafa perfumes"
+    },
+    {
+      "id": "lattafa-pride-lattafa-pride",
+      "brand": "Lattafa Pride",
+      "nameEn": "lattafa pride"
+    },
+    {
+      "id": "lattafa-pride-lattafa-pride-gift-sets",
+      "brand": "Lattafa Pride",
+      "nameEn": "lattafa pride gift sets"
+    },
+    {
+      "id": "lattafa-pride-lattafa-pride-perfumes",
+      "brand": "Lattafa Pride",
+      "nameEn": "lattafa pride perfumes"
+    },
+    {
+      "id": "lattafa-pride-lattafa-pride-perumes",
+      "brand": "Lattafa Pride",
+      "nameEn": "lattafa pride perumes"
+    },
+    {
+      "id": "lattafa-new-launches",
+      "brand": "Lattafa",
+      "nameEn": "new launches"
+    },
+    {
+      "id": "niche-emarati-niche-emarati",
+      "brand": "Niche Emarati",
+      "nameEn": "niche emarati"
+    },
+    {
+      "id": "niche-emarati-niche-emarati-perfumes",
+      "brand": "Niche Emarati",
+      "nameEn": "niche emarati perfumes"
+    },
+    {
+      "id": "lattafa-perfume-mist",
+      "brand": "Lattafa",
+      "nameEn": "perfume mist"
+    },
+    {
+      "id": "lattafa-perfumes",
+      "brand": "Lattafa",
+      "nameEn": "perfumes"
+    },
+    {
+      "id": "lattafa-rave",
+      "brand": "Lattafa",
+      "nameEn": "rave"
+    },
+    {
+      "id": "lattafa-rave-perfumes",
+      "brand": "Lattafa",
+      "nameEn": "rave perfumes"
+    },
+    {
+      "id": "lattafa-d8-b9-d8-b7-d9-88-d8-b1-d8-a7-d9-84-d8-b9-d9-86-d8-a7-d9-8a-d8-a9-d8-a7-d9-84-d8",
+      "brand": "Lattafa",
+      "nameEn": "%d8%b9%d8%b7%d9%88%d8%b1 %d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%8a%d8%a9 %d8%a7%d9%84%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9"
+    },
+    {
+      "id": "lattafa-d8-b9-d8-b7-d9-88-d8-b1-d8-a7-d9-84-d8-b9-d9-86-d8-a7-d9-8a-d8-a9-d8-a8-d8-a7-d9",
+      "brand": "Lattafa",
+      "nameEn": "%d8%b9%d8%b7%d9%88%d8%b1 %d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%8a%d8%a9 %d8%a8%d8%a7%d9%84%d9%85%d9%86%d8%b2%d9%84"
+    },
+    {
+      "id": "afnan-afnan-com",
+      "brand": "Afnan",
+      "nameEn": "afnan.com"
+    },
+    {
+      "id": "zimaya-zimayaperfumes-com",
+      "brand": "Zimaya",
+      "nameEn": "zimayaperfumes.com"
+    },
+    {
+      "id": "rayhaan-rayhaanperfumes-me",
+      "brand": "Rayhaan",
+      "nameEn": "rayhaanperfumes.me"
+    },
+    {
+      "id": "armaf-armaf-com",
+      "brand": "Armaf",
+      "nameEn": "armaf.com"
+    },
+    {
+      "id": "hamidi-hamidi-ae",
+      "brand": "Hamidi",
+      "nameEn": "hamidi.ae"
+    },
+    {
+      "id": "orientica-www-orienticaperfumes-com",
+      "brand": "Orientica",
+      "nameEn": "www.orienticaperfumes.com"
+    },
+    {
+      "id": "swiss-arabian-swissarabian-com",
+      "brand": "Swiss Arabian",
+      "nameEn": "swissarabian.com"
+    },
+    {
+      "id": "ajmal-royal-hindi",
+      "brand": "Ajmal",
+      "nameEn": "royal hindi"
+    },
+    {
+      "id": "paris-corner-www-pariscornerperfumes-com",
+      "brand": "Paris Corner",
+      "nameEn": "www.pariscornerperfumes.com"
+    },
+    {
+      "id": "paris-corner-khair-fusion",
+      "brand": "Paris Corner",
+      "nameEn": "khair fusion"
+    },
+    {
+      "id": "french-avenue-boutique",
+      "brand": "French Avenue",
+      "nameEn": "boutique"
+    },
+    {
+      "id": "french-avenue-parfums-de-dubai",
+      "brand": "French Avenue",
+      "nameEn": "parfums de dubai"
+    },
+    {
+      "id": "french-avenue-parfums-alhambra",
+      "brand": "French Avenue",
+      "nameEn": "parfums alhambra"
+    },
+    {
+      "id": "french-avenue-parfums-femme-alhambra",
+      "brand": "French Avenue",
+      "nameEn": "parfums femme alhambra"
+    },
+    {
+      "id": "french-avenue-parfums-mixte-alhambra",
+      "brand": "French Avenue",
+      "nameEn": "parfums mixte alhambra"
+    },
+    {
+      "id": "french-avenue-parfums-homme",
+      "brand": "French Avenue",
+      "nameEn": "parfums homme"
+    },
+    {
+      "id": "french-avenue-parfums-femme",
+      "brand": "French Avenue",
+      "nameEn": "parfums femme"
+    },
+    {
+      "id": "french-avenue-parfums-homme-alhambra",
+      "brand": "French Avenue",
+      "nameEn": "parfums homme alhambra"
+    },
+    {
+      "id": "french-avenue-parfums-mixte",
+      "brand": "French Avenue",
+      "nameEn": "parfums mixte"
+    },
+    {
+      "id": "french-avenue-parfums-lattafa",
+      "brand": "French Avenue",
+      "nameEn": "parfums lattafa"
+    },
+    {
+      "id": "french-avenue-parfums-mixte-lattafa",
+      "brand": "French Avenue",
+      "nameEn": "parfums mixte lattafa"
+    },
+    {
+      "id": "french-avenue-parfums-fragrance-world",
+      "brand": "French Avenue",
+      "nameEn": "parfums fragrance world"
+    },
+    {
+      "id": "french-avenue-parfums-frenchavenue",
+      "brand": "French Avenue",
+      "nameEn": "parfums frenchavenue"
+    },
+    {
+      "id": "french-avenue-parfums-femme-lattafa",
+      "brand": "French Avenue",
+      "nameEn": "parfums femme lattafa"
+    },
+    {
+      "id": "french-avenue-parfums-homme-lattafa",
+      "brand": "French Avenue",
+      "nameEn": "parfums homme lattafa"
+    },
+    {
+      "id": "french-avenue-ard-al-zaafran",
+      "brand": "French Avenue",
+      "nameEn": "ard al zaafran"
+    },
+    {
+      "id": "french-avenue-pack-cadeaux",
+      "brand": "French Avenue",
+      "nameEn": "pack cadeaux"
+    },
+    {
+      "id": "ard-al-zaafaran-ardalzaafaranshop-com",
+      "brand": "Ard Al Zaafaran",
+      "nameEn": "ardalzaafaranshop.com"
+    },
+    {
+      "id": "khadlaj-khadlaj-perfumes-com",
+      "brand": "Khadlaj",
+      "nameEn": "khadlaj perfumes.com"
+    },
+    {
+      "id": "maison-asrar-maisonasrar-com",
+      "brand": "Maison Asrar",
+      "nameEn": "maisonasrar.com"
+    },
+    {
+      "id": "arabiyat-prestige-arabiyatprestige-com",
+      "brand": "Arabiyat Prestige",
+      "nameEn": "arabiyatprestige.com"
+    },
+    {
+      "id": "my-perfumes-myperfumes-ae",
+      "brand": "My Perfumes",
+      "nameEn": "myperfumes.ae"
+    },
+    {
+      "id": "al-wataniah-www-alwataniah-com",
+      "brand": "Al Wataniah",
+      "nameEn": "www.alwataniah.com"
+    },
+    {
+      "id": "al-wataniah-mix-and-match",
+      "brand": "Al Wataniah",
+      "nameEn": "mix and match"
+    },
+    {
+      "id": "dumont-dumontperfumes-com",
+      "brand": "Dumont",
+      "nameEn": "dumontperfumes.com"
+    },
+    {
+      "id": "nusuk-shop",
+      "brand": "Nusuk",
+      "nameEn": "shop"
+    },
+    {
+      "id": "emper-emperperfumes-com",
+      "brand": "Emper",
+      "nameEn": "emperperfumes.com"
+    },
+    {
+      "id": "khalis-khalisperfumes-com",
+      "brand": "Khalis",
+      "nameEn": "khalisperfumes.com"
+    },
+    {
+      "id": "oudh-al-anfar-oudhalanfar-com",
+      "brand": "Oudh Al Anfar",
+      "nameEn": "oudhalanfar.com"
+    },
+    {
+      "id": "maison-anthony-marmin-anthonymarmin-com",
+      "brand": "Maison Anthony Marmin",
+      "nameEn": "anthonymarmin.com"
+    },
+    {
+      "id": "khaltat-www-khaltat-com",
+      "brand": "Khaltat",
+      "nameEn": "www.khaltat.com"
+    },
+    {
+      "id": "anfasic-dokhoon-www-anfasic-ae",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "www.anfasic.ae"
+    },
+    {
+      "id": "anfasic-dokhoon-en-sa",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "en sa"
+    },
+    {
+      "id": "anfasic-dokhoon-ar-sa",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "ar sa"
+    },
+    {
+      "id": "anfasic-dokhoon-en-kw",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "en kw"
+    },
+    {
+      "id": "anfasic-dokhoon-ar-kw",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "ar kw"
+    },
+    {
+      "id": "anfasic-dokhoon-en-om",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "en om"
+    },
+    {
+      "id": "anfasic-dokhoon-ar-om",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "ar om"
+    },
+    {
+      "id": "anfasic-dokhoon-en-qa",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "en qa"
+    },
+    {
+      "id": "anfasic-dokhoon-ar-qa",
+      "brand": "Anfasic Dokhoon",
+      "nameEn": "ar qa"
+    },
+    {
+      "id": "yas-perfumes-yasperfumes-com",
+      "brand": "Yas Perfumes",
+      "nameEn": "yasperfumes.com"
+    },
+    {
+      "id": "lootah-www-lootahperfumes-com",
+      "brand": "Lootah",
+      "nameEn": "www.lootahperfumes.com"
+    },
+    {
+      "id": "lootah-gold-mix-set-2",
+      "brand": "Lootah",
+      "nameEn": "gold mix set 2"
+    },
+    {
+      "id": "sapil-sapil-com",
+      "brand": "Sapil",
+      "nameEn": "sapil.com"
+    },
+    {
+      "id": "sapil-test",
+      "brand": "Sapil",
+      "nameEn": "test"
+    },
+    {
+      "id": "arcadia-arcadiabyamna-com",
+      "brand": "Arcadia",
+      "nameEn": "arcadiabyamna.com"
+    },
+    {
+      "id": "ibraq-ibraquk-com",
+      "brand": "IBRAQ",
+      "nameEn": "ibraquk.com"
+    },
+    {
+      "id": "al-rehab-air-fresher",
+      "brand": "Al Rehab",
+      "nameEn": "air fresher"
+    },
+    {
+      "id": "al-rehab-an-attractive-womens-fragrance",
+      "brand": "Al Rehab",
+      "nameEn": "an attractive womens fragrance"
+    },
+    {
+      "id": "al-rehab-arabian-blend",
+      "brand": "Al Rehab",
+      "nameEn": "arabian blend"
+    },
+    {
+      "id": "al-rehab-aromatic-oils",
+      "brand": "Al Rehab",
+      "nameEn": "aromatic oils"
+    },
+    {
+      "id": "al-rehab-attractive-perfume",
+      "brand": "Al Rehab",
+      "nameEn": "attractive perfume"
+    },
+    {
+      "id": "al-rehab-attractive-womens-perfume",
+      "brand": "Al Rehab",
+      "nameEn": "attractive womens perfume"
+    },
+    {
+      "id": "al-rehab-attractive-womens-perfume-soft",
+      "brand": "Al Rehab",
+      "nameEn": "attractive womens perfume soft"
+    },
+    {
+      "id": "al-rehab-authentic-maamoul",
+      "brand": "Al Rehab",
+      "nameEn": "authentic maamoul"
+    },
+    {
+      "id": "al-rehab-bedding-freshener",
+      "brand": "Al Rehab",
+      "nameEn": "bedding freshener"
+    },
+    {
+      "id": "al-rehab-chocolate",
+      "brand": "Al Rehab",
+      "nameEn": "chocolate"
+    }
+  ]
+}

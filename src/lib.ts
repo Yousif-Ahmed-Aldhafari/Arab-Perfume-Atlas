@@ -38,15 +38,25 @@ export const genderAr = {
   Unisex: "للجنسين",
   Unknown: "غير معروف",
 } as const;
-export const priceLabel = (p: Price) =>
-  p.amount !== null
+export const priceLabel = (p?: Price, locale: "ar" | "en" = "ar") => {
+  if (!p) return locale === "ar" ? "السعر غير موثق" : "Price undocumented";
+  return p.amount !== null
     ? `${p.amount} ${p.currency}`
     : `${p.min}–${p.max} ${p.currency}`;
-export const imagePath = (f: Fragrance) =>
-  f.image.localPath
-    ? perfumeImages[`./${f.image.localPath.replace(/^\//, "")}`] ||
+};
+export const imagePath = (f: Fragrance) => {
+  if (f.image.localPath) {
+    return (
+      perfumeImages[`./${f.image.localPath.replace(/^\//, "")}`] ||
+      f.image.sourceUrl ||
       `${import.meta.env.BASE_URL}images/image-unavailable.svg`
-    : `${import.meta.env.BASE_URL}images/image-unavailable.svg`;
+    );
+  }
+  return (
+    f.image.sourceUrl ||
+    `${import.meta.env.BASE_URL}images/image-unavailable.svg`
+  );
+};
 export const searchText = (f: Fragrance) =>
   [
     f.brand,
