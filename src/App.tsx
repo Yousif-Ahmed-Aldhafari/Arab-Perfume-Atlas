@@ -1024,49 +1024,63 @@ function Alternatives(ctx: Ctx) {
         title={t.alternatives.title}
         text={t.alternatives.subtitle}
       />
-      <div className="alternative-list">
+      <div className="alternative-grid">
         {list.map((f) => {
           const isCompare = ctx.compare.includes(f.id);
           return (
-            <article className="alternative-item" key={f.id}>
-              <Link className="alternative-source" to={`/fragrance/${f.id}`}>
-                <div className="alternative-thumb">
-                  <img
-                    src={imagePath(f)}
-                    alt={f.nameEn}
-                    width={72}
-                    height={84}
-                    loading="lazy"
-                  />
+            <article className="alternative-card" key={f.id}>
+              <div className="alternative-pair">
+                <Link className="alternative-side" to={`/fragrance/${f.id}`}>
+                  <div className="alternative-media">
+                    <img
+                      src={imagePath(f)}
+                      alt={f.nameEn}
+                      width={220}
+                      height={240}
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="alternative-meta">
+                    <span className="overline">{f.brand}</span>
+                    {f.nameAr && <h2 className="alt-name-ar">{f.nameAr}</h2>}
+                    <span className="name-en" dir="ltr">
+                      {f.nameEn}
+                    </span>
+                  </div>
+                </Link>
+
+                <span className="alternative-vs" aria-hidden="true">
+                  <ArrowLeftRight size={16} />
+                </span>
+
+                <div className="alternative-side alternative-target">
+                  <div className="alternative-media">
+                    <img
+                      src={alternativeImage(f.similar[0].name)}
+                      alt={f.similar[0].name}
+                      width={220}
+                      height={240}
+                      loading="lazy"
+                    />
+                  </div>
+                  <div className="alternative-meta">
+                    <h3>{f.similar[0].name}</h3>
+                  </div>
                 </div>
-                <div>
-                  <span className="overline">{f.brand}</span>
-                  {f.nameAr && <h2 className="alt-name-ar">{f.nameAr}</h2>}
-                  <span className="name-en" dir="ltr">
-                    {f.nameEn}
-                  </span>
-                </div>
-              </Link>
-              <ArrowLeftRight size={18} aria-hidden="true" />
-              <div className="alternative-target">
-                <div className="alternative-thumb">
-                  <img
-                    src={alternativeImage(f.similar[0].name)}
-                    alt={f.similar[0].name}
-                    width={72}
-                    height={84}
-                    loading="lazy"
-                  />
-                </div>
-                <h3>{f.similar[0].name}</h3>
               </div>
-              <button
-                type="button"
-                className={`secondary ${isCompare ? "selected" : ""}`}
-                onClick={() => ctx.toggleCompare(f.id)}
-              >
-                {isCompare ? t.card.compareAdded : t.detail.addCompare}
-              </button>
+
+              <div className="alternative-card-footer">
+                <button
+                  type="button"
+                  className={`secondary ${isCompare ? "selected" : ""}`}
+                  onClick={() => ctx.toggleCompare(f.id)}
+                >
+                  <ArrowLeftRight size={15} aria-hidden="true" />
+                  <span>
+                    {isCompare ? t.card.compareAdded : t.detail.addCompare}
+                  </span>
+                </button>
+              </div>
             </article>
           );
         })}
