@@ -1266,6 +1266,22 @@ function refKey(name: string) {
 function Alternatives(ctx: Ctx) {
   const list = ctx.fragrances.filter((x) => x.similar.length);
   const t = copy[ctx.locale];
+  const [selectedRef, setSelectedRef] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!selectedRef) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedRef(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [selectedRef]);
+
+  const selectedRefIntel = selectedRef ? ctx.ratings[refKey(selectedRef)] : undefined;
+  const selectedRefMatches = selectedRef
+    ? list.filter((x) => x.similar.some((s) => s.name === selectedRef))
+    : [];
+
   return (
     <section className="page">
       <PageHead
@@ -1312,7 +1328,12 @@ function Alternatives(ctx: Ctx) {
                   <ArrowLeftRight size={16} />
                 </span>
 
-                <div className="alternative-side alternative-target">
+                <button
+                  type="button"
+                  className="alternative-side alternative-target alternative-target-btn"
+                  onClick={() => setSelectedRef(f.similar[0].name)}
+                  aria-label={`${t.alternatives.referenceDetails}: ${f.similar[0].name}`}
+                >
                   <div className="alternative-media">
                     <img
                       src={alternativeImage(f.similar[0].name)}
@@ -1333,10 +1354,18 @@ function Alternatives(ctx: Ctx) {
                       </div>
                     )}
                   </div>
-                </div>
+                </button>
               </div>
 
               <div className="alternative-card-footer">
+                <Link className="primary alt-detail-btn" to={`/fragrance/${f.id}`}>
+                  <span>{t.alternatives.viewDetails}</span>
+                  {ctx.locale === "ar" ? (
+                    <ArrowLeft size={15} aria-hidden="true" />
+                  ) : (
+                    <ArrowRight size={15} aria-hidden="true" />
+                  )}
+                </Link>
                 <button
                   type="button"
                   className={`secondary ${isCompare ? "selected" : ""}`}
@@ -1352,6 +1381,140 @@ function Alternatives(ctx: Ctx) {
           );
         })}
       </div>
+
+      {selectedRef && (
+        <div
+          className="ref-modal-backdrop"
+          onClick={() => setSelectedRef(null)}
+        >
+          <div
+            className="ref-modal"
+            role="dialog"
+            aria-modal="true"
+            aria-label={selectedRef}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <button
+              type="button"
+              className="ref-modal-close"
+              onClick={() => setSelectedRef(null)}
+              aria-label={t.alternatives.closeModal}
+            >
+              <X size={20} />
+            </button>
+
+            <div className="ref-modal-head">
+              <div className="ref-modal-media">
+                <img
+                  src={alternativeImage(selectedRef)}
+                  onError={onImgError}
+                  alt={selectedRef}
+                />
+              </div>
+              <div className="ref-modal-info">
+                <span className="eyebrow">{t.alternatives.referenceDetails}</span>
+                <h2 dir="ltr">{selectedRef}</h2>
+
+                {selectedRefIntel ? (
+                  <div className="ref-modal-stats">
+                    {selectedRefIntel.r !== null && (
+                      <div className="ref-stat-chip">
+                        <span>{t.ratings.overall}</span>
+                        <strong>{selectedRefIntel.r.toFixed(2)} / 5</strong>
+                      </div>
+                    )}
+                    {selectedRefIntel.wr !== null && (
+                      <div className="ref-stat-chip">
+                        <span>{t.ratings.bayesian}</span>
+                        <strong>{selectedRefIntel.wr.toFixed(2)} / 5</strong>
+                      </div>
+                    )}
+                    {selectedRefIntel.fs !== null && (
+                      <div className="ref-stat-chip">
+                        <span>{t.ratings.fame}</span>
+                        <strong>{selectedRefIntel.fs} / 100</strong>
+                      </div>
+                    )}
+                    {selectedRefIntel.lg !== null && (
+                      <div className="ref-stat-chip">
+                        <span>{t.ratings.longevity}</span>
+                        <strong>{selectedRefIntel.lg} / 10</strong>
+                      </div>
+                    )}
+                    {selectedRefIntel.sg !== null && (
+                      <div className="ref-stat-chip">
+                        <span>{t.ratings.sillage}</span>
+                        <strong>{selectedRefIntel.sg} / 10</strong>
+                      </div>
+                    )}
+                    {selectedRefIntel.v !== null && (
+                      <div className="ref-stat-chip">
+                        <span>{t.ratings.votes}</span>
+                        <strong>{selectedRefIntel.v.toLocaleString()}</strong>
+                      </div>
+                    )}
+                    {selectedRefIntel.src?.[0]?.u && (
+                      <a
+                        className="secondary ref-source-link"
+                        href={selectedRefIntel.src[0].u}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <ExternalLink size={14} aria-hidden="true" />
+                        <span>
+                          {selectedRefIntel.src[0].p} — {t.alternatives.viewSource}
+                        </span>
+                      </a>
+                    )}
+                  </div>
+                ) : (
+                  <p className="muted-note">{t.alternatives.noRatingData}</p>
+                )}
+              </div>
+            </div>
+
+            {selectedRefMatches.length > 0 && (
+              <div className="ref-modal-matches">
+                <h3>{t.alternatives.arabianAlternatives}</h3>
+                <div className="ref-match-list">
+                  {selectedRefMatches.map((alt) => {
+                    const altIntel = ctx.ratings[alt.id];
+                    return (
+                      <Link
+                        key={alt.id}
+                        className="ref-match-item"
+                        to={`/fragrance/${alt.id}`}
+                        onClick={() => setSelectedRef(null)}
+                      >
+                        <img
+                          src={imagePath(alt)}
+                          onError={onImgError}
+                          alt={alt.nameEn}
+                          width={44}
+                          height={44}
+                        />
+                        <div className="ref-match-meta">
+                          <span className="overline">{alt.brand}</span>
+                          <strong>{alt.nameAr || alt.nameEn}</strong>
+                          {alt.nameAr && (
+                            <small dir="ltr">{alt.nameEn}</small>
+                          )}
+                        </div>
+                        {altIntel && altIntel.r !== null && (
+                          <span className="alt-rating-badge">
+                            <Star size={12} fill="currentColor" aria-hidden="true" />
+                            <span>{altIntel.r.toFixed(2)}/5</span>
+                          </span>
+                        )}
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            )}
+          </div>
+        </div>
+      )}
     </section>
   );
 }

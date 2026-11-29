@@ -111,6 +111,12 @@ export const copy = {
       subtitle:
         "العلاقات أدناه آراء متداولة من الكتالوج الموروث، وليست ادعاءات تطابق أو إلهام رسمي. ستبقى غير موثقة حتى إضافة مصادر موثوقة.",
       circulated: "مقارنة متداولة",
+      viewDetails: "عرض التفاصيل",
+      referenceDetails: "تفاصيل العطر المرجعي",
+      closeModal: "إغلاق",
+      arabianAlternatives: "البدائل العربية في الأطلس",
+      noRatingData: "لا تتوفر بيانات تقييم موثقة بعد لهذا العطر المرجعي.",
+      viewSource: "عرض المصدر",
     },
     compare: {
       eyebrow: "حتى أربعة عطور",
@@ -304,6 +310,12 @@ export const copy = {
       subtitle:
         "Relationships below reflect community-circulated opinions from the catalog, not official inspiration claims. Marked unverified until sourced.",
       circulated: "Circulated comparison",
+      viewDetails: "View details",
+      referenceDetails: "Reference Fragrance Details",
+      closeModal: "Close",
+      arabianAlternatives: "Arabian Alternatives in Atlas",
+      noRatingData: "No verified rating data available yet for this reference fragrance.",
+      viewSource: "View source",
     },
     compare: {
       eyebrow: "Up to 4 fragrances",
