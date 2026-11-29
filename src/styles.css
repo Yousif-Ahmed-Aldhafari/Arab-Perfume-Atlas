@@ -1214,14 +1214,16 @@ h3 {
   padding: var(--space-4) var(--space-5);
 }
 
-.alternative-source {
+.alternative-source,
+.alternative-target {
   display: flex;
   align-items: center;
   gap: var(--space-4);
   min-width: 0;
 }
 
-.alternative-source > div {
+.alternative-source > div,
+.alternative-target > h3 {
   min-width: 0;
 }
 

@@ -31,7 +31,7 @@ import {
 } from "react-router-dom";
 import { brands, fragrances } from "./data/catalog";
 import { copy, genderLabel, type Locale } from "./i18n";
-import { brandLogo, imagePath, priceLabel, searchText } from "./lib";
+import { alternativeImage, brandLogo, imagePath, priceLabel, searchText } from "./lib";
 import type { Fragrance } from "./types";
 import { useStoredList } from "./useStoredList";
 
@@ -1048,7 +1048,16 @@ function Alternatives(ctx: Ctx) {
                 </div>
               </Link>
               <ArrowLeftRight size={18} aria-hidden="true" />
-              <div>
+              <div className="alternative-target">
+                <div className="alternative-thumb">
+                  <img
+                    src={alternativeImage(f.similar[0].name)}
+                    alt={f.similar[0].name}
+                    width={72}
+                    height={84}
+                    loading="lazy"
+                  />
+                </div>
                 <h3>{f.similar[0].name}</h3>
               </div>
               <button
