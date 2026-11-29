@@ -9,6 +9,7 @@ import {
   ChevronRight,
   Download,
   ExternalLink,
+  Flame,
   Heart,
   Languages,
   Menu,
@@ -772,6 +773,42 @@ function StarRating({
   );
 }
 
+function PopularityBadge({
+  intel,
+  locale = "ar",
+}: {
+  intel?: RatingIntel;
+  locale?: Locale;
+}) {
+  const hasFame = Boolean(intel && intel.fs !== null);
+  const label = hasFame
+    ? locale === "ar"
+      ? intel!.fa
+      : intel!.fe
+    : locale === "ar"
+      ? "غير مصنف بعد"
+      : "Unranked";
+  const isHigh = hasFame && (intel!.fs ?? 0) >= 60;
+
+  return (
+    <span
+      className={`fame-pill ${!hasFame ? "unranked" : isHigh ? "high" : ""}`}
+      title={
+        hasFame
+          ? `${locale === "ar" ? "مؤشر الشهرة" : "Fame score"}: ${intel!.fs}/100`
+          : undefined
+      }
+    >
+      {isHigh ? (
+        <Flame size={13} aria-hidden="true" />
+      ) : (
+        <TrendingUp size={13} aria-hidden="true" />
+      )}
+      <span>{label}</span>
+    </span>
+  );
+}
+
 function Card({
   fragrance: f,
   open,
@@ -860,11 +897,7 @@ function Card({
             votes={r?.v ?? null}
             locale={ctx.locale}
           />
-          {r && r.fs !== null && (
-            <span className="fame-pill">
-              {ctx.locale === "ar" ? r.fa : r.fe}
-            </span>
-          )}
+          <PopularityBadge intel={r} locale={ctx.locale} />
         </div>
         <div className="price-row">
           <strong>{priceLabel(p, ctx.locale)}</strong>
@@ -954,6 +987,7 @@ function Detail(ctx: Ctx) {
               locale={ctx.locale}
               showLabel
             />
+            <PopularityBadge intel={intel} locale={ctx.locale} />
           </div>
 
           <div className="detail-actions">

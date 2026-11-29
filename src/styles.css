@@ -2018,6 +2018,10 @@ h3 {
 }
 
 .detail-rating-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
   margin-bottom: var(--space-4);
 }
 
@@ -2075,6 +2079,9 @@ h3 {
 }
 
 .fame-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
   font-size: var(--text-xs);
   font-weight: 600;
   color: var(--text-secondary);
@@ -2082,6 +2089,16 @@ h3 {
   border: 1px solid var(--border);
   border-radius: var(--radius-full);
   padding: 2px var(--space-2);
+}
+
+.fame-pill.high {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.fame-pill.unranked {
+  color: var(--text-muted);
+  background: var(--bg-surface-subtle);
 }
 
 .ratings-panel {
