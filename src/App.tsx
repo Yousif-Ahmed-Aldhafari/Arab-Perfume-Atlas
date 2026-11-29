@@ -1260,13 +1260,18 @@ function Brands(ctx: Ctx) {
                 )}
               </div>
               <div className="brand-card-head">
-                <h2>{b.nameEn}</h2>
+                <h2>{ctx.locale === "ar" ? b.nameAr || b.nameEn : b.nameEn}</h2>
                 {cName && (
                   <span className="country-pill">
                     {ctx.locale === "ar" ? cName.ar : cName.en}
                   </span>
                 )}
               </div>
+              {ctx.locale === "ar" && b.nameAr && b.nameAr !== b.nameEn && (
+                <span className="name-en" dir="ltr">
+                  {b.nameEn}
+                </span>
+              )}
               <p>{t.brands.perfumeCount(b.totalFragrances)}</p>
             </Link>
           );
