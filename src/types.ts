@@ -33,6 +33,31 @@ export type AtlasBrand = {
   coverageStatus: string;
 };
 
+export type RatingSourceItem = {
+  p: string;
+  u: string;
+  o: number | null;
+  m: number;
+};
+
+export type RatingIntel = {
+  r: number | null;
+  wr: number | null;
+  v: number | null;
+  rev: number | null;
+  sc: number | null;
+  lg: number | null;
+  sg: number | null;
+  bt: number | null;
+  fs: number | null;
+  fa: string;
+  fe: string;
+  ca: string;
+  ce: string;
+  dt: string;
+  src: RatingSourceItem[];
+};
+
 export type Fragrance = {
   id: string;
   brand: string;

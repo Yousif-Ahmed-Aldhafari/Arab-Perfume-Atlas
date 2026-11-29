@@ -16,7 +16,10 @@ import {
   Search,
   Share2,
   ShieldCheck,
+  Star,
   Sun,
+  TrendingUp,
+  Trophy,
   Upload,
   X,
 } from "lucide-react";
@@ -31,7 +34,7 @@ import {
 } from "react-router-dom";
 import { copy, genderLabel, type Locale } from "./i18n";
 import { alternativeImage, brandLogo, imagePath, priceLabel, searchText, splitAccords } from "./lib";
-import type { AtlasBrand, Fragrance } from "./types";
+import type { AtlasBrand, Fragrance, RatingIntel } from "./types";
 import { useAtlasCatalog } from "./useAtlasCatalog";
 import { useStoredList } from "./useStoredList";
 
@@ -44,6 +47,7 @@ type Ctx = {
   toggleTheme: () => void;
   fragrances: Fragrance[];
   brands: AtlasBrand[];
+  ratings: Record<string, RatingIntel>;
   favorites: string[];
   toggleFavorite: (id: string) => void;
   compare: string[];
@@ -113,7 +117,7 @@ export default function App() {
   const [toast, setToast] = useState<string | null>(null);
   const toastTimer = useRef<number | null>(null);
 
-  const { fragrances, brands } = useAtlasCatalog();
+  const { fragrances, brands, ratings } = useAtlasCatalog();
   const [favorites, setFavorites, toggleFavorite] =
     useStoredList("apa-favorites-v1");
   const [compare, , toggleCompareRaw] = useStoredList("apa-compare-v1");
@@ -152,6 +156,7 @@ export default function App() {
     toggleTheme: () => setTheme((th) => (th === "light" ? "dark" : "light")),
     fragrances,
     brands,
+    ratings,
     favorites,
     toggleFavorite,
     compare,
@@ -191,6 +196,7 @@ export default function App() {
             <NavLink to="/catalog">{t.nav.catalog}</NavLink>
             <NavLink to="/brands">{t.nav.brands}</NavLink>
             <NavLink to="/alternatives">{t.nav.alternatives}</NavLink>
+            <NavLink to="/rankings">{t.nav.rankings}</NavLink>
             <NavLink to="/compare">
               {t.nav.compare}{" "}
               {compare.length > 0 && (
@@ -257,6 +263,7 @@ export default function App() {
           <Route path="/brand/:brand" element={<Catalog {...ctx} />} />
           <Route path="/fragrance/:id" element={<Detail {...ctx} />} />
           <Route path="/alternatives" element={<Alternatives {...ctx} />} />
+          <Route path="/rankings" element={<Rankings {...ctx} />} />
           <Route path="/compare" element={<Compare {...ctx} />} />
           <Route path="/favorites" element={<Favorites {...ctx} />} />
           <Route path="*" element={<NotFound {...ctx} />} />
@@ -462,14 +469,22 @@ function Catalog(ctx: Ctx) {
             (!country || f.countryCode === country) &&
             (!accord || f.mainAccords.some((x) => x.includes(accord))),
         )
-        .sort((a, b) =>
-          sort === "price"
-            ? (a.prices[0]?.min ?? 999999) - (b.prices[0]?.min ?? 999999)
-            : sort === "brand"
-              ? a.brand.localeCompare(b.brand)
-              : a.nameEn.localeCompare(b.nameEn),
-        ),
-    [ctx.fragrances, brand, q, gender, country, accord, sort],
+        .sort((a, b) => {
+          const ra = ctx.ratings[a.id];
+          const rb = ctx.ratings[b.id];
+          if (sort === "price")
+            return (a.prices[0]?.min ?? 999999) - (b.prices[0]?.min ?? 999999);
+          if (sort === "brand") return a.brand.localeCompare(b.brand);
+          if (sort === "rating") return (rb?.wr ?? rb?.r ?? -1) - (ra?.wr ?? ra?.r ?? -1);
+          if (sort === "rating-asc") return (ra?.r ?? 99) - (rb?.r ?? 99);
+          if (sort === "fame") return (rb?.fs ?? -1) - (ra?.fs ?? -1);
+          if (sort === "votes") return (rb?.v ?? -1) - (ra?.v ?? -1);
+          if (sort === "reviews") return (rb?.rev ?? -1) - (ra?.rev ?? -1);
+          if (sort === "longevity") return (rb?.lg ?? -1) - (ra?.lg ?? -1);
+          if (sort === "sillage") return (rb?.sg ?? -1) - (ra?.sg ?? -1);
+          return a.nameEn.localeCompare(b.nameEn);
+        }),
+    [ctx.fragrances, ctx.ratings, brand, q, gender, country, accord, sort],
   );
 
   const set = (k: string, v: string) => {
@@ -559,6 +574,12 @@ function Catalog(ctx: Ctx) {
           onChange={(v) => set("sort", v)}
           options={[
             { value: "name", label: t.catalog.sortName },
+            { value: "rating", label: t.catalog.sortRating },
+            { value: "fame", label: t.catalog.sortFame },
+            { value: "votes", label: t.catalog.sortVotes },
+            { value: "reviews", label: t.catalog.sortReviews },
+            { value: "longevity", label: t.catalog.sortLongevity },
+            { value: "sillage", label: t.catalog.sortSillage },
             { value: "price", label: t.catalog.sortPrice },
             { value: "brand", label: t.catalog.sortBrand },
           ]}
@@ -630,6 +651,7 @@ function Card({
   ...ctx
 }: Ctx & { fragrance: Fragrance; open?: () => void }) {
   const p = f.prices[0];
+  const r = ctx.ratings[f.id];
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
   const isFav = ctx.favorites.includes(f.id);
@@ -705,6 +727,20 @@ function Card({
               <span key={x}>{x}</span>
             ))}
         </div>
+        {r && r.r !== null && (
+          <div className="card-rating-row">
+            <span className="rating-pill">
+              <Star size={13} fill="currentColor" aria-hidden="true" />
+              <strong>{r.r.toFixed(2)}</strong>
+              {r.v !== null && <small>({r.v.toLocaleString("en-US")})</small>}
+            </span>
+            {r.fs !== null && (
+              <span className="fame-pill">
+                {ctx.locale === "ar" ? r.fa : r.fe}
+              </span>
+            )}
+          </div>
+        )}
         <div className="price-row">
           <strong>{priceLabel(p, ctx.locale)}</strong>
           <button
@@ -732,6 +768,7 @@ function Detail(ctx: Ctx) {
   if (!f) return <NotFound {...ctx} />;
 
   const p = f.prices[0];
+  const intel = ctx.ratings[f.id];
   const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
   const isFav = ctx.favorites.includes(f.id);
   const isCompare = ctx.compare.includes(f.id);
@@ -873,6 +910,97 @@ function Detail(ctx: Ctx) {
                 )}
               </div>
             </>
+          )}
+
+          <h2 className="detail-section-title">{t.ratings.sectionTitle}</h2>
+          {intel ? (
+            <div className="ratings-panel">
+              <div className="ratings-kpis">
+                <div className="kpi-box">
+                  <small>{t.ratings.overall}</small>
+                  <strong>
+                    {intel.r !== null ? `${intel.r.toFixed(2)} / 5` : t.ratings.unavailable}
+                  </strong>
+                  <span>{t.ratings.aggregatedNote}</span>
+                </div>
+                <div className="kpi-box">
+                  <small>{t.ratings.bayesian}</small>
+                  <strong>
+                    {intel.wr !== null ? `${intel.wr.toFixed(2)} / 5` : t.ratings.unavailable}
+                  </strong>
+                  <span>{ctx.locale === "ar" ? intel.ca : intel.ce}</span>
+                </div>
+                <div className="kpi-box">
+                  <small>{t.ratings.fame}</small>
+                  <strong>
+                    {intel.fs !== null ? `${intel.fs} / 100` : t.ratings.unavailable}
+                  </strong>
+                  <span>{ctx.locale === "ar" ? intel.fa : intel.fe}</span>
+                </div>
+              </div>
+
+              <div className="ratings-bars">
+                {[
+                  { label: t.ratings.scent, val: intel.sc, max: 10 },
+                  { label: t.ratings.longevity, val: intel.lg, max: 10 },
+                  { label: t.ratings.sillage, val: intel.sg, max: 10 },
+                  { label: t.ratings.bottle, val: intel.bt, max: 10 },
+                  { label: t.ratings.value, val: null, max: 10 },
+                ].map((m) => (
+                  <div className="metric-bar-row" key={m.label}>
+                    <span>{m.label}</span>
+                    <div className="metric-track" aria-hidden="true">
+                      <div
+                        className="metric-fill"
+                        style={{
+                          width: m.val !== null ? `${(m.val / m.max) * 100}%` : "0%",
+                        }}
+                      />
+                    </div>
+                    <strong>
+                      {m.val !== null ? `${m.val.toFixed(1)} / ${m.max}` : t.ratings.unavailable}
+                    </strong>
+                  </div>
+                ))}
+              </div>
+
+              <dl className="detail-specs ratings-meta">
+                <div>
+                  <dt>{t.ratings.votes}</dt>
+                  <dd>{intel.v !== null ? intel.v.toLocaleString("en-US") : t.ratings.unavailable}</dd>
+                </div>
+                <div>
+                  <dt>{t.ratings.reviews}</dt>
+                  <dd>{intel.rev !== null ? intel.rev.toLocaleString("en-US") : t.ratings.unavailable}</dd>
+                </div>
+                <div>
+                  <dt>{t.ratings.confidence}</dt>
+                  <dd>{ctx.locale === "ar" ? intel.ca : intel.ce}</dd>
+                </div>
+                <div>
+                  <dt>{t.ratings.lastUpdated}</dt>
+                  <dd dir="ltr">{intel.dt}</dd>
+                </div>
+                <div>
+                  <dt>{t.ratings.sources}</dt>
+                  <dd>
+                    {intel.src.map((s) => (
+                      <a
+                        key={s.u}
+                        href={s.u}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="rating-source-link"
+                      >
+                        {s.p} ({s.o}/{s.m}) <ExternalLink size={12} aria-hidden="true" />
+                      </a>
+                    ))}
+                  </dd>
+                </div>
+              </dl>
+            </div>
+          ) : (
+            <p className="muted">{t.ratings.unavailable}</p>
           )}
 
           <h2 className="detail-section-title">{t.detail.comparisons}</h2>
@@ -1124,6 +1252,17 @@ function Brands(ctx: Ctx) {
   );
 }
 
+function refKey(name: string) {
+  return (
+    "ref:" +
+    name
+      .toLowerCase()
+      .replace(/[’']/g, "")
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-|-$/g, "")
+  );
+}
+
 function Alternatives(ctx: Ctx) {
   const list = ctx.fragrances.filter((x) => x.similar.length);
   const t = copy[ctx.locale];
@@ -1137,6 +1276,8 @@ function Alternatives(ctx: Ctx) {
       <div className="alternative-grid">
         {list.map((f) => {
           const isCompare = ctx.compare.includes(f.id);
+          const arabIntel = ctx.ratings[f.id];
+          const refIntel = ctx.ratings[refKey(f.similar[0].name)];
           return (
             <article className="alternative-card" key={f.id}>
               <div className="alternative-pair">
@@ -1144,6 +1285,7 @@ function Alternatives(ctx: Ctx) {
                   <div className="alternative-media">
                     <img
                       src={imagePath(f)}
+                      onError={onImgError}
                       alt={f.nameEn}
                       width={220}
                       height={240}
@@ -1156,6 +1298,13 @@ function Alternatives(ctx: Ctx) {
                     <span className="name-en" dir="ltr">
                       {f.nameEn}
                     </span>
+                    {arabIntel && arabIntel.r !== null && (
+                      <div className="alt-rating-badge">
+                        <Star size={12} fill="currentColor" aria-hidden="true" />
+                        <span>{arabIntel.r.toFixed(2)}/5</span>
+                        {arabIntel.v !== null && <small>({arabIntel.v})</small>}
+                      </div>
+                    )}
                   </div>
                 </Link>
 
@@ -1167,6 +1316,7 @@ function Alternatives(ctx: Ctx) {
                   <div className="alternative-media">
                     <img
                       src={alternativeImage(f.similar[0].name)}
+                      onError={onImgError}
                       alt={f.similar[0].name}
                       width={220}
                       height={240}
@@ -1175,6 +1325,13 @@ function Alternatives(ctx: Ctx) {
                   </div>
                   <div className="alternative-meta">
                     <h3>{f.similar[0].name}</h3>
+                    {refIntel && refIntel.r !== null && (
+                      <div className="alt-rating-badge">
+                        <Star size={12} fill="currentColor" aria-hidden="true" />
+                        <span>{refIntel.r.toFixed(2)}/5</span>
+                        {refIntel.v !== null && <small>({refIntel.v})</small>}
+                      </div>
+                    )}
                   </div>
                 </div>
               </div>
@@ -1195,6 +1352,143 @@ function Alternatives(ctx: Ctx) {
           );
         })}
       </div>
+    </section>
+  );
+}
+
+function Rankings(ctx: Ctx) {
+  const [params, setParams] = useSearchParams();
+  const tab = params.get("tab") || "bayesian";
+  const t = copy[ctx.locale];
+
+  const tabs = [
+    { key: "bayesian", label: t.ratings.tabs.bayesian },
+    { key: "fame", label: t.ratings.tabs.fame },
+    { key: "reviews", label: t.ratings.tabs.reviews },
+    { key: "longevity", label: t.ratings.tabs.longevity },
+    { key: "sillage", label: t.ratings.tabs.sillage },
+    { key: "oud", label: t.ratings.tabs.oud },
+    { key: "tobacco", label: t.ratings.tabs.tobacco },
+    { key: "vanilla", label: t.ratings.tabs.vanilla },
+    { key: "men", label: t.ratings.tabs.men },
+    { key: "women", label: t.ratings.tabs.women },
+    { key: "unisex", label: t.ratings.tabs.unisex },
+    { key: "trending", label: t.ratings.tabs.trending },
+  ];
+
+  const ranked = useMemo(() => {
+    if (tab === "trending") return [];
+    const withIntel = ctx.fragrances
+      .map((f) => ({ f, intel: ctx.ratings[f.id] }))
+      .filter((x) => Boolean(x.intel && x.intel.r !== null && (x.intel.v ?? 0) >= 10));
+
+    const filtered = withIntel.filter(({ f, intel }) => {
+      if (tab === "oud") return searchText(f).includes("عود") || searchText(f).includes("oud");
+      if (tab === "tobacco") return searchText(f).includes("تبغ") || searchText(f).includes("tobacco");
+      if (tab === "vanilla") return searchText(f).includes("فانيليا") || searchText(f).includes("vanilla");
+      if (tab === "men") return f.gender === "Men";
+      if (tab === "women") return f.gender === "Women";
+      if (tab === "unisex") return f.gender === "Unisex";
+      if (tab === "longevity") return intel.lg !== null;
+      if (tab === "sillage") return intel.sg !== null;
+      return true;
+    });
+
+    return filtered
+      .sort((a, b) => {
+        if (tab === "fame") return (b.intel.fs ?? 0) - (a.intel.fs ?? 0);
+        if (tab === "reviews") return (b.intel.rev ?? 0) - (a.intel.rev ?? 0);
+        if (tab === "longevity") return (b.intel.lg ?? 0) - (a.intel.lg ?? 0);
+        if (tab === "sillage") return (b.intel.sg ?? 0) - (a.intel.sg ?? 0);
+        return (b.intel.wr ?? 0) - (a.intel.wr ?? 0);
+      })
+      .slice(0, 30);
+  }, [ctx.fragrances, ctx.ratings, tab]);
+
+  return (
+    <section className="page">
+      <PageHead
+        eyebrow={t.ratings.rankingsEyebrow}
+        title={t.ratings.rankingsTitle}
+        text={t.ratings.rankingsSubtitle}
+      />
+
+      <div className="notice methodology-box">
+        <b>
+          <Trophy size={16} aria-hidden="true" /> {t.ratings.methodologyTitle}
+        </b>
+        <p>{t.ratings.methodologyText}</p>
+      </div>
+
+      <div className="ranking-tabs" role="tablist" aria-label={t.ratings.rankingsTitle}>
+        {tabs.map((tb) => (
+          <button
+            key={tb.key}
+            type="button"
+            role="tab"
+            aria-selected={tab === tb.key}
+            className={`ranking-tab ${tab === tb.key ? "active" : ""}`}
+            onClick={() => setParams({ tab: tb.key })}
+          >
+            {tb.key === "trending" && <TrendingUp size={14} aria-hidden="true" />}
+            <span>{tb.label}</span>
+          </button>
+        ))}
+      </div>
+
+      {tab === "trending" ? (
+        <div className="empty">
+          <TrendingUp size={32} aria-hidden="true" />
+          <h2>{t.ratings.noTrending}</h2>
+        </div>
+      ) : ranked.length > 0 ? (
+        <div className="leaderboard">
+          {ranked.map(({ f, intel }, idx) => (
+            <Link
+              key={f.id}
+              to={`/fragrance/${f.id}`}
+              className="leaderboard-row"
+            >
+              <span className="rank-num">#{idx + 1}</span>
+              <div className="leaderboard-thumb">
+                <img
+                  src={imagePath(f)}
+                  onError={onImgError}
+                  alt={f.nameEn}
+                  width={56}
+                  height={64}
+                  loading="lazy"
+                />
+              </div>
+              <div className="leaderboard-info">
+                <span className="overline">{f.brand}</span>
+                {f.nameAr && <h2>{f.nameAr}</h2>}
+                <span className="name-en" dir="ltr">
+                  {f.nameEn}
+                </span>
+              </div>
+              <div className="leaderboard-metrics">
+                <div>
+                  <small>{t.ratings.bayesian}</small>
+                  <strong>{intel.wr?.toFixed(2)} / 5</strong>
+                </div>
+                <div>
+                  <small>{t.ratings.votes}</small>
+                  <strong>{intel.v?.toLocaleString("en-US")}</strong>
+                </div>
+                <div>
+                  <small>{t.ratings.fame}</small>
+                  <strong>
+                    {intel.fs} ({ctx.locale === "ar" ? intel.fa : intel.fe})
+                  </strong>
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      ) : (
+        <Empty text={t.ratings.unavailable} locale={ctx.locale} />
+      )}
     </section>
   );
 }

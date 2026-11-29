@@ -1,0 +1,13 @@
+{
+  "generatedAt": "2026-11-29T12:33:16.404Z",
+  "totalFragrancesInCatalog": 6574,
+  "totalRatedEntries": 91,
+  "arabianFragrancesRated": 65,
+  "referenceFragrancesRated": 26,
+  "withLongevity": 72,
+  "withSillage": 72,
+  "withFameScore": 91,
+  "withTrendingScore": 0,
+  "populationMeanC": 3.866,
+  "voteThresholdM": 25
+}

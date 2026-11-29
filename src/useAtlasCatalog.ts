@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { brands as coreBrands, fragrances as coreFragrances } from "./data/catalog";
-import type { AtlasBrand, Fragrance } from "./types";
+import type { AtlasBrand, Fragrance, RatingIntel } from "./types";
 
 const CORE_BRANDS: AtlasBrand[] = coreBrands.map((b) => ({
   id: b.toLowerCase().replace(/\s+/g, "-"),
@@ -20,6 +20,7 @@ const CORE_BRANDS: AtlasBrand[] = coreBrands.map((b) => ({
 export function useAtlasCatalog() {
   const [fragrances, setFragrances] = useState<Fragrance[]>(coreFragrances);
   const [brands, setBrands] = useState<AtlasBrand[]>(CORE_BRANDS);
+  const [ratings, setRatings] = useState<Record<string, RatingIntel>>({});
   const [expandedLoaded, setExpandedLoaded] = useState(false);
 
   useEffect(() => {
@@ -32,8 +33,11 @@ export function useAtlasCatalog() {
       fetch(`${base}data/atlas-brands.json`).then((r) =>
         r.ok ? (r.json() as Promise<AtlasBrand[]>) : [],
       ),
+      fetch(`${base}data/atlas-ratings.json`).then((r) =>
+        r.ok ? (r.json() as Promise<Record<string, RatingIntel>>) : {},
+      ),
     ])
-      .then(([extraFragrances, fullBrands]) => {
+      .then(([extraFragrances, fullBrands, ratingMap]) => {
         if (cancelled) return;
         if (Array.isArray(extraFragrances) && extraFragrances.length > 0) {
           const coreIds = new Set(coreFragrances.map((f) => f.id));
@@ -46,6 +50,9 @@ export function useAtlasCatalog() {
         if (Array.isArray(fullBrands) && fullBrands.length > 0) {
           setBrands(fullBrands);
         }
+        if (ratingMap && typeof ratingMap === "object" && !Array.isArray(ratingMap)) {
+          setRatings(ratingMap as Record<string, RatingIntel>);
+        }
         setExpandedLoaded(true);
       })
       .catch(() => {
@@ -57,5 +64,5 @@ export function useAtlasCatalog() {
     };
   }, []);
 
-  return { fragrances, brands, expandedLoaded };
+  return { fragrances, brands, ratings, expandedLoaded };
 }
