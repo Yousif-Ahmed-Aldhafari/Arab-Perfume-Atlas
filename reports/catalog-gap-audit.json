@@ -1,0 +1,15 @@
+{
+  "auditedAt": "2026-11-29T14:09:21.975Z",
+  "startingBrands": 151,
+  "endingBrands": 176,
+  "newlyVerifiedBrands": 25,
+  "startingFragrances": 6574,
+  "endingFragrances": 8765,
+  "duplicatesRemoved": 3,
+  "newlyAddedUniqueFragrances": 2194,
+  "excludedNonPerfumes": 53,
+  "authenticImageCoverage": 8561,
+  "verifiedPriceCoverage": 6519,
+  "ratingCoverage": 65,
+  "alternativeCoverage": 82
+}

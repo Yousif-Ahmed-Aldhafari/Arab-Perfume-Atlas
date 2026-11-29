@@ -1,0 +1,37 @@
+{
+  "auditedAt": "2026-11-29T14:09:21.971Z",
+  "sources": [
+    {
+      "name": "Official Brand Shopify & WooCommerce APIs",
+      "status": "HTTP 200",
+      "storesChecked": 40,
+      "productsMatchedOrAdded": 2169
+    },
+    {
+      "name": "MyDubaiFragrances Authorized Distributor",
+      "status": "HTTP 200",
+      "collectionsReconciled": 77,
+      "productsAdded": 25
+    },
+    {
+      "name": "Parfumo",
+      "status": "HTTP 200 (60 brands, 2,742 indexed URLs, 91 rated snapshots)"
+    },
+    {
+      "name": "Parfoom",
+      "status": "HTTP 200 (/brand-list directory cross-checked)"
+    },
+    {
+      "name": "ScentVerdict",
+      "status": "HTTP 403 (blocked — respected access restriction)"
+    },
+    {
+      "name": "Fragrantica",
+      "status": "HTTP 403/429 (blocked — respected access restriction)"
+    },
+    {
+      "name": "Basenotes",
+      "status": "HTTP 403 (blocked — respected access restriction)"
+    }
+  ]
+}
