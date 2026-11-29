@@ -547,6 +547,7 @@ h3 {
   min-width: 0;
   display: flex;
   flex-direction: column;
+  cursor: pointer;
   transition:
     border-color var(--duration-normal) var(--ease-standard),
     transform var(--duration-normal) var(--ease-standard),

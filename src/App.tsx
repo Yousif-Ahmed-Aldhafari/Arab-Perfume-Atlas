@@ -469,7 +469,6 @@ function Catalog(ctx: Ctx) {
   const accord = params.get("accord") || "";
   const country = params.get("country") || "";
   const sort = params.get("sort") || "name";
-  const [viewer, setViewer] = useState<Fragrance | null>(null);
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
 
@@ -645,7 +644,6 @@ function Catalog(ctx: Ctx) {
                 key={f.id}
                 fragrance={f}
                 {...ctx}
-                open={() => setViewer(f)}
               />
             ))}
           </div>
@@ -714,16 +712,6 @@ function Catalog(ctx: Ctx) {
         </>
       ) : (
         <Empty text={t.catalog.empty} locale={ctx.locale} />
-      )}
-
-      {viewer && (
-        <Viewer
-          fragrance={viewer}
-          list={list}
-          onChange={setViewer}
-          close={() => setViewer(null)}
-          {...ctx}
-        />
       )}
     </section>
   );
@@ -811,9 +799,9 @@ function PopularityBadge({
 
 function Card({
   fragrance: f,
-  open,
   ...ctx
-}: Ctx & { fragrance: Fragrance; open?: () => void }) {
+}: Ctx & { fragrance: Fragrance }) {
+  const navigate = useNavigate();
   const p = f.prices[0];
   const r = ctx.ratings[f.id];
   const t = copy[ctx.locale];
@@ -823,39 +811,31 @@ function Card({
   const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
 
   return (
-    <article className="card">
+    <article
+      className="card"
+      onClick={() => navigate(`/fragrance/${f.id}`)}
+    >
       <div className="photo">
-        {open ? (
-          <button
-            type="button"
-            onClick={open}
-            aria-label={`${t.card.zoomPrefix} ${f.nameEn}`}
-          >
-            <img
-              loading="lazy"
-              width={320}
-              height={340}
-              src={imagePath(f)}
-              onError={onImgError}
-              alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
-            />
-          </button>
-        ) : (
-          <Link to={`/fragrance/${f.id}`}>
-            <img
-              loading="lazy"
-              width={320}
-              height={340}
-              src={imagePath(f)}
-              onError={onImgError}
-              alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
-            />
-          </Link>
-        )}
+        <Link
+          to={`/fragrance/${f.id}`}
+          onClick={(e) => e.stopPropagation()}
+        >
+          <img
+            loading="lazy"
+            width={320}
+            height={340}
+            src={imagePath(f)}
+            onError={onImgError}
+            alt={hasImage ? f.nameEn : `${t.card.unavailable}: ${f.nameEn}`}
+          />
+        </Link>
         <button
           type="button"
           className={`heart ${isFav ? "on" : ""}`}
-          onClick={() => ctx.toggleFavorite(f.id)}
+          onClick={(e) => {
+            e.stopPropagation();
+            ctx.toggleFavorite(f.id);
+          }}
           aria-label={isFav ? t.card.favRemove : t.card.favAdd}
           aria-pressed={isFav}
         >
@@ -871,10 +851,15 @@ function Card({
         <Link
           to={`/brand/${encodeURIComponent(f.brand)}`}
           className="overline"
+          onClick={(e) => e.stopPropagation()}
         >
           {f.brand}
         </Link>
-        <Link className="card-name" to={`/fragrance/${f.id}`}>
+        <Link
+          className="card-name"
+          to={`/fragrance/${f.id}`}
+          onClick={(e) => e.stopPropagation()}
+        >
           {f.nameAr && <span className="name-ar">{f.nameAr}</span>}
           <span className="name-en" dir="ltr">
             {f.nameEn}
@@ -904,7 +889,10 @@ function Card({
           <button
             type="button"
             className={`compare-toggle ${isCompare ? "selected" : ""}`}
-            onClick={() => ctx.toggleCompare(f.id)}
+            onClick={(e) => {
+              e.stopPropagation();
+              ctx.toggleCompare(f.id);
+            }}
             aria-pressed={isCompare}
           >
             <ArrowLeftRight size={15} aria-hidden="true" />
