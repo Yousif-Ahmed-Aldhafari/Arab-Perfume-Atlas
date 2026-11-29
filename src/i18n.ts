@@ -93,7 +93,7 @@ export const copy = {
     brands: {
       eyebrow: "دليل البراندات",
       title: "البيوت العربية",
-      subtitle: (n: number) => `${n} علامة محفوظة من الكتالوج الأصلي.`,
+      subtitle: (n: number) => `${n} علامة عطور تجارية.`,
       perfumeCount: (n: number) => `${n} عطر`,
     },
     alternatives: {
@@ -239,7 +239,7 @@ export const copy = {
     brands: {
       eyebrow: "Brands Directory",
       title: "Arabian Brands",
-      subtitle: (n: number) => `${n} perfume houses preserved from the catalog.`,
+      subtitle: (n: number) => `${n} perfume brands.`,
       perfumeCount: (n: number) => `${n} fragrances`,
     },
     alternatives: {
