@@ -101,7 +101,7 @@ export const copy = {
     },
     brands: {
       eyebrow: "دليل البراندات",
-      title: "البيوت العربية",
+      title: "البراندات العربية",
       subtitle: (n: number) => `${n} علامة عطور تجارية.`,
       perfumeCount: (n: number) => `${n} عطر`,
     },
