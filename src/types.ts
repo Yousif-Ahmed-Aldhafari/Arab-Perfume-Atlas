@@ -3,7 +3,7 @@ export type Price = {
   amount: number | null;
   min: number;
   max: number;
-  currency: "USD" | "SAR" | "AED" | "YER";
+  currency: "USD" | "SAR" | "AED" | "YER" | "EUR" | "GBP" | "BHD" | "KWD" | "OMR" | "QAR" | string;
   region: string;
   sizeMl: number | null;
   type: "verified-retailer" | "estimated" | "converted";
