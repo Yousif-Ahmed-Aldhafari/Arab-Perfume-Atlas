@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { fragrances } from "./data/catalog";
-import { priceLabel, searchText } from "./lib";
+import { priceLabel, searchText, splitAccords } from "./lib";
 describe("catalog helpers", () => {
   it("preserves the 112-entry legacy catalog", () =>
     expect(fragrances).toHaveLength(112));
@@ -11,4 +11,16 @@ describe("catalog helpers", () => {
   });
   it("labels ranges without inventing a point price", () =>
     expect(priceLabel(fragrances[1].prices[0])).toBe("25–50 USD"));
+  it("splits combined Arabic accords into separate scent labels", () => {
+    expect(splitAccords(["حمضيات ونعناع وأخشاب"])).toEqual([
+      "حمضيات",
+      "نعناع",
+      "أخشاب",
+    ]);
+    expect(splitAccords(["ورد وفلفل وردي ومسك"])).toEqual([
+      "ورد",
+      "فلفل وردي",
+      "مسك",
+    ]);
+  });
 });

@@ -30,7 +30,7 @@ import {
   useSearchParams,
 } from "react-router-dom";
 import { copy, genderLabel, type Locale } from "./i18n";
-import { alternativeImage, brandLogo, imagePath, priceLabel, searchText } from "./lib";
+import { alternativeImage, brandLogo, imagePath, priceLabel, searchText, splitAccords } from "./lib";
 import type { AtlasBrand, Fragrance } from "./types";
 import { useAtlasCatalog } from "./useAtlasCatalog";
 import { useStoredList } from "./useStoredList";
@@ -699,9 +699,11 @@ function Card({
           {f.concentration ? ` · ${f.concentration}` : ""}
         </small>
         <div className="chips">
-          {f.mainAccords.slice(0, 3).map((x) => (
-            <span key={x}>{x}</span>
-          ))}
+          {splitAccords(f.mainAccords)
+            .slice(0, 4)
+            .map((x) => (
+              <span key={x}>{x}</span>
+            ))}
         </div>
         <div className="price-row">
           <strong>{priceLabel(p, ctx.locale)}</strong>
@@ -840,7 +842,7 @@ function Detail(ctx: Ctx) {
             <>
               <h2 className="detail-section-title">{t.detail.mainAccords}</h2>
               <div className="chips">
-                {f.mainAccords.map((x) => (
+                {splitAccords(f.mainAccords).map((x) => (
                   <span key={x}>{x}</span>
                 ))}
               </div>

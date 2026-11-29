@@ -57,6 +57,17 @@ export const imagePath = (f: Fragrance) => {
     `${import.meta.env.BASE_URL}images/image-unavailable.svg`
   );
 };
+export const splitAccords = (accords: string[]): string[] => {
+  const out: string[] = [];
+  for (const item of accords) {
+    for (const part of item.split(/\s+و(?!(?:ردي|وسط)(?=\s|$))(?=[\u0621-\u064A])|[,،]/)) {
+      const clean = part.trim();
+      if (clean && !out.includes(clean)) out.push(clean);
+    }
+  }
+  return out;
+};
+
 export const searchText = (f: Fragrance) =>
   [
     f.brand,
