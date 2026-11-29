@@ -1005,12 +1005,36 @@ function Detail(ctx: Ctx) {
 
           <h2 className="detail-section-title">{t.detail.comparisons}</h2>
           {f.similar.length ? (
-            f.similar.map((x) => (
-              <div className="notice" key={x.name}>
-                <b>{x.name}</b>
-                <p>{t.detail.comparisonNote}</p>
-              </div>
-            ))
+            <div className="detail-comparisons-list">
+              {f.similar.map((x) => {
+                const simIntel = ctx.ratings[refKey(x.name)];
+                return (
+                  <div className="notice detail-comparison-card" key={x.name}>
+                    <div className="detail-comparison-media">
+                      <img
+                        src={alternativeImage(x.name)}
+                        onError={onImgError}
+                        alt={x.name}
+                        width={160}
+                        height={180}
+                        loading="lazy"
+                      />
+                    </div>
+                    <div className="detail-comparison-body">
+                      <b dir="ltr">{x.name}</b>
+                      {simIntel && simIntel.r !== null && (
+                        <div className="alt-rating-badge">
+                          <Star size={12} fill="currentColor" aria-hidden="true" />
+                          <span>{simIntel.r.toFixed(2)}/5</span>
+                          {simIntel.v !== null && <small>({simIntel.v})</small>}
+                        </div>
+                      )}
+                      <p>{t.detail.comparisonNote}</p>
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
           ) : (
             <p className="muted">{t.detail.noComparisons}</p>
           )}
