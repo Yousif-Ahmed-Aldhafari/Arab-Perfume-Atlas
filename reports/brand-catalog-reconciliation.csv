@@ -1,55 +1,55 @@
 Brand ID,Brand,Country,Fragrances,Has Logo,Official URL,Status
-lattafa,Lattafa,AE,758,true,https://lattafa.com,Reconciled within permitted scope
-lattafa-pride,Lattafa Pride,AE,10,false,https://lattafa.com,Reconciled within permitted scope
-maison-alhambra,Maison Alhambra,AE,11,true,https://maisonalhambra.co,Reconciled within permitted scope
-afnan,Afnan,AE,134,true,https://afnan.com,Reconciled within permitted scope
-zimaya,Zimaya,AE,111,true,https://zimayaperfumes.com,Reconciled within permitted scope
-rue-broca,Rue Broca,AE,0,true,https://afnan.com,Research exhausted / no public JSON API
-rasasi,Rasasi,AE,2,true,https://www.rasasi.com,Reconciled within permitted scope
-rayhaan,Rayhaan,AE,47,true,https://rayhaanperfumes.me,Reconciled within permitted scope
-armaf,Armaf,AE,499,true,https://armaf.com,Reconciled within permitted scope
+lattafa,Lattafa,AE,1309,true,https://lattafa.com,Reconciled within permitted scope
+lattafa-pride,Lattafa Pride,AE,61,false,https://lattafa.com,Reconciled within permitted scope
+maison-alhambra,Maison Alhambra,AE,200,true,https://maisonalhambra.co,Reconciled within permitted scope
+afnan,Afnan,AE,281,true,https://afnan.com,Reconciled within permitted scope
+zimaya,Zimaya,AE,136,true,https://zimayaperfumes.com,Reconciled within permitted scope
+rue-broca,Rue Broca,AE,11,true,https://afnan.com,Reconciled within permitted scope
+rasasi,Rasasi,AE,240,true,https://www.rasasi.com,Reconciled within permitted scope
+rayhaan,Rayhaan,AE,114,true,https://rayhaanperfumes.me,Reconciled within permitted scope
+armaf,Armaf,AE,948,true,https://armaf.com,Reconciled within permitted scope
 sterling-parfums,Sterling Parfums,AE,0,false,https://sterlingparfums.com,Research exhausted / no public JSON API
-hamidi,Hamidi,AE,646,true,https://hamidi.ae,Reconciled within permitted scope
+hamidi,Hamidi,AE,818,true,https://hamidi.ae,Reconciled within permitted scope
 flavia,Flavia,AE,0,false,https://flaviaperfumes.com,Research exhausted / no public JSON API
 jenny-glow,Jenny Glow,AE,0,false,https://sterlingparfums.com,Research exhausted / no public JSON API
-al-haramain,Al Haramain,AE,5,true,https://shop.alharamainperfumes.com,Reconciled within permitted scope
-orientica,Orientica,AE,82,true,https://orienticaperfumes.com,Reconciled within permitted scope
-swiss-arabian,Swiss Arabian,AE,179,true,https://swissarabian.com,Reconciled within permitted scope
-ajmal,Ajmal,AE,992,true,https://en-ae.ajmal.com,Reconciled within permitted scope
-paris-corner,Paris Corner,AE,257,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
-emir,Emir,AE,35,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
+al-haramain,Al Haramain,AE,58,true,https://shop.alharamainperfumes.com,Reconciled within permitted scope
+orientica,Orientica,AE,104,true,https://orienticaperfumes.com,Reconciled within permitted scope
+swiss-arabian,Swiss Arabian,AE,215,true,https://swissarabian.com,Reconciled within permitted scope
+ajmal,Ajmal,AE,1006,true,https://en-ae.ajmal.com,Reconciled within permitted scope
+paris-corner,Paris Corner,AE,389,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
+emir,Emir,AE,36,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
 pendora-scents,Pendora Scents,AE,1,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
-ministry-of-oud,Ministry of Oud,AE,13,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
+ministry-of-oud,Ministry of Oud,AE,16,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
 north-stag,North Stag,AE,10,true,https://www.pariscornerperfumes.com,Reconciled within permitted scope
-fragrance-world,Fragrance World,AE,2,true,https://fragranceworld.ae,Reconciled within permitted scope
-french-avenue,French Avenue,AE,175,true,https://frenchavenue.fr,Reconciled within permitted scope
-ard-al-zaafaran,Ard Al Zaafaran,AE,195,true,https://ardalzaafaranshop.com,Reconciled within permitted scope
-asdaaf,Asdaaf,AE,3,true,https://ardalzaafaranshop.com,Reconciled within permitted scope
-ahmed-al-maghribi,Ahmed Al Maghribi,AE,11,false,https://ahmed-almaghribi.com,Reconciled within permitted scope
-khadlaj,Khadlaj,AE,334,true,https://www.khadlaj-perfumes.com,Reconciled within permitted scope
-gulf-orchid,Gulf Orchid,AE,0,true,https://gulforchid.com,Research exhausted / no public JSON API
-maison-asrar,Maison Asrar,AE,134,true,https://maisonasrar.com,Reconciled within permitted scope
-arabiyat,Arabiyat,AE,0,true,https://arabiyat.com,Research exhausted / no public JSON API
-arabiyat-prestige,Arabiyat Prestige,AE,106,true,https://arabiyatprestige.com,Reconciled within permitted scope
+fragrance-world,Fragrance World,AE,44,true,https://fragranceworld.ae,Reconciled within permitted scope
+french-avenue,French Avenue,AE,237,true,https://frenchavenue.fr,Reconciled within permitted scope
+ard-al-zaafaran,Ard Al Zaafaran,AE,430,true,https://ardalzaafaranshop.com,Reconciled within permitted scope
+asdaaf,Asdaaf,AE,22,true,https://ardalzaafaranshop.com,Reconciled within permitted scope
+ahmed-al-maghribi,Ahmed Al Maghribi,AE,36,false,https://ahmed-almaghribi.com,Reconciled within permitted scope
+khadlaj,Khadlaj,AE,491,true,https://www.khadlaj-perfumes.com,Reconciled within permitted scope
+gulf-orchid,Gulf Orchid,AE,17,true,https://gulforchid.com,Reconciled within permitted scope
+maison-asrar,Maison Asrar,AE,135,true,https://maisonasrar.com,Reconciled within permitted scope
+arabiyat,Arabiyat,AE,30,true,https://arabiyat.com,Reconciled within permitted scope
+arabiyat-prestige,Arabiyat Prestige,AE,128,true,https://arabiyatprestige.com,Reconciled within permitted scope
 my-perfumes,My Perfumes,AE,206,true,https://myperfumes.ae,Reconciled within permitted scope
-al-wataniah,Al Wataniah,AE,127,true,https://alwataniah.com,Reconciled within permitted scope
-dumont,Dumont,AE,177,true,https://dumontperfumes.com,Reconciled within permitted scope
-nabeel,Nabeel,AE,0,true,https://www.nabeel.com,Research exhausted / no public JSON API
+al-wataniah,Al Wataniah,AE,133,true,https://alwataniah.com,Reconciled within permitted scope
+dumont,Dumont,AE,189,true,https://dumontperfumes.com,Reconciled within permitted scope
+nabeel,Nabeel,AE,1,true,https://www.nabeel.com,Reconciled within permitted scope
 the-spirit-of-dubai,The Spirit of Dubai,AE,0,true,https://www.thespiritofdubai.com,Research exhausted / no public JSON API
 naseem,Naseem,AE,0,false,https://naseemperfume.ae,Research exhausted / no public JSON API
-riiffs,RiiFFS,AE,149,true,https://riiffsperfumes.com,Reconciled within permitted scope
-nusuk,Nusuk,AE,23,true,https://nusukperfumes.com,Reconciled within permitted scope
-emper,Emper,AE,264,false,https://emperperfumes.com,Reconciled within permitted scope
-le-chameau,Le Chameau,AE,0,false,https://emperperfumes.com,Research exhausted / no public JSON API
-khalis,Khalis,AE,242,false,https://khalisperfumes.com,Reconciled within permitted scope
-surrati,Surrati,SA,0,false,https://surrati.com,Research exhausted / no public JSON API
+riiffs,RiiFFS,AE,196,true,https://riiffsperfumes.com,Reconciled within permitted scope
+nusuk,Nusuk,AE,33,true,https://nusukperfumes.com,Reconciled within permitted scope
+emper,Emper,AE,284,true,https://emperperfumes.com,Reconciled within permitted scope
+le-chameau,Le Chameau,AE,0,true,https://emperperfumes.com,Research exhausted / no public JSON API
+khalis,Khalis,AE,264,true,https://khalisperfumes.com,Reconciled within permitted scope
+surrati,Surrati,SA,61,false,https://surrati.com,Reconciled within permitted scope
 volar,Volaré,AE,0,false,,Research exhausted / no public JSON API
-al-absar,Al Absar,AE,15,false,,Reconciled within permitted scope
+al-absar,Al Absar,AE,24,false,https://alabsar.ae,Reconciled within permitted scope
 atralia,Atralia,AE,0,false,https://atraliaperfumes.com,Research exhausted / no public JSON API
 adyan,Adyan,AE,0,true,https://adyanperfumes.com,Research exhausted / no public JSON API
 oudh-al-anfar,Oudh Al Anfar,AE,489,false,https://oudhalanfar.com,Reconciled within permitted scope
 bait-al-bakhoor,Bait Al Bakhoor,AE,0,false,,Research exhausted / no public JSON API
-mamlakat-al-oud,Mamlakat Al Oud,AE,0,false,,Research exhausted / no public JSON API
+mamlakat-al-oud,Mamlakat Al Oud,AE,0,false,https://www.mamlakat.com,Research exhausted / no public JSON API
 asten,Asten,AE,0,false,,Research exhausted / no public JSON API
 al-ambra,Al Ambra,AE,0,false,,Research exhausted / no public JSON API
 al-fares,Al Fares,AE,0,false,https://emperperfumes.com,Research exhausted / no public JSON API
@@ -59,48 +59,48 @@ maison-anthony-marmin,Maison Anthony Marmin,AE,52,false,https://anthonymarmin.co
 maison-des-parfums,Maison Des Parfums,AE,0,false,,Research exhausted / no public JSON API
 ghawali,Ghawali,AE,31,false,https://www.ghawali.com,Reconciled within permitted scope
 emirates-pride,Emirates Pride,AE,0,false,https://emiratespride.com,Research exhausted / no public JSON API
-hind-al-oud,Hind Al Oud,AE,0,false,https://hindaloud.com,Research exhausted / no public JSON API
+hind-al-oud,Hind Al Oud,AE,6,false,https://hindaloud.com,Reconciled within permitted scope
 khaltat,Khaltat,AE,123,false,https://khaltat.com,Reconciled within permitted scope
 anfasic-dokhoon,Anfasic Dokhoon,AE,140,false,https://www.anfasicdokhoon.com,Reconciled within permitted scope
 yas-perfumes,Yas Perfumes,AE,90,false,https://yasperfumes.com,Reconciled within permitted scope
 lootah,Lootah,AE,80,false,https://www.lootahperfumes.ae,Reconciled within permitted scope
 taif-al-emarat,Taif Al Emarat,AE,0,false,https://taifalemarat.com,Research exhausted / no public JSON API
-ramasat,Ramasat,AE,0,false,,Research exhausted / no public JSON API
+ramasat,Ramasat,AE,0,false,https://ramasat.com,Research exhausted / no public JSON API
 widian,Widian,AE,0,true,https://www.widian.com,Research exhausted / no public JSON API
-kayali,Kayali,AE,0,false,https://hudabeauty.com/us/en_US/kayali,Research exhausted / no public JSON API
+kayali,Kayali,AE,18,false,https://hudabeauty.com/us/en_US/kayali,Reconciled within permitted scope
 oud-factory,Oud Factory,AE,0,false,,Research exhausted / no public JSON API
 oudera,Oudera,AE,0,false,,Research exhausted / no public JSON API
-le-falcone,Le Falcone,AE,0,false,,Research exhausted / no public JSON API
+le-falcone,Le Falcone,AE,13,false,,Reconciled within permitted scope
 maison-milan,Maison Milan,AE,0,false,,Research exhausted / no public JSON API
 blends-of-dubai,Blends of Dubai,AE,0,false,,Research exhausted / no public JSON API
 jaber-kindi,Jaber & Kindi,AE,0,false,,Research exhausted / no public JSON API
-shaikh-saeed,Shaikh Saeed,AE,0,false,,Research exhausted / no public JSON API
+shaikh-saeed,Shaikh Saeed,AE,5,false,,Reconciled within permitted scope
 shmoukh-perfumes,Shmoukh Perfumes,AE,0,false,,Research exhausted / no public JSON API
 anfas,Anfas,AE,0,false,https://anfas.com,Research exhausted / no public JSON API
 bespoke-emirates,Bespoke Emirates,AE,0,false,,Research exhausted / no public JSON API
 sapil,Sapil,AE,62,false,https://sapil.com,Reconciled within permitted scope
 estiara,Estiara,AE,0,false,https://sterlingparfums.com,Research exhausted / no public JSON API
 khadlaj-niche,Khadlaj Niche,AE,0,false,https://www.khadlaj-perfumes.com,Research exhausted / no public JSON API
-grandeur,Grandeur,AE,0,false,,Research exhausted / no public JSON API
+grandeur,Grandeur,AE,5,false,,Reconciled within permitted scope
 aromatic-scents-lab,Aromatic Scents Lab,AE,0,false,,Research exhausted / no public JSON API
 arcadia,Arcadia,AE,29,false,https://arcadiabyamna.com,Reconciled within permitted scope
 oud-elite-uae,Oud Elite UAE,SA,0,true,https://oudelite.com,Research exhausted / no public JSON API
-arabian-oud,Arabian Oud,SA,0,true,https://shop.arabianoud.com,Research exhausted / no public JSON API
-abdul-samad-al-qurashi,Abdul Samad Al Qurashi,SA,0,false,https://store.asqgrp.com,Research exhausted / no public JSON API
-ibraq,IBRAQ,SA,97,true,https://ibraquk.com,Reconciled within permitted scope
-al-majed-oud,Al Majed Oud,SA,0,false,https://almajed4oud.com,Research exhausted / no public JSON API
+arabian-oud,Arabian Oud,SA,39,true,https://shop.arabianoud.com,Reconciled within permitted scope
+abdul-samad-al-qurashi,Abdul Samad Al Qurashi,SA,1,false,https://store.asqgrp.com,Reconciled within permitted scope
+ibraq,IBRAQ,SA,104,true,https://ibraquk.com,Reconciled within permitted scope
+al-majed-oud,Al Majed Oud,SA,11,false,https://almajed4oud.com,Reconciled within permitted scope
 al-dakheel-oud,Al Dakheel Oud,SA,0,true,https://aldakheeloud.com,Research exhausted / no public JSON API
 deraah,Deraah,SA,0,true,https://www.deraahstore.com,Research exhausted / no public JSON API
 al-musbah,Al Musbah,SA,0,true,https://almusbah.com,Research exhausted / no public JSON API
-assaf,Assaf,SA,0,true,https://3saf.com,Research exhausted / no public JSON API
+assaf,Assaf,SA,6,true,https://3saf.com,Reconciled within permitted scope
 laverne,Laverne,SA,0,true,https://laverne.com,Research exhausted / no public JSON API
-reef-perfumes,Reef Perfumes,SA,0,true,https://reefperfumes.com,Research exhausted / no public JSON API
+reef-perfumes,Reef Perfumes,SA,33,true,https://reefperfumes.com,Reconciled within permitted scope
 rasees,Rasees,SA,0,false,https://rasees.com,Research exhausted / no public JSON API
 faisal-al-dayel,Faisal Al Dayel,SA,0,true,https://faisalaldayel.com,Research exhausted / no public JSON API
 dkhoon-alemiratia,Dkhoon AlEmiratia,SA,0,false,https://dkhoon.com,Research exhausted / no public JSON API
 arabian-eagle,Arabian Eagle,SA,0,false,,Research exhausted / no public JSON API
-al-rehab,Al Rehab,SA,493,true,https://alrehab.com,Reconciled within permitted scope
-banafa-for-oud,Banafa for Oud,SA,0,true,https://banafaforoud.com,Research exhausted / no public JSON API
+al-rehab,Al Rehab,SA,606,true,https://alrehab.com,Reconciled within permitted scope
+banafa-for-oud,Banafa for Oud,SA,1,true,https://banafaforoud.com,Reconciled within permitted scope
 faan-perfumes,Faan Perfumes,SA,32,false,,Reconciled within permitted scope
 alezz,Alezz,SA,0,false,,Research exhausted / no public JSON API
 atyab-al-saeed,Atyab Al Saeed,SA,0,false,,Research exhausted / no public JSON API
@@ -111,22 +111,22 @@ ghalati,Ghalati,SA,0,false,,Research exhausted / no public JSON API
 cavalier-perfumes,Cavalier Perfumes,SA,0,false,,Research exhausted / no public JSON API
 ibrahim-fuhaid,Ibrahim Fuhaid,SA,0,false,,Research exhausted / no public JSON API
 komodo-perfume,Komodo Perfume,SA,0,false,,Research exhausted / no public JSON API
-le-bonheur,Le Bonheur,SA,0,false,,Research exhausted / no public JSON API
+le-bonheur,Le Bonheur,SA,24,false,,Reconciled within permitted scope
 samam,Samam,SA,0,false,,Research exhausted / no public JSON API
 thnyan,Thnyan,SA,0,false,,Research exhausted / no public JSON API
 two-mark,Two Mark,SA,0,false,,Research exhausted / no public JSON API
 vemont,Vemont,SA,0,false,,Research exhausted / no public JSON API
 khozam,Khozam,SA,0,false,,Research exhausted / no public JSON API
-osma,Osma,SA,0,true,https://osmaperfumes.com,Research exhausted / no public JSON API
-almas-perfumes,Almas Perfumes,SA,0,false,,Research exhausted / no public JSON API
-amouage,Amouage,OM,135,false,https://www.amouage.com,Reconciled within permitted scope
-omanluxury,Omanluxury,OM,0,false,https://omanluxury.com,Research exhausted / no public JSON API
-ojar,Ojar,OM,111,false,https://www.ojarofficial.com,Reconciled within permitted scope
+osma,Osma,SA,8,true,https://osmaperfumes.com,Reconciled within permitted scope
+almas-perfumes,Almas Perfumes,SA,4,false,,Reconciled within permitted scope
+amouage,Amouage,OM,149,false,https://www.amouage.com,Reconciled within permitted scope
+omanluxury,Omanluxury,OM,13,false,https://omanluxury.com,Reconciled within permitted scope
+ojar,Ojar,OM,129,false,https://www.ojarofficial.com,Reconciled within permitted scope
 raydan-perfumes,Raydan Perfumes,OM,0,false,,Research exhausted / no public JSON API
 arawnaq,Arawnaq,OM,0,false,,Research exhausted / no public JSON API
 dar-sulaiman,Dar Sulaiman,OM,0,false,,Research exhausted / no public JSON API
 oud-muscat,Oud Muscat,OM,0,false,,Research exhausted / no public JSON API
-gissah,Gissah,KW,0,true,https://gissah.com,Research exhausted / no public JSON API
+gissah,Gissah,KW,3,true,https://gissah.com,Reconciled within permitted scope
 atyab-al-marshoud,Atyab Al Marshoud,KW,79,false,https://atyabalmarshoud.com,Reconciled within permitted scope
 dar-al-teeb,Dar Al Teeb,KW,0,true,https://daralteeb.com,Research exhausted / no public JSON API
 sedra-perfumes,Sedra Perfumes,KW,0,true,https://sedraperfumes.com,Research exhausted / no public JSON API
@@ -136,7 +136,7 @@ czars,Czars,KW,0,false,,Research exhausted / no public JSON API
 al-jazeera-perfumes,Al Jazeera Perfumes,QA,0,true,https://aljazeeraperfumes.com,Research exhausted / no public JSON API
 junaid-perfumes,Junaid Perfumes,BH,532,false,https://junaidperfumes.com,Reconciled within permitted scope
 designer-shaik,Designer Shaik,BH,0,true,https://designershaik.com,Research exhausted / no public JSON API
-asgharali,Asgharali,BH,0,false,https://asgharali.com,Research exhausted / no public JSON API
+asgharali,Asgharali,BH,1,false,https://asgharali.com,Reconciled within permitted scope
 al-majlis-perfumes,Al Majlis Perfumes,QA,0,false,,Research exhausted / no public JSON API
 qatari-oud,Qatari Oud,QA,0,false,,Research exhausted / no public JSON API
 arabian-peninsula-perfumes,Arabian Peninsula Perfumes,QA,0,false,,Research exhausted / no public JSON API
@@ -150,7 +150,7 @@ ciel-dazur,Ciel d'Azur,MA,0,false,,Research exhausted / no public JSON API
 beirut-perfumery,Beirut Perfumery,LB,0,false,,Research exhausted / no public JSON API
 al-attar-amman,Al Attar Amman,JO,0,false,,Research exhausted / no public JSON API
 baghdad-heritage-scents,Baghdad Heritage Scents,IQ,0,false,,Research exhausted / no public JSON API
-zakat,Zakat,AE,386,false,https://zakatfragrances.net,Reconciled within permitted scope
+zakat,Zakat,AE,459,false,https://zakatfragrances.net,Reconciled within permitted scope
 selcouth,Selcouth,SA,0,true,https://selcouthperfumes.com,Research exhausted / no public JSON API
 lord-milano,Lord Milano,SA,59,false,https://lordmilano.com,Reconciled within permitted scope
 nasamat-najd,Nasamat Najd,SA,31,true,https://nasamatnajd.com,Reconciled within permitted scope
@@ -169,7 +169,7 @@ mashaer,Masha’er,AE,9,false,https://www.mydubaifragrances.com/collections/mash
 melite-parfums,Melite Parfums,AE,18,false,https://www.mydubaifragrances.com/collections/melite-parfums,Reconciled within permitted scope
 melora,Melora,AE,4,false,https://www.mydubaifragrances.com/collections/melora,Reconciled within permitted scope
 milestone,Milestone,AE,84,false,https://www.mydubaifragrances.com/collections/milestone,Reconciled within permitted scope
-mirada,Mirada,AE,10,false,https://www.mydubaifragrances.com/collections/mirada,Reconciled within permitted scope
+mirada,Mirada,AE,15,false,https://www.mydubaifragrances.com/collections/mirada,Reconciled within permitted scope
 oud-elixir,Oud Elixir,AE,4,false,https://www.mydubaifragrances.com/collections/oud-elixir,Reconciled within permitted scope
 qawafi,Qawafi,AE,16,false,https://www.mydubaifragrances.com/collections/qawafi,Reconciled within permitted scope
 taj-alemarat,Taj Alemarat,AE,3,false,https://www.mydubaifragrances.com/collections/taj-alemarat,Reconciled within permitted scope

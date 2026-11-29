@@ -5,16 +5,13 @@ flavia,Flavia,https://flaviaperfumes.com | https://www.flaviaperfumes.com,Not ac
 jenny-glow,Jenny Glow,https://sterlingparfums.com | https://www.sterlingparfums.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 ahmed-al-maghribi,Ahmed Al Maghribi,https://ahmed-almaghribi.com | https://www.ahmed-almaghribi.com,Not acquired,Fetch failed or HTTP blocked
 naseem,Naseem,https://naseemperfume.ae | https://www.naseemperfume.ae,Not acquired,Fetch failed or HTTP blocked
-emper,Emper,https://emperperfumes.com | https://www.emperperfumes.com,Not acquired,Fetch failed or HTTP blocked
-le-chameau,Le Chameau,https://emperperfumes.com | https://www.emperperfumes.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
-khalis,Khalis,https://khalisperfumes.com | https://www.khalisperfumes.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 surrati,Surrati,https://surrati.com | https://www.surrati.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 volar,Volaré,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
-al-absar,Al Absar,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
-atralia,Atralia,https://atraliaperfumes.com | https://www.atraliaperfumes.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
-oudh-al-anfar,Oudh Al Anfar,https://oudhalanfar.com | https://www.oudhalanfar.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
+al-absar,Al Absar,https://alabsar.ae | https://www.alabsar.ae,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
+atralia,Atralia,https://atraliaperfumes.com | https://www.atraliaperfumes.com,Not acquired,Fetch failed or HTTP blocked
+oudh-al-anfar,Oudh Al Anfar,https://oudhalanfar.com | https://www.oudhalanfar.com,Not acquired,Fetch failed or HTTP blocked
 bait-al-bakhoor,Bait Al Bakhoor,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
-mamlakat-al-oud,Mamlakat Al Oud,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
+mamlakat-al-oud,Mamlakat Al Oud,https://www.mamlakat.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 asten,Asten,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
 al-ambra,Al Ambra,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
 al-fares,Al Fares,https://emperperfumes.com | https://www.emperperfumes.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
@@ -29,8 +26,8 @@ khaltat,Khaltat,https://khaltat.com | https://www.khaltat.com,Not acquired,HTML 
 anfasic-dokhoon,Anfasic Dokhoon,https://www.anfasicdokhoon.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 yas-perfumes,Yas Perfumes,https://yasperfumes.com | https://www.yasperfumes.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 lootah,Lootah,https://www.lootahperfumes.ae,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
-taif-al-emarat,Taif Al Emarat,https://taifalemarat.com | https://www.taifalemarat.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
-ramasat,Ramasat,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
+taif-al-emarat,Taif Al Emarat,https://taifalemarat.com | https://www.taifalemarat.com,Not acquired,Fetch failed or HTTP blocked
+ramasat,Ramasat,https://ramasat.com | https://www.ramasat.com,Not acquired,Fetch failed or HTTP blocked
 kayali,Kayali,https://hudabeauty.com/us/en_US/kayali | https://www.hudabeauty.com/us/en_US/kayali,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
 oud-factory,Oud Factory,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
 oudera,Oudera,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
@@ -95,9 +92,9 @@ ciel-dazur,Ciel d'Azur,None (no officialUrl in registry),Unavailable,No verified
 beirut-perfumery,Beirut Perfumery,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
 al-attar-amman,Al Attar Amman,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
 baghdad-heritage-scents,Baghdad Heritage Scents,None (no officialUrl in registry),Unavailable,No verified independent official website URL recorded
-zakat,Zakat,https://zakatfragrances.net | https://www.zakatfragrances.net,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
-lord-milano,Lord Milano,https://lordmilano.com | https://www.lordmilano.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
-wasma-mansour,Wasma Mansour,https://wasmamansour.com | https://www.wasmamansour.com,Not acquired,HTML fetched but no valid brand logo image or header SVG matched
+zakat,Zakat,https://zakatfragrances.net | https://www.zakatfragrances.net,Not acquired,Fetch failed or HTTP blocked
+lord-milano,Lord Milano,https://lordmilano.com | https://www.lordmilano.com,Not acquired,Fetch failed or HTTP blocked
+wasma-mansour,Wasma Mansour,https://wasmamansour.com | https://www.wasmamansour.com,Not acquired,Fetch failed or HTTP blocked
 abyat,Abyat,https://www.mydubaifragrances.com/collections/abyat,Not acquired,Distributor collection page only; independent brand logo not hosted separately
 al-emam,Al Emam,https://www.mydubaifragrances.com/collections/al-emam,Not acquired,Distributor collection page only; independent brand logo not hosted separately
 al-saqqar,Al Saqqar,https://www.mydubaifragrances.com/collections/al-saqqar,Not acquired,Distributor collection page only; independent brand logo not hosted separately

@@ -112,158 +112,158 @@ lattafa-ajwad,Lattafa,Ajwad,none,1,false
 lattafa-ameer-al-oud-intense-oud,Lattafa,Ameer Al Oud Intense Oud,none,1,false
 lattafa-fakhar-rose,Lattafa,Fakhar Rose,none,1,false
 lattafa-shop,Lattafa,Shop,none,0,false
-lattafa-24,Lattafa,رش الذهب الأبيض عيار 24 قيراطًا,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-a7-d9-84-d8-a3-d8-b2-d8-b1-d9-82,Lattafa,العود الأزرق,pyramid,0,false
-lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af-d9-85-d9-83-d8-ab-d9-81-d8,Lattafa,أمير العود مكثفة,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-af-d8-b1-d8-a7-d9-84-d9-85-d9-83-d9-86-d9-88-d9-86-d8-a7-d9-84-d9,Lattafa,الدر المكنون الفضي,pyramid,0,false
-lattafa-d8-a7-d8-ae-d8-aa-d9-8a-d8-a7-d8-b1-d9-8a,Lattafa,اختياري,pyramid,0,false
-lattafa-d9-81-d8-ae-d8-a7-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-ac-d9-88-d9-84-d8-af,Lattafa,فخار لطافة جولد,pyramid,0,false
-lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a,Lattafa,حياتي,pyramid,0,false
+lattafa-24,Lattafa,رش الذهب الأبيض عيار 24 قيراطًا,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-a7-d9-84-d8-a3-d8-b2-d8-b1-d9-82,Lattafa,العود الأزرق,pyramid,0,true
+lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af-d9-85-d9-83-d8-ab-d9-81-d8,Lattafa,أمير العود مكثفة,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-af-d8-b1-d8-a7-d9-84-d9-85-d9-83-d9-86-d9-88-d9-86-d8-a7-d9-84-d9,Lattafa,الدر المكنون الفضي,pyramid,0,true
+lattafa-d8-a7-d8-ae-d8-aa-d9-8a-d8-a7-d8-b1-d9-8a,Lattafa,اختياري,pyramid,0,true
+lattafa-d9-81-d8-ae-d8-a7-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-ac-d9-88-d9-84-d8-af,Lattafa,فخار لطافة جولد,pyramid,0,true
+lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a,Lattafa,حياتي,pyramid,0,true
 lattafa-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6-d8-b1-d9-88-d8-ac,Lattafa,أنا أبيض روج,none,0,false
-lattafa-d8-b9-d8-ac-d8-a7-d9-8a-d8-a8-d8-af-d8-a8-d9-8a,Lattafa,عجايب دبي,pyramid,0,false
-lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d8-b1-d8-a8,Lattafa,أمير العرب,pyramid,0,false
-lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a9-d8-a7-d9-84-d8-b9-d8-b1-d8-a8,Lattafa,أميرة العرب,pyramid,0,false
+lattafa-d8-b9-d8-ac-d8-a7-d9-8a-d8-a8-d8-af-d8-a8-d9-8a,Lattafa,عجايب دبي,pyramid,0,true
+lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d8-b1-d8-a8,Lattafa,أمير العرب,pyramid,0,true
+lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a9-d8-a7-d9-84-d8-b9-d8-b1-d8-a8,Lattafa,أميرة العرب,pyramid,0,true
 lattafa-d8-b9-d9-86-d8-af-d9-84-d9-8a-d8-a8-d9-81-d9-84-d9-88-d8-b1-d8-a7,Lattafa,عندليب فلورا,none,0,false
-lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a9-d8-a7-d9-84-d8-b9-d8-b1-d8-a8-d8-a8-d8-b1-d9-8a-d9,Lattafa,أميرة العرب بريفيه روز,pyramid,0,false
-lattafa-d8-a8-d9-8a-d9-88-d8-b1-d9-88-d8-a7-d9-8a-d8-aa,Lattafa,بيور وايت,pyramid,0,false
+lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a9-d8-a7-d9-84-d8-b9-d8-b1-d8-a8-d8-a8-d8-b1-d9-8a-d9,Lattafa,أميرة العرب بريفيه روز,pyramid,0,true
+lattafa-d8-a8-d9-8a-d9-88-d8-b1-d9-88-d8-a7-d9-8a-d8-aa,Lattafa,بيور وايت,pyramid,0,true
 lattafa-pure-white,Lattafa,Pure White,none,0,false
-lattafa-d8-b9-d9-86-d8-af-d9-84-d9-8a-d8-a8,Lattafa,عندليب,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-af-d8-a7-d9-86-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,الدانة ٢٠ مل,pyramid,0,false
+lattafa-d8-b9-d9-86-d8-af-d9-84-d9-8a-d8-a8,Lattafa,عندليب,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-af-d8-a7-d9-86-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,الدانة ٢٠ مل,pyramid,0,true
 lattafa-d8-a3-d9-86-d8-aa-d9-8a-d9-83-d9-a2-d9-a0-d9-85-d9-84,Lattafa,أنتيك ٢٠ مل,none,0,false
-lattafa-d8-ae-d8-a7-d9-84-d8-af-d9-a2-d9-a0-d9-85-d9-84,Lattafa,خالد ٢٠ مل,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-ac-d9-88-d9-87-d8-b1-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,الجوهرة ٢٠ مل,pyramid,0,false
-lattafa-d9-87-d9-8a-d8-a7-d9-85,Lattafa,هيام,pyramid,0,false
-lattafa-d8-a7-d9-84-d9-82-d9-84-d8-b9-d8-a9-d8-a7-d9-84-d9-82-d8-af-d9-8a-d9-85-d8-a9,Lattafa,القلعة القديمة,pyramid,0,false
-lattafa-d8-b1-d9-85-d8-b3,Lattafa,رمس,pyramid,0,false
-lattafa-d9-82-d9-84-d8-b9-d8-a9-d9-85-d8-ba-d9-88-d9-84-d9-8a-d8-a9,Lattafa,قلعة مغولية,pyramid,0,false
-lattafa-d8-ba-d9-86-d9-88-d9-89,Lattafa,غنوى,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-af-d8-a7-d9-86-d8-a9,Lattafa,الدانة,pyramid,0,false
-lattafa-d8-ae-d8-a7-d9-84-d8-af,Lattafa,خالد,pyramid,0,false
-lattafa-d8-b0-d9-83-d8-b1-d9-89,Lattafa,ذكرى,pyramid,0,false
-lattafa-d9-84-d8-ac-d9-8a-d9-86,Lattafa,لجين,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-ac-d9-88-d9-87-d8-b1-d8-a9,Lattafa,الجوهرة,pyramid,0,false
-lattafa-d8-a7-d9-86-d8-aa-d9-8a-d9-83,Lattafa,انتيك,pyramid,0,false
-lattafa-d8-ae-d9-86-d8-ac-d8-b1,Lattafa,خنجر,pyramid,0,false
+lattafa-d8-ae-d8-a7-d9-84-d8-af-d9-a2-d9-a0-d9-85-d9-84,Lattafa,خالد ٢٠ مل,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-ac-d9-88-d9-87-d8-b1-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,الجوهرة ٢٠ مل,pyramid,0,true
+lattafa-d9-87-d9-8a-d8-a7-d9-85,Lattafa,هيام,pyramid,0,true
+lattafa-d8-a7-d9-84-d9-82-d9-84-d8-b9-d8-a9-d8-a7-d9-84-d9-82-d8-af-d9-8a-d9-85-d8-a9,Lattafa,القلعة القديمة,pyramid,0,true
+lattafa-d8-b1-d9-85-d8-b3,Lattafa,رمس,pyramid,0,true
+lattafa-d9-82-d9-84-d8-b9-d8-a9-d9-85-d8-ba-d9-88-d9-84-d9-8a-d8-a9,Lattafa,قلعة مغولية,pyramid,0,true
+lattafa-d8-ba-d9-86-d9-88-d9-89,Lattafa,غنوى,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-af-d8-a7-d9-86-d8-a9,Lattafa,الدانة,pyramid,0,true
+lattafa-d8-ae-d8-a7-d9-84-d8-af,Lattafa,خالد,pyramid,0,true
+lattafa-d8-b0-d9-83-d8-b1-d9-89,Lattafa,ذكرى,pyramid,0,true
+lattafa-d9-84-d8-ac-d9-8a-d9-86,Lattafa,لجين,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-ac-d9-88-d9-87-d8-b1-d8-a9,Lattafa,الجوهرة,pyramid,0,true
+lattafa-d8-a7-d9-86-d8-aa-d9-8a-d9-83,Lattafa,انتيك,pyramid,0,true
+lattafa-d8-ae-d9-86-d8-ac-d8-b1,Lattafa,خنجر,pyramid,0,true
 lattafa-d9-84-d9-88-d9-83-d8-b3-d9-88-d8-b1-d9-85-d8-a7-d9-86,Lattafa,لوكسور مان,none,0,false
 lattafa-d9-86-d8-a7-d9-88-d8-a3-d8-a8-d9-8a-d8-b6,Lattafa,ناو أبيض,none,0,false
 lattafa-rave-now-white,Lattafa,Rave Now White,none,0,false
 lattafa-d9-86-d8-a7-d9-88-d8-a7-d9-86-d8-aa-d9-86-d8-b3,Lattafa,ناو انتنس,none,0,false
 lattafa-rave-now-intense,Lattafa,Rave Now Intense,none,0,false
-lattafa-d8-b9-d9-88-d8-af-d8-a3-d8-a8-d8-af-d9-8a,Lattafa,عود أبدي,pyramid,0,false
-lattafa-d9-87-d8-a7-d9-84-d8-a9,Lattafa,هالة,pyramid,0,false
-lattafa-d8-a2-d9-81-d8-a7-d9-82-d8-ac-d9-88-d9-84-d8-af,Lattafa,آفاق جولد,pyramid,0,false
-lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9,Lattafa,مجموعة العصور القديمة ١٥٠٥ ٢٠ مل,pyramid,0,false
-lattafa-d8-b1-d8-a7-d8-af-d9-8a-d9-88-d8-ae-d9-85-d8-b1,Lattafa,راديو خمر,pyramid,0,false
-lattafa-d9-85-d8-a7-d8-b3-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,ماسة ٢٠ مل,pyramid,0,false
-lattafa-20,Lattafa,لين 20مل,pyramid,0,false
-lattafa-2,Lattafa,مجموعة العصور القديمة ١٥٠٥ ٢٠ مل 2,pyramid,0,false
-lattafa-d8-ba-d8-b1-d8-a7-d9-85-d9-a2-d9-a0-d9-85-d9-84,Lattafa,غرام ٢٠ مل,pyramid,0,false
-lattafa-d8-b9-d8-a7-d8-b7-d9-81-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,عاطفة ٢٠ مل,pyramid,0,false
-lattafa-d8-a8-d8-b1-d9-8a-d8-b2-d9-a2-d9-a0-d9-85-d9-84,Lattafa,بريز ٢٠ مل,pyramid,0,false
-lattafa-d8-a3-d8-ac-d9-88-d8-a7-d8-a1-d9-a2-d9-a0-d9-85-d9-84,Lattafa,أجواء ٢٠ مل,pyramid,0,false
-lattafa-d8-b1-d8-a7-d9-88-d9-87-d9-8a-d9-88-d9-85-d8-a7-d9-86,Lattafa,راو هيومان,pyramid,0,false
-lattafa-d8-a8-d8-b1-d9-8a-d8-b2,Lattafa,بريز,pyramid,0,false
-lattafa-d9-85-d8-a7-d8-b3-d8-a9,Lattafa,ماسة,pyramid,0,false
-lattafa-d8-a3-d8-ac-d9-88-d8-a7-d8-a1,Lattafa,أجواء,pyramid,0,false
-lattafa-d8-b9-d8-b4-d9-82-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d8-b3-d9-8a-d9-84-d9-81-d8,Lattafa,عشق الشيوخ سيلفر,pyramid,0,false
-lattafa-d9-86-d8-a8-d8-b1-d8-a7-d8-b3,Lattafa,نبراس,pyramid,0,false
-lattafa-d9-83-d8-a3-d8-b3-d8-a7-d9-84-d9-81-d8-a7-d8-a6-d8-b2-d8-ac-d9-88-d9-84-d8-af,Lattafa,كأس الفائز جولد,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-b9-d8-b1-d9-8a-d9-82-d8-ac-d9-88-d9-84-d8-af,Lattafa,العريق جولد,pyramid,0,false
-lattafa-d8-b4-d8-a7-d9-87-d9-8a-d9-86-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,شاهين سيلفر,pyramid,0,false
-lattafa-d8-b4-d8-a7-d9-87-d9-8a-d9-86-d8-ac-d9-88-d9-84-d8-af,Lattafa,شاهين جولد,pyramid,0,false
-lattafa-d8-a3-d9-88-d8-a7-d9-86,Lattafa,أوان,pyramid,0,false
-lattafa-d8-a7-d9-84-d8-b9-d8-b1-d9-8a-d9-82-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,العريق سيلفر,pyramid,0,false
-lattafa-d8-b9-d8-b4-d9-82-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d8-ac-d9-88-d9-84-d8-af,Lattafa,عشق الشيوخ جولد,pyramid,0,false
-lattafa-d9-88-d8-ac-d9-88-d8-af,Lattafa,وجود,pyramid,0,false
-lattafa-d8-a8-d9-84-d9-88-d8-b3-d8-a7-d9-81-d9-8a-d8-b1,Lattafa,بلو سافير,pyramid,0,false
-lattafa-d8-b1-d9-88-d9-8a-d8-a7-d9-84-d8-b3-d8-a7-d9-81-d9-8a-d8-b1,Lattafa,رويال سافير,pyramid,0,false
-lattafa-d8-a7-d9-84-d9-82-d9-8a-d8-a7-d9-85-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,القيام سيلفر,pyramid,0,false
-lattafa-d8-a7-d9-84-d9-82-d9-8a-d8-a7-d9-85-d8-ac-d9-88-d9-84-d8-af,Lattafa,القيام جولد,pyramid,0,false
-lattafa-d8-ab-d8-b1-d9-88-d8-a9-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,ثروة سيلفر,pyramid,0,false
-lattafa-d8-b3-d8-ad-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9,Lattafa,سحر لطافة,pyramid,0,false
-lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d8-b4-d8-a8-d8-a7-d8-a8,Lattafa,قائد الشباب,pyramid,0,false
+lattafa-d8-b9-d9-88-d8-af-d8-a3-d8-a8-d8-af-d9-8a,Lattafa,عود أبدي,pyramid,0,true
+lattafa-d9-87-d8-a7-d9-84-d8-a9,Lattafa,هالة,pyramid,0,true
+lattafa-d8-a2-d9-81-d8-a7-d9-82-d8-ac-d9-88-d9-84-d8-af,Lattafa,آفاق جولد,pyramid,0,true
+lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9,Lattafa,مجموعة العصور القديمة ١٥٠٥ ٢٠ مل,pyramid,0,true
+lattafa-d8-b1-d8-a7-d8-af-d9-8a-d9-88-d8-ae-d9-85-d8-b1,Lattafa,راديو خمر,pyramid,0,true
+lattafa-d9-85-d8-a7-d8-b3-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,ماسة ٢٠ مل,pyramid,0,true
+lattafa-20,Lattafa,لين 20مل,pyramid,0,true
+lattafa-2,Lattafa,مجموعة العصور القديمة ١٥٠٥ ٢٠ مل 2,pyramid,0,true
+lattafa-d8-ba-d8-b1-d8-a7-d9-85-d9-a2-d9-a0-d9-85-d9-84,Lattafa,غرام ٢٠ مل,pyramid,0,true
+lattafa-d8-b9-d8-a7-d8-b7-d9-81-d8-a9-d9-a2-d9-a0-d9-85-d9-84,Lattafa,عاطفة ٢٠ مل,pyramid,0,true
+lattafa-d8-a8-d8-b1-d9-8a-d8-b2-d9-a2-d9-a0-d9-85-d9-84,Lattafa,بريز ٢٠ مل,pyramid,0,true
+lattafa-d8-a3-d8-ac-d9-88-d8-a7-d8-a1-d9-a2-d9-a0-d9-85-d9-84,Lattafa,أجواء ٢٠ مل,pyramid,0,true
+lattafa-d8-b1-d8-a7-d9-88-d9-87-d9-8a-d9-88-d9-85-d8-a7-d9-86,Lattafa,راو هيومان,pyramid,0,true
+lattafa-d8-a8-d8-b1-d9-8a-d8-b2,Lattafa,بريز,pyramid,0,true
+lattafa-d9-85-d8-a7-d8-b3-d8-a9,Lattafa,ماسة,pyramid,0,true
+lattafa-d8-a3-d8-ac-d9-88-d8-a7-d8-a1,Lattafa,أجواء,pyramid,0,true
+lattafa-d8-b9-d8-b4-d9-82-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d8-b3-d9-8a-d9-84-d9-81-d8,Lattafa,عشق الشيوخ سيلفر,pyramid,0,true
+lattafa-d9-86-d8-a8-d8-b1-d8-a7-d8-b3,Lattafa,نبراس,pyramid,0,true
+lattafa-d9-83-d8-a3-d8-b3-d8-a7-d9-84-d9-81-d8-a7-d8-a6-d8-b2-d8-ac-d9-88-d9-84-d8-af,Lattafa,كأس الفائز جولد,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-b9-d8-b1-d9-8a-d9-82-d8-ac-d9-88-d9-84-d8-af,Lattafa,العريق جولد,pyramid,0,true
+lattafa-d8-b4-d8-a7-d9-87-d9-8a-d9-86-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,شاهين سيلفر,pyramid,0,true
+lattafa-d8-b4-d8-a7-d9-87-d9-8a-d9-86-d8-ac-d9-88-d9-84-d8-af,Lattafa,شاهين جولد,pyramid,0,true
+lattafa-d8-a3-d9-88-d8-a7-d9-86,Lattafa,أوان,pyramid,0,true
+lattafa-d8-a7-d9-84-d8-b9-d8-b1-d9-8a-d9-82-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,العريق سيلفر,pyramid,0,true
+lattafa-d8-b9-d8-b4-d9-82-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d8-ac-d9-88-d9-84-d8-af,Lattafa,عشق الشيوخ جولد,pyramid,0,true
+lattafa-d9-88-d8-ac-d9-88-d8-af,Lattafa,وجود,pyramid,0,true
+lattafa-d8-a8-d9-84-d9-88-d8-b3-d8-a7-d9-81-d9-8a-d8-b1,Lattafa,بلو سافير,pyramid,0,true
+lattafa-d8-b1-d9-88-d9-8a-d8-a7-d9-84-d8-b3-d8-a7-d9-81-d9-8a-d8-b1,Lattafa,رويال سافير,pyramid,0,true
+lattafa-d8-a7-d9-84-d9-82-d9-8a-d8-a7-d9-85-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,القيام سيلفر,pyramid,0,true
+lattafa-d8-a7-d9-84-d9-82-d9-8a-d8-a7-d9-85-d8-ac-d9-88-d9-84-d8-af,Lattafa,القيام جولد,pyramid,0,true
+lattafa-d8-ab-d8-b1-d9-88-d8-a9-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,ثروة سيلفر,pyramid,0,true
+lattafa-d8-b3-d8-ad-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9,Lattafa,سحر لطافة,pyramid,0,true
+lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d8-b4-d8-a8-d8-a7-d8-a8,Lattafa,قائد الشباب,pyramid,0,true
 lattafa-qaaed-al-shabaab,Lattafa,Qaaed Al Shabaab,none,0,false
-lattafa-d9-85-d8-ad-d8-a7-d8-b3-d9-86-d9-83-d8-b1-d9-8a-d8-b3-d8-aa-d8-a7-d9-84,Lattafa,محاسن كريستال,pyramid,0,false
-lattafa-d8-a3-d9-85-d9-8a-d8-b1,Lattafa,أمير,pyramid,0,false
-lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,أمير العود,pyramid,0,false
-lattafa-d8-a3-d8-af-d9-8a-d8-a8,Lattafa,أديب,pyramid,0,false
-lattafa-d8-b9-d9-88-d8-af-d9-86-d8-ac-d8-af-d9-8a-d8-a9,Lattafa,عود نجدية,pyramid,0,false
+lattafa-d9-85-d8-ad-d8-a7-d8-b3-d9-86-d9-83-d8-b1-d9-8a-d8-b3-d8-aa-d8-a7-d9-84,Lattafa,محاسن كريستال,pyramid,0,true
+lattafa-d8-a3-d9-85-d9-8a-d8-b1,Lattafa,أمير,pyramid,0,true
+lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,أمير العود,pyramid,0,true
+lattafa-d8-a3-d8-af-d9-8a-d8-a8,Lattafa,أديب,pyramid,0,true
+lattafa-d8-b9-d9-88-d8-af-d9-86-d8-ac-d8-af-d9-8a-d8-a9,Lattafa,عود نجدية,pyramid,0,true
 lattafa-musk-sugar-plum-thameen-collection,Lattafa,Musk Sugar Plum Thameen Collection,none,2,true
 lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9,Lattafa,مسك سكر البرقوق مجموعة ثمين,none,0,false
-lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9,Lattafa,مسك كاندي روز مجموعة ثمين,pyramid,0,false
+lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9,Lattafa,مسك كاندي روز مجموعة ثمين,pyramid,0,true
 lattafa-musk-candy-rose-thameen-collection,Lattafa,Musk Candy Rose Thameen Collection,none,2,true
-lattafa-d9-85-d8-b3-d9-83-d8-ae-d8-a7-d9-84-d8-b5,Lattafa,مسك خالص,pyramid,0,false
-lattafa-d8-b1-d8-a7-d8-a6-d8-af-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,رائد سيلفر,pyramid,0,false
-lattafa-d8-b5-d9-81-d9-88-d8-a7-d9-86-d9-84-d9-88-d8-aa-d9-88-d8-b1-d8-b9-d9-88-d8-af,Lattafa,صفوان لوتور عود,pyramid,0,false
-lattafa-d8-b1-d9-88-d8-a7-d8-a9-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,رواة العود,pyramid,0,false
+lattafa-d9-85-d8-b3-d9-83-d8-ae-d8-a7-d9-84-d8-b5,Lattafa,مسك خالص,pyramid,0,true
+lattafa-d8-b1-d8-a7-d8-a6-d8-af-d8-b3-d9-8a-d9-84-d9-81-d8-b1,Lattafa,رائد سيلفر,pyramid,0,true
+lattafa-d8-b5-d9-81-d9-88-d8-a7-d9-86-d9-84-d9-88-d8-aa-d9-88-d8-b1-d8-b9-d9-88-d8-af,Lattafa,صفوان لوتور عود,pyramid,0,true
+lattafa-d8-b1-d9-88-d8-a7-d8-a9-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,رواة العود,pyramid,0,true
 lattafa-d9-82-d9-85-d8-a9-d9-84-d9-84-d8-b1-d8-ac-d8-a7-d9-84,Lattafa,قمة للرجال,pyramid,0,true
-lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af-d8-b1-d9-8a-d9-85-d9-8a-d9-86-d9-8a-d8-b4-d9,Lattafa,عود مود ريمينيشينس,pyramid,0,false
-lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af-d8-a5-d9-84-d9-8a-d9-83-d8-b3-d9-8a-d8-b1,Lattafa,عود مود إليكسير,pyramid,0,false
-lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d8-b1-d9-8a-d8-af,Lattafa,أوبولنت ريد,pyramid,0,false
-lattafa-d9-85-d8-b3-d9-83-d9-85-d9-88-d8-af,Lattafa,مسك مود,pyramid,0,false
-lattafa-d8-b9-d9-88-d8-af-d9-84-d9-8a-d9-84-d9-85-d9-84-d9-83-d9-8a,Lattafa,عود ليل ملكي,pyramid,0,false
+lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af-d8-b1-d9-8a-d9-85-d9-8a-d9-86-d9-8a-d8-b4-d9,Lattafa,عود مود ريمينيشينس,pyramid,0,true
+lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af-d8-a5-d9-84-d9-8a-d9-83-d8-b3-d9-8a-d8-b1,Lattafa,عود مود إليكسير,pyramid,0,true
+lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d8-b1-d9-8a-d8-af,Lattafa,أوبولنت ريد,pyramid,0,true
+lattafa-d9-85-d8-b3-d9-83-d9-85-d9-88-d8-af,Lattafa,مسك مود,pyramid,0,true
+lattafa-d8-b9-d9-88-d8-af-d9-84-d9-8a-d9-84-d9-85-d9-84-d9-83-d9-8a,Lattafa,عود ليل ملكي,pyramid,0,true
 lattafa-d9-81-d8-ae-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d9-84-d9-84-d8-b1-d8-ac-d8-a7-d9,Lattafa,فخر لطافة للرجال,pyramid,0,true
-lattafa-d8-a3-d9-88-d8-b1-d8-a7-d9-82-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,أوراق العود,pyramid,0,false
+lattafa-d8-a3-d9-88-d8-b1-d8-a7-d9-82-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,أوراق العود,pyramid,0,true
 lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9,Lattafa,مسك سو بودريه مجموعة ثمين,none,0,false
 lattafa-musk-so-poudree-thameen-collection,Lattafa,Musk So Poudree Thameen Collection,none,1,true
-lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9,Lattafa,مسك الفانيليا البرية مجموعة ثمين,pyramid,0,false
+lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9,Lattafa,مسك الفانيليا البرية مجموعة ثمين,pyramid,0,true
 lattafa-musk-wild-vanille-thameen-collection,Lattafa,Musk Wild Vanille Thameen Collection,none,1,true
-lattafa-d8-b1-d9-88-d8-a7-d8-a9-d8-a7-d9-84-d9-85-d8-b3-d9-83,Lattafa,رواة المسك,pyramid,0,false
-lattafa-d8-b1-d8-a7-d8-a6-d8-af-d8-b9-d9-88-d8-af,Lattafa,رائد عود,pyramid,0,false
+lattafa-d8-b1-d9-88-d8-a7-d8-a9-d8-a7-d9-84-d9-85-d8-b3-d9-83,Lattafa,رواة المسك,pyramid,0,true
+lattafa-d8-b1-d8-a7-d8-a6-d8-af-d8-b9-d9-88-d8-af,Lattafa,رائد عود,pyramid,0,true
 lattafa-200,Lattafa,قايد مزيل عرق 200 مل,none,0,false
 lattafa-250,Lattafa,شيخ الشيوخ لوكس مزيل عرق 250 مل,none,0,false
 lattafa-200-a,Lattafa,رئيس مزيل عرق 200 ملa,none,0,false
-lattafa-d8-a5-d9-83-d9-84-d9-8a-d8-b1,Lattafa,إكلير,pyramid,0,false
-lattafa-d8-b5-d9-81-d9-88-d8-a7-d9-86-d9-84-d9-88-d8-aa-d9-88-d8-b1-d9-85-d8-b3-d9-83,Lattafa,صفوان لوتور مسك,pyramid,0,false
-lattafa-d8-a8-d8-af-d9-8a-d8-b9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-a3-d9-86-d9-88-d8-b1-d8,Lattafa,بديع العود أنور أند جلوري,pyramid,0,false
-lattafa-d9-87-d9-8a-d8-a7,Lattafa,هيا,pyramid,0,false
-lattafa-d9-85-d8-a7-d9-87-d8-b1-d9-84-d9-8a-d8-ac-d8-a7-d8-b3-d9-8a,Lattafa,ماهر ليجاسي,pyramid,0,false
-lattafa-d9-85-d8-a7-d9-87-d8-b1-d8-a7-d9-84-d8-a3-d8-b3-d9-88-d8-af,Lattafa,ماهر الأسود,pyramid,0,false
-lattafa-d9-85-d8-a7-d9-87-d8-b1,Lattafa,ماهر,pyramid,0,false
-lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d8-b9-d9-88-d8-af,Lattafa,أوبولنت عود,pyramid,0,false
-lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d9-85-d8-b3-d9-83,Lattafa,أوبولنت مسك,pyramid,0,false
-lattafa-d9-82-d8-a7-d8-a6-d8-af,Lattafa,قائد,pyramid,0,false
+lattafa-d8-a5-d9-83-d9-84-d9-8a-d8-b1,Lattafa,إكلير,pyramid,0,true
+lattafa-d8-b5-d9-81-d9-88-d8-a7-d9-86-d9-84-d9-88-d8-aa-d9-88-d8-b1-d9-85-d8-b3-d9-83,Lattafa,صفوان لوتور مسك,pyramid,0,true
+lattafa-d8-a8-d8-af-d9-8a-d8-b9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-a3-d9-86-d9-88-d8-b1-d8,Lattafa,بديع العود أنور أند جلوري,pyramid,0,true
+lattafa-d9-87-d9-8a-d8-a7,Lattafa,هيا,pyramid,0,true
+lattafa-d9-85-d8-a7-d9-87-d8-b1-d9-84-d9-8a-d8-ac-d8-a7-d8-b3-d9-8a,Lattafa,ماهر ليجاسي,pyramid,0,true
+lattafa-d9-85-d8-a7-d9-87-d8-b1-d8-a7-d9-84-d8-a3-d8-b3-d9-88-d8-af,Lattafa,ماهر الأسود,pyramid,0,true
+lattafa-d9-85-d8-a7-d9-87-d8-b1,Lattafa,ماهر,pyramid,0,true
+lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d8-b9-d9-88-d8-af,Lattafa,أوبولنت عود,pyramid,0,true
+lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d9-85-d8-b3-d9-83,Lattafa,أوبولنت مسك,pyramid,0,true
+lattafa-d9-82-d8-a7-d8-a6-d8-af,Lattafa,قائد,pyramid,0,true
 lattafa-d9-82-d9-85-d8-a9-d9-84-d9-84-d9-86-d8-b3-d8-a7-d8-a1,Lattafa,قمة للنساء,pyramid,0,true
-lattafa-d8-b1-d9-85-d8-b2-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d9-81-d8-b6-d9-8a,Lattafa,رمز لطافة فضي,pyramid,0,false
-lattafa-d8-b1-d9-85-d8-b2-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-b0-d9-87-d8-a8-d9-8a,Lattafa,رمز لطافة ذهبي,pyramid,0,false
-lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d8,Lattafa,شيخ الشيوخ لوكس إديشين,pyramid,0,false
-lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af,Lattafa,عود مود,pyramid,0,false
-lattafa-d9-81-d9-8a-d9-84-d9-81-d9-8a-d8-aa-d8-b9-d9-88-d8-af,Lattafa,فيلفيت عود,pyramid,0,false
-lattafa-d8-a3-d8-b3-d8-af,Lattafa,أسد,pyramid,0,false
-lattafa-d8-a5-d9-8a-d8-ac-d8-a7-d8-b2-d9-8a,Lattafa,إيجازي,pyramid,0,false
-lattafa-d9-86-d8-a7-d8-af-d9-8a-d8-a9,Lattafa,نادية,pyramid,0,false
-lattafa-d9-84-d9-8a-d9-84-d9-85-d9-84-d9-83-d9-8a,Lattafa,ليل ملكي,pyramid,0,false
-lattafa-d8-a8-d8-af-d9-8a-d8-a9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-b9-d9-88-d8-af-d9-81-d9,Lattafa,بدية العود عود فور جلوري,pyramid,0,false
-lattafa-d9-85-d8-ad-d8-b1-d8-a7,Lattafa,محرا,pyramid,0,false
-lattafa-d9-85-d8-b5-d9-85-d9-85,Lattafa,مصمم,pyramid,0,false
-lattafa-d8-ae-d9-85-d8-b1-d8-a9,Lattafa,خمرة,pyramid,0,false
-lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d9-88-d8-b2-d9-8a-d8-b1,Lattafa,النبلاء وزير,pyramid,0,false
-lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d8-b3-d9-81-d9-8a-d8-b1,Lattafa,النبلاء سفير,pyramid,0,false
-lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d8-a3-d9-85-d9-8a-d8-b1,Lattafa,النبلاء أمير,pyramid,0,false
-lattafa-d9-83-d9-88-d9-86-d9-81-d9-8a-d8-af-d9-86-d8-aa-d9-8a-d8-a7-d9-84-d8-a8-d8-b1-d8,Lattafa,كونفيدنتيال برايفت جولد,pyramid,0,false
-lattafa-d9-81-d9-8a-d9-84-d9-81-d9-8a-d8-aa-d8-b1-d9-88-d8-b2,Lattafa,فيلفيت روز,pyramid,0,false
-lattafa-d8-b9-d9-88-d8-af-d9-8a-d9-86,Lattafa,عودين,pyramid,0,false
-lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d9-81-d8-b1-d8-b3-d8-a7-d9-86-d8-ba-d9-8a-d8,Lattafa,قائد الفرسان غير المحدود,pyramid,0,false
-lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d9-81-d9-84-d9-88-d8-b1-d9-8a-d9-86-d8-b3,Lattafa,حياتي فلورينس,pyramid,0,false
-lattafa-d8-a8-d8-af-d9-8a-d8-b9-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,بديع العود,pyramid,0,false
-lattafa-d8-b3-d9-83-d9-8a-d9-86-d8-a9,Lattafa,سكينة,pyramid,0,false
-lattafa-d8-a5-d9-8a-d9-85-d8-a7-d9-86,Lattafa,إيمان,pyramid,0,false
-lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d8-a7-d9-84-d9-85-d9-84-d9-83-d9-8a,Lattafa,حياتي الملكي,pyramid,0,false
-lattafa-d8-b9-d8-ac-d8-a7-d8-a6-d8-a8-d8-af-d8-a8-d9-8a-d8-a8-d9-88-d8-b1-d8-aa-d8-b1-d9,Lattafa,عجائب دبي بورتريه,pyramid,0,false
-lattafa-d8-ac-d8-b3-d9-88-d8-b1,Lattafa,جسور,pyramid,0,false
-lattafa-d9-84-d9-8a-d8-a7-d9-85-d8-a8-d9-84-d9-88-d8-b4-d8-a7-d9-8a-d9-86,Lattafa,ليام بلو شاين,pyramid,0,false
-lattafa-d9-84-d9-8a-d8-a7-d9-85-d8-ac-d8-b1-d8-a7-d9-8a,Lattafa,ليام جراي,pyramid,0,false
-lattafa-d8-ae-d9-85-d8-b1-d8-a9-d9-82-d9-87-d9-88-d8-a9,Lattafa,خمرة قهوة,pyramid,0,false
-lattafa-d9-85-d9-8a-d8-a7-d8-b1-d9-86-d8-a7-d8-aa-d8-b4-d9-88-d8-b1-d8-a7-d9-84-d8-a5-d9,Lattafa,ميار ناتشورال إنتنس,pyramid,0,false
-lattafa-d8-a3-d9-86-d8-a7-d8-a7-d9-84-d8-a7-d8-a8-d9-8a-d8-b6-d8-a8-d9-88-d8-af-d8-b1-d9,Lattafa,أنا الابيض بودري,pyramid,0,false
-lattafa-d8-aa-d8-a3-d9-88-d9-8a-d9-84,Lattafa,تأويل,pyramid,0,false
-lattafa-d8-a3-d9-88-d8-b1-d8-a7,Lattafa,أورا,pyramid,0,false
-lattafa-d8-aa-d8-b1-d9-8a-d8-a7-d9-82,Lattafa,ترياق,pyramid,0,false
-lattafa-d8-aa-d9-85-d9-8a-d9-85-d8-a9,Lattafa,تميمة,pyramid,0,false
-lattafa-d9-85-d8-b5-d9-85-d9-85-d8-a3-d8-a8-d9-8a-d8-b6-d8-a7-d9-86-d8-aa-d9-86-d8-b3,Lattafa,مصمم أبيض انتنس,pyramid,0,false
-lattafa-d8-b4-d9-87-d8-af,Lattafa,شهد,pyramid,0,false
-lattafa-d9-85-d8-b2-d8-a7-d8-ac-d9-8a,Lattafa,مزاجي,pyramid,0,false
-lattafa-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6,Lattafa,أنا أبيض,pyramid,0,false
+lattafa-d8-b1-d9-85-d8-b2-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d9-81-d8-b6-d9-8a,Lattafa,رمز لطافة فضي,pyramid,0,true
+lattafa-d8-b1-d9-85-d8-b2-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-b0-d9-87-d8-a8-d9-8a,Lattafa,رمز لطافة ذهبي,pyramid,0,true
+lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d8,Lattafa,شيخ الشيوخ لوكس إديشين,pyramid,0,true
+lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af,Lattafa,عود مود,pyramid,0,true
+lattafa-d9-81-d9-8a-d9-84-d9-81-d9-8a-d8-aa-d8-b9-d9-88-d8-af,Lattafa,فيلفيت عود,pyramid,0,true
+lattafa-d8-a3-d8-b3-d8-af,Lattafa,أسد,pyramid,0,true
+lattafa-d8-a5-d9-8a-d8-ac-d8-a7-d8-b2-d9-8a,Lattafa,إيجازي,pyramid,0,true
+lattafa-d9-86-d8-a7-d8-af-d9-8a-d8-a9,Lattafa,نادية,pyramid,0,true
+lattafa-d9-84-d9-8a-d9-84-d9-85-d9-84-d9-83-d9-8a,Lattafa,ليل ملكي,pyramid,0,true
+lattafa-d8-a8-d8-af-d9-8a-d8-a9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-b9-d9-88-d8-af-d9-81-d9,Lattafa,بدية العود عود فور جلوري,pyramid,0,true
+lattafa-d9-85-d8-ad-d8-b1-d8-a7,Lattafa,محرا,pyramid,0,true
+lattafa-d9-85-d8-b5-d9-85-d9-85,Lattafa,مصمم,pyramid,0,true
+lattafa-d8-ae-d9-85-d8-b1-d8-a9,Lattafa,خمرة,pyramid,0,true
+lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d9-88-d8-b2-d9-8a-d8-b1,Lattafa,النبلاء وزير,pyramid,0,true
+lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d8-b3-d9-81-d9-8a-d8-b1,Lattafa,النبلاء سفير,pyramid,0,true
+lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d8-a3-d9-85-d9-8a-d8-b1,Lattafa,النبلاء أمير,pyramid,0,true
+lattafa-d9-83-d9-88-d9-86-d9-81-d9-8a-d8-af-d9-86-d8-aa-d9-8a-d8-a7-d9-84-d8-a8-d8-b1-d8,Lattafa,كونفيدنتيال برايفت جولد,pyramid,0,true
+lattafa-d9-81-d9-8a-d9-84-d9-81-d9-8a-d8-aa-d8-b1-d9-88-d8-b2,Lattafa,فيلفيت روز,pyramid,0,true
+lattafa-d8-b9-d9-88-d8-af-d9-8a-d9-86,Lattafa,عودين,pyramid,0,true
+lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d9-81-d8-b1-d8-b3-d8-a7-d9-86-d8-ba-d9-8a-d8,Lattafa,قائد الفرسان غير المحدود,pyramid,0,true
+lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d9-81-d9-84-d9-88-d8-b1-d9-8a-d9-86-d8-b3,Lattafa,حياتي فلورينس,pyramid,0,true
+lattafa-d8-a8-d8-af-d9-8a-d8-b9-d8-a7-d9-84-d8-b9-d9-88-d8-af,Lattafa,بديع العود,pyramid,0,true
+lattafa-d8-b3-d9-83-d9-8a-d9-86-d8-a9,Lattafa,سكينة,pyramid,0,true
+lattafa-d8-a5-d9-8a-d9-85-d8-a7-d9-86,Lattafa,إيمان,pyramid,0,true
+lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d8-a7-d9-84-d9-85-d9-84-d9-83-d9-8a,Lattafa,حياتي الملكي,pyramid,0,true
+lattafa-d8-b9-d8-ac-d8-a7-d8-a6-d8-a8-d8-af-d8-a8-d9-8a-d8-a8-d9-88-d8-b1-d8-aa-d8-b1-d9,Lattafa,عجائب دبي بورتريه,pyramid,0,true
+lattafa-d8-ac-d8-b3-d9-88-d8-b1,Lattafa,جسور,pyramid,0,true
+lattafa-d9-84-d9-8a-d8-a7-d9-85-d8-a8-d9-84-d9-88-d8-b4-d8-a7-d9-8a-d9-86,Lattafa,ليام بلو شاين,pyramid,0,true
+lattafa-d9-84-d9-8a-d8-a7-d9-85-d8-ac-d8-b1-d8-a7-d9-8a,Lattafa,ليام جراي,pyramid,0,true
+lattafa-d8-ae-d9-85-d8-b1-d8-a9-d9-82-d9-87-d9-88-d8-a9,Lattafa,خمرة قهوة,pyramid,0,true
+lattafa-d9-85-d9-8a-d8-a7-d8-b1-d9-86-d8-a7-d8-aa-d8-b4-d9-88-d8-b1-d8-a7-d9-84-d8-a5-d9,Lattafa,ميار ناتشورال إنتنس,pyramid,0,true
+lattafa-d8-a3-d9-86-d8-a7-d8-a7-d9-84-d8-a7-d8-a8-d9-8a-d8-b6-d8-a8-d9-88-d8-af-d8-b1-d9,Lattafa,أنا الابيض بودري,pyramid,0,true
+lattafa-d8-aa-d8-a3-d9-88-d9-8a-d9-84,Lattafa,تأويل,pyramid,0,true
+lattafa-d8-a3-d9-88-d8-b1-d8-a7,Lattafa,أورا,pyramid,0,true
+lattafa-d8-aa-d8-b1-d9-8a-d8-a7-d9-82,Lattafa,ترياق,pyramid,0,true
+lattafa-d8-aa-d9-85-d9-8a-d9-85-d8-a9,Lattafa,تميمة,pyramid,0,true
+lattafa-d9-85-d8-b5-d9-85-d9-85-d8-a3-d8-a8-d9-8a-d8-b6-d8-a7-d9-86-d8-aa-d9-86-d8-b3,Lattafa,مصمم أبيض انتنس,pyramid,0,true
+lattafa-d8-b4-d9-87-d8-af,Lattafa,شهد,pyramid,0,true
+lattafa-d9-85-d8-b2-d8-a7-d8-ac-d9-8a,Lattafa,مزاجي,pyramid,0,true
+lattafa-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6,Lattafa,أنا أبيض,pyramid,0,true
 lattafa-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9-84-d8,Lattafa,أنا أبيض بخاخ الشعر,none,0,false
 lattafa-d9-81-d9-84-d9-81-d8-aa-d8-b9-d9-88-d8-af-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9-84-d8,Lattafa,فلفت عود بخاخ الشعر,none,0,false
 lattafa-d8-a8-d9-8a-d9-88-d8-b1-d9-85-d8-b3-d9-83-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9-84-d8,Lattafa,بيور مسك بخاخ الشعر,none,0,false
@@ -273,7 +273,7 @@ lattafa-d8-b1-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-a8-d8-ae-d8-a7-
 lattafa-d8-ae-d9-84-d8-b7-d8-a7-d8-aa-d8-a7-d9-84-d8-b9-d8-b1-d8-a8-d9-8a-d8-a9-d8-b1-d9,Lattafa,خلطات العربية رويال بليند بخاخ الشعر,none,0,false
 lattafa-d9-81-d8-ae-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9,Lattafa,فخر لطافة بخاخ الشعر,none,0,false
 lattafa-d8-b1-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d9-85-d8-b3-d9-83-d8-a8-d8-ae-d8-a7-d8-ae-d8,Lattafa,روعة المسك بخاخ الشعر,none,0,false
-lattafa-d8-a7-d9-84-d9-86-d8-b1-d8-ac-d8-b3,Lattafa,النرجس,pyramid,0,false
+lattafa-d8-a7-d9-84-d9-86-d8-b1-d8-ac-d8-b3,Lattafa,النرجس,pyramid,0,true
 lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d8-b1-d9-85-d8-b2-d8-b3-d9-8a-d9-84-d9-81-d8,Lattafa,معطر جو رمز سيلفر,none,0,false
 lattafa-raghba-air-freshner,Lattafa,Raghba Air Freshner,none,0,false
 lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d8-b1-d8-ba-d8-a8-d8-a9,Lattafa,معطر جو رغبة,none,0,false
@@ -332,27 +332,27 @@ lattafa-ramaad-al-oud,Lattafa,Ramaad Al Oud,none,1,true
 lattafa-aayan,Lattafa,Aayan,none,0,false
 lattafa-end-of-summer-sale,Lattafa,End Of Summer Sale,none,0,false
 lattafa-khamrah-collection,Lattafa,Khamrah Collection,none,0,false
-lattafa-d9-85-d9-8a-d8-a7-d8-b1,Lattafa,ميار,pyramid,0,false
-lattafa-d8-a3-d8-ac-d9-88-d8-af,Lattafa,أجود,pyramid,0,false
+lattafa-d9-85-d9-8a-d8-a7-d8-b1,Lattafa,ميار,pyramid,0,true
+lattafa-d8-a3-d8-ac-d9-88-d8-af,Lattafa,أجود,pyramid,0,true
 lattafa-raneen,Lattafa,Raneen,none,0,false
-lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d9-81-d8-b1-d8-b3-d8-a7-d9-86,Lattafa,قائد الفرسان,pyramid,0,false
+lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d9-81-d8-b1-d8-b3-d8-a7-d9-86,Lattafa,قائد الفرسان,pyramid,0,true
 lattafa-ameerat-al-arab-2,Lattafa,Ameerat Al Arab 2,none,0,false
-lattafa-d8-b1-d8-ba-d8-a8-d8-a9,Lattafa,رغبة,pyramid,0,false
+lattafa-d8-b1-d8-ba-d8-a8-d8-a9,Lattafa,رغبة,pyramid,0,true
 lattafa-asad-elixir,Lattafa,Asad Elixir,none,0,false
-lattafa-d8-ab-d8-b1-d9-88-d8-a9-d8-ac-d9-88-d9-84-d8-af,Lattafa,ثروة جولد,pyramid,0,false
+lattafa-d8-ab-d8-b1-d9-88-d8-a9-d8-ac-d9-88-d9-84-d8-af,Lattafa,ثروة جولد,pyramid,0,true
 lattafa-d9-81-d8-ae-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d9-84-d9-84-d9-86-d8-b3-d8-a7-d8,Lattafa,فخر لطافة للنساء,pyramid,0,true
 lattafa-asad-zanzibar-limited-edition,Lattafa,Asad Zanzibar Limited Edition,none,0,false
-lattafa-d8-aa-d9-88-d9-84-d9-8a-d9-86,Lattafa,تولين,pyramid,0,false
+lattafa-d8-aa-d9-88-d9-84-d9-8a-d9-86,Lattafa,تولين,pyramid,0,true
 lattafa-falsafat,Lattafa,Falsafat,none,6,true
 lattafa-fahad-80-ml,Lattafa,Fahad 80 Ml,none,0,false
 lattafa-mohra-silky-rose,Lattafa,Mohra Silky Rose,none,1,true
-lattafa-d9-8a-d8-a7-d8-b1-d8-a7-d8-aa-d9-88-d8-b3,Lattafa,يارا توس,pyramid,0,false
-lattafa-d9-8a-d8-a7-d8-b1-d8-a7-d9-85-d9-88-d8-a7,Lattafa,يارا موا,pyramid,0,false
+lattafa-d9-8a-d8-a7-d8-b1-d8-a7-d8-aa-d9-88-d8-b3,Lattafa,يارا توس,pyramid,0,true
+lattafa-d9-8a-d8-a7-d8-b1-d8-a7-d9-85-d9-88-d8-a7,Lattafa,يارا موا,pyramid,0,true
 lattafa-free-travel-perfume,Lattafa,Free Travel Perfume,none,0,false
-lattafa-d9-8a-d8-a7-d8-b1-d8-a7,Lattafa,يارا,pyramid,0,false
-lattafa-d8-a8-d9-8a-d8-a7-d9-86,Lattafa,بيان,pyramid,0,false
-lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d8-a5-d9-83-d8-b3-d9-8a-d8-b1-d8-a7-d9-84-d8-b0-d9,Lattafa,حياتي إكسير الذهب,pyramid,0,false
-lattafa-d8-b9-d9-88-d8-af-d9-8a-d8-ae-d8-a7-d9-84-d8-b5,Lattafa,عودي خالص,pyramid,0,false
+lattafa-d9-8a-d8-a7-d8-b1-d8-a7,Lattafa,يارا,pyramid,0,true
+lattafa-d8-a8-d9-8a-d8-a7-d9-86,Lattafa,بيان,pyramid,0,true
+lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d8-a5-d9-83-d8-b3-d9-8a-d8-b1-d8-a7-d9-84-d8-b0-d9,Lattafa,حياتي إكسير الذهب,pyramid,0,true
+lattafa-d8-b9-d9-88-d8-af-d9-8a-d8-ae-d8-a7-d9-84-d8-b5,Lattafa,عودي خالص,pyramid,0,true
 lattafa-uncategorized,Lattafa,Uncategorized,none,0,false
 lattafa-all-over-spray,Lattafa,All Over Spray,none,0,false
 lattafa-asdaaf,Lattafa,Asdaaf,none,0,false
@@ -4536,8 +4536,8 @@ junaid-perfumes-nafhat-farah-hadarah-solitaire,Junaid Perfumes,Nafhat Farah Hada
 junaid-perfumes-nafahat-al-eid-nashwa-hanako-ful,Junaid Perfumes,Nafahat Al Eid Nashwa Hanako Ful,none,0,true
 junaid-perfumes-taraf-al-eid-rajwah-oud-junaid,Junaid Perfumes,Taraf Al Eid Rajwah Oud Junaid,none,1,true
 junaid-perfumes-sehr-al-eid-tabahy-araik,Junaid Perfumes,Sehr Al Eid Tabahy Araik,none,0,false
-junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil,Junaid Perfumes,Eshraqat Al Eid Tabahy Hadarah Oil,pyramid,0,false
-junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil,Junaid Perfumes,Rawnaq Al Eid Hajar 130ml Hadarah Oil,pyramid,0,false
+junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil,Junaid Perfumes,Eshraqat Al Eid Tabahy Hadarah Oil,pyramid,0,true
+junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil,Junaid Perfumes,Rawnaq Al Eid Hajar 130ml Hadarah Oil,pyramid,0,true
 junaid-perfumes-midnight-collection-for-him-and-her-perfume-spray-collection-100-ml-60-g,Junaid Perfumes,Midnight Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram,none,0,true
 junaid-perfumes-velour-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gra,Junaid Perfumes,Velour Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram,none,0,true
 junaid-perfumes-bareea-bloom-for-her-western-perfume-100-ml,Junaid Perfumes,Bareea Bloom For Her Western Perfume 100 Ml,pyramid,0,true
@@ -4779,10 +4779,10 @@ lattafa-khaltaat-arabia-royal-blend-hair-mist,Lattafa,Khaltaat Arabia Royal blen
 lattafa-rouat-al-musk-hair-mist,Lattafa,Rouat Al Musk Hair Mist,none,1,true
 lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9-2,Lattafa,مسك سكر البرقوق &#8211; مجموعة ثمين,none,0,false
 lattafa-musk-sugar-plum-thameen-collection-2,Lattafa,Musk Sugar Plum &#8211; Thameen Collection,none,2,true
-lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9-2,Lattafa,مسك كاندي روز &#8211; مجموعة ثمين,pyramid,0,false
+lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9-2,Lattafa,مسك كاندي روز &#8211; مجموعة ثمين,pyramid,0,true
 lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9-2,Lattafa,مسك سو بودريه &#8211; مجموعة ثمين,none,0,false
 lattafa-musk-so-poudree-thameen-collection-2,Lattafa,MUSK SO POUDREE &#8211; Thameen Collection,none,1,true
-lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9-2,Lattafa,مسك الفانيليا البرية &#8211; مجموعة ثمين,pyramid,0,false
+lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9-2,Lattafa,مسك الفانيليا البرية &#8211; مجموعة ثمين,pyramid,0,true
 lattafa-musk-wild-vanille-thameen-collection-2,Lattafa,Musk Wild Vanille &#8211; Thameen Collection,none,1,true
 lattafa-d9-82-d8-a7-d9-8a-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8,Lattafa,قايد مزيل عرق &#8211; 200 مل,none,0,false
 lattafa-d8-b1-d8-ba-d8-a8-d8-a9-d9-84-d9-84-d8-b1-d8-ac-d8-a7-d9-84-d9-85-d8-b2-d9-8a-d9,Lattafa,رغبة للرجال مزيل عرق &#8211; 200 مل,none,0,true
@@ -4816,11 +4816,11 @@ lattafa-d9-88-d8-b4-d9-88-d8-b4-d8-a9-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-
 lattafa-washwashah-deo-200-ml,Lattafa,Washwashah Deo 200 ML,none,0,false
 lattafa-d8-a8-d8-af-d9-8a-d8-b9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8,Lattafa,بديع العود مزيل عرق &#8211; 200 مل,none,0,false
 lattafa-badee-al-oud-deo-200-ml,Lattafa,Badee Al Oud Deo- 200 ML,none,1,true
-lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-2,Lattafa,مجموعة العصور القديمة ١٥٠٥ &#8211; ٢٠ مل,pyramid,0,false
-lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-3,Lattafa,مجموعة العصور القديمة ١٨٨٦ &#8211; ٢٠ مل,pyramid,0,false
-lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-4,Lattafa,مجموعة العصور القديمة ١٩١٠ &#8211; ٢٠ مل,pyramid,0,false
-lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-5,Lattafa,مجموعة العصور القديمة ١٨٨٦,pyramid,0,false
-lattafa-d8-b0-d9-87-d8-a8-d8-ae-d8-a7-d9-84-d8-b5-d8-b9-d9-8a-d8-a7-d8-b1-24-d9-82-d9-8a,Lattafa,ذهب خالص عيار 24 قيراط,pyramid,0,false
+lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-2,Lattafa,مجموعة العصور القديمة ١٥٠٥ &#8211; ٢٠ مل,pyramid,0,true
+lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-3,Lattafa,مجموعة العصور القديمة ١٨٨٦ &#8211; ٢٠ مل,pyramid,0,true
+lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-4,Lattafa,مجموعة العصور القديمة ١٩١٠ &#8211; ٢٠ مل,pyramid,0,true
+lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-5,Lattafa,مجموعة العصور القديمة ١٨٨٦,pyramid,0,true
+lattafa-d8-b0-d9-87-d8-a8-d8-ae-d8-a7-d9-84-d8-b5-d8-b9-d9-8a-d8-a7-d8-b1-24-d9-82-d9-8a,Lattafa,ذهب خالص عيار 24 قيراط,pyramid,0,true
 afnan-9-pm-deo,Afnan,9 PM DEO,none,6,true
 afnan-turathi-electric-deo,Afnan,TURATHI ELECTRIC DEO,none,6,true
 afnan-9am-dive-deo,Afnan,9 AM DIVE DEO,none,6,true
@@ -5682,11 +5682,9 @@ al-rehab-oud-rose,Al Rehab,OUD &#038; ROSE,none,4,true
 al-rehab-gentle,Al Rehab,GENTLE,none,2,true
 al-rehab-midnight,Al Rehab,MIDNIGHT,none,2,true
 al-rehab-lansy,Al Rehab,Lansy,none,2,true
-al-rehab-tooty-musk-6,Al Rehab,Tooty Musk,none,5,true
 al-rehab-tresor-in-heart,Al Rehab,TRÉSOR in heart,none,2,true
 al-rehab-martin,Al Rehab,Martin,none,1,true
 al-rehab-istanbul-rose-2,Al Rehab,Istanbul Rose,none,1,true
-al-rehab-golden-300-ml,Al Rehab,Golden,none,0,false
 al-rehab-lailat-elomer-3,Al Rehab,Bakhoor Lailat Elomer,none,1,true
 al-rehab-oud-fakhir,Al Rehab,Oud Fakhir,none,2,true
 al-rehab-sandra-7,Al Rehab,Sandra,none,2,true
@@ -5728,7 +5726,6 @@ al-rehab-hams-al-warood,Al Rehab,Hams Al Warood,none,1,true
 al-rehab-anwar,Al Rehab,Anwar,none,1,true
 al-rehab-sweet-oud,Al Rehab,Sweet Oud,none,5,true
 al-rehab-arooq-al-dahab-2,Al Rehab,Arooq Al Dahab,none,2,true
-al-rehab-al-rehab-oud-2,Al Rehab,Al Rehab Oud,none,2,true
 al-rehab-mukhallat-al-wazeer,Al Rehab,Mukhallat Al Wazeer,none,1,true
 al-rehab-taj-al-wazeer,Al Rehab,Taj Al Wazeer,none,2,true
 al-rehab-golden-oud,Al Rehab,Golden Oud,none,2,true
@@ -5750,7 +5747,6 @@ al-rehab-one-secret-2,Al Rehab,One Secret,none,3,true
 al-rehab-nebras-3,Al Rehab,Nebras,none,0,true
 al-rehab-mokhalat-al-rehab-3,Al Rehab,Mokhallat Alrehab,none,0,true
 al-rehab-al-nourus,Al Rehab,Al Nourus,none,2,true
-al-rehab-africana-3,Al Rehab,Africana,none,2,true
 al-rehab-white-musk-2,Al Rehab,White Musk,none,2,true
 al-rehab-full,Al Rehab,White Full,none,2,true
 al-rehab-mokhalat-dubai-2,Al Rehab,Mokhalat Dubai,none,0,true
@@ -5767,22 +5763,15 @@ al-rehab-diamond,Al Rehab,Diamond Women,none,2,true
 amouage-love-delight-giftset,Amouage,Love Delight Gift Set,none,0,true
 amouage-purpose-body-lotion,Amouage,Purpose Body Lotion,none,4,true
 amouage-honour-woman-body-lotion,Amouage,Honour Woman Body Lotion,none,3,true
-amouage-honour-woman-shower-gel,Amouage,Honour Woman Bath & Shower Gel,none,3,true
 amouage-love-delight-bath-body-shower-gel,Amouage,Love Delight Bath & Shower Gel,none,2,true
-amouage-guidance-bath-body-shower-gel,Amouage,Guidance Bath & Shower Gel,none,3,true
 amouage-purpose-bath-shower-gel,Amouage,Purpose Bath & Shower Gel,none,2,true
-amouage-reflection-man-hand-cream,Amouage,Reflection Man Hand Cream,none,1,true
-amouage-reflection-man-body-lotion,Amouage,Reflection Man Body Lotion,none,3,true
 amouage-reflection-bath-shower-gel,Amouage,Reflection Bath & Shower Gel,none,1,true
 amouage-honour-woman-hand-cream,Amouage,Honour woman Hand Cream,none,2,true
 amouage-decision-hand-cream,Amouage,Decision Hand Cream,none,1,true
-amouage-decision-body-lotion,Amouage,Decision Body Lotion,none,3,true
 amouage-decision-bath-shower-gel,Amouage,Decision Bath & Shower Gel,none,2,true
 amouage-guidance-hand-cream,Amouage,Guidance Hand Cream,none,3,true
-amouage-purpose-giftset,Amouage,Purpose Gift Set,none,1,true
 amouage-reflection-gift-set,Amouage,Reflection Gift Set,none,0,true
 amouage-decision-gift-set,Amouage,Decision Gift Set,none,5,true
-amouage-guidance-giftset,Amouage,Guidance Gift Set,none,3,true
 amouage-honour-woman-giftset,Amouage,Honour Gift Set,none,1,true
 amouage-opus-xii-rose-incense,Amouage,Opus XII Rose Incense,none,4,true
 ojar-infusion-velours,Ojar,INFUSION VELOURS 15 ML,none,3,true
@@ -5855,9 +5844,9 @@ junaid-perfumes-nafahat-al-eid-nashwa-hanako-ful-2,Junaid Perfumes,مجموعة 
 junaid-perfumes-taraf-al-eid-rajwah-oud-junaid-2,Junaid Perfumes,مجموعة ترف - عطر رجوة و عود جنيد,none,1,true
 junaid-perfumes-sehr-al-eid-tabahy-araik-2,Junaid Perfumes,مجموعة رحيق العود - عطر تباهي و ارائك ,none,0,false
 junaid-perfumes-abeq-al-majalis-azure-duja-2,Junaid Perfumes,مجموعة عبق المجالس - عطر ازور و دجى,none,0,false
-junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil-2,Junaid Perfumes,مجموعة نفحات الشرق - عطر تباهي و دهن حضارة,pyramid,0,false
-junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool-2,Junaid Perfumes,مجموعة نسيم العود - عطر راسخ وتحفة المعمول,pyramid,0,false
-junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil-2,Junaid Perfumes,مجموعة نسمة عطر - عطر حجر و دهن حضارة,pyramid,0,false
+junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil-2,Junaid Perfumes,مجموعة نفحات الشرق - عطر تباهي و دهن حضارة,pyramid,0,true
+junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool-2,Junaid Perfumes,مجموعة نسيم العود - عطر راسخ وتحفة المعمول,pyramid,0,true
+junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil-2,Junaid Perfumes,مجموعة نسمة عطر - عطر حجر و دهن حضارة,pyramid,0,true
 junaid-perfumes-nile-for-him-100-ml-2,Junaid Perfumes,النيل - رجالي - عطر غربي - 100 مل,pyramid,0,true
 junaid-perfumes-amethyst-for-him-her-western-arabic-perfume-100-ml-2,Junaid Perfumes,عطر آماثيست - للجنسين - غربي عربي - 100مل,none,0,true
 junaid-perfumes-ghasha-for-him-western-perfume-100-ml-2,Junaid Perfumes,عطر غشى - رجالي - غربي - 100 مل,pyramid,0,true
@@ -5896,7 +5885,7 @@ junaid-perfumes-marej-oud-for-him-and-her-western-arabic-perfume-100ml-1-2,Junai
 junaid-perfumes-peach-for-her-western-perfume-50ml-2,Junaid Perfumes,بيج - نسائي - عطر غربي - 50 مل,none,1,true
 junaid-perfumes-sahil-for-him-western-perfume-90ml-2,Junaid Perfumes,ساحل - رجالي - عطر غربي - 90 مل,none,0,true
 junaid-perfumes-marej-for-him-and-her-western-perfume-100ml-2,Junaid Perfumes,عطر مارج - له ولها - عطر غربي - 100 مل,none,0,true
-junaid-perfumes-jade-western-perfume-for-her-1-2,Junaid Perfumes,جايد - لها - عطر غربي - 100 مل,pyramid,0,false
+junaid-perfumes-jade-western-perfume-for-her-1-2,Junaid Perfumes,جايد - لها - عطر غربي - 100 مل,pyramid,0,true
 junaid-perfumes-badiah-gold-hair-mist-for-women-arabic-perfume-30-ml,Junaid Perfumes,عطر الشعر باديه ذهبي - للجنسين - عطر عربي  - 30 مل,none,0,true
 junaid-perfumes-futaina-hair-mist-for-her-french-perfume-30-ml,Junaid Perfumes,عطر الشعر فتنيه - نسائي - عطر غربي - 30 مل,none,0,true
 junaid-perfumes-sapphire-hair-mist-for-him-and-her-oriental-perfume-30-ml,Junaid Perfumes,عطر الشعر سفاير- للجنسين - 30 مل,pyramid,0,true
@@ -6460,3 +6449,860 @@ milestone-milestone-perfumes-black-crystal-eau-de-parfum-vaporisateur,Milestone,
 milestone-milestone-perfumes-party-girl-night-eau-de-parfum-vaporisateur,Milestone,Milestone Perfumes Party Girl Night Eau de Parfum Vaporisateur,none,6,true
 milestone-sensation-lady-eau-de-parfum-vaporisateur,Milestone,Milestone Perfumes Sensation Lady Eau de Parfum Vaporisateur,none,0,true
 milestone-milestone-perfumes-sensation-gold-eau-de-parfum-vaporisateur,Milestone,Milestone Perfumes Sensation Gold Eau de Parfum Vaporisateur,none,0,true
+swiss-arabian-premium-quality-charcoal-80-tablets-by-swiss-arabian,Swiss Arabian,Premium Quality Charcoal 80 Tablets by Swiss Arabian,none,1,true
+arabiyat-arabiyat-prestige-qissat-al-najah-nedawi-eau-de-parfum-spray-100ml-3-4-oz-by-ar,Arabiyat,Arabiyat Prestige Qissat Al Najah Nedawi Eau de Parfum Spray 100ml (3.4 oz) by Arabiyat,none,6,true
+lattafa-lattafa-pride-eau-de-parfum-gift-set-collection-no-2-5-x-20ml-gift-set,Lattafa,Bade'e Al Oud Eau De Parfum Gift Set Mini Collection (5 x 5ml) by Lattafa,none,6,true
+lattafa-lattafa-yara-edp-gift-set-mini-collection-4-x-5ml,Lattafa,Yara Eau De Parfum Gift Set Mini Collection (4 x 5ml) by Lattafa,none,6,true
+maison-alhambra-philos-centro-philos-messenger-philos-opus-noir-philos-rosso-philos-shin,Maison Alhambra,"Philos Centro, Philos Messenger, Philos Opus Noir, Philos Rosso & Philos Shine Eau de Parfum Sprays 100ml (3.4 oz) by Maison Alhambra (Philos Collection)",none,6,true
+armaf-envy-gold-100ml-3-4-oz-by-hamidi-perle-d-or-75ml-2-5-oz-by-armaf-eau-de-parfum-spr,Armaf,"Envy Gold 100ml (3.4 oz) by Hamidi, Perle D’or 75ml (2.5 oz) by Armaf - Eau de Parfum Sprays & Joodie Perfume Oil 12ml (0.40 oz) by Intense Oud (Bundle)",none,6,true
+arabian-oud-7-piece-islamiya-collection-gift-set-by-arabian-oud,Arabian Oud,Islamiya Collection 7 Piece Gift Set by Arabian Oud,none,6,true
+hind-al-oud-tahnoun-perfume-spray-50ml-1-7-oz-by-hind-al-oud,Hind Al Oud,Tahnoun Unstoppable Eau de Parfum Spray 50ml (1.7 oz) by Hind Al Oud,none,3,true
+ojar-red-redemption-eau-de-parfum-100ml-3-4-oz-by-ojar,Ojar,Red Redemption Eau de Parfum Spray 100ml (3.4 oz) by Ojar,none,6,true
+ojar-wood-whisper-eau-de-parfum-100ml-3-4-oz-by-ojar,Ojar,Wood Whisper Eau De Parfum 100ml (3.4 oz) by Ojar,none,6,true
+ojar-halwa-kiss-eau-de-parfum-100ml-3-4oz-by-ojar,Ojar,Halwa Kiss Eau De Parfum 100ml (3.4oz) by Ojar,none,6,true
+ojar-encens-cuivre-eau-de-parfum-100ml-3-4-oz-by-ojar,Ojar,Encens Cuivre Eau De Parfum 100ml (3.4 oz) by Ojar,none,6,true
+ojar-infusion-velour-eau-de-parfum-100ml-3-4-oz-by-ojar,Ojar,Infusion Velours Eau De Parfum Spray 100ml (3.4 oz) by Ojar,none,6,true
+ojar-ciel-dorage-eau-de-parfum-100ml-3-4-oz-by-ojar,Ojar,Ciel D'Orage Eau De Parfum Spray 100ml (3.4 oz) by Ojar,none,6,true
+hind-al-oud-ahojas-perfume-spray-50ml-1-7-oz-by-hind-al-oud,Hind Al Oud,Ahojas Eau de Parfum Spray 50ml (1.7 oz) by Hind Al Oud,none,3,true
+hind-al-oud-masaey-perfume-spray-50ml-1-7-oz-by-hind-al-oud,Hind Al Oud,Masa'ey Parfum Eau de Parfum Spray 50ml (1.7 oz) by Hind Al Oud,none,4,true
+hind-al-oud-burgundy-perfume-spray-50ml-1-7-oz-by-hind-al-oud,Hind Al Oud,Burgundy Eau de Parfum Spray 50ml (1.7 oz) by Hind Al Oud,none,6,true
+hind-al-oud-emarati-musk-perfume-spray-50ml-1-7-oz-by-hind-al-oud,Hind Al Oud,Emarati Musk Eau de Parfum Spray 50ml (1.7 oz) by Hind Al Oud,none,4,true
+hind-al-oud-devotion-parfum-spray-50ml-1-7-oz-by-hind-al-oud,Hind Al Oud,Devotion Parfum Eau de Parfum Spray 50ml (1.7 oz) by Hind Al Oud,none,4,true
+lattafa-pride-lattafa-pride-eau-de-parfum-gift-set-collection-no-5-5-x-20ml-experience-t,Lattafa Pride,Lattafa Pride Eau de Parfum Gift Set Collection No.5 (5 x 20ml) (Gift Set),none,6,true
+lattafa-pride-lattafa-pride-eau-de-parfum-gift-set-collection-no-4-5-x-20ml-versatile-lu,Lattafa Pride,Lattafa Pride Eau de Parfum Gift Set Collection No.4 (5 x 20ml) (Gift Set),none,6,true
+lattafa-pride-lattafa-pride-eau-de-parfum-gift-set-collection-no-3-5-x-20ml,Lattafa Pride,Lattafa Pride Eau de Parfum Gift Set Collection No.2 (5 x 20ml (Gift Set),none,6,true
+lattafa-pride-lattafa-pride-eau-de-parfum-gift-set-collection-no-2-5-x-20ml-discover-the,Lattafa Pride,Lattafa Pride Eau de Parfum Gift Set Collection No.3 (5 x 20ml) (Gift Set),none,6,true
+lattafa-pride-lattafa-pride-eau-de-parfum-gift-set-collection-no-1-5-x-20ml-five-scents-,Lattafa Pride,Lattafa Pride Eau de Parfum Gift Set Collection No.1 (5 x 20ml) (Gift Set),none,6,true
+lattafa-yara-mayar-haya-yara-tous-badee-al-oud-sublime-all-over-sprays-150ml-5-07-oz-by-,Lattafa,"Yara, Mayar, Haya, Yara Tous & Bade'e Al Oud Sublime All-Over Sprays 150ml (5.07 oz) by Lattafa (Bundle)",none,6,true
+armaf-miss-armaf-parfum-discovery-set-eau-de-parfum-5ml-0-17-oz-x-8-pcs-by-armaf-feminin,Armaf,Miss Armaf Parfum Discovery Set - Eau de Parfum 5ml (0.17 oz) x 8 Pcs by Armaf (Gift Set),none,5,true
+lattafa-yara-tous-ameerat-al-arab-haya-ameerat-al-arab-prive-rose-fakhar-women-all-over-,Lattafa,"Yara Tous, Ameerat Al Arab, Haya, Ameerat Al Arab Prive Rose & Fakhar Women All-Over Sprays 150ml (5.07 oz) by Lattafa (Bundle)",none,6,true
+lattafa-mayar-ameerat-al-arab-mayar-natural-intense-ana-abiyedh-rouge-shahd-all-over-spr,Lattafa,"Mayar, Ameerat Al Arab, Mayar Natural Intense, Ana Abiyedh Rouge & Shahd All-Over Sprays 150ml  (5.07 oz) by Lattafa (Bundle)",none,6,true
+lattafa-badee-al-oud-sublime-yara-tous-haya-ameerat-al-arab-prive-rose-mayar-natural-int,Lattafa,"Bade'e Al Oud Sublime, Yara Tous, Haya, Ameerat Al Arab Prive Rose & Mayar Natural Intense All-Over Sprays 150ml (5.07 oz) by Lattafa (Bundle)",none,6,true
+lattafa-yara-yara-tous-ameerat-al-arab-mayar-natural-intense-fakhar-women-all-over-spray,Lattafa,"Yara, Yara Tous, Ameerat Al Arab, Mayar Natural Intense & Fakhar Women All-Over Sprays 150ml (5.07 oz) by Lattafa (Bundle)",none,6,true
+ard-al-zaafaran-ard-al-zaafaran-roll-on-perfume-oils-cpo-collection-10ml-0-34-oz-perfume,Ard Al Zaafaran,Ard Al Zaafaran Roll On Perfume Oils (CPO) Collection 10ml (0.34 oz) by Ard Al Zaafaran (Pack of 9),none,6,true
+al-rehab-al-rehab-cpo-collection-6ml-0-2-oz-perfume-oils-by-al-rehab-a-versatile-collect,Al Rehab,Al Rehab CPO Collection 6ml (0.2 oz) Perfume Oils by Al Rehab (Pack of 9),none,6,true
+lattafa-pride-best-of-lattafa-pride,Lattafa Pride,Lattafa Pride Collection - Eau de Parfum Sprays 100ml (3.4 oz) by Lattafa Pride (Pack of 12),none,6,true
+lattafa-yara-mayar-ajwad-pink-to-pink-hayaati-florence-haya-mohra-silky-rose-candy-rose-,Lattafa,Lattafa Pink Collection - Eau de Parfum Sprays for Women by Lattafa (Pack of 7),none,6,true
+lattafa-yara-badee-al-oud-glory-badee-al-oud-honor-glory-fakhar-gold-extrait-ajwad-emeer,Lattafa,Lattafa Premium Collection - Eau de Parfum Sprays 100ml (3.4 oz) by Lattafa,none,6,true
+lattafa-asad-badee-al-oud-glory-al-noble-ameer-qaed-al-fursan-opulent-oud-edp-sprays-by-,Lattafa,Lattafa Bold & Luxurious Collection - Eau de Parfum Sprays 100ml (3.4 oz) by Lattafa (Pack of 5),none,6,true
+lattafa-fakhar-men-women-gold-extrait-maahir-maahir-black-legacy-edp-sprays-100ml-3-4-oz,Lattafa,Fakhar & Maahir Collection - Eau de Parfum Sprays 100ml (3.4 oz) by Lattafa (Pack of 6),none,6,true
+hamidi-4pcs-shams-edition-ambre-bath-body-gift-set-magnetic-box-by-hamidi-ultra-moisturi,Hamidi,Shams Ambre Edition 4Pcs Bath & Body Gift Set Magnetic Box by Hamidi (Pack of 4),none,2,true
+hamidi-4pcs-luxury-oud-bath-body-gift-set-magnetic-box-by-hamidi-ultra-moisturizing-skin,Hamidi,Luxury Oud 4Pcs Bath & Body Gift Set Magnetic Box by Hamidi (Pack of 4),none,2,true
+al-rehab-sea-sand-moisturizing-cream-70gms-by-al-rehab-extra-nourishing-smoothing-replen,Al Rehab,Sea & Sand Moisturizing Cream 70gms by Al Rehab,none,5,true
+al-rehab-golden-sand-3ml-perfume-oil-by-al-rehab-pack-of-3,Al Rehab,Golden Sand Perfume Oil 3ml (0.10 oz) by Al Rehab (Pack of 3),none,5,true
+al-rehab-africana-3ml-perfume-oil-by-al-rehab-pack-of-3,Al Rehab,Africana Perfume Oil 3ml (0.10 oz) by Al Rehab (Pack of 3),none,6,true
+surrati-royal-musk-caramel-toffee-royal-musk-sweet-powdery-edp-spray-100ml-3-4-oz-by-sur,Surrati,Royal Musk Caramel Toffee & Royal Musk Sweet Powdery Eau de Parfum Sprays 100ml (3.4 oz) by Surrati (Bundle),none,6,true
+surrati-royal-musk-caramel-toffee-royal-musk-pomegranate-raspberry-edp-spray-100ml-3-4-o,Surrati,Royal Musk Caramel Toffee & Royal Musk Pomegranate Raspberry Eau de Parfum Sprays 100ml (3.4 oz) by Surrati (Bundle),none,6,true
+hamidi-blue-musk-yellow-musk-water-perfumes-30ml-1-01-oz-by-hamidi-indulge-in-the-vibran,Hamidi,Blue Musk & Yellow Musk Water Perfume Sprays 30ml (1.01 oz) by Hamidi (Bundle),none,6,true
+hamidi-peach-musk-green-musk-water-perfumes-30ml-1-01-oz-by-hamidi-delight-your-senses-w,Hamidi,Peach Musk & Green Musk Water Perfume Sprays 30ml (1.01 oz) by Hamidi (Bundle),none,5,true
+surrati-royal-musk-blueberry-grapes-edp-100ml-3-4-oz-by-surrati-set-of-3,Surrati,Royal Musk Blueberry Grapes Eau de Parfum Spray 100ml (3.4 oz) by Surrati (Pack of 3),none,5,true
+al-rehab-french-coffee-perfume-100ml-3-33-oz-by-al-rehab-set-of-3,Al Rehab,French Coffee Perfume Eau de Parfum Spray 100ml (3.4 oz) by Al Rehab (Pack of 3),none,4,true
+surrati-royal-musk-pomegranate-raspberry-edp-spray-100ml-3-4-oz-by-surrati-set-of-3,Surrati,Royal Musk Pomegranate Raspberry Eau de Parfum Spray 100ml (3.4 oz) by Surrati (Pack of 3),none,5,true
+surrati-royal-musk-caramel-toffee-edp-spray-100ml-3-4-oz-by-surrati-set-of-3,Surrati,Royal Musk Caramel Toffee Eau de Parfum Spray 100ml (3.4 oz) by Surrati (Pack of 3),none,6,true
+ard-al-zaafaran-bukhoor-yara-40-gms-by-ard-al-zaafaran,Ard Al Zaafaran,Yara Bukhoor 40gms by Ard Al Zaafaran,none,4,true
+ajmal-fleur-enigmatique-edp-spray-90ml-3-oz-by-ajmal,Ajmal,"FLEUR ÉNIGMATIQUE EDP Spray 90ML (3 OZ) by AJMAL | Long Lasting, Luxurious, Captivating Scents.",none,6,true
+ajmal-evoke-midnight-edition-for-her-75ml-2-5-oz-by-ajmal,Ajmal,"Evoke Midnight Edition For Her 75ML (2.5 OZ) by AJMAL | Long Lasting, Luxurious, Timeless Scents.",none,6,true
+reef-perfumes-reef-19-edp-spray-100ml-3-4-oz-by-reef-perfumes-long-lasting-luxurious-fra,Reef Perfumes,Reef 19 - EDP Spray 100ML (3.38 OZ) By Reef Perfumes | Long Lasting & Luxurious Fragrance.,none,4,true
+rasasi-marha-pour-femme-edp-100ml-by-rasasi,Rasasi,Marha Pour Femme Eau de Parfum Spray 100ml (3.38 oz) by Rasasi,none,6,true
+rasasi-aiyara-pour-femme-100ml-by-rasasi,Rasasi,"Aiyara Pour Femme EDP Spray 100ML (3.38 OZ) by Rasasi | Long Lasting, Refreshing, Floral, Luxurious Feminine Scent.",none,6,true
+armaf-3pc-club-de-nuit-for-women-collectors-pride-parfum-gift-set-edp-sprays-30ml-1-oz-b,Armaf,3PC Club De Nuit Women Collector's Pride Parfum Gift Set - EDP Sprays 30ML (1 OZ) by Armaf | Luxurious Collection Of Miniature Parfum Sprays.,none,3,true
+hamidi-blue-musk-yellow-musk-peach-musk-green-musk-water-perfume-spray-30ml-1-01-oz-by-h,Hamidi,"Blue Musk, Yellow Musk, Peach Musk, Green Musk - Water Perfume Spray 30ML (1.01 OZ) by Hamidi | Indulge in the Soothing & Refreshing Aroma. (MUSK COLLECTION)",none,6,true
+lattafa-the-kingdom-for-men-eau-de-parfum-spray-100ml-3-4-oz-by-lattafa-long-lasting-ref,Lattafa,The Kingdom for Men Eau De Parfum Spray 100ml (3.4 oz) by Lattafa,none,6,true
+hamidi-hamidi-shams-edition-ambre-body-scrub-250ml-8-5-oz-by-hamidi-gently-exfoliates-fo,Hamidi,"Hamidi Shams Edition Ambre Body Scrub 250ML (8.5 OZ) By Hamidi | Gently Exfoliates for Soft & Smooth Skin, Naturally Derived Ingredients.",none,1,true
+hamidi-hamidi-shams-edition-ambre-body-butter-250ml-8-5-oz-by-hamidi-ultra-moisturizing-,Hamidi,"Hamidi Shams Edition Ambre Body Butter 250ML (8.5 OZ) By Hamidi | Ultra Moisturizing, Skin-Nourishing, Aromatic Fragrance.",none,3,true
+hamidi-hamidi-shams-edition-ambre-hand-wash-350ml-11-9-oz-by-hamidi-enticing-ultra-moist,Hamidi,"Hamidi Shams Edition Ambre Hand Wash 350ml (11.9 OZ) By Hamidi | Enticing & Ultra Moisturizing, Rejuvenates The Skin.",none,2,true
+armaf-armaf-eter-desert-rose-edp-spray-100ml-3-4-oz-by-armaf-indulge-in-the-allure-of-th,Armaf,Eter Desert Rose Eau de  Spray 100ml (3.4 oz) by Armaf,none,6,true
+armaf-armaf-eter-desert-flower-edp-spray-100ml-3-4-oz-by-armaf-indulge-in-the-floral-ele,Armaf,Armaf Eter Desert Flower EDP Spray 100ML (3.4 OZ) By Armaf | Indulge in the Floral Elegance of This Enchanting Aroma.,none,6,true
+armaf-armaf-eter-arabian-sky-edp-spray-100ml-3-4-oz-by-armaf-a-celestial-blend-of-citrus,Armaf,Eter Arabian Sky Eau de Parfum Spray 100ml (3.4 oz) by Armaf,none,6,true
+hamidi-3pcs-luxury-body-butter-trio-gift-set-magnetic-box-by-hamidi-ultra-moisturizing-s,Hamidi,"3PCS Luxury Body Butter Trio Gift Set Magnetic Box by Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 3)",none,4,true
+hamidi-hamidi-shams-edition-ambre-shower-gel-500ml-16-9-oz-by-hamidi-ultra-moisturizing-,Hamidi,"Hamidi Shams Edition Ambre Shower Gel 500ml (16.9 OZ) By Hamidi | Ultra Moisturizing, Skin-Nourishing, Sulfate & Paraben Free.",none,2,true
+hamidi-hamidi-shams-edition-ambre-body-lotion-500ml-16-9-oz-by-hamidi-ultra-moisturizing,Hamidi,"Hamidi Shams Edition Ambre Body Lotion 500ml (16.9 OZ) By Hamidi | Ultra Moisturizing, Skin-Nourishing, Replenishes Dry Skin, Sweet Fragrance.",none,4,true
+armaf-momento-fleur-edp-spray-100ml-3-4-oz-by-armaf-indulge-in-the-timeless-bloom-of-thi,Armaf,Momento Fleur EDP Spray 100ML (3.4 OZ) By Armaf | Indulge In The Timeless Bloom Of This Elegant Fragrance.,none,6,true
+armaf-blue-homme-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-luxurious-signature-arabia,Armaf,"Blue Homme EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Luxurious, Signature Arabian Perfumes.",none,6,true
+armaf-odyssey-mega-man-limited-edition-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-exot,Armaf,Odyssey Mega Man Limited Edition Eau de Parfum Spray 100ml (3.4 oz) by Armaf,none,6,true
+armaf-odyssey-wild-one-pour-homme-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-exquisite,Armaf,"Odyssey Wild One Pour Homme EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Exquisite Fragrances, Signature Parfums.",none,6,true
+armaf-the-pride-of-armaf-pour-homme-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-luxurio,Armaf,"The Pride of Armaf Pour Homme EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Luxurious, Signature Masculine Scent.",none,6,true
+armaf-legasi-pour-femme-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-refreshing-blend-of,Armaf,"Legasi Pour Femme EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Refreshing Blend Of Exquisite Feminine Fragrance.",none,6,true
+armaf-ego-exotic-parfum-for-women-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-luxurious,Armaf,"Ego Exotic Parfum For Women EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Luxurious, Signature Feminine Scent.",none,6,true
+armaf-ego-tigre-parfum-for-men-edp-spray-100ml-3-4-oz-by-armaf-experience-the-aquatic-fr,Armaf,Ego Tigre Parfum For Men EDP Spray 100ML (3.4 OZ) By Armaf | Experience The Aquatic Freshness Of This Sensual Fragrance.,none,6,true
+armaf-niche-oud-edp-spray-90ml-3-oz-by-armaf-long-lasting-luxurious-signature-scents-of-,Armaf,"Niche Oud EDP Spray 90ML (3 OZ) By Armaf | Long Lasting, Luxurious, Signature Scents Of Arabia.",none,6,true
+armaf-nomad-the-wanderer-pour-homme-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-luxurio,Armaf,Nomad The Wanderer Pour Homme EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting & Luxurious Masculine Fragrance.,none,6,true
+armaf-miss-armaf-chic-edp-spray-100ml-3-4-oz-by-armaf-experience-the-elegance-charm-of-t-2,Armaf,Miss Armaf Chic Eau de Parfum Spray 100ml (3.4 oz) by Armaf,none,6,true
+armaf-miss-armaf-voce-viva-edp-spray-100ml-3-4-oz-by-armaf-induge-in-the-allure-of-this-,Armaf,Miss Armaf Voce Viva EDP Spray 100ML (3.4 OZ) By Armaf | Induge In The Allure Of This Feminine Fragrance.,none,6,true
+armaf-3pc-club-de-nuit-collectors-pride-parfum-gift-set-edp-sprays-30ml-1-oz-by-armaf-lu,Armaf,Club De Nuit Collector's Pride 3Pc Eau de Parfum Sprays 30ml (1 oz) - Gift Set by Armaf,none,2,true
+armaf-club-de-nuit-private-key-to-my-soul-extrait-de-parfum-spray-100ml-3-4-oz-by-armaf-,Armaf,Club De Nuit Private Key To My Soul Extrait De Parfum Spray 100ML (3.4 OZ) By Armaf | Long Lasting & Luxurious Fragrance.,none,6,true
+khadlaj-wow-oud-edp-spray-100ml-3-4-oz-by-khadlaj-embrace-the-essence-of-exquisite-luxur,Khadlaj,Wow Oud Eau de Parfum Spray 100ml (3.4 oz) by Khadlaj,none,6,true
+armaf-odyssey-mandarin-sky-limited-edition-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-,Armaf,Odyssey Mandarin Sky Limited Edition Eau de Parfum Spray 100ml (3.4 oz) by Armaf,none,6,true
+armaf-tres-nuit-pour-homme-edp-spray-100ml-3-4-oz-by-armaf-experience-the-timeless-luxur,Armaf,Tres Nuit Pour Homme Eau de Parfum Spray 100ml (3.4 oz) by Armaf,none,6,true
+khadlaj-rose-romance-gold-edp-spray-100ml-3-4-oz-by-khadlaj-experience-the-allure-of-thi,Khadlaj,Rose & Romance Gold EDP Spray 100ML (3.4 OZ) By Khadlaj | Experience The Allure Of This Floral Enchantment.,none,6,true
+khadlaj-cashmere-warm-oud-edp-spray-100ml-3-4-oz-by-khadlaj-indulge-in-the-exotic-warmth,Khadlaj,Cashmere Warm Oud Eau de Parfum Spray 100ml (3.4 oz) by Khadlaj,none,6,true
+khadlaj-cashmere-sunshine-musk-edp-spray-100ml-3-4-oz-by-khadlaj-experience-the-refreshi,Khadlaj,Cashmere Sunshine Musk EDP Spray 100ML (3.4 OZ) By Khadlaj | Experience The Refreshing Aroma Of This Exquisite Fragrance.,none,6,true
+armaf-le-parfait-homme-edt-spray-100ml-3-4-oz-by-armaf-long-lasting-refreshing-luxurious,Armaf,"Le Parfait Homme EDT Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Refreshing, Luxurious Fragrance.",none,6,true
+armaf-le-femme-edp-spray-100ml-3-4-oz-by-armaf-embrace-your-elegance-with-this-exquisite,Armaf,Le Femme EDP Spray 100ML (3.4 OZ) By Armaf | Embrace Your Elegance With This Exquisite Fragrance.,none,6,true
+armaf-beau-elegant-edp-spray-100ml-3-4-oz-by-armaf-exude-timeless-charm-with-this-captiv,Armaf,Beau Elegant EDP Spray 100ML (3.4 OZ) By Armaf | Exude Timeless Charm With This Captivating Fragrance.,none,6,true
+armaf-derby-club-house-blanche-edp-spray-100ml-3-4-oz-by-armaf-illuminate-your-presence-,Armaf,Derby Club House Blanche EDP Spray 100ML (3.4 OZ) By Armaf | Illuminate Your Presence With This Exotic Fragrance.,none,6,true
+armaf-derby-club-house-man-edt-spray-100ml-3-4-oz-by-armaf-long-lasting-luxurious-exotic,Armaf,"Derby Club House Man EDT Spray 100ML (3.4 OZ) By Armaf | Long Lasting, Luxurious, Exotic Fragrance.",none,6,true
+armaf-signature-true-edp-spray-100ml-3-4-oz-by-armaf-luxurious-elegant-iconic-a-fragranc,Armaf,"Signature True EDP Spray 100ML (3.4 OZ) By Armaf | Luxurious, Elegant, Iconic, A Fragrance That Defines You.",none,6,true
+armaf-shades-for-men-edp-spray-100ml-3-4-oz-by-armaf-long-lasting-luxurious-fragrance-ex,Armaf,Shades For Men EDP Spray 100ML (3.4 OZ) By Armaf | Long Lasting & Luxurious Fragrance Experience.,none,6,true
+ard-al-zaafaran-cotton-candy-musk-ithra-dubai-collection-edp-spray-100ml-3-4-oz-by-ard-a,Ard Al Zaafaran,Cotton Candy Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-alora-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lasting-luxurious-f,Ard Al Zaafaran,"Alora EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Long Lasting, Luxurious, Floral Enchantment.",none,5,true
+ard-al-zaafaran-eftinaan-edp-spray-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lastin,Ard Al Zaafaran,Eftinaan Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-meethaq-extrait-de-rouge-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-a-har,Ard Al Zaafaran,Meethaq Extrait De Rouge Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-al-dirgham-special-edition-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-a-l,Ard Al Zaafaran,Al Dirgham Special Edition EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | A Long Lasting And Captivating Scent Experience.,none,5,true
+ard-al-zaafaran-layalina-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-indulge-in-a-sensory-,Ard Al Zaafaran,Layalina EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Indulge In A Sensory Journey With Our Captivating Fragrance.,none,6,true
+ard-al-zaafaran-heibah-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-embark-on-a-journey-of-,Ard Al Zaafaran,Heibah Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-anoud-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lasting-refreshing-,Ard Al Zaafaran,Anoud Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-hayaati-for-women-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lasting,Ard Al Zaafaran,"Hayaati For Women EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Long Lasting, Refreshing, Enchanting Aroma.",none,6,true
+ard-al-zaafaran-hayaati-for-men-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lasting-r,Ard Al Zaafaran,"Hayaati For Men EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Long Lasting, Refreshingly Spicy & Woody Aroma.",none,6,true
+ard-al-zaafaran-mousuf-wardi-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-a-harmonious-blen,Ard Al Zaafaran,Mousuf Wardi EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | A Harmonious Blend Of Captivating & Elegantly Timeless Scent.,none,6,true
+ard-al-zaafaran-forever-silver-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lasting-re,Ard Al Zaafaran,"Forever Silver EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Long Lasting, Refreshing, Exquisite Fragrances.",none,6,true
+ard-al-zaafaran-forever-gold-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-a-harmonious-blen,Ard Al Zaafaran,Forever Gold Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-fakhar-al-oud-the-white-oud-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-an,Ard Al Zaafaran,Fakhar Al Oud The White Oud EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | An Exotic Scent With Luxurious & Irresistible Aroma.,none,6,true
+ard-al-zaafaran-bab-al-wardi-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-indulge-in-the-fr,Ard Al Zaafaran,Bab Al Wardi Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-bab-al-hamra-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-experience-the-wa,Ard Al Zaafaran,Bab Al Hamra EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Experience The Warmth Of This Vibrant & Elegantly Timeless Scent.,none,6,true
+ard-al-zaafaran-saif-al-batal-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-a-harmonious-fus,Ard Al Zaafaran,Saif Al Batal EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | A Harmonious Fusion Of Exotic Freshness & Warm Complexity.,none,6,true
+ard-al-zaafaran-ahlam-al-khaleej-edp-spray-80ml-2-7-oz-by-ard-al-zaafaran-experience-the,Ard Al Zaafaran,Ahlam Al Khaleej EDP Spray 80ML (2.7 OZ) By Ard Al Zaafaran | Experience The Exotic Blend Of Florals And Fresh Spices.,none,6,true
+ard-al-zaafaran-ahlam-al-arab-edp-spray-80ml-2-72-oz-with-deo-by-ard-al-zaafaran-long-la,Ard Al Zaafaran,"Ahlam Al Arab EDP Spray 80ML (2.72 OZ) With DEO By Ard Al Zaafaran | Long Lasting, Luxurious, Captivating Fragrance.",none,6,true
+ard-al-zaafaran-taj-al-malik-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-experience-the-al,Ard Al Zaafaran,Taj Al Malik EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Experience The Allure Of This Warm Spicy & Floral Fragrance.,none,6,true
+ard-al-zaafaran-shams-al-emarat-khususi-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-a-harm,Ard Al Zaafaran,Shams Al Emarat Khususi Eau de Parfum Spray 100ml (3.4 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-shahrazad-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-embrace-the-fusion-o,Ard Al Zaafaran,Shahrazad EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Embrace The Fusion Of Lasting Freshness & Floral Elegance.,none,6,true
+ard-al-zaafaran-mousuf-ramadi-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-long-lasting-ref,Ard Al Zaafaran,Mousuf Ramadi EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Long Lasting & Refreshing Blend Of Pleasant Green Elements.,none,6,true
+ard-al-zaafaran-fidetak-ya-roohi-pink-edp-spray-100ml-3-4-oz-by-ard-al-zaafaran-indulge-,Ard Al Zaafaran,Fidetak Ya Roohi Pink EDP Spray 100ML (3.4 OZ) By Ard Al Zaafaran | Indulge Yourself In The Elegant Blend Of Sweet Floral Enchantment.,none,6,true
+ard-al-zaafaran-al-dirgham-limited-edition-edp-spray-100ml-by-ard-al-zaafaran-long-lasti,Ard Al Zaafaran,"Al Dirgham Limited Edition EDP Spray 100ML By Ard Al Zaafaran | Long Lasting, Luxurious, Floral Fragrance.",none,6,true
+zimaya-fatima-velvet-love-extrait-de-parfum-spray-100ml-3-4-oz-by-zimaya-an-elegant-blen,Zimaya,Fatima Velvet Love Extrait de Parfum Spray 100ml (3.4 oz) by Zimaya,none,6,true
+zimaya-fatima-pink-extrait-de-parfum-spray-100ml-3-4-oz-by-zimaya-experience-the-enchant,Zimaya,Fatima Pink Extrait De Parfum Spray 100ml (3.4 oz) by Zimaya,none,6,true
+lattafa-sehr-edp-spray-100ml-3-4-oz-by-lattafa-long-lasting-luxurious-blend-of-spicy-flo,Lattafa,Sehr Eau de Parfum Spray 100ml (3.4 oz) by Lattafa,none,6,true
+al-haramain-amber-oud-bleu-edition-edp-spray-100ml-3-33-oz-by-al-haramain-long-lasting-r,Al Haramain,"Amber Oud Bleu Edition EDP Spray 100ML (3.33 OZ) By Al Haramain | Long Lasting, Refreshing, Luxurious Blend Of Aromatic Fragrances.",none,6,true
+afnan-9pm-pour-femme-edp-spray-100ml-3-4-oz-by-afnan-indulge-yourself-in-this-exquisitel,Afnan,9PM Pour Femme Eau de Parfum Spray 100ml (3.4 oz) by Afnan,none,6,true
+emir-emir-al-saharaa-edp-90ml-3-oz-by-risala-experience-the-charm-of-this-exquisite-arom,Emir,Emir Al Sahara'a EDP 90ML (3 OZ) By RISALA | Experience The Charm Of This Exquisite Aroma.,none,6,true
+armaf-club-de-nuit-intense-man-limited-edition-pure-parfum-gift-box-105ml-3-6-oz-by-arma,Armaf,Club De Nuit Intense Man Limited Edition Pure Parfum Gift Box 105ml (3.6 oz) by Armaf,none,6,true
+hamidi-4pcs-luxury-oud-musk-bath-body-gift-set-magnetic-box-by-hamidi-ultra-moisturizing,Hamidi,"4PCS LUXURY OUD MUSK - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 4)",none,3,true
+hamidi-3pcs-luxury-body-lotion-trio-gift-set-magnetic-box-by-hamidi-ultra-moisturizing-s,Hamidi,"3PCS Luxury Body Lotion Trio Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Replenishes Dry Skin. (Pack of 3)",none,6,true
+hamidi-3pcs-luxury-body-scrub-trio-gift-set-magnetic-box-by-hamidi-gently-exfoliates-for,Hamidi,"3PCS Luxury Body Scrub Trio Gift Set Magnetic Box By Hamidi | Gently Exfoliates For Soft & Smooth Skin, Naturally Derived Ingredients. (Pack of 3)",none,4,true
+hamidi-4pcs-luxury-oud-musk-pure-arba-bath-body-gift-set-magnetic-box-by-hamidi-ultra-mo,Hamidi,"4PCS LUXURY OUD MUSK & Pure Arba - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 4)",none,6,true
+hamidi-3pcs-luxury-oud-rose-bath-body-gift-set-magnetic-box-by-hamidi-ultra-moisturizing,Hamidi,"3PCS LUXURY OUD ROSE - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 3)",none,4,true
+hamidi-4pcs-luxury-oud-rose-oud-amwaj-bath-body-gift-set-magnetic-box-by-hamidi-ultra-mo,Hamidi,"4PCS LUXURY OUD ROSE & Oud Amwaj - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 4)",none,6,true
+hamidi-3pcs-luxury-amber-oud-bath-body-gift-set-magnetic-box-by-hamidi-ultra-moisturizin,Hamidi,"3PCS LUXURY AMBER OUD - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 3)",none,3,true
+hamidi-4pcs-luxury-amber-oud-oud-great-bath-body-gift-set-magnetic-box-by-hamidi-ultra-m,Hamidi,"4PCS LUXURY AMBER OUD & Oud Great - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack Of 4)",none,6,true
+hamidi-4pcs-luxury-amber-oud-bath-body-gift-set-magnetic-box-by-hamidi-ultra-moisturizin,Hamidi,"4PCS LUXURY AMBER OUD - Bath & Body Gift Set Magnetic Box By Hamidi | Ultra Moisturizing, Skin-Nourishing, Naturally Derived Ingredients. (Pack of 4)",none,3,true
+surrati-royal-musk-sweet-powdery-royal-musk-lychee-rose-edp-sprays-100ml-3-4-oz-by-surra,Surrati,Royal Musk Sweet Powdery & Royal Musk Lychee Rose - EDP Sprays 100ML (3.4 OZ) By SURRATI (BUNDLE),none,6,true
+surrati-royal-musk-royal-musk-blueberry-grapes-edp-sprays-100ml-3-4-oz-by-surrati-bundle,Surrati,Royal Musk & Royal Musk Blueberry Grapes - EDP Sprays 100ML (3.4 OZ) By SURRATI (BUNDLE),none,5,true
+surrati-royal-musk-pomegranate-raspberry-royal-musk-patchouli-apple-edp-sprays-100ml-3-4,Surrati,Royal Musk Pomegranate Raspberry & Royal Musk Patchouli Apple - EDP Sprays 100ML (3.4 OZ) By SURRATI (BUNDLE),none,5,true
+surrati-7pc-royal-musk-collection-edp-sprays-100ml-3-4-oz-by-surrati-long-lasting-exquis,Surrati,"7PC ROYAL MUSK COLLECTION - EDP Sprays 100ML (3.4 OZ) By Surrati, Long Lasting & Exquisite Fragrances. (EXOTIC COLLECTION)",none,6,true
+surrati-royal-musk-caramel-toffee-royal-musk-blueberry-grapes-edp-sprays-100ml-3-4-oz-by,Surrati,Royal Musk Caramel Toffee & Royal Musk Blueberry Grapes - EDP Sprays 100ML (3.4 OZ) By SURRATI (BUNDLE),none,6,true
+surrati-royal-musk-caramel-toffee-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-,Surrati,Royal Musk Caramel Toffee Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+reef-perfumes-5pc-discovery-set-reef-19-reef-33-summer-tiffaany-summer-pink-summer-yello,Reef Perfumes,"5PC Discovery Set Reef 19, Reef 33, Summer Tiffaany, Summer Pink, Summer Yellow - EDP Sprays 3ML (0.1 OZ) By Reef Perfumes.",none,6,true
+hamidi-iqra-perfume-oil-cpo-18ml-0-6-oz-by-hamidi-indulge-in-the-enchanting-blend-of-thi,Hamidi,IQRA Perfume Oil CPO 18ML (0.6 OZ) By Hamidi | Indulge In The Enchanting Blend Of This Vibrant Fragrance.,none,6,true
+hamidi-naquiah-perfume-oil-cpo-18ml-0-6-oz-by-hamidi-indulge-in-the-essence-of-arabian-e,Hamidi,NAQUIAH Perfume Oil CPO 18ML (0.6 OZ) By Hamidi | Indulge In The Essence Of Arabian Elegance.,none,1,true
+hamidi-oud-great-water-perfume-spray-30ml-1-01-oz-by-hamidi-elevate-your-senses-with-thi,Hamidi,OUD GREAT Water Perfume Spray 30ML (1.01 OZ) By Hamidi | Elevate Your Senses With This Glorious Fresh Floral Scent.,none,6,true
+hamidi-pure-arba-water-perfume-spray-30ml-1-01-oz-by-hamidi-indulge-in-the-luxurious-ess,Hamidi,PURE ARBA Water Perfume Spray 30ML (1.01 OZ) By Hamidi | Indulge In The Luxurious Essence Of This Alluring Fragrance.,none,6,true
+hamidi-peach-musk-water-perfume-30ml-1-01-oz-by-hamidi-indulge-in-exquisite-blend-of-enc,Hamidi,PEACH MUSK WATER PERFUME 30ML (1.01 OZ) By Hamidi | Indulge In Exquisite Blend Of Enchanting Aroma.,none,6,true
+hamidi-blue-musk-water-perfume-30ml-1-01-oz-by-hamidi-indulge-in-soothing-essence-of-thi,Hamidi,BLUE MUSK WATER PERFUME 30ML (1.01 OZ) By Hamidi | Indulge In Soothing Essence Of This Powdery Floral Fragrance.,none,6,true
+hamidi-green-musk-water-perfume-30ml-1-01-oz-by-hamidi-delight-your-senses-with-the-invi,Hamidi,GREEN MUSK WATER PERFUME 30ML (1.01 OZ) By Hamidi | Delight Your Senses With The Invigorating Aroma.,none,2,true
+hamidi-yellow-musk-water-perfume-30ml-1-01-oz-by-hamidi-indulge-in-the-vibrant-refreshin,Hamidi,YELLOW MUSK WATER PERFUME 30ML (1.01 OZ) By Hamidi | Indulge In The Vibrant & Refreshing Aroma.,none,6,true
+hamidi-luxury-oud-body-scrub-250ml-8-4-oz-by-hamidi-gently-exfoliates-for-soft-smooth-sk,Hamidi,"LUXURY OUD BODY SCRUB 250ML (8.4 OZ) By Hamidi | Gently Exfoliates For Soft & Smooth Skin, Naturally Derived Ingredients.",none,1,true
+hamidi-luxury-oud-body-butter-250ml-8-4-oz-by-hamidi-ultra-moisturizing-skin-nourishing-,Hamidi,Luxury Oud Body Butter 250ml (8.4 oz) by Hamidi,none,1,true
+hamidi-luxury-oud-hand-wash-350ml-11-9-oz-by-hamidi-enticing-ultra-moisturizing-rejuvena,Hamidi,Luxury Oud Hand Wash 350ml (11.9 oz) by Hamidi,none,1,true
+hamidi-luxury-oud-rose-body-butter-250ml-8-4-oz-by-hamidi-ultra-moisturizing-skin-nouris,Hamidi,Luxury Oud Rose Body Butter 250ml (8.4 oz) by Hamidi,none,3,true
+hamidi-luxury-oud-body-lotion-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nourishing,Hamidi,Luxury Oud Body Lotion 500ml (16.9 oz) by Hamidi,none,1,true
+hamidi-luxury-oud-shower-gel-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nourishing-,Hamidi,Luxury Oud Shower Gel 500ml (16.9 oz) by Hamidi,none,2,true
+hamidi-luxury-oud-rose-body-scrub-250ml-8-4-oz-by-hamidi-gently-exfoliates-for-soft-smoo,Hamidi,Luxury Oud Rose Body Scrub 250ml (8.5 oz) by Hamidi,none,3,true
+hamidi-luxury-oud-rose-hand-wash-350ml-11-9-oz-by-hamidi-enticing-ultra-moisturizing-rej,Hamidi,Luxury Oud Rose Hand Wash 350ml (11.9 oz) by Hamidi,none,4,true
+hamidi-luxury-oud-rose-body-lotion-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nouri,Hamidi,Luxury Oud Rose Body Lotion 500ml (16.9 oz) by Hamidi,none,5,true
+hamidi-luxury-oud-rose-shower-gel-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nouris,Hamidi,Luxury Oud Rose Shower Gel 500ml (16.9 oz) by Hamidi,none,4,true
+hamidi-luxury-amber-oud-body-scrub-250ml-8-4-oz-by-hamidi-gently-exfoliates-for-soft-smo,Hamidi,Luxury Amber Oud Body Scrub 250ml (8.4 oz) by Hamidi,none,2,true
+hamidi-luxury-amber-oud-body-butter-250ml-8-4-oz-by-hamidi-ultra-moisturizing-skin-nouri,Hamidi,Luxury Amber Oud Body Butter 250ml (8.4 oz) by Hamidi,none,2,true
+hamidi-luxury-amber-oud-hand-wash-350ml-11-9-oz-by-hamidi-enticing-ultra-moisturizing-re,Hamidi,Luxury Amber Oud Hand Wash 350ml (11.9 oz) by Hamidi,none,2,true
+hamidi-luxury-amber-oud-body-lotion-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nour,Hamidi,Luxury Amber Oud Body Lotion 500ml (16.9 oz) by Hamidi,none,3,true
+hamidi-luxury-amber-oud-shower-gel-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nouri,Hamidi,Luxury Amber Oud Shower Gel 500ml (16.9 oz) by Hamidi,none,3,true
+hamidi-luxury-oud-musk-body-scrub-250ml-8-4-oz-by-hamidi-gently-exfoliates-for-soft-smoo,Hamidi,Luxury Oud Musk Body Scrub 250ml (8.4 oz) by Hamidi,none,2,true
+hamidi-luxury-oud-musk-body-butter-250ml-8-4-oz-by-hamidi-ultra-moisturizing-skin-nouris,Hamidi,Luxury Oud Musk Body Butter 250ml (8.4 oz) by Hamidi,none,2,true
+hamidi-luxury-oud-musk-hand-wash-350ml-11-9-oz-by-hamidi-enticing-ultra-moisturizing-rej,Hamidi,"LUXURY OUD MUSK HAND WASH 350ML (11.9 OZ) By Hamidi | Enticing & Ultra Moisturizing, Rejuvenates The Skin.",none,2,true
+hamidi-luxury-oud-musk-body-lotion-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nouri,Hamidi,Luxury Oud Musk Body Lotion 500ml (16.9 oz) by Hamidi,none,3,true
+hamidi-luxury-oud-musk-shower-gel-500ml-16-9-oz-by-hamidi-ultra-moisturizing-skin-nouris,Hamidi,LUXURY OUD MUSK SHOWER GEL 500ML (16.9 OZ) By Hamidi | Ultra Moisturizing & Skin-Nourishing | For Men & Women.,none,3,true
+hamidi-hamidi-addicted-silver-edp-spray-120ml-4-oz-by-hamidi-a-long-lasting-and-intense-,Hamidi,HAMIDI ADDICTED SILVER EDP Spray 120ML (4 OZ) By Hamidi | A Long Lasting And Intense Fragrance.,none,6,true
+hamidi-legacy-nefertiti-edp-spray-100ml-3-4-oz-by-hamidi-embrace-the-legendary-beauty-re,Hamidi,Legacy Nefertiti Eau de Parfum Spray 100ml (3.4 oz) by Hamidi,none,6,true
+lattafa-khamrah-deodorant-spray-200ml-6-7-oz-by-lattafa-experiece-the-luxury-of-spicy-wo,Lattafa,Khamrah Deodorant Spray 200ml (6.7 oz) by Lattafa,none,6,true
+ard-al-zaafaran-6pcs-ana-abiyedh-roll-on-perfume-oil-cpo-10ml-0-34oz-by-ard-al-zaafaran-,Ard Al Zaafaran,"6PCS Ana Abiyedh Roll-On Perfume Oil - CPO 10ML (0.34OZ) By Ard Al Zaafaran | Long Lasting, Miniature Perfume Oil For Men & Women. (Pack Of 6)",none,6,true
+ard-al-zaafaran-oud-collection-20ml-0-7-oz-edp-sprays-by-ard-al-zaafaran-sample-size-fra,Ard Al Zaafaran,OUD COLLECTION - 20ML (0.7 OZ) EDP Sprays By Ard Al Zaafaran | Sample Size Fragrance Miniatures. (Pack Of 4),none,6,true
+ard-al-zaafaran-oud-collection-20ml-0-7-oz-edp-sprays-by-ard-al-zaafaran-sample-size-fra-2,Ard Al Zaafaran,OUD COLLECTION - 20ML (0.7 OZ) EDP Sprays By Ard Al Zaafaran | Sample Size Fragrance Miniatures. (Pack Of 6),none,6,true
+ard-al-zaafaran-oud-collection-20ml-0-7-oz-edp-sprays-by-ard-al-zaafaran-sample-size-fra-3,Ard Al Zaafaran,OUD COLLECTION - 20ML (0.7 OZ) EDP Sprays By Ard Al Zaafaran | Sample Size Fragrance Miniatures. (Pack Of 12),none,6,true
+asdaaf-atlantis-blue-coral-atlantis-edp-sprays-100ml-3-4-oz-by-asdaaf-long-lasting-scent,Asdaaf,Atlantis Blue & Coral Atlantis Eau de Parfum Sprays 100ml (3.4 oz) by Asdaaf,none,6,true
+ard-al-zaafaran-12pcs-ana-abiyedh-roll-on-perfume-oil-cpo-10ml-0-34oz-by-ard-al-zaafaran,Ard Al Zaafaran,"12PCS Ana Abiyedh Roll-On Perfume Oil - CPO 10ML (0.34OZ) By Ard Al Zaafaran | Long Lasting, Miniature Perfume Oil For Men & Women. (Pack Of 12)",none,6,true
+ard-al-zaafaran-12pcs-rose-paris-roll-on-perfume-oil-cpo-10ml-0-34oz-by-ard-al-zaafaran-,Ard Al Zaafaran,"12PCS Rose Paris Roll-On Perfume Oil - CPO 10ML (0.34OZ) by Ard Al Zaafaran | Long Lasting, Miniature Perfume Oil For Men & Women. (Pack Of 12)",none,6,true
+rue-broca-luminus-pour-homme-luminus-pour-femme-edp-sprays-100ml-3-4oz-by-rue-broca-spic,Rue Broca,"Luminus Pour Homme & Luminus Pour Femme - EDP Sprays 100ML (3.4OZ) By Rue Broca | Spicy, Fruity, Refreshing Fragrance. (Value Pack)",none,6,true
+rue-broca-nexa-musee-nexa-immortal-pour-femme-edp-sprays-100ml-3-4oz-by-rue-broca-floral,Rue Broca,"NEXA Musee & NEXA Immortal - Pour Femme EDP Sprays 100ML (3.4OZ) By Rue Broca | Floral, Fruity, Long Lasting Fragrances For Women. (Value Pack)",none,6,true
+ard-al-zaafaran-oud-collection-hayaati-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sample-si,Ard Al Zaafaran,Hayaati Eau de Parfum Spray 20ml (0.7 oz) by Ard Al Zaafaran,none,6,true
+al-haramain-junoon-pour-femme-edp-spray-75ml-2-5oz-by-al-haramain-exquisite-floral-long-,Al Haramain,"Junoon Pour Femme EDP Spray 75ML (2.5OZ) By Al Haramain | Exquisite, Floral, Long Lasting & Luxurious Fragrance.",none,6,true
+al-haramain-hayati-edp-spray-100ml-3-4oz-by-al-haramain-sweet-floral-long-lasting-luxuri,Al Haramain,Hayati Eau de Parfum Spray 100ml (3.4 oz) by Al Haramain,none,6,true
+rue-broca-exotic-paradise-pour-femme-edp-spray-100ml-3-4oz-by-rue-broca-floral-fruity-re,Rue Broca,"Exotic Paradise Pour Femme EDP Spray 100ML (3.4OZ) By RUE BROCA | Floral, Fruity, Refreshing Designer Perfumes.",none,6,true
+rue-broca-luminus-pour-femme-edp-spray-100ml-3-4oz-by-rue-broca-floral-fruity-refreshing,Rue Broca,"Luminus Pour Femme EDP Spray 100ML (3.4OZ) By RUE BROCA | Floral, Fruity, Refreshing Feminine Fragrance.",none,6,true
+rue-broca-luminus-pour-homme-edp-spray-100ml-3-4oz-by-rue-broca-spicy-fruity-refreshing-,Rue Broca,"Luminus Pour Homme EDP Spray 100ML (3.4OZ) By RUE BROCA | Spicy, Fruity, Refreshing Masculine Fragrance.",none,6,true
+rue-broca-nexa-musee-pour-femme-edp-spray-100ml-3-4oz-by-rue-broca-floral-fruity-long-la,Rue Broca,Nexa Musee Pour Femme Eau de Parfum Spray 100ml (3.4 oz) by Rue Broca,none,6,true
+zimaya-happy-oud-extrait-de-parfum-spray-100ml-3-4oz-by-zimaya-long-lasting-designer-uni,Zimaya,"Happy Oud Extrait De Parfum Spray 100ML (3.4OZ) by ZIMAYA | Long Lasting, Designer Unisex Fragrance.",none,6,true
+ard-al-zaafaran-ana-abiyedh-roll-on-perfume-oil-cpo-10ml-0-34oz-by-ard-al-zaafaran-long-,Ard Al Zaafaran,"Ana Abiyedh Roll-On Perfume Oil - CPO 10ML (0.34OZ) by Ard Al Zaafaran | Long Lasting, Miniature Perfume Oil For Men & Women.",none,6,true
+ard-al-zaafaran-oud-collection-shams-al-emarat-khususi-edp-spray-20ml-0-7oz-by-ard-al-za,Ard Al Zaafaran,"OUD COLLECTION Shams Al Emarat Khususi EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-ahlam-al-arab-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sam,Ard Al Zaafaran,"OUD COLLECTION Ahlam Al Arab EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-ana-abiyedh-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sampl,Ard Al Zaafaran,"OUD COLLECTION Ana Abiyedh EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-najdia-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sample-siz,Ard Al Zaafaran,"OUD COLLECTION Najdia EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-oud-mood-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sample-s,Ard Al Zaafaran,Oud Mood Eau de Parfum Spray 20ml (0.7 oz) by Ard Al Zaafaran,none,6,true
+ard-al-zaafaran-oud-collection-mousuf-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sample-siz,Ard Al Zaafaran,"OUD COLLECTION Mousuf EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-bint-hooran-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sampl,Ard Al Zaafaran,"OUD COLLECTION Bint Hooran EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-oud-romancea-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-samp,Ard Al Zaafaran,"OUD COLLECTION Oud Romancea EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-dirham-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-sample-siz,Ard Al Zaafaran,"OUD COLLECTION Dirham EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+ard-al-zaafaran-oud-collection-dirham-wardi-edp-spray-20ml-0-7oz-by-ard-al-zaafaran-samp,Ard Al Zaafaran,"OUD COLLECTION Dirham Wardi EDP Spray 20ML (0.7OZ) by Ard Al Zaafaran, Sample Size Fragrance Miniature",none,6,true
+lattafa-asad-zanzibar-edp-spray-100ml-3-4oz-by-lattafa-long-lasting-embrace-the-essence-,Lattafa,Asad Zanzibar Eau de Parfum Spray 100ml (3.4 oz) by Lattafa,none,5,true
+lattafa-pride-sample-collection-of-20ml-0-7-oz-edp-sprays-by-lattafa-pride-pack-of-4-3,Lattafa Pride,Sample Collection of 20ML (0.7 OZ) EDP Sprays by Lattafa Pride. (Pack of 4),none,6,true
+lattafa-pride-sample-collection-of-20ml-0-7-oz-edp-sprays-by-lattafa-pride-pack-of-12-1,Lattafa Pride,Sample Collection of 20ML (0.7 OZ) EDP Sprays by Lattafa Pride. (Pack of 12),none,6,true
+ard-al-zaafaran-daloate-ana-edp-spray-100ml-3-4oz-by-ard-al-zaafaran-long-lasting-fresh-,Ard Al Zaafaran,"DALOATE ANA EDP Spray 100ML (3.4OZ) by Ard Al Zaafaran | Long Lasting, Fresh, Musky, Floral Scent for Men & Women.",none,6,true
+lattafa-pride-affection-nebras-eternal-oud-unisex-edp-sprays-100ml-3-4oz-by-lattafa-prid,Lattafa Pride,"AFFECTION, NEBRAS, ETERNAL OUD - Unisex EDP Sprays 100ML (3.4OZ) By Lattafa Pride, Long Lasting & Luxurious Fragrances For Men & Women. (EXQUISITE COLLECTION)",none,6,true
+maison-alhambra-opulence-leather-edp-spray-100ml-3-4oz-by-maison-alhambra-long-lasting-s,Maison Alhambra,Opulence Leather Eau de Parfum Spray 100ml (3.4 oz) by Maison Alhambra,none,6,true
+dumont-nitro-red-edp-100ml-3-4oz-by-dumont-paris-long-lasting-fruity-floral-woody-fragra,Dumont,"Nitro Red EDP 100ML (3.4OZ) By Dumont Paris | Long Lasting, Fruity, Floral, Woody Fragrance.",none,6,true
+dumont-borouj-gravity-edp-85ml-2-8oz-by-dumont-paris-long-lasting-floral-and-woody,Dumont,"Borouj Gravity EDP 85ML (2.8OZ) By Dumont Paris | Long Lasting, Floral and Woody.",none,6,true
+lattafa-teriaq-edp-spray-100ml-3-4-oz-by-lattafa-long-lasting-perfumes-for-men-women-car,Lattafa,Teriaq Eau de Parfum Spray 100ml (3.4 oz) by Lattafa,none,6,true
+armaf-club-de-nuit-intense-for-men-edp-105ml-3-6-oz-by-armaf-club-de-nuit-for-women-edp-,Armaf,Club De Nuit Intense for Men EDT 105ml (3.6oz) & Club De Nuit for Women EDP 105ml (3.6 oz) by Armaf (Value Pack),none,6,true
+ard-al-zaafaran-yara-roll-on-perfume-oil-cpo-10ml-0-34-oz-by-ard-al-zaafaran-gourmand-ac,Ard Al Zaafaran,"YARA Roll-On Perfume Oil CPO - 10ML (0.34 OZ) By Ard Al Zaafaran | Gourmand accord, Vanilla, Musk, Heliotrope, Orchid, Tangerine.",none,6,true
+lattafa-pride-nebras-affection-unisex-edp-sprays-100ml-3-4-oz-by-lattafa-pride-sensation,Lattafa Pride,"NEBRAS & AFFECTION - Unisex EDP Sprays 100ML (3.4 OZ) by Lattafa Pride, Sensational Layering Combination. (ELEGANT BUNDLE)",none,6,true
+maison-alhambra-jean-lowe-noir-jean-lowe-matiere-edp-sprays-100ml-3-4-oz-by-maison-alham,Maison Alhambra,Jean Lowe Noir & Matiere Eau de Parfum Sprays 100ml (3.4 oz) by Maison Alhambra (Value Pack),none,6,true
+lattafa-yara-fresh-hair-mist-50ml-1-7-oz-by-lattafa-experience-the-sweet-sensual-aroma,Lattafa,"YARA Fresh Hair Mist 50ML (1.7 OZ) by Lattafa, Experience the Sweet & Sensual Aroma.",none,6,true
+maison-alhambra-jean-lowe-noir-edp-spray-100ml-3-4-oz-by-maison-alhambra,Maison Alhambra,Jean Lowe Noir Eau de Parfum Spray 100ml (3.4 oz) by Maison Alhambra,none,6,true
+surrati-shaghaf-homme-cpo-30ml-1-01-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"Shaghaf Homme CPO 30ML (1.01 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-royal-musk-lychee-rose-cpo-30ml-1-01-oz-by-surrati-exotic-fragrances-for-men-wom,Surrati,"Royal Musk Lychee Rose CPO 30ML (1.01 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-legend-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,Legend Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-black-oud-cpo-30ml-1-01-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"Black Oud CPO 30ML (1.01 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+al-haramain-amber-oud-gold-edition-extreme-pure-perfume-edp-60ml-2-0-oz-by-al-haramain-l,Al Haramain,Amber Oud Gold Extreme Pure Perfume Eau de Parfum Spray 60ml (2.0 oz) by Al Haramain,none,6,true
+surrati-jazeerat-al-oud-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,Jazeerat Al Oud Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-amber-oud-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,Amber Oud Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-my-stone-edp-115ml-3-8-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"My Stone EDP 115ML (3.8 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-royal-musk-patchouli-apple-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men,Surrati,Royal Musk Patchouli Apple Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-white-oud-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,White Oud Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-mashaekh-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"Mashaekh EDP 100ML (3.4 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-white-crystal-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"White Crystal EDP 100ML (3.4 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-black-oud-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,Black Oud Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-wahage-italian-bergamot-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-wo,Surrati,"Wahage Italian Bergamot EDP 100ML (3.4 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-royal-musk-blueberry-grapes-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-me,Surrati,Royal Musk Blueberry Grapes Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-black-crystal-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"Black Crystal EDP 100ML (3.4 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-ameer-al-oud-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,Ameer Al Oud Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-royal-musk-sweet-powdery-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-w,Surrati,Royal Musk Sweet Powdery Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-shaghaf-homme-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"Shaghaf Homme EDP 100ML (3.4 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-royal-musk-lychee-rose-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-wom,Surrati,Royal Musk Lychee Rose Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+surrati-rose-tobaco-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-for-men-women,Surrati,"Rose Tobaco EDP 100ML (3.4 OZ) by SURRATI, Exotic Fragrances for Men & Women.",none,6,true
+surrati-royal-musk-pomegranate-raspberry-edp-100ml-3-4-oz-by-surrati-exotic-fragrances-f,Surrati,Royal Musk Pomegranate Raspberry Eau de Parfum Spray 100ml (3.4 oz) by Surrati,none,6,true
+maison-alhambra-salvo-for-men-edp-100ml-3-4-oz-by-maison-alhambra-warm-woody-fragrance,Maison Alhambra,Salvo Eau de Parfum Spray 100ml (3.4 oz) by Maison Alhambra,none,4,true
+lattafa-sheikh-al-shuyukh-supreme-for-unisex-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Sheikh Al Shuyukh Supreme for Unisex Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+al-rehab-almaqam-oud-for-unisex-eau-de-parfum-spray-by-al-rehab-50ml-1-7oz,Al Rehab,Almaqam Oud for Unisex Eau De Parfum Spray by Al Rehab 50ml/1.7oz,none,5,true
+maison-alhambra-vibe-for-unisex-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Vibe for Unisex Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,4,true
+arabiyat-prestige-swar-seduire-for-unisex-eau-de-parfum-spray-by-arabiyat-prestige-100ml,Arabiyat Prestige,Swar Seduire for Unisex Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+riiffs-freeze-in-flames-for-unisex-extrait-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Freeze in Flames for Unisex Extrait De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+arabiyat-prestige-al-noor-for-unisex-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4o,Arabiyat Prestige,Al Noor for Unisex Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+le-bonheur-asturi-wood-for-unisex-eau-de-parfum-spray-by-le-bonheur-perfumes-100ml-3-4oz,Le Bonheur,Asturi Wood for Unisex Eau De Parfum Spray by Le Bonheur Perfumes 100ml/3.4oz,none,6,true
+le-bonheur-amberion-elixir-for-women-eau-de-parfum-spray-by-le-bonheur-perfumes-100ml-3-,Le Bonheur,Amberion Elixir for Women Eau De Parfum Spray by Le Bonheur Perfumes 100ml/3.4oz,none,6,true
+le-bonheur-caramel-latte-for-unisex-eau-de-parfum-spray-by-le-bonheur-100ml-3-4oz,Le Bonheur,Caramel Latte for Unisex Eau De Parfum Spray by Le Bonheur 100ml/3.4oz,none,6,true
+le-bonheur-mira-coco-for-women-eau-de-parfum-spray-by-le-bonheur-100ml-3-4oz,Le Bonheur,Mira Coco for Women Eau De Parfum Spray by Le Bonheur Perfumes 100ml/3.4oz,none,6,true
+lattafa-new-york-the-city-of-dreams-for-unisex-eau-de-parfum-spray-by-lattafa-100ml-3-4o,Lattafa,New York The City of Dreams for Unisex Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+lattafa-asad-bourbon-for-men-3-piece-edp-gift-set-by-lattafa-3-4oz-edp-3-4oz-shower-gel-,Lattafa,"Asad Bourbon for Men 3 piece EDP Gift Set by Lattafa (3.4oz EDP, 3.4oz shower gel, 0.4oz travel spray)",none,6,true
+riiffs-golden-elixir-reserve-extrait-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Golden Elixir Reserve Extrait De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-golden-elixir-for-unisex-extrait-de-parfum-by-riiffs-100ml-3-4oz,RiiFFS,Golden Elixir for Unisex Extrait De Parfum by Riiffs 100ml/3.4oz,none,6,true
+armaf-beach-party-for-women-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Beach Party for Women Eau De Parfum Spray by Armaf 100ml/3.4oz,none,6,true
+ajmal-amaze-eau-de-parfum-by-ajmal-100ml-3-4-fl-oz,Ajmal,Amaze Eau De Parfum by Ajmal 100ml 3.4 FL OZ,none,6,true
+armaf-odyssey-pink-pop-for-women-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Odyssey Pink Pop for Women Eau De Parfum Spray by Armaf 100ml/3.4oz,none,6,true
+lattafa-khamrah-waha-for-unisex-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Khamrah Waha for Unisex Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+lattafa-maahir-honor-for-unisex-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Maahir Honor for Unisex Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+afnan-afnan-homme-series-discovery-set-for-men-5x2ml,Afnan,Afnan Homme Series Discovery Set for Men (5x2ml),none,1,true
+afnan-afnan-supremacy-femme-series-discovery-set-for-women-4x2ml,Afnan,Afnan Supremacy Femme Series Discovery set for Women (4x2ml),none,3,true
+afnan-afnan-supremacy-homme-series-discovery-set-for-men-5x2ml,Afnan,Afnan Supremacy Homme Series Discovery Set for Men (5x2ml),none,6,true
+afnan-turathi-blue-for-men-3-piece-gift-set-by-afnan-3oz-edp-3-4oz-shower-gel-3-4oz-afte,Afnan,"Turathi Blue for Men 3 piece Gift Set by Afnan (3oz EDP, 3.4oz shower gel, 3.4oz after shave)",none,5,true
+afnan-supremacy-not-only-intense-for-men-3-piece-gift-set-by-afnan-3-4oz-edp-5oz-after-s,Afnan,"Supremacy Not Only Intense for Men 3 piece Gift Set by Afnan (3.4oz EDP, 5oz after shave, 5oz shower gel)",none,6,true
+fragrance-world-marmara-for-unisex-extrait-de-parfum-spray-100ml-3-4oz,Fragrance World,Marmara for Unisex Extrait De Parfum Spray 100ml/3.4oz,none,6,true
+armaf-club-de-nuit-woman-extrait-de-parfum-spray-by-armaf-70ml-2-3oz,Armaf,Club De Nuit Woman Extrait De Parfum Spray by Armaf 70ml/2.3oz,none,6,true
+fragrance-world-safari-breeze-for-unisex-eau-de-parfum-spray-by-french-avenue-100ml-3-4o,Fragrance World,Safari Breeze for Unisex Eau De Parfum Spray by French Avenue 100ml/3.4oz,none,6,true
+fragrance-world-obsidian-for-unisex-extrait-de-parfum-spray-100ml-3-4oz,Fragrance World,Obsidian for Unisex Extrait De Parfum Spray by French Avenue 100ml/3.4oz,none,6,true
+armaf-odyssey-dubai-chocolat-4-piece-gift-set-3-4oz-edp-3-4oz-shower-gel-6-8oz-body-spra,Armaf,"Odyssey Dubai Chocolat 4 piece Gift Set (3.4oz EDP, 3.4oz shower gel, 6.8oz body spray, 0.34oz travel)",none,5,true
+al-haramain-amber-oud-extreme-gold-edition-for-unisex-extrait-de-parfum-by-al-haramain-6,Al Haramain,Amber Oud Extreme Gold Edition for Unisex Extrait De Parfum by Al Haramain 60ml/2.0oz,none,6,true
+orientica-victory-for-unisex-eau-de-parfum-spray-by-orientica-royal-collection-80ml-2-7o,Orientica,Victory for Unisex Eau De Parfum Spray by Orientica Royal Collection 80ml/2.7oz,none,6,true
+orientica-velvet-gold-for-unisex-eau-de-parfum-spray-by-orientica-luxury-collection-80ml,Orientica,Velvet Gold for Unisex Eau De Parfum Spray by Orientica Luxury Collection 80ml/2.7oz,none,6,true
+armaf-armaf-niche-purple-amethyst-for-women-eau-de-parfum-spray-90ml-3-0oz,Armaf,Armaf Niche Purple Amethyst for Women Eau De Parfum Spray 90ml/3.0oz,none,6,true
+armaf-art-damour-for-women-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Art D'Amour for Women Eau De Parfum Spray by Armaf 100ml/3.4oz,none,6,true
+armaf-luna-for-unisex-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Luna for Unisex Eau De Parfum Spray by Armaf 100ml/3.4oz,none,6,true
+armaf-red-sky-for-men-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Red Sky for Men Eau De Parfum Spray by Armaf 100ml/3.4oz,none,4,true
+armaf-tres-nuit-for-men-eau-de-parfum-spray-100ml-3-4oz,Armaf,Tres Nuit for Men Eau De Parfum Spray 100ml/3.4oz,none,5,true
+armaf-armaf-club-de-nuit-maleka-for-women-4-piece-gift-set-3-6oz-edp-3-4oz-lotion-8-4oz-,Armaf,"Armaf Club De Nuit Maleka for Women 4 piece Gift Set (3.6oz EDP, 3.4oz lotion, 8.4oz body spray, 0.34oz travel spray)",none,6,true
+armaf-armaf-club-de-nuit-iconic-for-men-4-piece-gift-set-3-6oz-edp-3-4oz-shower-gel-6-8o,Armaf,"Armaf Club De Nuit Iconic for Men 4 piece Gift Set (3.6oz EDP, 3.4oz shower gel, 6.8oz body spray, 0.34oz travel spray)",none,6,true
+armaf-armaf-club-de-nuit-woman-4-piece-gift-set-3-6oz-edp-3-4oz-lotion-8-4oz-body-spray-,Armaf,"Armaf Club De Nuit Woman 4 piece Gift Set (3.6oz EDP, 3.4oz lotion, 8.4oz body spray, 0.34oz travel spray)",none,2,true
+armaf-armaf-delights-yum-yum-for-women-4-piece-gift-set-3-4oz-edp-3-4oz-lotion-8-4oz-bod,Armaf,"Armaf Delights Yum Yum for Women 4 piece Gift Set (3.4oz EDP, 3.4oz lotion, 8.4oz body mist, 0.34oz travel)",none,6,true
+armaf-armaf-club-de-nuit-untold-4-piece-gift-set-3-6oz-edp-3-4oz-lotion-8-4oz-body-mist-,Armaf,"Armaf Club De Nuit Untold 4 piece Gift Set (3.6oz EDP, 3.4oz lotion, 8.4oz body mist, travel spray)",none,6,true
+afnan-9am-dive-for-unisex-eau-de-parfum-spray-by-afnan-150ml-5-07oz,Afnan,9AM Dive for Unisex Eau De Parfum Spray by Afnan 150ml/5.07oz,none,6,true
+al-wataniah-musk-dubai-air-freshener-by-al-wataniah-300-ml,Al Wataniah,Musk Dubai Air Freshener by Al Wataniah 300 ml,none,1,true
+armaf-armaf-club-de-nuit-intense-man-4-piece-gift-set-edt-105ml-body-spray-shower-gel,Armaf,Armaf Club de Nuit Intense Man 4-Piece Gift Set — EDT 105ml + Body Spray + Shower Gel,none,1,true
+orientica-royal-bleu-eau-de-parfum-spray-4pc-gift-set-by-orientica-80ml-edp-7-5ml-edp-at,Orientica,"Royal Bleu Eau De Parfum Spray 4pc Gift Set by Orientica (80ml EDP, 7.5ml EDP, Atomizer, Gift Bag)",none,6,true
+zakat-signature-shamek-royal-eau-de-parfum-spray-by-zakat-100ml-3-4oz,Zakat,Signature Shamek Royal Eau De Parfum Spray by Zakat 100ml/3.4oz,none,6,true
+zakat-rawan-rose-eau-de-parfum-spray-by-zakat-100ml-3-4oz,Zakat,Rawan Rose Eau De Parfum Spray by Zakat 100ml/3.4oz,none,6,true
+zakat-rawan-mirage-eau-de-parfum-spray-by-zakat-100ml-3-4oz,Zakat,Rawan Mirage Eau De Parfum Spray by Zakat 100ml/3.4oz,none,6,true
+zakat-signature-shamek-refine-eau-de-parfum-spray-by-zakat-100ml-3-4oz,Zakat,Signature Shamek Refine Eau De Parfum Spray by Zakat 100ml/3.4oz,none,3,true
+zakat-yazan-glory-eau-de-parfum-spray-by-zakat-100ml-3-4oz,Zakat,Yazan Glory Eau De Parfum Spray by Zakat 100ml/3.4oz,none,6,true
+al-haramain-haramain-shams-ahp-08-concentrated-perfume-oil-by-al-haramain-0-4oz,Al Haramain,Haramain Shams (AHP-08) Concentrated Perfume Oil by Al Haramain 0.4oz,none,6,true
+al-haramain-al-haramain-salsabeel-ahp-10-concentrated-perfume-oil-0-4oz,Al Haramain,Haramain Salsabeel (AHP-10) Concentrated Perfume Oil by Al Haramain 0.4oz,none,6,true
+zakat-signature-hajar-solaire-eau-de-parfum-spray-by-zakat-85ml-2-8oz,Zakat,Signature Hajar Solaire Eau De Parfum Spray by Zakat 85ml/2.8oz,none,1,true
+khalis-if-luxury-pour-femme-eau-de-parfum-spray-by-khalis-100ml-3-4oz,Khalis,If Luxury Pour Femme Eau De Parfum Spray by Khalis 100ml/3.4oz,none,3,true
+al-haramain-al-haramain-layl-concentrated-perfume-oil-12ml-0-4oz,Al Haramain,Haramain Layl (AHP-09) Concentrated Perfume Oil by Al Haramain 0.4oz,none,5,true
+al-haramain-al-haramain-ladies-amira-gold-perfume-oil-0-4-oz,Al Haramain,Al Haramain Ladies Amira Gold Perfume Oil 0.4 oz,none,6,true
+le-falcone-bonita-pour-femme-eau-de-parfum-spray-by-le-falcone-100ml-3-4oz,Le Falcone,Bonita Pour Femme Eau De Parfum Spray by Le Falcone 100ml/3.4oz,none,6,true
+dumont-nitro-pour-homme-elixir-extrait-de-parfum-spray-by-dumont-100ml-3-4oz,Dumont,Nitro Pour Homme Elixir Extrait De Parfum Spray by Dumont 100ml/3.4oz,none,6,true
+khadlaj-shahi-oud-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Shahi Oud Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+dumont-nitro-pour-homme-blue-eau-de-parfum-spray-by-dumont-100ml-3-4oz,Dumont,Nitro Pour Homme Blue Eau De Parfum Spray by Dumont 100ml/3.4oz,none,6,true
+dumont-nitro-pour-homme-white-eau-de-parfum-spray-by-dumont-100ml-3-4oz,Dumont,Nitro Pour Homme White Eau De Parfum Spray by Dumont 100ml/3.4oz,none,6,true
+al-haramain-al-haramain-musk-orchid-perfume-oil-for-unisex-0-4oz,Al Haramain,Al Haramain Musk Orchid Perfume Oil for Unisex 0.4oz,none,6,true
+paris-corner-marshmallow-blush-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Marshmallow Blush Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,3,true
+paris-corner-eshal-vanilla-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Eshal Vanilla Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+paris-corner-khair-felicity-for-women-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Khair Felicity for Women Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,4,true
+paris-corner-prodigy-noir-unisex-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Prodigy Noir Unisex Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+paris-corner-prodigy-unisex-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Prodigy Unisex Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+paris-corner-perseviron-fig-hug-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Perseviron Fig Hug Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+paris-corner-zodiac-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Zodiac Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+paris-corner-khair-peach-delulu-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Khair Peach Delulu Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,5,true
+paris-corner-indomitable-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Indomitable Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+paris-corner-fayora-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Fayora Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+emper-qafila-40-miles-eau-de-parfum-spray-by-le-chameau-emper-100ml-3-4oz,Emper,Qafila 40 Miles Eau De Parfum Spray by Le Chameau (Emper) 100ml/3.4oz,none,6,true
+emper-qafila-journey-to-heaven-eau-de-parfum-spray-by-le-chameau-emper-100ml-3-4oz,Emper,Qafila Journey to Heaven Eau De Parfum Spray by Le Chameau (Emper) 100ml/3.4oz,none,6,true
+emper-qafila-torte-eau-de-parfum-spray-by-le-chameau-emper-100ml-3-4oz,Emper,Qafila Torte Eau De Parfum Spray by Le Chameau (Emper) 100ml/3.4oz,none,6,true
+emper-qafila-choco-dubai-eau-de-parfum-spray-by-le-chameau-emper-100ml-3-4oz,Emper,Qafila Choco Dubai Eau De Parfum Spray by Le Chameau (Emper) 100ml/3.4oz,none,6,true
+emper-qafila-choco-latte-eau-de-parfum-spray-by-le-chameau-emper-100ml-3-4oz,Emper,Qafila Choco Latte Eau De Parfum Spray by Le Chameau (Emper) 100ml/3.4oz,none,6,true
+arabiyat-prestige-hypnotic-oud-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Hypnotic Oud Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+ahmed-al-maghribi-peachy-peach-extrait-de-parfum-spray-by-ahmed-al-maghribi-100ml-3-4oz,Ahmed Al Maghribi,Peachy Peach Extrait De Parfum Spray by Ahmed Al Maghribi 100ml/3.4oz,none,5,true
+paris-corner-khair-for-unisex-eau-de-parfum-spray-by-paris-corner-100ml-3-4oz,Paris Corner,Khair for Unisex Eau De Parfum Spray by Paris Corner 100ml/3.4oz,none,6,true
+orientica-rose-eclat-eau-de-parfum-spray-by-orientica-80ml-2-7oz,Orientica,Rose Eclat Eau De Parfum Spray by Orientica 80ml/2.7oz,none,6,true
+le-falcone-mirsaal-passion-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Mirsaal Passion Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,3,true
+lattafa-haakem-pure-concentrated-oil-by-lattafa-20ml-0-65oz,Lattafa,Haakem Pure Concentrated Oil by Lattafa 20ml/0.65oz,none,3,true
+le-falcone-mirsaal-valentine-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Mirsaal Valentine Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,6,true
+le-falcone-risala-autograph-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Risala Autograph Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,6,true
+le-falcone-symphony-harmony-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Symphony Harmony Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,4,true
+zakat-dahlia-eau-de-parfum-spray-by-zakat-zoghbi-100ml-3-4oz,Zakat,Dahlia Eau De Parfum Spray by Zakat Zoghbi 100ml/3.4oz,none,6,true
+zakat-ghazal-ethereal-eau-de-parfum-spray-by-zakat-zoghbi-100ml-3-4oz,Zakat,Ghazal Ethereal Eau De Parfum Spray by Zakat Zoghbi 100ml/3.4oz,none,2,true
+le-falcone-risala-forever-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Risala Forever Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,4,true
+le-falcone-hayba-majesty-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Hayba Majesty Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,6,true
+le-falcone-hayba-royality-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Hayba Royality Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,6,true
+le-falcone-mirsaal-love-letter-eau-de-parfum-spray-by-le-falcone-100ml-3-4oz,Le Falcone,Mirsaal Love Letter Eau De Parfum Spray by Le Falcone 100ml/3.4oz,none,6,true
+lattafa-amoura-pure-concentrated-oil-for-women-by-lattafa-20ml-0-65oz,Lattafa,Amoura Pure Concentrated Oil for Women by Lattafa 20ml/0.65oz,none,6,true
+zakat-lamar-sea-star-eau-de-parfum-spray-by-zakat-zoghbi-100ml-3-4oz,Zakat,Lamar Sea Star Eau De Parfum Spray by Zakat Zoghbi 100ml/3.4oz,none,6,true
+zakat-secrets-of-arabia-violet-eau-de-parfum-spray-by-zakat-zoghbi-100ml-3-4oz,Zakat,Secrets of Arabia Violet Eau De Parfum Spray by Zakat Zoghbi 100ml/3.4oz,none,6,true
+al-haramain-haramain-amber-oud-gold-edition-eau-de-parfum-spray-60ml-2-0oz,Al Haramain,Haramain Amber Oud Gold Edition Eau De Parfum Spray 60ml/2.0oz,none,6,true
+zakat-ghazal-edge-eau-de-parfum-spray-by-zakat-zoghbi-100ml-3-4oz,Zakat,Ghazal Edge Eau De Parfum Spray by Zakat Zoghbi 100ml/3.4oz,none,1,true
+zakat-pure-gold-eau-de-parfum-spray-by-zakat-zoghbi-100ml-3-4oz,Zakat,Pure Gold Eau De Parfum Spray by Zakat Zoghbi 100ml/3.4oz,none,6,true
+le-falcone-symphony-melody-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Symphony Melody Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,6,true
+le-falcone-bonita-hot-pink-eau-de-parfum-spray-by-le-falcone-100ml-3-4oz,Le Falcone,Bonita Hot Pink Eau De Parfum Spray by Le Falcone 100ml/3.4oz,none,6,true
+le-falcone-risala-for-you-eau-de-parfum-spray-by-le-falcone-niche-100ml-3-4oz,Le Falcone,Risala For You Eau De Parfum Spray by Le Falcone Niche 100ml/3.4oz,none,6,true
+grandeur-shooting-stars-eau-de-parfum-spray-by-grandeur-elite-100ml-3-4oz,Grandeur,Shooting Stars Eau De Parfum Spray by Grandeur Elite 100ml/3.4oz,none,6,true
+zakat-secrets-of-arabia-mystery-eau-de-parfum-spray-by-zakat-zoghbi-parfums-100ml-3-4oz,Zakat,Secrets of Arabia Mystery Eau De Parfum Spray by Zakat Zoghbi Parfums 100ml/3.4oz,none,2,true
+zakat-secrets-of-arabia-heaven-eau-de-parfum-spray-by-zakat-zoghbi-parfums-100ml-3-4oz,Zakat,Secrets of Arabia Heaven Eau De Parfum Spray by Zakat Zoghbi Parfums 100ml/3.4oz,none,6,true
+armaf-armaf-delights-island-bliss-eau-de-parfum-spray-100ml-3-4oz,Armaf,ARMAF Delights Island Bliss Eau De Parfum Spray 100ml/3.4oz,none,6,true
+khadlaj-nafais-magrib-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Nafais Magrib Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,4,true
+khadlaj-shiyaaka-snow-special-edition-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Shiyaaka Snow Special Edition Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-mocha-latte-extrait-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Mocha Latte Extrait De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-zayaan-gold-eau-de-parfum-spray-for-men-by-khadlaj-100ml-3-4oz,Khadlaj,Zayaan Gold Eau De Parfum Spray for Men by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-sawaar-vanille-blanc-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Sawaar Vanille Blanc Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-titan-eau-de-parfum-spray-for-men-by-khadlaj-100ml-3-4oz,Khadlaj,Titan Eau De Parfum Spray for Men by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-sara-eau-de-parfum-spray-for-women-by-khadlaj-100ml-3-4oz,Khadlaj,Sara Eau De Parfum Spray for Women by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-mansion-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Mansion Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,5,true
+khadlaj-biscotti-date-toffee-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Biscotti Date Toffee Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+khadlaj-panache-angel-dust-extrait-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Panache Angel Dust Extrait De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+afnan-9pm-night-out-extrait-de-parfum-spray-by-afnan-100ml-3-4oz,Afnan,9PM Night Out Extrait De Parfum Spray by Afnan 100ml/3.4oz,none,6,true
+khadlaj-biscotti-caramel-pop-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Biscotti Caramel Pop Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,2,true
+khadlaj-biscotti-melon-misk-eau-de-parfum-spray-by-khadlaj-100ml-3-4oz,Khadlaj,Biscotti Melon Misk Eau De Parfum Spray by Khadlaj 100ml/3.4oz,none,6,true
+arabiyat-prestige-coconut-chiffon-arabiyat-sugar-eau-de-parfum-spray-by-arabiyat-prestig,Arabiyat Prestige,Coconut Chiffon (Arabiyat Sugar) Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,4,true
+arabiyat-prestige-matcha-latte-arabiyat-sugar-eau-de-parfum-spray-by-arabiyat-prestige-1,Arabiyat Prestige,Matcha Latte (Arabiyat Sugar) Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-french-vanilla-latte-eau-de-parfum-spray-arabiyat-sugar-by-arabiyat-pr,Arabiyat Prestige,French Vanilla Latte (Arabiyat Sugar) Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-marshmallow-musk-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Marshmallow Musk Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,4,true
+arabiyat-prestige-blueberry-musk-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Blueberry Musk Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,5,true
+arabiyat-prestige-lychee-musk-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Lychee Musk Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-cherry-musk-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Cherry Musk Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-pear-musk-eau-de-parfum-spray-by-arabiyat-prestige-3-4oz-100ml,Arabiyat Prestige,Pear Musk Eau De Parfum Spray by Arabiyat Prestige 3.4oz/100ml,none,6,true
+arabiyat-prestige-hypnotic-amber-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Hypnotic Amber Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-hypnotic-vanilla-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Hypnotic Vanilla Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-nyla-eau-de-parfum-spray-by-arabiyat-prestige-80ml-2-7oz,Arabiyat Prestige,Nyla Eau De Parfum Spray by Arabiyat Prestige 80ml/2.7oz,none,6,true
+arabiyat-prestige-nyla-vani-elle-eau-de-parfum-spray-by-arabiyat-prestige-80ml-2-7oz,Arabiyat Prestige,Nyla Vani-Elle Eau De Parfum Spray by Arabiyat Prestige 80ml/2.7oz,none,6,true
+armaf-club-de-nuit-bling-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Club De Nuit Bling Eau De Parfum Spray by Armaf 100ml/3.4oz,none,3,true
+lattafa-angham-second-song-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Angham Second Song Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+rasasi-hawas-london-unisex-eau-de-parfum-spray-by-rasasi-100ml-3-4oz,Rasasi,Hawas London for Him Eau De Parfum Spray by Rasasi 100ml/3.4oz,none,6,true
+banafa-for-oud-banafa-for-oud-maamoul-alkhanjer-250-grm,Banafa for Oud,Banafa For Oud Maamoul Alkhanjer - 250 grm,none,3,true
+khalis-khalis-niche-collection-layan-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Layan Eau De Parfum Spray 100ml/3.4oz,none,6,true
+reef-perfumes-reef-force-eau-de-parfum-spray-for-unisex-200ml-6-7oz,Reef Perfumes,Reef Force Eau De Parfum Spray for Unisex 200ml/6.7oz,none,4,true
+rasasi-hawas-for-him-malibu-eau-de-parfum-spray-by-rasasi-100ml-3-38oz,Rasasi,Hawas for Him Malibu Eau De Parfum Spray by Rasasi 100ml/3.38oz,none,6,true
+maison-alhambra-luxe-street-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Luxe Street Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+al-haramain-haramain-amber-oud-ultra-violet-eau-de-parfum-by-al-haramain-60ml-2oz,Al Haramain,Haramain Amber Oud Ultra Violet Eau De Parfum by Al Haramain 60ml/2oz,none,6,true
+al-haramain-haramain-amber-oud-white-edition-eau-de-parfum-spray-by-al-haramain-100ml-3-,Al Haramain,Haramain Amber Oud White Edition Eau De Parfum Spray by Al Haramain 100ml/3.4oz,none,6,true
+lattafa-ansaam-gold-3-piece-perfume-gift-set-by-lattafa-pride,Lattafa,Ansaam Gold 3-piece Perfume Gift Set by Lattafa Pride,none,6,true
+maison-alhambra-luxe-nightlife-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Luxe Nightlife Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+riiffs-areebah-extrait-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Areebah Extrait De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-momento-extrait-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Momento Extrait De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-exclusive-prive-gold-eau-de-parfum-spray-by-riiffs-80ml-2-7oz,RiiFFS,Exclusive Prive Gold Eau De Parfum Spray by Riiffs 80ml/2.7oz,none,6,true
+riiffs-exclusive-prive-pink-eau-de-parfum-spray-by-riiffs-80ml-2-7oz,RiiFFS,Exclusive Prive Pink Eau De Parfum Spray by Riiffs 80ml/2.7oz,none,6,true
+ajmal-musc-sensuel-eau-de-parfum-spray-by-ajmal-100ml-3-4oz,Ajmal,Musc Sensuel Eau De Parfum Spray by Ajmal 100ml/3.4oz,none,4,true
+al-haramain-twin-flower-concentrated-perfume-oil-by-al-haramain-15ml-0-5oz,Al Haramain,Twin Flower Concentrated Perfume Oil by Al Haramain 15ml/0.5oz,none,6,true
+afnan-ward-al-usshaq-concentrated-perfume-oil-by-afnan-20ml,Afnan,Ward Al Usshaq Concentrated Perfume Oil by Afnan 20ml,none,6,true
+arabiyat-toffee-ganache-eau-de-parfum-spray-by-arabiyat-sugar-100ml-3-4oz,Arabiyat,Toffee Ganache Eau De Parfum Spray by Arabiyat Sugar 100ml/3.4oz,none,4,true
+arabiyat-chocolate-ganache-eau-de-parfum-spray-by-arabiyat-sugar-100ml-3-4oz,Arabiyat,Chocolate Ganache Eau De Parfum Spray by Arabiyat Sugar 100ml/3.4oz,none,6,true
+dumont-nitro-pour-homme-intense-eau-de-parfum-spray-by-dumont-100ml-3-4oz,Dumont,Nitro Pour Homme Intense Eau De Parfum Spray by Dumont 100ml/3.4oz,none,6,true
+nusuk-safa-for-women-eau-de-parfum-spray-by-nusuk-100ml-3-4oz,Nusuk,Safa for Women Eau De Parfum Spray by Nusuk 100ml/3.4oz,none,6,true
+nusuk-sama-for-men-eau-de-parfum-spray-by-nusuk-100ml-3-4oz,Nusuk,Sama for Men Eau De Parfum Spray by Nusuk 100ml/3.4oz,none,6,true
+nusuk-fawah-midnight-edition-eau-de-parfum-spray-by-nusuk-80ml-2-7oz,Nusuk,Fawah Midnight Edition Eau De Parfum Spray by Nusuk 80ml/2.7oz,none,6,true
+nusuk-falak-for-unisex-eau-de-parfum-spray-by-nusuk-100ml-3-4oz,Nusuk,Falak for Unisex Eau De Parfum Spray by Nusuk 100ml/3.4oz,none,4,true
+nusuk-saher-extrait-de-parfum-spray-by-nusuk-100ml-3-4oz,Nusuk,Saher Extrait De Parfum Spray by Nusuk 100ml/3.4oz,none,6,true
+riiffs-prive-blue-eau-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Prive Blue Eau De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-seasons-rise-for-unisex-eau-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Seasons Rise for Unisex Eau De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-seasons-drift-for-women-eau-de-parfum-spray-by-riiffs-perfumes-100ml-3-4oz,RiiFFS,Seasons Drift for Women Eau De Parfum Spray by Riiffs Perfumes 100ml/3.4oz,none,5,true
+arabiyat-prestige-la-di-da-for-her-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,La-Di-Da for Her Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+riiffs-prive-platinum-eau-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Prive Platinum Eau De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-fleurie-violette-eau-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Fleurie Violette Eau De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-freeze-extrait-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Freeze Extrait De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-prive-noir-eau-de-parfum-spray-by-riiffs-100ml-3-4oz,RiiFFS,Prive Noir Eau De Parfum Spray by Riiffs 100ml/3.4oz,none,6,true
+riiffs-fleurie-emerald-eau-de-parfum-spray-by-riiffs-perfumes-100ml-3-4oz,RiiFFS,Fleurie Emerald Eau De Parfum Spray by Riiffs Perfumes 100ml/3.4oz,none,6,true
+riiffs-zenith-extrait-de-parfum-spray-by-riiffs-perfumes-100ml-3-4oz,RiiFFS,Zenith Extrait De Parfum Spray by Riiffs Perfumes 100ml/3.4oz,none,6,true
+riiffs-prive-rose-eau-de-parfum-spray-by-riiffs-perfumes-100ml-3-4oz,RiiFFS,Prive Rose Eau De Parfum Spray by Riiffs Perfumes 100ml/3.4oz,none,5,true
+lattafa-lattafa-pride-5-x-20ml-eau-de-parfum-spray-mini-gift-set-no-5,Lattafa,Lattafa Pride 5 x 20ml Eau De Parfum Spray Mini Gift Set No. 5,none,5,true
+lattafa-lattafa-5-x-20ml-eau-de-parfum-spray-mini-gift-set-no-1,Lattafa,Lattafa 5 x 20ml Eau De Parfum Spray Mini Gift Set No. 1,none,6,true
+lattafa-lattafa-pride-5-x-20ml-eau-de-parfum-spray-mini-gift-set-no-3,Lattafa,Lattafa Pride 5 x 20ml Eau De Parfum Spray Mini Gift Set No. 3,none,6,true
+lattafa-lattafa-pride-5-x-20ml-eau-de-parfum-spray-mini-gift-set-no-2,Lattafa,Lattafa Pride 5 x 20ml Eau De Parfum Spray Mini Gift Set No. 2,none,2,true
+arabiyat-prestige-la-di-da-for-him-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,La-Di-Da for Him Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-lutfah-first-love-eau-de-parfum-spray-by-arabiyat-prestige-80ml-2-7oz,Arabiyat Prestige,Lutfah First Love Eau De Parfum Spray by Arabiyat Prestige 80ml/2.7oz,none,6,true
+arabiyat-prestige-marwa-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Marwa Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-uhud-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Uhud Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+arabiyat-prestige-safa-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz,Arabiyat Prestige,Safa Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz,none,6,true
+lattafa-lattafa-pride-5-x-20ml-eau-de-parfum-spray-mini-gift-set-no-4,Lattafa,Lattafa Pride 5 x 20ml Eau De Parfum Spray Mini Gift Set No.4,none,3,true
+hamidi-mera-concentrated-perfume-oil-by-hamidi-20ml,Hamidi,Mera Concentrated Perfume Oil by Hamidi 20ml,none,6,true
+khalis-khalis-luxury-collection-resolute-silver-pour-femme-eau-de-parfum-100ml-3-4oz,Khalis,Khalis Luxury Collection - Resolute Silver Pour Femme Eau De Parfum 100ml/3.4oz,none,4,true
+al-haramain-sama-concentrated-perfume-oil-by-al-haramain-15ml,Al Haramain,Sama Concentrated Perfume Oil by Al Haramain 15ml,none,4,true
+afnan-romana-concentrated-perfume-oil-by-afnan-20ml,Afnan,Romana Concentrated Perfume Oil by Afnan 20ml,none,6,true
+afnan-ruby-rose-concentrated-perfume-oil-by-afnan-12ml,Afnan,Ruby Rose Concentrated Perfume Oil by Afnan 12ml,none,6,true
+afnan-supreme-musk-concentrated-perfume-oil-by-afnan-20ml,Afnan,Supreme Musk Concentrated Perfume Oil by Afnan 20ml,none,5,true
+afnan-naema-concentrated-perfume-oil-by-afnan-12ml,Afnan,Naema Concentrated Perfume Oil by Afnan 12ml,none,6,true
+afnan-sultanah-concentrated-perfume-oil-by-afnan-25ml,Afnan,Sultanah Concentrated Perfume Oil by Afnan 25ml,none,6,true
+afnan-razaan-concentrated-perfume-oil-by-afnan-12ml,Afnan,Razaan Concentrated Perfume Oil by Afnan 12ml,none,6,true
+khalis-khalis-niche-collection-hadara-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Hadara Eau De Parfum Spray 100ml/3.4oz,none,6,true
+khalis-khalis-niche-collection-nai-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Nai Eau De Parfum Spray 100ml/3.4oz,none,6,true
+khalis-khalis-mashaeir-niche-collection-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Mashaeir Eau De Parfum Spray 100ml/3.4oz,none,5,true
+khalis-khalis-kayan-niche-collection-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Kayan Eau De Parfum Spray 100ml/3.4oz,none,3,true
+reef-perfumes-pure-fruity-eau-de-parfum-spray-by-reef-perfumes-150ml,Reef Perfumes,Pure Fruity Eau De Parfum Spray by Reef Perfumes 150ml,none,6,true
+khalis-khalis-fabulous-rouge-luxury-collection-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Luxury Collection - Fabulous Rouge Eau De Parfum Spray 100ml/3.4oz,none,5,true
+afnan-noor-al-shams-concentrated-perfume-oil-by-afnan-20ml,Afnan,Noor Al Shams Concentrated Perfume Oil by Afnan 20ml,none,6,true
+khalis-khalis-lorene-niche-collection-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Lorene Eau De Parfum Spray 100ml/3.4oz,none,5,true
+reef-perfumes-obaiah-arabs-collection-eau-de-parfum-spray-by-reef-perfumes-100ml-3-4oz,Reef Perfumes,Obaiah Arabs Collection Eau De Parfum Spray by Reef Perfumes 100ml/3.4oz,none,1,true
+reef-perfumes-tiffany-summer-fresh-musk-for-unisex-eau-de-parfum-spray-by-reef-perfumes-,Reef Perfumes,Tiffany Summer Fresh Musk for Unisex Eau De Parfum Spray by Reef Perfumes 100ml/3.4oz,none,5,true
+maison-alhambra-narissa-et-moi-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Narissa Et Moi Eau De Parfum spray by Maison Alhambra 100ml/3.4oz,none,6,true
+maison-alhambra-avant-ruby-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Avant Ruby Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+maison-alhambra-flower-addiction-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Flower Addiction Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+khalis-khalis-niche-collection-rumor-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Rumor Eau De Parfum Spray 100ml/3.4oz,none,6,true
+maison-alhambra-opera-rouge-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Opera Rouge Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+fragrance-world-proud-of-you-oud-eau-de-parfum-spray-by-fragrance-world-100ml-3-4oz,Fragrance World,Proud of You Oud Eau De Parfum Spray by Fragrance World 100ml/3.4oz,none,6,true
+afnan-tiramisu-smores-eau-de-parfum-spray-by-zimaya-afnan-100ml-3-4oz,Afnan,Tiramisu S'mores Eau De Parfum Spray by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+hamidi-thuraya-concentrated-perfume-oil-by-hamidi-20ml,Hamidi,Thuraya Concentrated Perfume Oil by Hamidi 20ml/0.67oz,none,6,true
+rasasi-hawas-kobra-for-men-eau-de-parfum-spray-by-rasasi-100ml-3-4-oz,Rasasi,Hawas Kobra for Men Eau De Parfum Spray by Rasasi 100ml/3.4 oz,none,6,true
+khalis-khalis-niche-collection-hala-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Hala Eau De Parfum Spray 100ml/3.4oz,none,6,true
+maison-alhambra-imperium-eau-de-parfum-spray-unisex-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Imperium Eau De Parfum Spray Unisex by Maison Alhambra 100ml/3.4oz,none,6,true
+al-haramain-sultan-concentrated-perfume-oil-by-al-haramain-0-4oz,Al Haramain,Sultan Concentrated Perfume Oil by Al Haramain 0.4oz,none,6,true
+khalis-khalis-niche-collection-rose-cherry-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Niche Collection - Rose & Cherry Eau De Parfum Spray 100ml/3.4oz,none,6,true
+reef-perfumes-reef-42-eau-de-parfum-spray-for-women-by-reef-perfumes-100ml-3-4oz,Reef Perfumes,Reef 42 Eau De Parfum Spray for Women by Reef Perfumes 100ml/3.4oz,none,5,true
+khalis-khalis-rouge-luxury-collection-eau-de-parfum-spray-100ml-3-4oz,Khalis,Khalis Rouge Luxury Collection Eau De Parfum Spray 100ml/3.4oz,none,6,true
+maison-alhambra-victoria-flower-rosa-lilium-eau-de-parfum-spray-by-maison-alhambra-100ml,Maison Alhambra,Victoria Flower Rosa Lilium Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+maison-alhambra-victorioso-legacy-eau-de-parfum-spray-by-maison-alhambra-100ml-3-4oz,Maison Alhambra,Victorioso Legacy Eau De Parfum Spray by Maison Alhambra 100ml/3.4oz,none,6,true
+khalis-khalis-sharqiyat-collection-fakhar-al-khaleej-eau-de-parfum-100ml-3-4oz,Khalis,Khalis Sharqiyat Collection - Fakhar Al Khaleej Eau De Parfum 100ml/3.4oz,none,6,true
+rasasi-mushreqah-concentrated-perfume-oil-by-rasasi-15ml-0-5oz,Rasasi,Mushreqah Concentrated Perfume Oil by Rasasi 15ml/0.5oz,none,6,true
+hamidi-lateen-unisex-concentrated-perfume-oil-by-hamidi-20ml-0-67oz,Hamidi,Lateen Unisex Concentrated Perfume Oil by Hamidi 20ml/0.67oz,none,5,true
+khalis-khalis-lovely-peach-eternal-collection-eau-de-parfum-spray-100ml-3-3oz,Khalis,Khalis Lovely Peach Eternal Collection Eau De Parfum Spray 100ml/3.3oz,none,6,true
+khalis-khalis-sweet-cherry-eternal-collection-eau-de-parfum-spray-100ml-3-3oz,Khalis,Khalis Sweet Cherry Eternal Collection Eau De Parfum Spray 100ml/3.3oz,none,6,true
+maison-alhambra-mysterious-amber-eau-de-parfum-by-maison-alhambra-80ml-2-7oz,Maison Alhambra,Mysterious Amber Eau De Parfum by Maison Alhambra 80ml/2.7oz,none,5,true
+hamidi-afraa-unisex-concentrated-perfume-oil-by-hamidi-20ml-0-67oz,Hamidi,Afraa Unisex Concentrated Perfume Oil by Hamidi 20ml/0.67oz,none,6,true
+al-haramain-sheikha-unisex-perfume-oil-by-al-haramain-12ml-0-4-oz,Al Haramain,Sheikha Unisex Perfume Oil by Al Haramain 12ml/0.4 oz,none,6,true
+lattafa-ajwad-perfumed-spray-by-lattafa-200ml-6-67fl-oz,Lattafa,Ajwad Perfumed Spray by Lattafa 200ml/6.67fl oz,none,6,true
+lattafa-vintage-radio-perfumed-spray-by-lattafa-200ml-6-67fl-oz,Lattafa,Vintage Radio Perfumed Spray by Lattafa 200ml/6.67fl oz,none,5,true
+lattafa-qaed-al-fursan-perfumed-spray-by-lattafa-200ml-6-67fl-oz,Lattafa,Qaed Al Fursan Perfumed Spray by Lattafa 200ml/6.67fl oz,none,6,true
+armaf-club-de-nuit-intense-man-4pc-gift-set-by-armaf,Armaf,Club De Nuit Intense Man 4pc Gift Set by Armaf,none,6,true
+armaf-club-de-nuit-4pc-gift-set-for-women-by-armaf,Armaf,Club De Nuit 4pc Gift Set for Women by Armaf,none,6,true
+afnan-9pm-mens-3pcs-edp-gift-set-fragrances-by-afnan,Afnan,9PM Men's 3pcs EDP Gift Set Fragrances by Afnan,none,6,true
+emper-discovery-4pc-unisex-gift-set-by-emper,Emper,Discovery 4pc Unisex Gift Set by Emper,none,2,true
+dumont-nitro-pour-homme-8pc-mini-set-collection-by-dumont,Dumont,Nitro Pour Homme 8pc Mini Set Collection by Dumont,none,1,true
+armaf-odyssey-mandarin-sky-eau-de-parfum-spray-by-armaf-100ml-3-4oz,Armaf,Odyssey Mandarin Sky Eau De Parfum Spray by Armaf 100ml/3.4oz,none,6,true
+lattafa-badee-al-oud-sublime-gift-set-by-lattafa,Lattafa,Bade'e Al Oud Sublime Gift set by Lattafa,none,6,true
+lattafa-badee-al-oud-oud-for-glory-gift-set-by-lattafa,Lattafa,Bade'e Al Oud Oud For Glory Gift Set by Lattafa,none,5,true
+lattafa-badee-al-oud-collection-mini-gift-set-5-x-5ml-by-lattafa,Lattafa,Badee Al Oud Collection Mini Gift Set (5 x 5ml) by Lattafa,none,6,true
+lattafa-nebras-elixir-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Nebras Elixir Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,3,true
+afnan-sharaf-concentrated-perfume-oil-by-zimaya-afnan-20ml,Afnan,Sharaf Concentrated Perfume Oil by Zimaya (Afnan) 20ml,none,4,true
+afnan-bait-al-bakhoor-razji-concentrated-perfume-oil-by-afnan-12ml,Afnan,Bait Al Bakhoor Razji Concentrated Perfume Oil by Afnan 12ml,none,4,true
+afnan-al-maha-silver-concentrated-perfume-oil-by-zimaya-afnan-20ml,Afnan,Al Maha Silver Concentrated Perfume Oil by Zimaya (Afnan) 20ml,none,4,true
+afnan-pride-my-oud-eau-de-parfum-spray-by-rue-broca-afnan-100ml-3-4oz,Afnan,Pride My Oud Eau De Parfum Spray by Rue Broca (Afnan) 100ml/3.4oz,none,6,true
+afnan-nojoum-concentrated-perfume-oil-by-zimaya-afnan-18ml,Afnan,Nojoum Concentrated Perfume Oil by Zimaya (Afnan) 18ml,none,6,true
+afnan-pure-musk-eau-de-parfum-spray-by-afnan-100ml-3-4oz,Afnan,Pure Musk Eau De Parfum Spray by Afnan 100ml/3.4oz,none,3,true
+afnan-hooked-pour-femme-eau-de-parfum-spray-by-rue-broca-afnan-100ml-3-4oz,Afnan,Hooked Pour Femme Eau De Parfum Spray by Rue Broca (Afnan) 100ml/3.4oz,none,6,true
+afnan-al-maha-gold-concentrated-perfume-oil-by-zimaya-afnan-20ml,Afnan,Al Maha Gold Concentrated Perfume Oil by Zimaya (Afnan) 20ml,none,6,true
+afnan-silver-musk-concentrated-perfume-oil-by-afnan-15ml,Afnan,Silver Musk Concentrated Perfume Oil by Afnan 15ml,none,1,true
+afnan-hooked-pour-homme-azure-eau-de-parfum-spray-by-rue-broca-afnan-100ml-3-4oz,Afnan,Hooked Pour Homme Azure Eau De Parfum Spray by Rue Broca (Afnan) 100ml/3.4oz,none,6,true
+lattafa-asad-5th-anniversary-gift-set-for-men-by-lattafa-100ml-3-4oz,Lattafa,Asad 5th Anniversary Gift Set for Men by Lattafa 100ml/3.4oz,none,6,true
+dumont-nitro-pour-homme-eau-de-parfum-spray-by-dumont-100ml-3-4oz,Dumont,Nitro Pour Homme Eau De Parfum Spray by Dumont 100ml/3.4oz,none,6,true
+lattafa-art-of-universe-eau-de-parfum-spray-by-lattafa-pride-100ml-3-4oz,Lattafa,Art of Universe Eau De Parfum Spray by Lattafa Pride 100ml/3.4oz,none,6,true
+lattafa-layaan-eau-de-parfum-spray-by-lattafa-75ml-2-53oz,Lattafa,Layaan Eau De Parfum Spray by Lattafa 75ml/2.53oz,none,6,true
+lattafa-sherif-for-men-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Sherif for Men Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+orientica-orientica-amber-rouge-luxury-collection-eau-de-parfum-spray-80ml-2-7oz,Orientica,Orientica Amber Rouge Luxury Collection Eau De Parfum Spray 80ml/2.7oz,none,6,true
+rasasi-hawas-fire-for-him-eau-de-parfum-by-rasasi-100ml-3-38oz,Rasasi,Hawas Fire for Him Eau De Parfum by Rasasi 100ml/3.38oz,none,3,true
+lattafa-fakhar-platin-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Fakhar Platin Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+lattafa-mohra-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Mohra Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+lattafa-najdia-intense-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Najdia Intense Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+afnan-ghayath-eau-de-parfum-spray-by-zimaya-afnan-100ml-3-4oz,Afnan,Ghayath Eau De Parfum Spray by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-rawaan-eau-de-parfum-spray-by-zimaya-afnan-100ml-3-4oz,Afnan,Rawaan Eau De Parfum Spray by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-inara-black-eau-de-parfum-spray-by-afnan-100ml-3-4oz,Afnan,Inara Black Eau De Parfum Spray by Afnan 100ml/3.4oz,none,5,true
+afnan-noor-jazz-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Noor Jazz Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-noor-oud-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Noor Oud Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-siada-nova-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Siada Nova Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-musk-is-great-extrait-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Musk is Great Extrait De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-vigour-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Vigour Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+lattafa-rave-rage-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Rave Rage Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+lattafa-opulent-dubai-eau-de-parfum-spray-by-lattafa-100ml-3-4oz,Lattafa,Opulent Dubai Eau De Parfum Spray by Lattafa 100ml/3.4oz,none,6,true
+lattafa-ana-abiyedh-scarlet-i-am-white-eau-de-parfum-spray-by-lattafa-60ml,Lattafa,Ana Abiyedh Scarlet (I Am White) Eau De Parfum Spray By Lattafa 60ml,none,6,true
+afnan-bouquet-red-eau-de-parfum-spray-by-zimaya-afnan-100ml-3-4oz,Afnan,Bouquet Red Eau De Parfum Spray by Zimaya (Afnan) 100ml/3.4oz,none,4,true
+afnan-happy-oud-extrait-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Happy Oud Extrait De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-reserved-oud-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Reserved Oud Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-9am-pour-femme-by-afnan-4-piece-gift-set-for-women,Afnan,9AM Pour Femme by Afnan 4 Piece Gift Set for Women,none,4,true
+lattafa-yara-elixir-eau-de-perfume-by-lattafa-100ml-3-4oz,Lattafa,Yara Elixir Eau De Perfume by Lattafa 100ml/3.4oz,none,6,true
+afnan-evolution-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Evolution Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-treasure-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Treasure Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-zukhruf-black-eau-de-parfum-by-zimaya-afnan-100ml-3-4oz,Afnan,Zukhruf Black Eau De Parfum by Zimaya (Afnan) 100ml/3.4oz,none,6,true
+afnan-afnan-romansia-concentrated-perfume-oil-20ml,Afnan,"Afnan Romansia Concentrated Perfume Oil, 20ml",none,6,true
+dumont-nitro-red-pour-homme-eau-de-parfume-by-dumont-paris-100ml-3-4oz,Dumont,Nitro Red pour Homme Eau de Parfume by Dumont Paris 100ml/3.4oz,none,6,true
+rasasi-hawas-atlantis-eau-de-parfum-for-men-by-rasasi-100ml-3-38oz,Rasasi,Hawas Atlantis Eau De Parfum for Men by Rasasi 100ml/3.38oz,none,6,true
+orientica-orientica-royal-collection-noble-eau-de-parfum-unisex-2-7oz,Orientica,Orientica Royal Collection Noble Eau De Parfum (Unisex) 2.7oz,none,6,true
+rasasi-hawas-viper-eau-de-parfum-for-men-by-rasasi-100ml-3-38oz,Rasasi,Hawas Viper Eau De Parfum for Men by Rasasi 100ml/3.38oz,none,6,true
+lattafa-ameerat-al-arab-prive-rose-by-lattafa-200ml-6-67oz,Lattafa,Ameerat Al Arab Prive Rose Perfumed Spray by Lattafa 200ml/6.67oz,none,6,true
+lattafa-ameerat-al-arab-perfumed-spray-by-lattafa-200ml-6-67oz,Lattafa,Ameerat Al Arab Perfumed Spray by Lattafa 200ml/6.67oz,none,4,true
+lattafa-yara-moi-perfumed-spray-by-lattafa-200ml-6-67oz,Lattafa,Yara Moi Perfumed Spray by Lattafa 200ml/6.67oz,none,6,true
+lattafa-mayar-perfumed-spray-by-lattafa-200ml-6-67oz,Lattafa,Mayar Perfumed Spray by Lattafa 200ml/6.67oz,none,5,true
+ard-al-zaafaran-dirham-perfumed-spray-by-ard-al-zaafaran-200ml-6-67oz,Ard Al Zaafaran,Dirham Perfumed Spray by Ard Al Zaafaran 200ml/6.67oz,none,3,true
+armaf-odyssey-dubai-chocolat-gourmand-edition-eau-de-parfum-by-armaf-60-ml-2-02fl-oz,Armaf,Odyssey Dubai Chocolat Gourmand Edition Eau De Parfum By Armaf 60 ML 2.02FL OZ,none,5,true
+fragrance-world-atlantis-extrait-eau-de-parfum-by-french-avenue-100ml-3-4oz,Fragrance World,Atlantis Extrait Eau De Parfum by French Avenue 100ml/3.4oz,none,3,true
+lattafa-yara-5th-anniversary-edition-gift-set-for-women-by-lattafa-2pcs-x-100ml,Lattafa,Yara 5th Anniversary Edition Gift Set for Women by Lattafa 2pcs x 100ml,none,6,true
+khadlaj-khadlaj-unisex-la-fede-aura-manga-splash-edp-3-4-oz,Khadlaj,Khadlaj Unisex La Fede Aura Manga Splash EDP 3.4 oz,none,6,true
+emper-emper-captcha-36-eau-de-parfum-spray-100ml-3-4oz,Emper,Emper Captcha 36 Eau De Parfum Spray 100ml/3.4oz,none,6,true
+emper-emper-stallion-53-eau-de-parfum-spray-100ml-3-4oz,Emper,Emper Stallion 53 Eau De Parfum Spray 100ml/3.4oz,none,6,true
+khadlaj-lamaar-wijdaan-air-freshener-300ml-by-khadlaj,Khadlaj,Lamaar Wijdaan Air Freshener 300ml by Khadlaj,none,2,true
+khadlaj-lamaar-asrar-air-freshener-300ml-by-khadlaj,Khadlaj,Lamaar Asrar Air Freshener 300ml by Khadlaj,none,6,true
+khadlaj-lamaar-lamsa-air-freshener-300ml-by-khadlaj,Khadlaj,Lamaar Lamsa Air Freshener 300ml by Khadlaj,none,6,true
+khadlaj-lamaar-dalaa-air-freshener-300ml-by-khadlaj,Khadlaj,Lamaar Dala'a Air Freshener 300ml by Khadlaj,none,6,true
+khadlaj-lamaar-royal-air-freshener-300ml-by-khadlaj,Khadlaj,Lamaar Royal Air Freshener 300ml by Khadlaj,none,5,true
+khadlaj-lamaar-jazaab-air-freshener-300ml-by-khadlaj,Khadlaj,Lamaar Jazaab Air Freshener 300ml by Khadlaj,none,6,true
+lattafa-dynasty-eau-de-parfum-by-lattafa-100ml-3-4oz,Lattafa,Dynasty Eau De Parfum by Lattafa 100ml/3.4oz,none,3,true
+fragrance-world-veneno-scarlet-extrait-de-parfum-by-french-avenue-100ml-3-4oz,Fragrance World,Veneno Scarlet Extrait De Parfum by French Avenue 100ml/3.4oz,none,6,true
+fragrance-world-amber-empire-extrait-de-parfum-by-french-avenue-100ml-3-4oz,Fragrance World,Amber Empire Extrait De Parfum by French Avenue 100ml/3.4oz,none,6,true
+rasasi-hawas-elixir-eau-de-parfum-spray-for-men-by-rasasi-3-4-oz,Rasasi,Hawas Elixir Eau De Parfum Spray for Men by Rasasi 3.4 oz,none,6,true
+armaf-armaf-orchestra-legato-lux-eau-de-parfum-2-7oz-80ml,Armaf,ARMAF Orchestra Legato Lux Eau De Parfum 2.7oz/80ml,none,1,true
+armaf-armaf-seine-amour-belvico-eau-de-parfum-3-4oz-100ml,Armaf,ARMAF Seine Amour Belvico Eau De Parfum 3.4oz/100ml,none,1,true
+armaf-armaf-club-de-nuit-precieux-iv-eau-de-parfum-1-85fl-oz-55ml,Armaf,ARMAF Club De Nuit Precieux IV Eau De Parfum 1.85fl oz/55ml,none,6,true
+armaf-armaf-delights-island-breeze-eau-de-parfum-unisex-3-4oz-100ml,Armaf,"ARMAF Delights Island Breeze Eau de Parfum, Unisex, 3.4oz/100ml",none,6,true
+armaf-flavia-armaf-lumine-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Lumine Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-diamant-noir-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Diamant Noir Eau De Parfum Spray 3.4oz,none,5,true
+armaf-flavia-armaf-coral-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Coral Eau de Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-ember-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Ember Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-kissme-for-women-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Kissme For Women Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-ampario-pour-femme-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Ampario Pour Femme Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-rouge-pour-femme-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Rouge Pour Femme Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-rose-oud-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Rose & Oud Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-solidos-pour-femme-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Solidos Pour Femme Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-millard-pour-femme-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Millard Pour Femme Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-excellus-next-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Excellus Next Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-charming-lady-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Charming Lady Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-tangy-cherry-eau-de-parfum-spray-3-0oz,Armaf,Flavia ARMAF Tangy Cherry Eau De Parfum Spray 3.0oz,none,6,true
+armaf-flavia-armaf-cherry-delight-eau-de-parfum-spray-3-0oz,Armaf,Flavia ARMAF Cherry Delight Eau De Parfum Spray 3.0oz,none,6,true
+armaf-flavia-armaf-cherry-crush-eau-de-parfum-spray-3-0oz,Armaf,Flavia ARMAF Cherry Crush Eau De Parfum Spray 3.0oz,none,6,true
+armaf-flavia-armaf-viking-pour-femme-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Viking Pour Femme Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-platinum-pour-homme-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Platinum Pour Homme Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-peach-honey-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Peach Honey Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-mega-woman-eau-de-parfum-spray-3-4oz,Armaf,Flavia ARMAF Mega Woman Eau De Parfum Spray 3.4oz,none,6,true
+armaf-flavia-armaf-cygnus-pour-femme-for-women-eau-de-parfum-spray-3-4oz,Armaf,"Flavia ARMAF Cygnus Pour Femme for Women Eau de Parfum Spray, 3.4oz",none,6,true
+ard-al-zaafaran-bakhoor-heibah-40-grm-ard-al-zaafaran,Ard Al Zaafaran,Bakhoor Heibah 40 grm. – Ard Al Zaafaran,none,6,true
+armaf-armaf-perle-dor-eau-de-parfum-75ml-2-5fl-oz,Armaf,Armaf Perle D'or Eau De Parfum 75ml/2.5fl oz,none,6,true
+armaf-armaf-topaz-malaky-mosaic-eau-de-parfum-75ml-2-5fl-oz,Armaf,Armaf Topaz Malaky Mosaic Eau De Parfum 75ml/2.5fl oz,none,1,true
+armaf-armaf-sawdaa-sehr-aleuyun-eau-de-parfum-2-5-oz-75-ml-for-men,Armaf,Armaf Sawdaa Sehr Aleuyun Eau De Parfum 2.5 Oz/75 Ml For Men,none,1,true
+armaf-armaf-odyssey-homme-white-edition-perfume-body-spray-200ml-6-8fl-oz,Armaf,Armaf Odyssey Homme White Edition Perfume Body spray 200ml/6.8fl oz,none,5,true
+armaf-armaf-opal-malaky-mosaic-edp-2-5-oz-75-ml-for-men,Armaf,Armaf Opal Malaky Mosaic EDP 2.5 OZ / 75 ML For Men,none,3,true
+armaf-armaf-beau-acute-concentrated-luxury-french-perfume-oil-20ml-for-men,Armaf,Armaf Beau Acute Concentrated Luxury French Perfume Oil 20ml For Men,none,6,true
+armaf-armaf-le-parfait-pour-femme-adika-eau-de-parfum-spray-3-4-oz,Armaf,Armaf Le Parfait Pour Femme ADIKA Eau De Parfum Spray 3.4 oz,none,4,true
+armaf-armaf-odyssey-ba-ha-mas-eau-de-parfum-spray-3-4-oz-tropical-collection,Armaf,"Armaf Odyssey Ba Ha Mas Eau De Parfum Spray 3.4 oz, Tropical Collection",none,6,true
+armaf-armaf-odyssey-toffee-coffee-edp-3-4-oz-cafe-edition,Armaf,"Armaf Odyssey Toffee Coffee Eau De Parfum Spray 3.4 oz, Cafe Edition",none,6,true
+armaf-armaf-odyssey-go-mango-edp-spray-3-4-oz-topical-collection,Armaf,"Armaf Odyssey Go Mango Eau De Parfum Spray 3.4 oz, Topical Collection",none,6,true
+armaf-armaf-odyssey-marshmallow-eau-de-parfum-3-4-oz-gourmand-edition,Armaf,"Armaf Odyssey Marshmallow Eau de Parfum Spray 3.4 oz, Gourmand Edition",none,6,true
+armaf-armaf-odyssey-black-forest-3-4-oz-eau-de-parfum-spray-unisex-dessert-edition,Armaf,Armaf Odyssey Black forest 3.4 oz Eau De Parfum Spray Unisex Dessert edition,none,6,true
+lattafa-happy-time-by-lattafa-pride-75ml-2-53fl-oz,Lattafa,Happy Time by Lattafa Pride 75ml/2.53fl oz,none,5,true
+lattafa-sing-by-lattafa-pride-75ml-2-53fl-oz,Lattafa,Sing by Lattafa Pride 75ml/2.53fl oz,none,6,true
+lattafa-riders-by-lattafa-pride-75ml-2-53fl-oz,Lattafa,Riders by Lattafa Pride 75ml/2.53fl oz,none,4,true
+lattafa-play-by-lattafa-pride-75ml-2-53fl-oz,Lattafa,Play by Lattafa Pride 75ml/2.53fl oz,none,6,true
+lattafa-happy-brush-by-lattafa-pride-75ml-2-53fl-oz,Lattafa,Happy Brush by Lattafa Pride 75ml/2.53fl oz,none,3,true
+lattafa-stop-wait-go-by-lattafa-pride-75ml-2-53fl-oz,Lattafa,Stop Wait Go by Lattafa Pride 75ml/2.53fl oz,none,6,true
+surrati-rose-tobacco-concentrated-perfume-oil-by-surrati-100gms,Surrati,Rose Tobacco Concentrated Perfume Oil by Surrati 100gms,none,4,true
+al-haramain-haramain-aqua-dubai-amber-oud-eau-de-parfum-by-al-haramain-100ml-3-4-fl-oz,Al Haramain,Haramain Aqua Dubai Amber Oud Eau De Parfum By Al Haramain 100ml 3.4 FL OZ,none,6,true
+abdul-samad-al-qurashi-safari-extreme-abdul-samad-al-qurashi-for-men-2-5fl-oz-75ml,Abdul Samad Al Qurashi,Safari Extreme Abdul Samad Al Qurashi for men 2.5fl oz/75ml,none,6,true
+mirada-shield-black-leather-eau-de-parfum-by-mirada-perfumes-3-4-fl-oz-100ml,Mirada,Shield Black Leather Eau de Parfum by Mirada Perfumes 3.4 FL. Oz 100ml,none,5,true
+mirada-sky-pour-homme-by-armaf-100ml-3-4oz,Mirada,Sky Pour Homme by Mirada Perfumes 100ml 3.4oz,none,6,true
+fragrance-world-fragrance-world-french-avenue-amber-saffron-extrait-de-parfum-spray-80ml,Fragrance World,Fragrance World French Avenue Amber Saffron Extrait de Parfum Spray 80ml 2.7 oz,none,6,true
+fragrance-world-fragrance-world-french-avenue-sweet-paradise-edp-for-women-3-4-fl-oz,Fragrance World,Fragrance World French Avenue Sweet Paradise EDP For Women 3.4 Fl Oz,none,6,true
+ajmal-pure-power-eau-de-parfum-by-ajmal-100ml-3-4-fl-oz,Ajmal,Pure Power Eau De Parfum by Ajmal 100ml 3.4 FL OZ,none,5,true
+fragrance-world-aoud-alchemy-3-4-oz-100-ml-eau-de-parfum-by-fragrance-world,Fragrance World,Aoud Alchemy 3.4 oz / 100 ml Eau de Parfum by Fragrance World,none,6,true
+fragrance-world-incense-alchemy-3-4-oz-100-ml-eau-de-parfum-by-fragrance-world,Fragrance World,Incense Alchemy 3.4 oz / 100 ml Eau de Parfum by Fragrance World,none,6,true
+fragrance-world-royal-blend-vintage-by-fragrance-world-french-avenue-3-38oz,Fragrance World,Royal Blend Vintage by Fragrance World French Avenue 3.38oz,none,3,true
+fragrance-world-shmallow-fluff-edp-unisex-3-4-fl-oz-by-french-avenue-fragrance-world,Fragrance World,Sh'mallow Fluff EDP Unisex 3.4 Fl Oz by French Avenue (Fragrance World),none,6,true
+fragrance-world-vulcan-baie-by-french-avenue-extrait-de-parfum-perfume-3-4-oz-100ml-frag,Fragrance World,Vulcan Baie By French Avenue Extrait de Parfum Perfume 3.4 oz 100ml Fragrance World,none,6,true
+khadlaj-epoque-artistique-maison-du-maitre-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Epoque Artistique Maison Du Maitre Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-lor-noir-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,L'or Noir Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,5,true
+khadlaj-loyalty-25-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Loyalty 25 Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-flor-oud-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Flor Oud Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-the-proposal-date-night-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,The Proposal Date Night Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-heritage-25-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Heritage 25 Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,5,true
+khadlaj-infini-absolute-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Infini Absolute Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-cream-velvet-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Cream Velvet Extrait De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-azure-velvet-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Azure Velvet Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-integrity-25-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Integrity 25 Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-le-prestige-empress-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Le Prestige Empress Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,5,true
+khadlaj-fursan-white-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Fursan White Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,4,true
+khadlaj-shiyaaka-white-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Shiyaaka White Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,2,true
+khadlaj-empire-empress-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Empire Empress Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-nafais-sharq-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Nafais Sharq Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+khadlaj-island-dreams-extrait-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Island Dreams Extrait De Parfum by Khadlaj 100ml 3.4 FL OZ,none,3,true
+khadlaj-island-extrait-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Island Extrait De Parfum by Khadlaj 100ml 3.4 FL OZ,none,5,true
+khadlaj-shiyaaka-shadow-special-edition-pour-homme-eau-de-parfum-by-khadlaj-100ml-3-4-fl,Khadlaj,Shiyaaka Shadow Special Edition Pour Homme Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+emper-phantom-my-hero-by-emper-eau-de-parfum-100ml-3-4-fl-oz,Emper,Phantom My Hero By Emper Eau De Parfum 100ml 3.4 fl oz,none,4,true
+maison-alhambra-decadent-wonder-eau-de-parfum-3-4oz-100ml-by-maison-alhambra,Maison Alhambra,Decadent Wonder Eau De Parfum 3.4oz 100ml by Maison Alhambra,none,6,true
+khadlaj-cloud-candy-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Cloud Candy Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,3,true
+ahmed-al-maghribi-atraab-extrait-de-parfum-by-ahmed-al-maghribi-100ml-3-4-fl-oz,Ahmed Al Maghribi,Atraab Extrait De Parfum By Ahmed Al Maghribi 100ML 3.4 FL OZ,none,0,true
+afnan-oud-dose-eau-de-parfum-by-tadangel-afnan-100ml-3-4-fl-oz,Afnan,Oud Dose Eau De Parfum By TADangel (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-abadi-blue-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Abadi Blue Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-paris-oud-eau-de-parfum-by-afnan-100ml-3-4-fl-oz,Afnan,Paris Oud Eau De Parfum By Afnan 100ml 3.4 FL OZ,none,6,true
+maison-alhambra-leonie-eau-mist-ical-by-maison-alhambra-lattafa-150ml-5-07-fl-oz,Maison Alhambra,Leonie Eau Mist-Ical By Maison Alhambra ( Lattafa ) 150ML 5.07 FL OZ,none,6,true
+maison-alhambra-so-candid-pour-femme-eau-mist-ical-by-maison-alhambra-lattafa-150ml-5-07,Maison Alhambra,So Candid Pour Femme Eau Mist-Ical By Maison Alhambra 150ML 5.07 FL OZ,none,3,true
+maison-alhambra-como-moiselle-eau-mist-ical-by-maison-alhambra-lattafa-150ml-5-07-fl-oz,Maison Alhambra,Como Moiselle Eau Mist-Ical By Maison Alhambra ( Lattafa ) 150ML 5.07 FL OZ,none,4,true
+afnan-league-arena-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,League Arena Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,6,true
+afnan-oh-tiara-ruby-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,Oh Tiara Ruby Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,5,true
+afnan-penthouse-windsor-eau-de-parfum-by-rue-broca-afnan-80ml-2-7-fl-oz,Afnan,Penthouse Windsor Eau De Parfum By Rue Broca Afnan 80ML 2.7 FL OZ,none,6,true
+afnan-theoreme-pour-femme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,Theoreme Pour Femme Eau De Parfum By Rue Broca Afnan 90ML 3.0 FL OZ,none,6,true
+afnan-ma-belle-xoxo-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,Ma Belle XoXo Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,5,true
+afnan-ma-belle-fantasy-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,Ma Belle Fantasy Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,6,true
+afnan-league-premiere-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,League Premiere Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,5,true
+afnan-lalliance-spirit-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,L'Alliance Spirit Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,6,true
+afnan-lalliance-stellar-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,L'Alliance Stellar Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,6,true
+afnan-penthouse-larvotto-eau-de-parfum-by-rue-broca-afnan-80ml-2-7-fl-oz,Afnan,Penthouse Larvotto Eau De Parfum By Rue Broca Afnan 80ML 2.7 FL OZ,none,6,true
+afnan-penthouse-ginza-eau-de-parfum-by-rue-broca-afnan-80ml-2-7-fl-oz,Afnan,Penthouse Ginza Eau De Parfum By Rue Broca Afnan 80ML 2.7 FL OZ,none,6,true
+afnan-on-time-blue-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz,Afnan,On Time Blue Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ,none,5,true
+afnan-theoreme-pour-homme-eau-de-parfum-by-rue-broca-afnan-90ml-3-0-fl-oz,Afnan,Theoreme Pour Homme Eau De Parfum By Rue Broca Afnan 90ML 3.0 FL OZ,none,5,true
+afnan-supremacy-pour-femme-eau-de-parfum-by-afnan-100ml-3-4-fl-oz,Afnan,Supremacy Pour Femme Eau De Parfum By Afnan 100ml 3.4 FL OZ,none,5,true
+afnan-tribute-blue-eau-de-parfum-by-afnan-100ml-3-4-fl-oz,Afnan,Tribute Blue Eau De Parfum By Afnan 100ml 3.4 FL OZ,none,6,true
+afnan-modest-pour-homme-une-eau-de-parfum-by-afnan-100ml-3-4-fl-oz,Afnan,Modest Pour Homme Une Eau De Parfum By Afnan 100ml 3.4 FL OZ,none,6,true
+afnan-tobacco-rush-eau-de-parfum-by-afnan-80ml-2-7-fl-oz,Afnan,Tobacco Rush Eau De Parfum By Afnan 80ml 2.7 FL OZ,none,6,true
+afnan-patchouli-on-fire-eau-de-parfum-by-afnan-80ml-2-7-fl-oz,Afnan,Patchouli On Fire Eau De Parfum By Afnan 80ml 2.7 FL OZ,none,4,true
+afnan-reserved-black-cedar-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Reserved Black Cedar Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,5,true
+afnan-stallion-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Stallion Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,4,true
+afnan-awatif-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz-1,Afnan,Awatif Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,2,true
+afnan-reverie-aqua-pour-homme-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Reverie Aqua Pour Homme Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-wameed-eau-de-parfum-by-zimaya-afnan-90ml-3-0-fl-oz,Afnan,Wameed Eau De Parfum By Zimaya (Afnan) 90ml 3.0 FL OZ,none,6,true
+afnan-reverie-petals-pour-femme-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Reverie Petals Pour Femme Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-sawalif-helwa-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Sawalif Helwa Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-reflect-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Reflect Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-khafaya-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Khafaya Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-rabab-pulp-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Rabab Pulp Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+afnan-swar-al-dahab-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Swar Al Dahab Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,4,true
+afnan-ramsh-diva-eau-de-parfum-by-zimaya-afnan-100ml-3-4-fl-oz,Afnan,Ramsh Diva Eau De Parfum By Zimaya (Afnan) 100ml 3.4 FL OZ,none,6,true
+maison-alhambra-queenstowne-intense-por-femme-eau-de-parfum-3-4oz-100ml-by-maison-alhamb,Maison Alhambra,Queenstowne Intense Por Femme Eau De Parfum 3.4oz 100ml By Maison Alhambra,none,6,true
+maison-alhambra-winsome-eau-de-parfum-3-04oz-90ml-by-maison-alhambra,Maison Alhambra,Winsome Eau De Parfum 3.04oz 90ml By Maison Alhambra,none,6,true
+maison-alhambra-coastal-pour-femme-eau-de-parfum-by-maison-alhambra-100ml-3-4-fl-oz,Maison Alhambra,Coastal Pour Femme Eau De Parfum By Maison Alhambra 100ml 3.4 Fl Oz,none,4,true
+fragrance-world-imperium-x-eau-de-parfum-by-fragrance-world-100ml-3-4-fl-oz,Fragrance World,Imperium X Eau De Parfum by Fragrance World 100ml 3.4 FL OZ,none,6,true
+fragrance-world-casamorando-royale-eau-de-parfum-by-fragrance-world-100ml-3-4-fl-oz,Fragrance World,Casamorando Royale Eau De Parfum by Fragrance World 100ml 3.4 FL OZ,none,6,true
+fragrance-world-just-lychee-eau-de-parfum-by-fragrance-world-100ml-3-4-fl-oz,Fragrance World,Just Lychee Eau De Parfum by Fragrance World 100ml 3.4 FL OZ,none,6,true
+lattafa-qaed-al-fursan-untamed-eau-de-parfum-by-lattafa-90ml-3-04-fl-oz,Lattafa,Qaed Al Fursan Untamed Eau De Parfum By Lattafa 90ml 3.04 fl oz,none,6,true
+maison-alhambra-glacier-pour-homme-eau-de-parfum-by-maison-alhambra-100ml-3-4-fl-oz,Maison Alhambra,Glacier Pour Homme Eau De Parfum By Maison Alhambra 100ml 3.4 Fl Oz,none,6,true
+maison-alhambra-rose-origami-eau-de-parfum-by-maison-alhambra-100ml-3-4-fl-oz,Maison Alhambra,Rose Origami Eau De Parfum By Maison Alhambra 100ml 3.4 Fl Oz,none,6,true
+hamidi-haneen-al-mukhmal-collection-eau-de-parfum-by-hamidi-armaf-100ml-3-4-fl-oz,Hamidi,Haneen Al Mukhmal Collection Eau De Parfum By Hamidi (Armaf) 100ml 3.4 FL OZ,none,5,true
+fragrance-world-casamorando-ideal-women-eau-de-parfum-by-fragrance-world-100ml-3-4-fl-oz,Fragrance World,Casamorando Ideal Women Eau De Parfum By Fragrance World 100ml 3.4 FL OZ,none,6,true
+fragrance-world-coconut-leche-eau-de-parfum-by-french-avenue-fragrance-world-100ml-3-4-f,Fragrance World,Coconut Leche Eau De Parfum By French Avenue Fragrance World 100ml 3.4 FL OZ,none,2,true
+paris-corner-oud-vanille-eau-de-parfum-by-emir-paris-corner-75ml-2-5-fl-oz,Paris Corner,Oud & Vanille Eau De Parfum by Emir Paris Corner 75ml 2.5 FL OZ,none,6,true
+khadlaj-bleu-glace-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Bleu Glace Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+armaf-eter-desert-star-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Eter Desert Star Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-fresh-nuit-pour-homme-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Tres Nuit Pour Homme Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,5,true
+armaf-eter-desert-breeze-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Eter Desert Breeze Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-eter-desert-night-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Eter Desert Night Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-tag-uomo-nero-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Tag Uomo Nero Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,5,true
+armaf-blue-sky-eau-de-parfum-by-armaf-105-ml-3-6-fl-oz,Armaf,Blue Sky Eau De Parfum By Armaf 105 ML 3.6 FL OZ,none,6,true
+armaf-excellus-man-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Excellus Men Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-dubai-nights-umbra-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Dubai Nights Umbra Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-woman-connoisseur-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Woman Connoisseur Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-la-rosa-pour-femme-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,La Rosa Pour Femme Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-armaf-tag-uomo-rosso-edition-olympiad-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Armaf Tag Uomo Rosso Edition Olympiad Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-the-lions-club-monarque-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,The Lion's Club Monarque Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-lionheart-woan-club-de-nuit-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Lionheart Woman Club De Nuit Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,4,true
+armaf-odyssey-artisto-red-edition-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz,Armaf,Odyssey Artisto Red Edition Eau De Parfum By Armaf 100 ML 3.4 FL OZ,none,6,true
+armaf-odyssey-femme-eau-de-parfum-by-armaf-80-ml-2-7-fl-oz,Armaf,Odyssey Femme Eau De Parfum By Armaf 80 ML 2.7 FL OZ,none,6,true
+armaf-odyssey-candee-special-edition-eau-de-parfum-by-armaf-100-ml-3-4fl-oz,Armaf,Odyssey Candee Special Edition Eau De Parfum By Armaf 100 ML 3.4FL OZ,none,6,true
+armaf-odyssey-dubai-chocolat-gourmand-edition-eau-de-parfum-by-armaf-100-ml-3-4fl-oz,Armaf,Odyssey Dubai Chocolat Gourmand Edition Eau De Parfum By Armaf 100 ML 3.4FL OZ,none,5,true
+zakat-al-khaleej-oud-eau-de-parfum-by-zakat-zoghbi-parfums-100ml-3-4-fl-oz,Zakat,Al Khaleej Oud Eau De Parfum By Zakat Zoghbi Parfums 100ml 3.4 FL OZ,none,1,true
+fragrance-world-leo-genesis-eau-de-parfum-by-french-avenue-fragrance-world-3-04-fl-oz-90,Fragrance World,Leo Genesis Eau De Parfum By French Avenue (Fragrance World) 3.04 fl oz 90 ML,none,6,true
+khadlaj-rasayel-vid-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Rasayel Vid Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,5,true
+khadlaj-desert-rose-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz,Khadlaj,Desert Rose Eau De Parfum by Khadlaj 100ml 3.4 FL OZ,none,6,true
+zimaya-delicious-bouquet-eau-de-parfum-by-afnan-80ml-2-7-fl-oz,Zimaya,Delicious Bouquet Eau De Parfum By Afnan 80ml 2.7 FL OZ,none,6,true
+fragrance-world-noble-pour-homme-red-by-fragrance-world-100ml-3-4-fl-oz,Fragrance World,Noble Pour Homme Red By Fragrance World 100ml 3.4 FL OZ,none,6,true
+surrati-lychee-rose-royal-musk-eau-de-parfum-by-surrati-100ml-3-4-fl-oz,Surrati,Lychee Rose Royal Musk Eau De Parfum By Surrati 100ml 3.4 fl oz,none,6,true
+fragrance-world-tragedy-eau-de-parfum-by-fragrance-world-80ml-2-72-fl-oz,Fragrance World,Tragedy Eau De Parfum By Fragrance World 80ml 2.72 FL OZ,none,5,true
+arabian-oud-elle-eau-de-parfum-by-arabian-oud-85ml-2-9-fl-oz,Arabian Oud,Elle Eau De Parfum by Arabian Oud 85ml 2.9 fl oz,none,6,true
+asdaaf-asdaaf-ameerat-al-arab-prive-rose-perfume-for-women-edp-100ml,Asdaaf,Asdaaf Ameerat Al Arab Prive Rose Perfume For Women EDP 100ml,none,6,true
+kayali-kayali-gift-set-for-men-and-women-gourmand,Kayali,Kayali Gift Set For Men And Women,none,6,true
+amouage-amouage-outlands-essence-de-parfum-for-men-and-women-woody-100ml,Amouage,"Amouage Outlands Essence de Parfum, Oriental Woody Fragrance For Men And Women 100ml",none,6,true
+amouage-amouage-jubilation-40-extrait-de-parfum-for-men-woody-100ml,Amouage,"Amouage Jubilation 40 Extrait de Parfum, Woody Chypre Fragrance For Men 100ml",none,6,true
+amouage-amouage-guidance-46-extrait-de-parfum-for-men-and-women-floral-100ml,Amouage,"Amouage Guidance 46 Extrait de Parfum, Oriental Floral Fragrance For Women And Men 100ml",none,6,true
+french-avenue-french-avenue-aromatix-frostbite-perfume-for-unisex-edp-100ml,French Avenue,French Avenue Aromatix Frostbite Perfume For Unisex EDP 100ml,none,6,true
+french-avenue-french-avenue-safari-breeze-perfume-for-unisex-edp-100ml,French Avenue,French Avenue Safari Breeze Perfume For Unisex EDP 100ml,none,6,true
+french-avenue-french-avenue-marmara-perfume-for-unisex-edp-100ml,French Avenue,French Avenue Marmara Perfume For Unisex EDP 100ml,none,6,true
+french-avenue-french-avenue-zentail-deep-perfume-for-men-edp-100ml,French Avenue,French Avenue Zentail Deep Perfume For Men EDP 100ml,none,6,true
+rasasi-rasasi-al-wisam-hasaas-eau-de-parfum-for-men-woody-100ml,Rasasi,Rasasi Al Wisam Hasaas Eau de Parfum For Men Woody 100ml,none,6,true
+rasasi-rasasi-mousuf-wardi-eau-de-parfum-for-women-floral-100ml,Rasasi,Rasasi Mousuf Wardi Eau de Parfum For Women Floral 100ml,none,6,true
+maison-alhambra-maison-alhambra-delilah-viola-edp-for-women-100ml,Maison Alhambra,Maison AlHambra Delilah Viola EDP For Women 100ml,none,6,true
+rasasi-rasasi-victory-deodorant-for-men-fresh-200ml,Rasasi,Rasasi Victory Deodorant For Men Fresh 200ml,none,6,true
+rasasi-rasasi-submission-deodorant-for-men-fresh-200ml,Rasasi,Rasasi Submission Deodorant For Men Fresh 200ml,none,5,true
+rasasi-rasasi-elite-man-deodorant-for-men-fresh-200ml,Rasasi,Rasasi Elite Man Deodorant For Men Fresh 200ml,none,6,true
+rasasi-rasasi-deep-blue-deodorant-for-men-aquatic-200ml,Rasasi,Rasasi Deep Blue Deodorant For Men Aquatic 200ml,none,5,true
+rasasi-rasasi-brilliant-bronze-deodorant-for-men-fresh-200ml,Rasasi,Rasasi Brilliant Bronze Deodorant For Men Fresh 200ml,none,6,true
+rasasi-rasasi-white-musk-eau-de-parfum-for-men-and-women-musky-100ml,Rasasi,Rasasi White Musk Eau de Parfum For Men And Women Musky 100ml,none,5,true
+rasasi-rasasi-passion-eau-de-parfum-for-men-and-women-oriental-100ml,Rasasi,Rasasi Passion Eau de Parfum For Men And Women Oriental 100ml,none,6,true
+rasasi-rasasi-fame-eau-de-parfum-for-men-and-women-fruity-100ml,Rasasi,Rasasi Fame Eau de Parfum For Men And Women Fruity 100ml,none,6,true
+rasasi-rasasi-pure-musk-eau-de-parfum-for-men-and-women-musky-100ml,Rasasi,Rasasi Pure Musk Eau de Parfum For Men And Women Musky 100ml,none,5,true
+rasasi-rasasi-pure-eau-de-parfum-for-women-floral-100ml,Rasasi,Rasasi Pure Eau de Parfum For Women Floral 100ml,none,6,true
+rasasi-rasasi-prime-eau-de-parfum-for-men-and-women-fresh-100ml,Rasasi,Rasasi Prime Eau de Parfum For Men And Women Fresh 100ml,none,6,true
+rasasi-rasasi-pride-eau-de-parfum-for-men-and-women-oriental-100ml,Rasasi,Rasasi Pride Eau de Parfum For Men And Women Oriental 100ml,none,6,true
+rasasi-rasasi-golden-drop-eau-de-parfum-for-men-and-women-oriental-90ml,Rasasi,Rasasi Golden Drop Eau de Parfum For Men And Women Oriental 90ml,none,6,true
+rasasi-rasasi-elite-man-eau-de-parfum-for-men-aromatic-100ml,Rasasi,Rasasi Elite Man Eau de Parfum For Men Aromatic 100ml,none,6,true
+rasasi-rasasi-elite-lady-eau-de-parfum-for-women-floral-100ml,Rasasi,Rasasi Elite Lady Eau de Parfum For Women Floral 100ml,none,6,true
+rasasi-rasasi-diva-pour-femme-eau-de-parfum-for-women-floral-100ml,Rasasi,Rasasi Diva Pour Femme Eau de Parfum For Women Floral 100ml,none,6,true
+rasasi-rasasi-classic-moment-eau-de-parfum-for-women-floral-100ml,Rasasi,Rasasi Classic Moment Eau de Parfum For Women Floral 100ml,none,6,true
+rasasi-rasasi-brilliant-silver-eau-de-parfum-for-men-and-women-fresh-100ml,Rasasi,Rasasi Brilliant Silver Eau de Parfum For Men And Women Fresh 100ml,none,6,true
+rasasi-rasasi-brilliant-gold-eau-de-parfum-for-men-and-women-oriental-100ml,Rasasi,Rasasi Brilliant Gold Eau de Parfum For Men And Women Oriental 100ml,none,6,true
+rasasi-rasasi-black-drop-eau-de-parfum-for-men-and-women-oriental,Rasasi,Rasasi Black Drop Eau de Parfum For Men And Women Oriental,none,4,true
+rasasi-rasasi-aliza-oud-al-amber-eau-de-parfum-for-men-and-women-oriental-100ml,Rasasi,Rasasi Aliza Oud Al Amber Eau de Parfum For Men And Women Oriental 100ml,none,5,true
+omanluxury-omanluxury-oud-aquilaria-eau-de-parfum-for-unisex-woody-oriental-perfume-100m,Omanluxury,Omanluxury Oud Aquilaria Eau De Parfum For Unisex- Woody Oriental Perfume 100ml,none,6,true
+ahmed-al-maghribi-ahmed-al-maghribi-summer-oud-eau-de-parfum-for-unisex-oriental-woody-p,Ahmed Al Maghribi,Ahmed Al Maghribi Summer Oud Eau De Parfum For Unisex -Oriental Woody Perfume 60ml,none,6,true
+french-avenue-french-avenue-pinnace-eau-de-parfum-for-women-aromatic-fruity-perfume-100m,French Avenue,French Avenue Pinnace Eau De Parfum For Women - Aromatic Fruity Perfume 100ml,none,4,true
+french-avenue-french-avenue-aromatix-naughty-dates-extrait-de-parfum-for-unisex-floral-f,French Avenue,French Avenue Aromatix Naughty Dates Extrait De Parfum For Unisex - Floral Fruity Gourmand Perfume 100ml,none,6,true
+rasasi-rasasi-youth-ikon-eau-de-parfum-for-men-woody-aromatic-perfume-100ml,Rasasi,Rasasi Youth Ikon Eau De Parfum For Men - Woody Aromatic Perfume 100ml,none,6,true
+rasasi-rasasi-victory-eau-de-parfum-for-women-floral-woody-musk-perfume-100ml,Rasasi,Rasasi Victory Eau De Parfum For Women - Floral Woody Musk Perfume 100ml,none,6,true
+rasasi-rasasi-victory-eau-de-parfum-for-men-floral-perfume-100ml,Rasasi,Rasasi Victory Eau De Parfum For Men - Floral Perfume 100ml,none,6,true
+rasasi-rasasi-submission-eau-de-parfum-for-men-oriental-woody-perfume-100ml,Rasasi,Rasasi Submission Eau De Parfum For Men - Oriental Woody  Perfume 100ml,none,6,true
+rasasi-rasasi-style-ikon-eau-de-parfum-for-men-aromatic-fruity-perfume-100ml,Rasasi,Rasasi Style Ikon Eau De Parfum For Men - Aromatic Fruity Perfume 100ml,none,6,true
+rasasi-rasasi-monarch-eau-de-parfum-for-men-oriental-fougere-perfume-100ml,Rasasi,Rasasi Monarch Eau De Parfum For Men - Oriental Fougere Perfume 100ml,none,6,true
+rasasi-rasasi-its-essential-eau-de-parfum-for-men-aromatic-perfume-100ml,Rasasi,Rasasi It's Essential Eau De Parfum For Men - Aromatic Perfume 100ml,none,6,true
+rasasi-rasasi-honor-eau-de-parfum-for-men-oriental-woody-perfume-100ml,Rasasi,Rasasi Honor Eau De Parfum For Men - Oriental Woody Perfume 100ml,none,6,true
+rasasi-rasasi-deep-blue-eau-de-parfum-for-men-aromatic-fougere-perfume-100ml,Rasasi,Rasasi Deep Blue Eau De Parfum For Men - Aromatic Fougere Perfume 100ml,none,6,true
+rasasi-rasasi-crown-eau-de-parfum-for-men-oriental-spicy-perfume-100ml,Rasasi,Rasasi Crown Eau De Parfum For Men - Oriental Spicy Perfume 100ml,none,6,true
+rasasi-rasasi-amber-alive-eau-de-parfum-for-men-oriental-fougere-perfume-100ml,Rasasi,Rasasi Amber Alive Eau De Parfum For Men -Oriental Fougere Perfume 100ml,none,6,true
+rasasi-rasasi-aliza-raees-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml,Rasasi,Rasasi Aliza Raees Eau De Parfum For Unisex - Oriental Woody Perfume 100ml,none,5,true
+rasasi-rasasi-aliza-muthir-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml,Rasasi,Rasasi Aliza Muthir Eau De Parfum For Unisex - Oriental Woody Perfume 100ml,none,6,true
+rasasi-rasasi-aliza-aiman-eau-de-parfum-for-unisex-floral-woody-musk-perfume-80ml,Rasasi,Rasasi Aliza Aiman Eau De Parfum For Unisex - Floral Woody Musk Perfume 80ml,none,6,true
+french-avenue-french-avenue-aromatix-platine-blanc-extrait-de-parfum-for-unisex-floral-p,French Avenue,French Avenue Aromatix Platine Blanc Extrait De Parfum For Unisex - Floral Perfume 100ml,none,6,true
+french-avenue-french-avenue-royal-blend-bourbon-extrait-de-parfum-for-unisex-aromatic-fr,French Avenue,French Avenue Royal Blend Bourbon Extrait De Parfum For Unisex - Aromatic fragrance Perfume 100ml,none,3,true
+french-avenue-french-avenue-liquid-brun-limited-edition-extrait-de-parfum-for-unisex-ori,French Avenue,French Avenue Liquid Brun Limited Edition Extrait De Parfum For Unisex - Oriental Fougere Perfume 150ml,none,6,true
+dumont-dumont-nitro-white-pour-homme-eau-de-parfum-for-men-leather-perfume-100ml,Dumont,Dumont Nitro White Pour Homme Eau De Parfum For Men - Leather Perfume 100ml,none,6,true
+ahmed-al-maghribi-ahmed-al-maghribi-ignite-rose-eau-de-parfum-for-unisex-aromatic-fouger,Ahmed Al Maghribi,Ahmed Al Maghribi Ignite Rose Eau De Parfum For Unisex - Aromatic Fougere Perfume 60ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-giftset-for-unisex,Swiss Arabian,Swiss Arabian Shaghaf Giftset For Unisex,none,6,true
+rayhaan-rayhaan-wolf-eau-de-parfum-for-men-oriental-woody-perfume-100ml,Rayhaan,Rayhaan Wolf Eau De Parfum For Men - Oriental Woody Perfume 100ml,none,6,true
+ibraq-ibraq-tobacco-collection-spanish-tobacco-extrait-de-parfum-for-unisex-oriental-woo,IBRAQ,Ibraq Tobacco Collection Spanish Tobacco Extrait De Parfum For Unisex - Oriental Woody Perfume 100ml,none,6,true
+ibraq-ibraq-tobacco-collection-french-tobacco-extrait-de-parfum-for-unisex-aromatic-foug,IBRAQ,Ibraq Tobacco Collection French Tobacco Extrait De Parfum For Unisex - Aromatic Fougere Perfume 100ml,none,6,true
+armaf-armaf-odyssey-candee-special-edition-eau-de-parfum-for-women-floral-fruity-gourman,Armaf,Armaf Odyssey Candee Special Edition Eau De Parfum For Women - Floral Fruity Gourmand Perfume 200ml,none,6,true
+amouage-amouage-sequence-essence-de-parfum-for-unisex-woody-floral-musk-perfume-100ml,Amouage,Amouage Sequence Essence De Parfum For Unisex - Woody Floral Musk Perfume 100ml,none,6,true
+french-avenue-french-avenue-zenith-tobacco-eau-de-parfum-for-unisex-oriental-vanilla-per,French Avenue,French Avenue Zenith Tobacco Eau De Parfum For Unisex - Oriental Vanilla Perfume 100ml,none,6,true
+french-avenue-french-avenue-ravine-ginger-extrait-de-parfum-for-unisex-oriental-floral-p,French Avenue,French Avenue Ravine Ginger Extrait De Parfum For Unisex - Oriental Floral Perfume 100ml,none,6,true
+french-avenue-french-avenue-aromatix-x-xandal-extrait-de-parfum-for-unisex-floral-perfum,French Avenue,French Avenue Aromatix X Xandal Extrait De Parfum For Unisex - Floral Perfume 100ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-nectar-blush-eau-de-parfum-for-unisex-floral-fruity-,Swiss Arabian,Swiss Arabian Shaghaf Nectar Blush Eau De Parfum For Unisex - Floral Fruity Perfume 75ml,none,6,true
+swiss-arabian-swiss-arabian-patchouli-01-extrait-de-parfum-for-unisex-oriental-woody-per,Swiss Arabian,Swiss Arabian Patchouli 01 Extrait De Parfum For Unisex - Oriental Woody Perfume 50ml,none,6,true
+amouage-amouage-remain-edp-for-men-and-women-woody-100-ml,Amouage,Amouage Remain Edp For Men And Women Woody 100 ml,none,6,true
+amouage-amouage-line-618-edp-for-men-and-women-woody-100ml,Amouage,Amouage LINE 618 Edp For Men And Women Woody 100ml,none,5,true
+amouage-amouage-outlands-essence-de-parfum-for-unisex-oriental-woody-perfume-100ml,Amouage,Amouage Outlands Essence De Parfum For Unisex - Oriental Woody Perfume 100ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-vanilla-toffee-edp-for-men-and-women-gourmand-25ml,Swiss Arabian,Swiss Arabian Shaghaf Vanilla Toffee Edp For Men And Women Gourmand 25ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-oud-tonka-edp-for-men-and-women-oriental-25ml,Swiss Arabian,Swiss Arabian Shaghaf Oud Tonka Edp For Men And Women Oriental 25ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-oud-ahmar-edp-for-men-and-women-fruity-25ml,Swiss Arabian,Swiss Arabian Shaghaf Oud Ahmar Edp For Men And Women Fruity 25ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-amber-infusion-edp-for-men-and-women-oriental-25ml,Swiss Arabian,Swiss Arabian Shaghaf Amber Infusion Edp For Men And Women Oriental 25ml,none,6,true
+swiss-arabian-swiss-arabian-opulence-of-dubai-edp-for-men-and-women-oriental-100ml,Swiss Arabian,Swiss Arabian Opulence of Dubai Edp For Men And Women Oriental 100ml,none,6,true
+swiss-arabian-swiss-arabian-essence-of-casablanca-edp-for-men-and-women-fruity-100ml,Swiss Arabian,Swiss Arabian Essence of Casablanca Edp For Men And Women Fruity 100ml,none,6,true
+reef-perfumes-reef-perfumes-arabs-of-obaiah-edp-for-men-and-women-fruity-100ml,Reef Perfumes,Reef Perfumes Arabs of Obaiah Edp For Men And Women Fruity 100ml,none,5,true
+reef-perfumes-reef-perfumes-reef-33-white-edp-for-men-and-women-fruity-100ml,Reef Perfumes,Reef Perfumes Reef 33 White Edp For Men And Women Fruity 100ml,none,6,true
+ahmed-al-maghribi-ahmed-al-maghribi-matcha-edp-for-men-and-women-fresh-100ml,Ahmed Al Maghribi,Ahmed Al Maghribi Matcha Edp For Men And Women Fresh 100ml,none,6,true
+french-avenue-french-avenue-firestorm-edp-for-men-and-women-oriental-100ml,French Avenue,French Avenue Firestorm Edp For Men And Women Oriental 100ml,none,6,true
+armaf-armaf-odyssey-mandarin-sky-men-limited-edition-body-spray-200ml,Armaf,Armaf Odyssey Mandarin Sky Men Limited Edition Body Spray 200ml,none,6,true
+rayhaan-rayhaan-kiss-eau-de-parfum-for-women-floral-fruity-perfume-100ml,Rayhaan,Rayhaan Kiss Eau De Parfum For Women - Floral Fruity Perfume 100ml,none,6,true
+rasasi-rasasi-hawas-london-eau-de-parfum-for-unisex-oriental-woody-perfume-100ml,Rasasi,Rasasi Hawas London Eau De Parfum For Unisex - Oriental Woody Perfume 100ml,none,6,true
+french-avenue-french-avenue-veneno-eau-de-parfum-for-unisex-aromatic-fruity-perfume-100m,French Avenue,French Avenue Veneno Eau De Parfum For Unisex - Aromatic Fruity Perfume 100ml,none,6,true
+ahmed-al-maghribi-ahmed-al-maghribi-xtasy-edp-for-men-and-women-floral-100ml,Ahmed Al Maghribi,Ahmed Al Maghribi Xtasy Edp For Men And Women Floral 100ml,none,6,true
+ard-al-zaafaran-ard-al-zaafaran-oud-romancea-edp-for-men-and-women-oriental-50ml-1,Ard Al Zaafaran,Ard Al Zaafaran Oud Romancea Edp For Men And Women Oriental 50ml,none,6,true
+french-avenue-french-avenue-royal-blend-sequoia-extrait-de-parfum-for-unisex-floral-frui,French Avenue,French Avenue Royal Blend Sequoia Extrait De Parfum For Unisex - Floral Fruity Gourmand Perfume 100ml,none,5,true
+amouage-amouage-reasons-essence-de-parfum-for-unisex-woody-spicy-perfume-100ml,Amouage,Amouage Reasons Essence De Parfum For Unisex - Woody Spicy Perfume 100ml,none,6,true
+kayali-kay-ali-fleur-majesty-rose-royale-31-eau-de-parfum-for-women-floral-fruity-perfum,Kayali,Kay Ali Fleur Majesty Rose Royale | 31 Eau De Parfum For Women - Floral Fruity Perfume 50ml,none,6,true
+french-avenue-french-avenue-sh-mallow-fluff-edp-for-men-and-women-gourmand-100ml,French Avenue,French Avenue Shâ€™mallow Fluff Edp For Men And Women Gourmand 100ml,none,5,true
+armaf-armaf-x-christian-provenzano-iii-pure-parfum-for-unisex-floral-woody-musk-perfume-,Armaf,Armaf X Christian Provenzano III Pure Parfum For Unisex - Floral Woody Musk Perfume 100ml,none,6,true
+armaf-armaf-x-christian-provenzano-ii-pure-parfum-for-unisex-oriental-woody-perfume-100m,Armaf,Armaf X Christian Provenzano II Pure Parfum For Unisex - Oriental Woody Perfume 100ml,none,6,true
+rayhaan-rayhaan-seville-edp-for-men-and-women-fresh-100ml,Rayhaan,Rayhaan Seville Edp For Men And Women Fresh 100ml,none,6,true
+french-avenue-french-avenue-amber-empire-edp-for-men-and-women-amber-100ml,French Avenue,French Avenue Amber Empire Edp For Men And Women Amber 100ml,none,6,true
+armaf-armaf-cdn-untold-iconic-imperial-gift-set-for-men-and-women-3x30ml,Armaf,"Armaf CDN Untold,Iconic,Imperial Gift Set For Men And Women 3x30ml",none,6,true
+assaf-assaf-wild-colt-tobacco-eau-de-parfum-for-unisex-floral-woody-musk-perfume-200ml,Assaf,Assaf Wild Colt Tobacco Eau De Parfum For Unisex - Floral Woody Musk Perfume 200ml,none,6,true
+assaf-assaf-wild-colt-eau-de-parfum-for-unisex-oriental-woody-perfume-200ml,Assaf,Assaf Wild Colt Eau De Parfum For Unisex -Oriental Woody Perfume 200ml,none,6,true
+assaf-assaf-sherlock-eau-de-parfum-for-unisex-oriental-spicy-perfume-200ml,Assaf,Assaf Sherlock Eau De Parfum For Unisex - Oriental Spicy Perfume 200ml,none,6,true
+assaf-assaf-arrogate-colt-eau-de-parfum-for-unisex-floral-fruity-perfume-200ml,Assaf,Assaf Arrogate Colt Eau De Parfum For Unisex - Floral Fruity Perfume 200ml,none,6,true
+armaf-armaf-scentasy-noir-de-peche-eau-de-parfum-for-unisex-floral-fruity-perfume-100ml,Armaf,Armaf Scentasy Noir De Peche Eau De Parfum For Unisex - Floral Fruity Perfume 100ml,none,3,true
+armaf-armaf-odyssey-go-mango-tropical-collection-eau-de-parfum-for-unisex-oriental-flora,Armaf,Armaf Odyssey Go Mango Tropical Collection Eau De Parfum For Unisex - Oriental Floral Perfume 100ml,none,6,true
+al-rehab-al-rehab-soft-concentrated-perfume-oil-6ml-roll,Al Rehab,Al Rehab Soft Concentrated Perfume Oil 6ml Roll,none,6,true
+lattafa-lattafa-shaheen-gold-edp-for-unisex-100ml,Lattafa,Lattafa Shaheen Gold EDP For Unisex 100ml,none,6,true
+swiss-arabian-swiss-arabian-vanilla-01-extrait-de-parfum-for-women-oriental-vanilla-perf,Swiss Arabian,Swiss Arabian Vanilla 01 Extrait De Parfum For Women - Oriental Vanilla Perfume 50ml,none,6,true
+swiss-arabian-swiss-arabian-soul-of-bali-extrait-de-parfum-for-unisex-woody-spicy-perfum,Swiss Arabian,Swiss Arabian Soul of Bali Extrait De Parfum For Unisex - Woody Spicy Perfume 100ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-amber-infusion-eau-de-parfum-for-unisex-oriental-spi,Swiss Arabian,Swiss Arabian Shaghaf Amber Infusion Eau De Parfum For Unisex - Oriental Spicy Perfume 75ml,none,6,true
+swiss-arabian-swiss-arabian-oud-07-extrait-de-parfum-for-unisex-woody-perfume-50ml,Swiss Arabian,Swiss Arabian Oud 07 Extrait De Parfum For Unisex - Woody Perfume 50ml,none,6,true
+swiss-arabian-swiss-arabian-musk-74-poudre-extrait-de-parfum-for-women-floral-woody-musk,Swiss Arabian,Swiss Arabian Musk 74 Poudre Extrait De Parfum For Women - Floral Woody Musk Perfume 50ml,none,4,true
+swiss-arabian-swiss-arabian-enigma-of-taif-extrait-de-parfum-for-unisex-floral-woody-mus,Swiss Arabian,Swiss Arabian Enigma of Taif Extrait De Parfum For Unisex - Floral Woody Musk Perfume 100ml,none,6,true
+swiss-arabian-swiss-arabian-edge-eau-de-parfum-for-women-floral-woody-musk-perfume-100ml,Swiss Arabian,Swiss Arabian Edge Eau De Parfum For Women - Floral Woody Musk Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-uhud-eau-de-parfum-for-unisex-oriental-vanilla-perfume-100ml,Arabiyat,Arabiyat Prestige Uhud Eau De Parfum For Unisex - Oriental Vanilla Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-safa-eau-de-parfum-for-women-floral-fruity-gourmand-perfume-1,Arabiyat,Arabiyat Prestige Safa Eau De Parfum For Women - Floral Fruity Gourmand Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-ramad-eau-de-parfum-for-unisex-aromatic-spicy-perfume-100ml,Arabiyat,Arabiyat Prestige Ramad Eau De Parfum For Unisex - Aromatic Spicy Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-mahad-al-dhahab-eau-de-parfum-for-unisex-oriental-woody-perfu,Arabiyat,Arabiyat Prestige Mahad Al Dhahab Eau De Parfum For Unisex -  Oriental Woody Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-la-di-da-eau-de-parfum-for-women-floral-fruity-gourmand-perfu,Arabiyat,Arabiyat Prestige La-Di-Da Eau De Parfum For Women - Floral Fruity Gourmand Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-la-di-da-eau-de-parfum-for-men-aromatic-spicy-perfume-100ml,Arabiyat,Arabiyat Prestige La-Di-Da Eau De Parfum For Men -  Aromatic Spicy Perfume 100ml,none,6,true
+arabiyat-arabiyat-prestige-al-noor-edp-100ml-spy,Arabiyat,Arabiyat Prestige Al Noor Eau De Parfum For Unisex - Oriental Spicy Perfume 100ml,none,6,true
+french-avenue-french-avenue-arsh-extrait-extrait-de-parfum-for-unisex-aromatic-fruity-pe,French Avenue,French Avenue Arsh Extrait Extrait De Parfum For Unisex - Aromatic Fruity Perfum 100ml,none,6,true
+french-avenue-french-avenue-aromatix-teas-me-extrait-de-parfum-for-unisex-oriental-woody,French Avenue,French Avenue Aromatix Teas Me Extrait De Parfum For Unisex - Oriental Woody Perfume 100ml,none,6,true
+french-avenue-french-avenue-aromatix-sun-kissed-extrait-de-parfum-for-unisex-woody-aroma,French Avenue,French Avenue Aromatix Sun Kissed Extrait De Parfum For Unisex -  Woody Aromatic Perfume 100ml,none,6,true
+french-avenue-french-avenue-aromatix-magnetiq-extrait-de-parfum-for-unisex-woody-aromati,French Avenue,French Avenue Aromatix Magnetiq Extrait De Parfum For Unisex -Woody Aromatic Perfume 100ml,none,6,true
+french-avenue-french-avenue-aromatix-forbdden-fruit-extrait-de-parfum-for-unisex-orienta,French Avenue,French Avenue Aromatix Forbidden Fruit Extrait De Parfum For Unisex - Oriental Floral Perfume 100ml,none,6,true
+armaf-armaf-odyssey-black-forest-dessert-edition-eau-de-parfum-for-unisex-oriental-vanil,Armaf,Armaf Odyssey Black Forest Dessert Edition Eau De Parfum For Unisex - Oriental Vanilla Perfume 100ml,none,6,true
+armaf-armaf-odyssey-ba-ha-mas-tropical-eau-de-parfum-for-unisex-aromatic-aquatic-perfume,Armaf,Armaf Odyssey Ba Ha Mas Tropical Eau De Parfum For Unisex - Aromatic Aquatic Perfume 100ml,none,6,true
+armaf-armaf-club-de-nuit-iconic-body-spray-for-men-200ml,Armaf,Armaf Club De Nuit Iconic Body Spray For Men 200ml,none,6,true
+afnan-afnan-9pm-elixir-parfum-intense-for-unisex-oriental-spicy-perfume-100ml,Afnan,Afnan 9pm Elixir Parfum Intense For Unisex -Oriental Spicy Perfume 100ml,none,6,true
+maison-alhambra-maison-alhambra-athena-eau-de-parfum-for-women-floral-perfume-100ml,Maison Alhambra,Maison Alhambra Athena Eau De Parfum For Women - Floral Perfume 100ml,none,6,true
+maison-alhambra-maison-al-hambra-jean-lowe-vibe-edp-for-unisex-100ml,Maison Alhambra,Maison Al Hambra Jean Lowe Vibe EDP For Unisex 100ml,none,6,true
+maison-alhambra-maison-al-hambra-b-a-d-femme-edp-for-women-100ml,Maison Alhambra,Maison Al Hambra B.A.D Femme EDP For Women 100ml,none,6,true
+armaf-armaf-odyssey-homme-white-edition-perfume-body-spray-for-men-oriental-fougere-200m,Armaf,Armaf Odyssey Homme White Edition Perfume Body Spray For Men - Oriental Fougere Perfume 200ml,none,6,true
+al-rehab-al-rehab-caramello-edp-for-unisex-50ml,Al Rehab,Al Rehab Caramello EDP For Unisex 50ml,none,4,true
+al-rehab-al-rehab-choco-musk-pistachio-edp-for-unisex-50ml,Al Rehab,Al Rehab Choco Musk Pistachio EDP For Unisex 50ml,none,4,true
+al-rehab-al-rehab-choco-musk-pistachio-edp-for-unisex-100ml,Al Rehab,Al Rehab Choco Musk Pistachio EDP For Unisex 100ml,none,4,true
+al-rehab-al-rehab-choco-musk-edp-for-unisex-100ml,Al Rehab,Al Rehab Choco Musk EDP For Unisex 100ml,none,6,true
+al-rehab-al-rehab-choco-musk-marshmallow-edp-for-unisex-100ml,Al Rehab,Al Rehab Choco Musk Marshmallow EDP For Unisex 100ml,none,4,true
+armaf-armaf-odyssey-toffee-coffee-cafe-edition-edp-for-men-and-women-oriental-100ml,Armaf,Armaf Odyssey Toffee Coffee Cafe Edition Edp For Men And Women Oriental 100ml,none,6,true
+armaf-armaf-odyssey-marshmallow-gourmand-edition-edp-100ml-spy,Armaf,Armaf Odyssey Marshmallow Gourmand Edition Edp For Men And Women Floral 100ml,none,6,true
+french-avenue-french-avenue-liquid-brun-perfume-for-men-edp-100ml,French Avenue,French Avenue Liquid Brun Perfume For Men EDP 100ml,none,6,true
+rasasi-rasasi-hawas-verde-for-him-edp-100ml,Rasasi,Rasasi Hawas Verde for Him EDP 100ml,none,4,true
+lattafa-lattafa-sheikh-al-shuyukh-supreme-edp-for-unisex-100ml,Lattafa,Lattafa Sheikh Al Shuyukh Supreme EDP For Unisex 100ml,none,6,true
+ojar-ojar-routes-nomades-eau-de-parfum-for-unisex-leather-perfume-100ml,Ojar,Ojar Routes Nomades Eau De Parfum For Unisex - Leather Perfume 100ml,none,6,true
+paris-corner-pendora-scents-milano-prive-for-unisex-edp-100ml,Paris Corner,Pendora Scents Milano Prive For Unisex EDP 100ml,none,6,true
+amouage-amouage-decision-eau-de-parfum-for-unisex-woody-aromatic-perfume-100ml,Amouage,Amouage Decision Eau De Parfum For Unisex - Woody Aromatic Perfume 100ml,none,6,true
+lattafa-lattafa-badee-al-oud-sublime-perfumed-spray-for-women-200ml,Lattafa,Lattafa Badee Al Oud Sublime Deo Perfumed Spray For Women 200ml,none,6,true
+lattafa-lattafa-ana-abiyad-deo-perfumed-spray-for-women-200ml,Lattafa,Lattafa Ana Abiyad Deo Perfumed Spray For Women 200ml,none,6,true
+lattafa-lattafa-badee-al-oud-honor-glory-deo-perfumed-spray-for-women-200ml,Lattafa,Lattafa Badee Al Oud Honor & Glory Deo Perfumed Spray For Women 200ml,none,6,true
+lattafa-lattafa-black-edition-deo-perfumed-spray-for-women-200ml,Lattafa,Lattafa Black Edition Deo Perfumed Spray For  Women 200ml,none,6,true
+lattafa-lattafa-asad-zanzibar-air-freshener-300ml,Lattafa,Lattafa Asad Zanzibar Air Freshener 300ml,none,5,true
+lattafa-lattafa-badee-al-oud-sublime-air-freshener-300ml,Lattafa,Lattafa Badee Al Oud Sublime Air Freshener 300ml,none,6,true
+lattafa-lattafa-badee-al-oud-honor-glory-air-freshener-300ml,Lattafa,Lattafa Badee Al Oud Honor & Glory Air Freshener 300ml,none,6,true
+swiss-arabian-swiss-arabian-shaghaf-oud-elixir-edp-for-men-and-women-oriental-woody-75ml,Swiss Arabian,Swiss Arabian Shaghaf Oud Elixir Edp For Men And Women Oriental Woody 75ml,none,6,true
+swiss-arabian-swiss-arabian-valencia-edp-for-men-and-women-floral-100ml,Swiss Arabian,Swiss Arabian Valencia Edp For Men And Women Floral 100ml,none,6,true
+surrati-surrati-al-ward-al-taifi-eau-de-cologne-for-unisex-250ml,Surrati,Surrati Al Ward Al Taifi Eau De Cologne For Unisex 250ml,none,5,true
+maison-alhambra-maison-al-hambra-your-touch-edp-for-women-100ml,Maison Alhambra,Maison Al Hambra Your Touch EDP For Women 100ml,none,6,true
+rasasi-rasasi-hawas-diva-for-her-edp-100ml,Rasasi,Rasasi Hawas Diva For Her EDP 100ml,none,6,true
+french-avenue-french-avenue-vulcan-feu-perfumes-for-unisex-edp-100ml,French Avenue,French Avenue Vulcan Feu Perfumes For Unisex EDP 100ml,none,6,true
+al-rehab-al-rehab-choco-musk-marshmallow-perfume-for-unisex-edp-50ml,Al Rehab,Al Rehab Choco Musk Marshmallow Perfume For Unisex EDP 50ml,none,5,true
+amouage-amouage-reflection-45-man-extrait-de-parfum-for-men-oriental-spicy-perfume-100ml,Amouage,Amouage Reflection 45 Man Extrait De Parfum For Men - Oriental Spicy Perfume 100ml,none,6,true
+amouage-amouage-lustre-essence-de-parfum-for-unisex-woody-floral-musk-perfume-100ml,Amouage,Amouage Lustre Essence De Parfum For Unisex - Woody Floral Musk Perfume 100ml,none,6,true
+amouage-amouage-existence-eau-de-parfum-for-unisex-oriental-floral-perfume-100ml,Amouage,Amouage Existence Eau De Parfum For Unisex - Oriental Floral Perfume 100ml,none,6,true
+amouage-amouage-beach-hut-eau-de-parfum-for-man-woody-aromatic-perfume-100ml,Amouage,Amouage Beach Hut Eau De Parfum For Man - Woody Aromatic Perfume 100ml,none,4,true
+lattafa-lattafa-yara-deo-perfumed-spray-for-women-200ml,Lattafa,Lattafa Yara Deo Perfumed Spray For Women 200ml,none,2,true

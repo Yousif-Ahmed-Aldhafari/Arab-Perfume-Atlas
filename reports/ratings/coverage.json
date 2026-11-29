@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T21:19:07.574Z",
-  "totalFragrancesInCatalog": 9339,
-  "totalRatedEntries": 268,
-  "arabianFragrancesRated": 240,
-  "referenceFragrancesRated": 28,
-  "withLongevity": 148,
-  "withSillage": 146,
-  "withFameScore": 268,
+  "generatedAt": "2026-11-29T23:42:30.532Z",
+  "totalFragrancesInCatalog": 12719,
+  "totalRatedEntries": 304,
+  "arabianFragrancesRated": 269,
+  "referenceFragrancesRated": 35,
+  "withLongevity": 163,
+  "withSillage": 161,
+  "withFameScore": 304,
   "withTrendingScore": 0,
-  "populationMeanC": 3.709,
+  "populationMeanC": 3.692,
   "voteThresholdM": 25
 }

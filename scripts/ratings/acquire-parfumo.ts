@@ -360,19 +360,26 @@ async function main() {
 
   const snapshots: Record<string, unknown>[] = [];
   const toFetch = matchedTargets;
+  let freshFetches = 0;
 
-  for (let i = 0; i < toFetch.length; i += 6) {
-    const batch = toFetch.slice(i, i + 6);
-    await Promise.all(
-      batch.map(async (t) => {
-        const safeFile = `perf_${t.id.replace(/[^a-z0-9_-]/gi, "_").slice(0, 80)}.html`;
-        const html = await fetchCurlCached(safeFile, t.url);
-        if (!html) return;
-        const parsed = parseParfumoPage(html, t.url);
-        if (!parsed) return;
-        snapshots.push({ fragranceId: t.id, ...parsed });
-      }),
-    );
+  for (const t of toFetch) {
+    const safeFile = `perf_${t.id.replace(/[^a-z0-9_-]/gi, "_").slice(0, 80)}.html`;
+    const file = `${CACHE_DIR}/${safeFile}`;
+    let html: string | null = null;
+    try {
+      await stat(file);
+      html = await readFile(file, "utf8");
+    } catch {
+      if (freshFetches < 200) {
+        freshFetches += 1;
+        await sleep(600);
+        html = await fetchCurlCached(safeFile, t.url);
+      }
+    }
+    if (!html) continue;
+    const parsed = parseParfumoPage(html, t.url);
+    if (!parsed) continue;
+    snapshots.push({ fragranceId: t.id, ...parsed });
   }
 
   await mkdir("data/ratings", { recursive: true });

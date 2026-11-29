@@ -2,53 +2,39 @@
 
 **Branch:** `Antigravity-Work`
 **Generated:** 2026-11-30
-**Baseline Reference:** Commit `d5ba32a` (post-independent audit & reclassification)
+**Starting Baseline (`403d11a`):** `176` brands, `9,339` fragrances
 
 ---
 
 ## 1. Executive Summary & Verified Database Metrics
 
-| Metric | Verified Count | Missing / Pending | Coverage % |
-|---|---:|---:|---:|
-| **Verified Brands** | **`176`** | `0` undiscovered in scope | `100.0%` |
-| **Brand Logos (`src/assets/brands/`)** | **`57`** | `119` (documented in `missing-brand-logos.csv`) | `32.4%` |
-| **Unique Fragrances** | **`9,339`** | `0` duplicate IDs | `100.0%` |
-| **Authentic Fragrance Images** | **`9,136`** | `203` | `97.8%` |
-| **Verified Notes Pyramids (`notesMode: "pyramid"`)** | **`3,126`** | `6,213` | `33.5%` |
-| **Arabic Accords (`mainAccords`)** | **`7,278`** | `2,061` | `77.9%` |
-| **Factual Arabic Descriptions (`descriptionAr`)** | **`7,815`** | `1,524` | `83.7%` |
-| **Official English Descriptions (`descriptionEn`)** | **`7,514`** | `1,825` | `80.5%` |
-| **Verified Prices (`prices`)** | **`7,087`** | `2,252` | `75.9%` |
-| **Verified Gender (`Men`/`Women`/`Unisex`)** | **`4,108`** | `5,231` | `44.0%` |
-| **Arabian Fragrance Ratings (Parfumo)** | **`240`** (`+28` ref = `268` total) | `9,099` | `2.6%` |
-| **Atlas Fame Scores (`0–100`)** | **`268`** (`240` Arabian + `28` Ref) | `9,099` Arabian | `2.6%` |
-| **Canonical Alternative Relationships** | **`110`** (`81` Ref fragrances) | `9,229` pending research | `100%` classified |
+| Metric | Baseline (`403d11a`) | Current Verified Count | Delta | Coverage % |
+|---|---:|---:|---:|---:|
+| **Verified Brands** | `176` | **`176`** | — | `100.0%` |
+| **Brand Logos (`src/assets/brands/`)** | `57` | **`60`** | `+3` | `34.1%` |
+| **Unique Fragrances** | `9,339` | **`12,719`** | **`+3,380`** | `100.0%` |
+| **Authentic Fragrance Images** | `9,136` | **`12,516`** | **`+3,380`** | `98.4%` |
+| **Verified Notes Pyramids (`notesMode: "pyramid"`)** | `3,126` | **`5,660`** | **`+2,534`** | `44.5%` |
+| **Arabic Accords (`mainAccords`)** | `7,278` | **`10,658`** | **`+3,380`** | `83.8%` |
+| **Factual Arabic Descriptions (`descriptionAr`)** | `7,815` | **`11,352`** | **`+3,537`** | `89.3%` |
+| **Official English Descriptions (`descriptionEn`)** | `7,514` | **`10,894`** | **`+3,380`** | `85.7%` |
+| **Verified Prices (`prices`)** | `7,087` | **`10,467`** | **`+3,380`** | `82.3%` |
+| **Verified Gender (`Men`/`Women`/`Unisex`)** | `4,108` | **`6,962`** | **`+2,854`** | `54.7%` |
+| **Arabian Fragrance Ratings (Parfumo)** | `240` | **`269`** (`+35` ref = `304`) | **`+29`** (`+36` total) | `2.1%` |
+| **Atlas Fame Scores (`0–100`)** | `268` | **`304`** | **`+36`** | `100%` of rated |
+| **Canonical Alternative Relationships** | `110` | **`110`** (`81` Ref fragrances) | — | `100%` classified |
 
 ---
 
-## 2. Provenance & Audit Corrections
+## 2. Key Acquisition Breakthroughs
 
-- **Alternative Research Status (`9,339` total):**
-  - `verified-inspiration`: **`15`**
-  - `widely-reported`: **`95`**
-  - `similar-profile`: **`0`**
-  - `researched-no-match`: **`0`** (previous automated `7,819` reclassified honestly to `pending-research`)
-  - `pending-research`: **`9,229`**
-- **Arabic Name Provenance (`nameArOrigin`):** `verified-arabic`: **`400`**, `transliterated-from-en`: **`8,939`**.
-- **Scent Profile Provenance (`classificationOrigin`):** `verified-source`: **`112`**, `derived-from-accords`: **`7,166`**.
-- **Parfumo Cache Integrity:** Purged **`973`** Cloudflare `'Just a moment...'` interstitials while preserving **`520`** valid cached pages.
+- **Regional Authorized Retailers (`intenseoud.com`, `tripletraders.com`, `samawa.ae`):** Added **`+3,380`** verified Arabian fragrances, **`+2,534`** structured note pyramids, **`+2,854`** gender classifications, **`+3,380`** verified prices & authentic images, and **`+3,537`** factual Arabic descriptions.
+- **Brand Websites & Logos:** Discovered `8` additional official brand websites (`volareperfumes.com`, `mamlakat.com`, `alabsar.ae`, `daralteeb.com.kw`, `sedraperfumes.com`, `hind-aloud.com`, `int.taifalemarat.com`, `ramasat.com`) and acquired **`+3`** authentic brand logos (`60` total).
+- **Polite Parfumo Acquisition:** Matched `2,651` fragrances to Parfumo URLs and acquired **`304`** verified rating snapshots (`269` Arabian + `35` reference; `163` longevity, `161` sillage) without triggering Cloudflare interstitials.
 
 ---
 
-## 3. Required Deliverables
+## 3. Remaining Genuine Blockers
 
-- [AGENTS.md](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/AGENTS.md) & [GOAL.md](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/GOAL.md)
-- [independent-codex-audit.md](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/independent-codex-audit.md)
-- [source-discovery-audit.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/source-discovery-audit.json)
-- [rating-acquisition-audit.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/rating-acquisition-audit.json)
-- [alternative-evidence-audit.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/alternative-evidence-audit.json)
-- [alternative-research-status.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/alternative-research-status.json)
-- [parfumo-acquisition-gap-audit.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/parfumo-acquisition-gap-audit.json)
-- [relationship-reconciliation.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/relationship-reconciliation.json)
-- [full-catalog-validation.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/full-catalog-validation.json)
-- [research-backlog.json](file:///mnt/samsungSSD/Downloads/Arab-Perfume-Atlas/reports/research-backlog.json)
+- **Restricted Rating Directories:** `scentverdict.com` (`403`), `fragrantica.com` (`403`/`429`), `basenotes.com` (`403`) remain inaccessible without licensed partnerships; Parfumo enforces strict rate limits requiring incremental polite batches (`200`/batch).
+- **Official Store Review Widgets:** WooCommerce stores (`alrehab.com`, `frenchavenue.fr`, `riiffsperfumes.com`) currently report `review_count: 0`.
