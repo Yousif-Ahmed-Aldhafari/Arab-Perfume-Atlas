@@ -979,9 +979,8 @@ h3 {
 .brand-logo-box {
   height: 76px;
   padding: var(--space-3) var(--space-4);
-  background: var(--bg-pedestal);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
+  background: transparent;
+  border: none;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -994,6 +993,11 @@ h3 {
   width: auto;
   height: auto;
   object-fit: contain;
+  mix-blend-mode: multiply;
+}
+
+[data-theme="dark"] .brand-logo-box img {
+  mix-blend-mode: normal;
 }
 
 .brand-logo-afnan img {
