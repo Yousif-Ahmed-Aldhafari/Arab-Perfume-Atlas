@@ -1,0 +1,741 @@
+{
+  "generatedAt": "2026-11-29T20:02:05.371Z",
+  "totals": {
+    "brands": 176,
+    "brandsWithLogo": 56,
+    "brandsWithZeroFragrances": 100,
+    "fragrances": 9339,
+    "addedFromMyDubaiLocal": 363,
+    "withImage": 9133,
+    "brokenLocalImages": 0,
+    "invalidSourceUrls": 0,
+    "withDescriptionEn": 7514,
+    "withNotes": 2497,
+    "withAccords": 6840,
+    "withPrices": 7087,
+    "withGender": 4099,
+    "withRatings": 171,
+    "withFameScore": 0,
+    "withLongevitySillage": 0,
+    "withAlternatives": 82
+  },
+  "blockedSources": [
+    {
+      "source": "scentverdict.com",
+      "status": 403,
+      "reason": "Anti-bot / Cloudflare restriction — respected"
+    },
+    {
+      "source": "fragrantica.com",
+      "status": "403/429",
+      "reason": "Rate limit / anti-bot restriction — respected"
+    },
+    {
+      "source": "basenotes.com",
+      "status": 403,
+      "reason": "Access restriction — respected"
+    }
+  ],
+  "zeroFragranceBrandsBacklog": [
+    {
+      "id": "rue-broca",
+      "nameEn": "Rue Broca",
+      "officialUrl": "https://afnan.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "sterling-parfums",
+      "nameEn": "Sterling Parfums",
+      "officialUrl": "https://sterlingparfums.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "flavia",
+      "nameEn": "Flavia",
+      "officialUrl": "https://flaviaperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "jenny-glow",
+      "nameEn": "Jenny Glow",
+      "officialUrl": "https://sterlingparfums.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "gulf-orchid",
+      "nameEn": "Gulf Orchid",
+      "officialUrl": "https://gulforchid.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "arabiyat",
+      "nameEn": "Arabiyat",
+      "officialUrl": "https://arabiyat.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "nabeel",
+      "nameEn": "Nabeel",
+      "officialUrl": "https://www.nabeel.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "the-spirit-of-dubai",
+      "nameEn": "The Spirit of Dubai",
+      "officialUrl": "https://www.thespiritofdubai.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "naseem",
+      "nameEn": "Naseem",
+      "officialUrl": "https://naseemperfume.ae",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "le-chameau",
+      "nameEn": "Le Chameau",
+      "officialUrl": "https://emperperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "surrati",
+      "nameEn": "Surrati",
+      "officialUrl": "https://surrati.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "volar",
+      "nameEn": "Volaré",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "atralia",
+      "nameEn": "Atralia",
+      "officialUrl": "https://atraliaperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "adyan",
+      "nameEn": "Adyan",
+      "officialUrl": "https://adyanperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "bait-al-bakhoor",
+      "nameEn": "Bait Al Bakhoor",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "mamlakat-al-oud",
+      "nameEn": "Mamlakat Al Oud",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "asten",
+      "nameEn": "Asten",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-ambra",
+      "nameEn": "Al Ambra",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-fares",
+      "nameEn": "Al Fares",
+      "officialUrl": "https://emperperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "maison-des-parfums",
+      "nameEn": "Maison Des Parfums",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "emirates-pride",
+      "nameEn": "Emirates Pride",
+      "officialUrl": "https://emiratespride.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "hind-al-oud",
+      "nameEn": "Hind Al Oud",
+      "officialUrl": "https://hindaloud.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "taif-al-emarat",
+      "nameEn": "Taif Al Emarat",
+      "officialUrl": "https://taifalemarat.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "ramasat",
+      "nameEn": "Ramasat",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "widian",
+      "nameEn": "Widian",
+      "officialUrl": "https://www.widian.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "kayali",
+      "nameEn": "Kayali",
+      "officialUrl": "https://hudabeauty.com/us/en_US/kayali",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "oud-factory",
+      "nameEn": "Oud Factory",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "oudera",
+      "nameEn": "Oudera",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "le-falcone",
+      "nameEn": "Le Falcone",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "maison-milan",
+      "nameEn": "Maison Milan",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "blends-of-dubai",
+      "nameEn": "Blends of Dubai",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "jaber-kindi",
+      "nameEn": "Jaber & Kindi",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "shaikh-saeed",
+      "nameEn": "Shaikh Saeed",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "shmoukh-perfumes",
+      "nameEn": "Shmoukh Perfumes",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "anfas",
+      "nameEn": "Anfas",
+      "officialUrl": "https://anfas.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "bespoke-emirates",
+      "nameEn": "Bespoke Emirates",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "estiara",
+      "nameEn": "Estiara",
+      "officialUrl": "https://sterlingparfums.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "khadlaj-niche",
+      "nameEn": "Khadlaj Niche",
+      "officialUrl": "https://www.khadlaj-perfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "grandeur",
+      "nameEn": "Grandeur",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "aromatic-scents-lab",
+      "nameEn": "Aromatic Scents Lab",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "oud-elite-uae",
+      "nameEn": "Oud Elite UAE",
+      "officialUrl": "https://oudelite.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "arabian-oud",
+      "nameEn": "Arabian Oud",
+      "officialUrl": "https://shop.arabianoud.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "abdul-samad-al-qurashi",
+      "nameEn": "Abdul Samad Al Qurashi",
+      "officialUrl": "https://store.asqgrp.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-majed-oud",
+      "nameEn": "Al Majed Oud",
+      "officialUrl": "https://almajed4oud.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-dakheel-oud",
+      "nameEn": "Al Dakheel Oud",
+      "officialUrl": "https://aldakheeloud.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "deraah",
+      "nameEn": "Deraah",
+      "officialUrl": "https://www.deraahstore.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-musbah",
+      "nameEn": "Al Musbah",
+      "officialUrl": "https://almusbah.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "assaf",
+      "nameEn": "Assaf",
+      "officialUrl": "https://3saf.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "laverne",
+      "nameEn": "Laverne",
+      "officialUrl": "https://laverne.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "reef-perfumes",
+      "nameEn": "Reef Perfumes",
+      "officialUrl": "https://reefperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "rasees",
+      "nameEn": "Rasees",
+      "officialUrl": "https://rasees.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "faisal-al-dayel",
+      "nameEn": "Faisal Al Dayel",
+      "officialUrl": "https://faisalaldayel.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "dkhoon-alemiratia",
+      "nameEn": "Dkhoon AlEmiratia",
+      "officialUrl": "https://dkhoon.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "arabian-eagle",
+      "nameEn": "Arabian Eagle",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "banafa-for-oud",
+      "nameEn": "Banafa for Oud",
+      "officialUrl": "https://banafaforoud.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "alezz",
+      "nameEn": "Alezz",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "atyab-al-saeed",
+      "nameEn": "Atyab Al Saeed",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "match-perfumes",
+      "nameEn": "Match Perfumes",
+      "officialUrl": "https://matchperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "sarib",
+      "nameEn": "Sarib",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "stevano",
+      "nameEn": "Stevano",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "ghalati",
+      "nameEn": "Ghalati",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "cavalier-perfumes",
+      "nameEn": "Cavalier Perfumes",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "ibrahim-fuhaid",
+      "nameEn": "Ibrahim Fuhaid",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "komodo-perfume",
+      "nameEn": "Komodo Perfume",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "le-bonheur",
+      "nameEn": "Le Bonheur",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "samam",
+      "nameEn": "Samam",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "thnyan",
+      "nameEn": "Thnyan",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "two-mark",
+      "nameEn": "Two Mark",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "vemont",
+      "nameEn": "Vemont",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "khozam",
+      "nameEn": "Khozam",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "osma",
+      "nameEn": "Osma",
+      "officialUrl": "https://osmaperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "almas-perfumes",
+      "nameEn": "Almas Perfumes",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "omanluxury",
+      "nameEn": "Omanluxury",
+      "officialUrl": "https://omanluxury.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "raydan-perfumes",
+      "nameEn": "Raydan Perfumes",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "arawnaq",
+      "nameEn": "Arawnaq",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "dar-sulaiman",
+      "nameEn": "Dar Sulaiman",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "oud-muscat",
+      "nameEn": "Oud Muscat",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "gissah",
+      "nameEn": "Gissah",
+      "officialUrl": "https://gissah.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "dar-al-teeb",
+      "nameEn": "Dar Al Teeb",
+      "officialUrl": "https://daralteeb.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "sedra-perfumes",
+      "nameEn": "Sedra Perfumes",
+      "officialUrl": "https://sedraperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "marly-oud",
+      "nameEn": "Marly Oud",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "ecstopia",
+      "nameEn": "Ecstopia",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "czars",
+      "nameEn": "Czars",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-jazeera-perfumes",
+      "nameEn": "Al Jazeera Perfumes",
+      "officialUrl": "https://aljazeeraperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "designer-shaik",
+      "nameEn": "Designer Shaik",
+      "officialUrl": "https://designershaik.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "asgharali",
+      "nameEn": "Asgharali",
+      "officialUrl": "https://asgharali.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-majlis-perfumes",
+      "nameEn": "Al Majlis Perfumes",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "qatari-oud",
+      "nameEn": "Qatari Oud",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "arabian-peninsula-perfumes",
+      "nameEn": "Arabian Peninsula Perfumes",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "nilafar-du-nil",
+      "nameEn": "Nilafar du Nil",
+      "officialUrl": "https://nilafardunil.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "shabrawishi",
+      "nameEn": "Shabrawishi",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "kesma",
+      "nameEn": "Kesma",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-haramain-yemen-attars",
+      "nameEn": "Al-Haramain Yemen Attars",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "sanaa-oud-attar",
+      "nameEn": "Sanaa Oud & Attar",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "yanoor",
+      "nameEn": "Yanoor",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "ciel-dazur",
+      "nameEn": "Ciel d'Azur",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "beirut-perfumery",
+      "nameEn": "Beirut Perfumery",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "al-attar-amman",
+      "nameEn": "Al Attar Amman",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "baghdad-heritage-scents",
+      "nameEn": "Baghdad Heritage Scents",
+      "officialUrl": null,
+      "reason": "No verified independent official store URL",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    },
+    {
+      "id": "selcouth",
+      "nameEn": "Selcouth",
+      "officialUrl": "https://selcouthperfumes.com",
+      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
+      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+    }
+  ]
+}

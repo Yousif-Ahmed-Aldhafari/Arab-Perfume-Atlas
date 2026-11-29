@@ -476,7 +476,7 @@
     "officialUrl": "https://ahmed-almaghribi.com",
     "descriptionAr": "أحمد المغربي (Ahmed Al Maghribi) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 0,
+    "totalFragrances": 11,
     "imageIndexedCount": 0,
     "coverageStatus": "research-backlog",
     "lastResearchDate": "2026-11-29"
@@ -687,7 +687,7 @@
     "officialUrl": "https://riiffsperfumes.com",
     "descriptionAr": "ريفس (RiiFFS) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 0,
+    "totalFragrances": 149,
     "imageIndexedCount": 0,
     "coverageStatus": "research-backlog",
     "lastResearchDate": "2026-11-29"
@@ -807,7 +807,7 @@
     "officialUrl": null,
     "descriptionAr": "الأبصار (Al Absar) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 0,
+    "totalFragrances": 15,
     "imageIndexedCount": 0,
     "coverageStatus": "research-backlog",
     "lastResearchDate": "2026-11-29"
@@ -1035,7 +1035,7 @@
     "officialUrl": "https://www.ghawali.com",
     "descriptionAr": "غوالي (Ghawali) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 0,
+    "totalFragrances": 31,
     "imageIndexedCount": 0,
     "coverageStatus": "research-backlog",
     "lastResearchDate": "2026-11-29"
@@ -1799,7 +1799,7 @@
     "officialUrl": null,
     "descriptionAr": "فان للعطور (Faan Perfumes) دار عطور من المملكة العربية السعودية.",
     "logoLocalPath": null,
-    "totalFragrances": 0,
+    "totalFragrances": 32,
     "imageIndexedCount": 0,
     "coverageStatus": "research-backlog",
     "lastResearchDate": "2026-11-29"
@@ -2679,7 +2679,7 @@
     "parentCompany": null,
     "category": "niche",
     "officialUrl": "https://nasamatnajd.com",
-    "totalFragrances": 0,
+    "totalFragrances": 31,
     "coverageStatus": "active-verified"
   },
   {
@@ -2707,7 +2707,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/abyat",
-    "totalFragrances": 0,
+    "totalFragrances": 2,
     "coverageStatus": "active-verified"
   },
   {
@@ -2721,7 +2721,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/al-emam",
-    "totalFragrances": 0,
+    "totalFragrances": 12,
     "coverageStatus": "active-verified"
   },
   {
@@ -2735,7 +2735,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/al-saqqar",
-    "totalFragrances": 0,
+    "totalFragrances": 2,
     "coverageStatus": "active-verified"
   },
   {
@@ -2749,7 +2749,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/amaari",
-    "totalFragrances": 0,
+    "totalFragrances": 16,
     "coverageStatus": "active-verified"
   },
   {
@@ -2763,7 +2763,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/atyaab",
-    "totalFragrances": 0,
+    "totalFragrances": 4,
     "coverageStatus": "active-verified"
   },
   {
@@ -2777,7 +2777,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/brandy",
-    "totalFragrances": 0,
+    "totalFragrances": 21,
     "coverageStatus": "active-verified"
   },
   {
@@ -2791,7 +2791,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/iffora",
-    "totalFragrances": 0,
+    "totalFragrances": 2,
     "coverageStatus": "active-verified"
   },
   {
@@ -2805,7 +2805,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/janan",
-    "totalFragrances": 0,
+    "totalFragrances": 50,
     "coverageStatus": "active-verified"
   },
   {
@@ -2819,7 +2819,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/la-sera",
-    "totalFragrances": 0,
+    "totalFragrances": 13,
     "coverageStatus": "active-verified"
   },
   {
@@ -2833,7 +2833,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/le-tresor",
-    "totalFragrances": 0,
+    "totalFragrances": 3,
     "coverageStatus": "active-verified"
   },
   {
@@ -2847,7 +2847,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/mashaer",
-    "totalFragrances": 0,
+    "totalFragrances": 9,
     "coverageStatus": "active-verified"
   },
   {
@@ -2861,7 +2861,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/melite-parfums",
-    "totalFragrances": 0,
+    "totalFragrances": 18,
     "coverageStatus": "active-verified"
   },
   {
@@ -2875,7 +2875,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/melora",
-    "totalFragrances": 0,
+    "totalFragrances": 4,
     "coverageStatus": "active-verified"
   },
   {
@@ -2889,7 +2889,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/milestone",
-    "totalFragrances": 0,
+    "totalFragrances": 84,
     "coverageStatus": "active-verified"
   },
   {
@@ -2903,7 +2903,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/mirada",
-    "totalFragrances": 0,
+    "totalFragrances": 10,
     "coverageStatus": "active-verified"
   },
   {
@@ -2917,7 +2917,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/oud-elixir",
-    "totalFragrances": 0,
+    "totalFragrances": 4,
     "coverageStatus": "active-verified"
   },
   {
@@ -2945,7 +2945,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/taj-alemarat",
-    "totalFragrances": 0,
+    "totalFragrances": 3,
     "coverageStatus": "active-verified"
   },
   {
@@ -2959,7 +2959,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/velixir-parfums",
-    "totalFragrances": 0,
+    "totalFragrances": 44,
     "coverageStatus": "active-verified"
   },
   {
@@ -2973,7 +2973,7 @@
     "parentCompany": null,
     "category": "accessible",
     "officialUrl": "https://www.mydubaifragrances.com/collections/vibgyor",
-    "totalFragrances": 0,
+    "totalFragrances": 4,
     "coverageStatus": "active-verified"
   }
 ]

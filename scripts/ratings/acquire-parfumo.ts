@@ -312,7 +312,7 @@ async function main() {
   console.log(`Matched ${matchedTargets.length} perfumes to Parfumo URLs (${unresolved.length} unmatched).`);
 
   const snapshots: Record<string, unknown>[] = [];
-  const toFetch = matchedTargets.slice(0, 260);
+  const toFetch = matchedTargets.slice(0, 1000);
 
   for (let i = 0; i < toFetch.length; i += 6) {
     const batch = toFetch.slice(i, i + 6);
