@@ -31,4 +31,16 @@ describe("rating intelligence engine", () => {
     expect(fameClassification(25).ar).toBe("محدود الشهرة");
     expect(fameClassification(10).ar).toBe("قليل الشهرة");
   });
+
+  it("handles zero votes and boundary thresholds in Bayesian WR and sample tiers", () => {
+    expect(computeBayesianWR(4.8, 0, 25, 3.74)).toBe(3.74);
+    expect(sampleSizeTier(9).key).toBe("insufficient");
+    expect(sampleSizeTier(10).key).toBe("limited");
+    expect(sampleSizeTier(99).key).toBe("limited");
+    expect(sampleSizeTier(100).key).toBe("moderate");
+    expect(sampleSizeTier(999).key).toBe("moderate");
+    expect(sampleSizeTier(1000).key).toBe("large");
+    expect(sampleSizeTier(4999).key).toBe("large");
+    expect(sampleSizeTier(5000).key).toBe("very-large");
+  });
 });

@@ -1,23 +1,23 @@
 {
-  "generatedAt": "2026-11-29T20:02:05.371Z",
+  "generatedAt": "2026-11-29T20:28:22.116Z",
   "totals": {
     "brands": 176,
     "brandsWithLogo": 56,
     "brandsWithZeroFragrances": 100,
     "fragrances": 9339,
-    "addedFromMyDubaiLocal": 363,
+    "addedFromMyDubaiLocal": 0,
     "withImage": 9133,
     "brokenLocalImages": 0,
     "invalidSourceUrls": 0,
     "withDescriptionEn": 7514,
-    "withNotes": 2497,
-    "withAccords": 6840,
+    "withNotes": 2838,
+    "withAccords": 7278,
     "withPrices": 7087,
-    "withGender": 4099,
-    "withRatings": 171,
+    "withGender": 4108,
+    "withRatings": 236,
     "withFameScore": 0,
     "withLongevitySillage": 0,
-    "withAlternatives": 82
+    "withAlternatives": 220
   },
   "blockedSources": [
     {

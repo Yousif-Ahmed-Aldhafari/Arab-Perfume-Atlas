@@ -36,6 +36,50 @@ const PARFUMO_BRAND_SLUGS: Record<string, string[]> = {
   "Dumont": ["Dumont"],
   "Nabeel": ["Nabeel"],
   "Al Rehab": ["Al_Rehab"],
+  "Ahmed Al Maghribi": ["Ahmed_Al_Maghribi"],
+  "Arabiyat Prestige": ["Arabiyat_Prestige", "Arabiyat"],
+  "Arabiyat": ["Arabiyat"],
+  "Emirates Pride": ["Emirates_Pride"],
+  "Hind Al Oud": ["Hind_Al_Oud"],
+  "The Spirit of Dubai": ["The_Spirit_of_Dubai"],
+  "Anfasic Dokhoon": ["Anfasic_Dokhoon"],
+  "Taif Al Emarat": ["Taif_Al_Emarat"],
+  "Junaid Perfumes": ["Junaid_Perfumes", "Syed_Junaid_Alam"],
+  "Al Majed Oud": ["Al_Majed_Oud", "Al_Majed_for_Oud"],
+  "Al Dakheel Oud": ["Al_Dakheel_Oud"],
+  "Dar Al Teeb": ["Dar_Al_Teeb"],
+  "Atyab Al Marshoud": ["Atyab_Al_Marshoud"],
+  "Oud Elite": ["Oud_Elite"],
+  "Maison Asrar": ["Maison_Asrar"],
+  "Gulf Orchid": ["Gulf_Orchid"],
+  "Al Wataniah": ["Al_Wataniah"],
+  "My Perfumes": ["My_Perfumes"],
+  "Oud Al Anfar": ["Oud_Al_Anfar"],
+  "RiiFFS": ["RiiFFS"],
+  "Nusuk": ["Nusuk"],
+  "Emper": ["Emper"],
+  "Khalis": ["Khalis"],
+  "Surrati": ["Surrati"],
+  "Naseem": ["Naseem"],
+  "Adyan": ["Adyan"],
+  "Hamidi": ["Hamidi"],
+  "Asdaaf": ["Asdaaf"],
+  "Pendora Scents": ["Pendora_Scents", "Paris_Corner"],
+  "Ministry of Oud": ["Ministry_of_Oud", "Paris_Corner"],
+  "North Stag": ["North_Stag", "Paris_Corner"],
+  "Yas Perfumes": ["Yas_Perfumes"],
+  "Lootah": ["Lootah"],
+  "Ghawali": ["Ghawali"],
+  "Designer Shaik": ["Designer_Shaik"],
+  "Assaf": ["Assaf"],
+  "Laverne": ["Laverne"],
+  "Sedra Perfumes": ["Sedra"],
+  "Rue Broca": ["Rue_Broca", "Afnan"],
+  "Flavia": ["Flavia"],
+  "Jenny Glow": ["Jenny_Glow"],
+  "Zakat": ["Zakat"],
+  "Milestone": ["Milestone"],
+  "Mirada": ["Mirada"],
   // International reference brands
   "Creed": ["Creed"],
   "Tom Ford": ["Tom_Ford"],
@@ -177,7 +221,7 @@ function parseParfumoPage(html: string, url: string) {
 
 async function indexBrandOnParfumo(slug: string): Promise<Map<string, string>> {
   const map = new Map<string, string>();
-  for (let page = 1; page <= 3; page++) {
+  for (let page = 1; page <= 8; page++) {
     const url =
       page === 1
         ? `https://www.parfumo.com/Perfumes/${slug}`
@@ -312,7 +356,7 @@ async function main() {
   console.log(`Matched ${matchedTargets.length} perfumes to Parfumo URLs (${unresolved.length} unmatched).`);
 
   const snapshots: Record<string, unknown>[] = [];
-  const toFetch = matchedTargets.slice(0, 1000);
+  const toFetch = matchedTargets;
 
   for (let i = 0; i < toFetch.length; i += 6) {
     const batch = toFetch.slice(i, i + 6);

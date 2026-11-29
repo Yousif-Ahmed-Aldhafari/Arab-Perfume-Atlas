@@ -31,6 +31,9 @@ async function main() {
     fragIds.add(f.id);
     if (!f.brand || !f.nameEn) errors.push(`Missing identity: ${f.id}`);
     if (!brandIds.has(f.brandId)) errors.push(`Unknown brandId ${f.brandId} on ${f.id}`);
+    if (f.image?.sourceUrl && !/^https?:\/\//i.test(f.image.sourceUrl)) {
+      errors.push(`Invalid image sourceUrl on ${f.id}: ${f.image.sourceUrl}`);
+    }
   }
 
   for (const r of rels) {

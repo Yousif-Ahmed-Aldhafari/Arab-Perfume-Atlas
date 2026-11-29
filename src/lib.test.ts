@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { fragrances } from "./data/catalog";
-import { priceLabel, searchText, splitAccords } from "./lib";
+import { brandLogo, imagePath, priceLabel, searchText, splitAccords } from "./lib";
 describe("catalog helpers", () => {
   it("preserves the 112-entry legacy catalog", () =>
     expect(fragrances).toHaveLength(112));
@@ -9,8 +9,20 @@ describe("catalog helpers", () => {
     expect(searchText(f)).toContain(f.brand.toLowerCase());
     expect(searchText(f)).toContain("بخور");
   });
-  it("labels ranges without inventing a point price", () =>
-    expect(priceLabel(fragrances[1].prices[0])).toBe("25–50 USD"));
+  it("labels ranges without inventing a point price", () => {
+    expect(priceLabel(fragrances[1].prices[0])).toBe("25–50 USD");
+    expect(priceLabel(undefined, "ar")).toBe("السعر غير موثق");
+    expect(priceLabel(undefined, "en")).toBe("Price undocumented");
+  });
+  it("resolves brand logos and falls back safely for missing images", () => {
+    expect(brandLogo("Lattafa")).toBeTruthy();
+    expect(brandLogo("NonExistentBrand123")).toBeNull();
+    const noImg = {
+      ...fragrances[0],
+      image: { localPath: null, sourceUrl: null, licenseStatus: "unavailable", verified: false },
+    };
+    expect(imagePath(noImg)).toContain("image-unavailable.svg");
+  });
   it("splits combined Arabic accords into separate scent labels", () => {
     expect(splitAccords(["حمضيات ونعناع وأخشاب"])).toEqual([
       "حمضيات",
