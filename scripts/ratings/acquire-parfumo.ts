@@ -137,7 +137,9 @@ async function fetchCurlCached(cacheName: string, url: string): Promise<string |
         ],
         { maxBuffer: 5 * 1024 * 1024 },
       );
-      if (!stdout || stdout.length < 1000) return null;
+      if (!stdout || stdout.length < 1000 || /Just a moment\.\.\./i.test(stdout)) {
+        return null;
+      }
       await writeFile(file, stdout, "utf8");
       return stdout;
     } catch {
@@ -155,10 +157,11 @@ function norm(s: string): string {
     .trim();
 }
 
-function parseParfumoPage(html: string, url: string) {
+export function parseParfumoPage(html: string, url: string) {
   const pid = html.match(/data-p_id=["'](\d+)["']/)?.[1] || null;
   const ratingStr =
     html.match(/class="ratingvalue[^"]*"[^>]*>\s*([0-9]+(?:\.[0-9]+)?)/i)?.[1] ||
+    html.match(/itemprop=["']ratingValue["'][^>]*content=["']([0-9]+(?:\.[0-9]+)?)["']/i)?.[1] ||
     null;
   const ratingCountStr =
     html.match(/itemprop=["']ratingCount["'][^>]*content=["'](\d+)["']/i)?.[1] ||
@@ -390,4 +393,6 @@ async function main() {
   );
 }
 
-main();
+if (process.argv[1]?.endsWith("acquire-parfumo.ts")) {
+  main();
+}

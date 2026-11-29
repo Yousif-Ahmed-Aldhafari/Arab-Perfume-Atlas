@@ -1,5 +1,5 @@
 {
-  "total": 7885,
+  "total": 7897,
   "items": [
     {
       "id": "ref:ysl-y-edp",
@@ -36,6 +36,54 @@
     {
       "id": "ref:givenchy-linterdit",
       "nameEn": "L’Interdit"
+    },
+    {
+      "id": "ref:delina-exclusif",
+      "nameEn": "Exclusif"
+    },
+    {
+      "id": "ref:parfums-de-marly-haltane",
+      "nameEn": "de Marly Haltane"
+    },
+    {
+      "id": "ref:parfums-de-marly-layton",
+      "nameEn": "de Marly Layton"
+    },
+    {
+      "id": "ref:acqua-di-gio-eau-de-parfum",
+      "nameEn": "di Gio Eau de Parfum"
+    },
+    {
+      "id": "ref:acqua-di-gio",
+      "nameEn": "di Gio"
+    },
+    {
+      "id": "ref:parfums-de-marly-greenley",
+      "nameEn": "de Marly Greenley"
+    },
+    {
+      "id": "ref:parfums-de-marly-pegasus",
+      "nameEn": "de Marly Pegasus"
+    },
+    {
+      "id": "ref:montale-chocolate-greedy-top-notes",
+      "nameEn": "Chocolate Greedy Top Notes"
+    },
+    {
+      "id": "ref:christian-dior-oud-ispahan",
+      "nameEn": "Dior Oud Ispahan"
+    },
+    {
+      "id": "ref:baccarat-rouge-540-extrait",
+      "nameEn": "Rouge 540 Extrait"
+    },
+    {
+      "id": "ref:giorgio-armani-si-passione",
+      "nameEn": "Armani Si Passione"
+    },
+    {
+      "id": "ref:gucci-flora",
+      "nameEn": "Flora"
     },
     {
       "id": "afnan-supremacy-incense",

@@ -1,0 +1,246 @@
+{
+  "reconciledAt": "2026-11-29T21:18:03.657Z",
+  "keptLegacyRelationships": 82,
+  "keptValidNewRelationships": 28,
+  "purgedMarketingFalsePositives": 110,
+  "addedReferenceFragrances": 20,
+  "canonicalRelationshipsCount": 110,
+  "fragrancesWithSimilarCount": 110,
+  "totalReferenceFragrances": 81,
+  "purgedSamples": [
+    {
+      "id": "afnan-souvenir-desert-rose",
+      "badName": "delicate desert flowers in bloom"
+    },
+    {
+      "id": "afnan-turathi-purple-femme",
+      "badName": "luxury"
+    },
+    {
+      "id": "afnan-supremacy-femme-series-discovery-kit",
+      "badName": "timeless craftsmanship"
+    },
+    {
+      "id": "afnan-afnan-supremacy-homme-series-discovery-kit",
+      "badName": "timeless craftsmanship"
+    },
+    {
+      "id": "rayhaan-dark-leather",
+      "badName": "night walks in dense forests"
+    },
+    {
+      "id": "rayhaan-dahliya",
+      "badName": "juicy"
+    },
+    {
+      "id": "armaf-odyssey-wheel-dubai-chocolate-toffee-coffee-black-forest-30ml",
+      "badName": "irresistible desserts"
+    },
+    {
+      "id": "armaf-odyssey-diam-black",
+      "badName": "midnight"
+    },
+    {
+      "id": "hamidi-muattar-oud-mamoul-50g",
+      "badName": "mamoul pastries"
+    },
+    {
+      "id": "swiss-arabian-bergamot-and-patchouli",
+      "badName": "desire"
+    },
+    {
+      "id": "swiss-arabian-cities-collection",
+      "badName": "iconic cities"
+    },
+    {
+      "id": "paris-corner-voux-patisserie",
+      "badName": "freshly crafted delights"
+    },
+    {
+      "id": "khadlaj-valor-chivalry-100-ml-edp-spray",
+      "badName": "ancient armor"
+    },
+    {
+      "id": "khadlaj-valor-mystique-100-ml-edp-spray",
+      "badName": "ancient tales of bravery"
+    },
+    {
+      "id": "khadlaj-island-100-ml-extrait-de-parfum-spray-for-men-and-women",
+      "badName": "tropical escape"
+    },
+    {
+      "id": "khadlaj-la-fede-white-forest-strawberry-edp-for-women-best-gourmand-fragrance-dubai-onli",
+      "badName": "freshly baked pastries"
+    },
+    {
+      "id": "khadlaj-aruba-night-under-stars-100-ml-edp-spray-for-women",
+      "badName": "moonlit skies"
+    },
+    {
+      "id": "khadlaj-khadlaj-island-sun-100-ml-extrait-de-parfum",
+      "badName": "sun-soaked shores"
+    },
+    {
+      "id": "maison-asrar-dubai-milano",
+      "badName": "Italian style"
+    },
+    {
+      "id": "arabiyat-prestige-arabiyat-prestige-raees-luxury-edp-100ml-men",
+      "badName": "sea and sunny warmth"
+    },
+    {
+      "id": "my-perfumes-arabiyat-prestige-aristo-edp-100ml-unisex",
+      "badName": "ginger ale"
+    },
+    {
+      "id": "emper-burj-al-shiekh-unisex",
+      "badName": "royal grandeur"
+    },
+    {
+      "id": "emper-burj-dubai-unisex",
+      "badName": "sky-high luxury"
+    },
+    {
+      "id": "emper-casabella-moonlight-for-women",
+      "badName": "romance under a starlit sky"
+    },
+    {
+      "id": "emper-zuhur-hamrah",
+      "badName": "women"
+    },
+    {
+      "id": "khalis-jawad-al-layl-2",
+      "badName": "timeless Arabic heritage"
+    },
+    {
+      "id": "maison-anthony-marmin-musk-tahara-x",
+      "badName": "rain meeting dry soil"
+    },
+    {
+      "id": "khaltat-hob-parfum-65ml",
+      "badName": "Frangipani"
+    },
+    {
+      "id": "khaltat-agape-parfum-65ml",
+      "badName": "unconditional love"
+    },
+    {
+      "id": "khaltat-fikr-65ml",
+      "badName": "huge stretches of green"
+    }
+  ],
+  "validNewSamples": [
+    {
+      "id": "armaf-tres-nuit-valentina",
+      "refName": "Delina Exclusif"
+    },
+    {
+      "id": "armaf-the-lions-club-feroce",
+      "refName": "Parfums de Marly Haltane"
+    },
+    {
+      "id": "armaf-the-lions-club-rugir",
+      "refName": "Parfums de Marly Layton"
+    },
+    {
+      "id": "french-avenue-spectre-ghost-fragrance-world",
+      "refName": "Nishane Ani"
+    },
+    {
+      "id": "zakat-louis-vuitton-pacific-chill-inspired-luxury-oil",
+      "refName": "Louis Vuitton Pacific Chill"
+    },
+    {
+      "id": "zakat-afternoon-swim-inspired-luxury-oil",
+      "refName": "Louis Vuitton Afternoon Swim"
+    },
+    {
+      "id": "zakat-erba-pura-type-inspired-luxury-fragrance-body-oil",
+      "refName": "Xerjoff Erba Pura"
+    },
+    {
+      "id": "zakat-burberry-intense-men-type",
+      "refName": "Burberry"
+    },
+    {
+      "id": "zakat-eladaria-type",
+      "refName": "Creed Eladaria"
+    },
+    {
+      "id": "zakat-fleurissimo-type",
+      "refName": "Creed Fleurissimo"
+    },
+    {
+      "id": "zakat-queen-of-silk-type",
+      "refName": "Creed Queen of Silk"
+    },
+    {
+      "id": "zakat-creed-absolu-aventus",
+      "refName": "Creed Absolu Aventus"
+    },
+    {
+      "id": "zakat-carmina-type",
+      "refName": "Creed Carmina"
+    },
+    {
+      "id": "zakat-acqua-di-gio-eau-de-parfum-type",
+      "refName": "Acqua di Gio Eau de Parfum"
+    },
+    {
+      "id": "zakat-aventus-type",
+      "refName": "Creed Aventus"
+    },
+    {
+      "id": "zakat-acqua-di-gio-type",
+      "refName": "Acqua di Gio"
+    },
+    {
+      "id": "zakat-copy-of-acqua-di-gio-type",
+      "refName": "Acqua di Gio"
+    },
+    {
+      "id": "zakat-sublime-vanille-type",
+      "refName": "Creed Sublime Vanille"
+    },
+    {
+      "id": "zakat-green-irish-tweed-type",
+      "refName": "Creed Green Irish Tweed"
+    },
+    {
+      "id": "milestone-matador-green-valley-1849-milestone-aftershave-100ml-copy",
+      "refName": "Parfums de Marly Greenley"
+    },
+    {
+      "id": "milestone-matador-velarus-milestone-aftershave-100ml",
+      "refName": "Parfums de Marly Pegasus"
+    },
+    {
+      "id": "milestone-my-day-milestone-perfumes",
+      "refName": "Armani My Way"
+    },
+    {
+      "id": "la-sera-la-sera-choco-dubai-eau-de-parfum-100ml",
+      "refName": "Montale Chocolate Greedy Top Notes"
+    },
+    {
+      "id": "amaari-amaari-parfum-persian-oud-eau-de-parfum-70ml-copy",
+      "refName": "Christian Dior Oud Ispahan"
+    },
+    {
+      "id": "amaari-amaari-parfum-540-extract-eau-de-parfum-70ml",
+      "refName": "Baccarat Rouge 540 Extrait"
+    },
+    {
+      "id": "faan-perfumes-faan-qasida-al-badr-eau-de-parfum-200ml-copy",
+      "refName": "Armani Code Absolu"
+    },
+    {
+      "id": "mirada-mirada-perfumes-perla-passion-eau-de-parfum-100ml-copy",
+      "refName": "Giorgio Armani Si Passione"
+    },
+    {
+      "id": "al-emam-al-emam-flowery-eau-de-parfum-100ml-copy",
+      "refName": "Gucci Flora"
+    }
+  ]
+}

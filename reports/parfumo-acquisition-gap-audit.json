@@ -1,0 +1,47 @@
+{
+  "auditedAt": "2026-11-29T21:18:08.380Z",
+  "totalCachedPerfumePages": 1478,
+  "validNonChallengePages": 505,
+  "cloudflareChallengeRestrictedPages": 973,
+  "totalVerifiedSnapshotsAfterRecovery": 262,
+  "newlyRecoveredFromParserFix": 0,
+  "validPagesWithoutCommunityRatingYet": 274,
+  "bottleneckRootCause": "1) parseParfumoPage missed <meta itemprop=\"ratingValue\" content=\"...\"> on low-vote Parfumo pages (fixed & recovered); 2) 6-way concurrent curl requests triggered Cloudflare 'Just a moment...' interstitials on 973 pages, which were previously cached to disk (fixed to never cache interstitials).",
+  "outcomeSamples": {
+    "recovered": [],
+    "cloudflareRestricted": [
+      "ahmed-al-maghribi-ahmed-al-maghribi-joud-extrait-de-parfum-100ml-copy",
+      "ahmed-al-maghribi-ahmed-al-maghribi-royal-cherry-eau-de-parfum-100-ml",
+      "ahmed-al-maghribi-blue-by-ahmed-al-maghribi-extrait-de-parfum-100ml-copy",
+      "ahmed-al-maghribi-marj-by-ahmed-al-maghribi-extrait-de-parfum-100ml-copy",
+      "ajmal-1001-nights-alif-laila",
+      "ajmal-adorable-amber",
+      "ajmal-ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-g",
+      "ajmal-ajmal-amir-one-1",
+      "ajmal-ajmal-amir-one",
+      "ajmal-ajmal-aristocrat-edp-for-men",
+      "ajmal-ajmal-blu-eau-de-parfum-90-ml-for-men-gift-pack",
+      "ajmal-ajmal-evoke-gold-edition-edp-for-women",
+      "ajmal-ajmal-hatkora-wood-eau-de-perfume-100ml-long-lasting-scent-spray-gift-for-",
+      "ajmal-ajmal-kuro-edp-for-men",
+      "ajmal-ajmal-mosha-a-eau-de-perfume-for-men-and-women"
+    ],
+    "unrated": [
+      "ahmed-al-maghribi-ahmed-al-maghribi-blu-oud-extrait-de-parfum",
+      "ajmal-1001-nights-alf",
+      "ajmal-1001-nights",
+      "ajmal-ajmal-patchouli-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift",
+      "ajmal-ajmal-raindrops-edp",
+      "ajmal-amber-leather",
+      "ajmal-amber-musc-1",
+      "ajmal-amber-rose",
+      "ajmal-aristocrat",
+      "ajmal-blu-eau-de-parfum-90-ml",
+      "ajmal-blu-tie-up-autumn-fair-25",
+      "ajmal-blue-star",
+      "ajmal-chapter-5-by-coralie-spicher-fabrice-pellegrin",
+      "ajmal-cherry-wood",
+      "ajmal-dahn-oudh-al-shams-tester"
+    ]
+  }
+}

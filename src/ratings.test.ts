@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import {
   computeBayesianWR,
   fameClassification,
+  parseParfumoHtml,
   sampleSizeTier,
 } from "./ratingsMath";
 
@@ -42,5 +43,23 @@ describe("rating intelligence engine", () => {
     expect(sampleSizeTier(1000).key).toBe("large");
     expect(sampleSizeTier(4999).key).toBe("large");
     expect(sampleSizeTier(5000).key).toBe("very-large");
+  });
+
+  it("parses both span and meta itemprop ratingValue formats and skips unrated pages", () => {
+    const spanHtml = `<div data-p_id="123"><span class="ratingvalue">8.2</span><meta itemprop="ratingCount" content="42"><meta itemprop="reviewCount" content="5"></div>`;
+    const metaHtml = `<div itemprop="aggregateRating"><meta itemprop="ratingValue" content="7.0"><meta itemprop="ratingCount" content="3"><meta itemprop="reviewCount" content="0"></div>`;
+    const unratedHtml = `<html><body><h1>Unrated Perfume</h1></body></html>`;
+
+    const r1 = parseParfumoHtml(spanHtml, "https://www.parfumo.com/Perfumes/Test/A");
+    expect(r1?.overallRating).toBe(8.2);
+    expect(r1?.normalizedRating).toBe(4.1);
+    expect(r1?.voteCount).toBe(42);
+
+    const r2 = parseParfumoHtml(metaHtml, "https://www.parfumo.com/Perfumes/Test/B");
+    expect(r2?.overallRating).toBe(7.0);
+    expect(r2?.normalizedRating).toBe(3.5);
+    expect(r2?.voteCount).toBe(3);
+
+    expect(parseParfumoHtml(unratedHtml, "https://www.parfumo.com/Perfumes/Test/C")).toBeNull();
   });
 });

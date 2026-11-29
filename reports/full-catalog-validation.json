@@ -1,0 +1,11 @@
+{
+  "validatedAt": "2026-11-29T21:26:37.042Z",
+  "totalBrands": 176,
+  "totalFragrances": 9339,
+  "uniqueFragranceIds": 9339,
+  "duplicateIds": 0,
+  "unknownBrandRefs": 0,
+  "brokenLocalImages": 0,
+  "invalidImageUrls": 0,
+  "status": "PASS"
+}

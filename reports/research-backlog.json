@@ -1,741 +1,3032 @@
 {
-  "generatedAt": "2026-11-29T20:28:22.116Z",
-  "totals": {
+  "generatedAt": "2026-11-29T21:26:37.042Z",
+  "summary": {
     "brands": 176,
-    "brandsWithLogo": 56,
-    "brandsWithZeroFragrances": 100,
+    "brandsWithLogo": 57,
     "fragrances": 9339,
-    "addedFromMyDubaiLocal": 0,
-    "withImage": 9133,
-    "brokenLocalImages": 0,
-    "invalidSourceUrls": 0,
-    "withDescriptionEn": 7514,
-    "withNotes": 2838,
+    "recoveredImages": 3,
+    "multilingualNotesAdded": 288,
+    "withImage": 9136,
+    "withNotesPyramid": 3126,
     "withAccords": 7278,
+    "withDescriptionAr": 7815,
+    "withDescriptionEn": 7514,
     "withPrices": 7087,
     "withGender": 4108,
-    "withRatings": 236,
-    "withFameScore": 0,
-    "withLongevitySillage": 0,
-    "withAlternatives": 220
+    "arabianRated": 240,
+    "withAlternative": 110,
+    "alternativeResearchStatus": {
+      "verified-inspiration": 15,
+      "widely-reported": 95,
+      "similar-profile": 0,
+      "researched-no-match": 7819,
+      "pending-research": 1410
+    },
+    "brandLevelBacklogTasks": 219
   },
-  "blockedSources": [
-    {
-      "source": "scentverdict.com",
-      "status": 403,
-      "reason": "Anti-bot / Cloudflare restriction — respected"
-    },
-    {
-      "source": "fragrantica.com",
-      "status": "403/429",
-      "reason": "Rate limit / anti-bot restriction — respected"
-    },
-    {
-      "source": "basenotes.com",
-      "status": 403,
-      "reason": "Access restriction — respected"
-    }
-  ],
-  "zeroFragranceBrandsBacklog": [
-    {
-      "id": "rue-broca",
-      "nameEn": "Rue Broca",
-      "officialUrl": "https://afnan.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "sterling-parfums",
-      "nameEn": "Sterling Parfums",
-      "officialUrl": "https://sterlingparfums.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "flavia",
-      "nameEn": "Flavia",
-      "officialUrl": "https://flaviaperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "jenny-glow",
-      "nameEn": "Jenny Glow",
-      "officialUrl": "https://sterlingparfums.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "gulf-orchid",
-      "nameEn": "Gulf Orchid",
-      "officialUrl": "https://gulforchid.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "arabiyat",
-      "nameEn": "Arabiyat",
-      "officialUrl": "https://arabiyat.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "nabeel",
-      "nameEn": "Nabeel",
-      "officialUrl": "https://www.nabeel.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "the-spirit-of-dubai",
-      "nameEn": "The Spirit of Dubai",
-      "officialUrl": "https://www.thespiritofdubai.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "naseem",
-      "nameEn": "Naseem",
-      "officialUrl": "https://naseemperfume.ae",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "le-chameau",
-      "nameEn": "Le Chameau",
-      "officialUrl": "https://emperperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "surrati",
-      "nameEn": "Surrati",
-      "officialUrl": "https://surrati.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "volar",
-      "nameEn": "Volaré",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "atralia",
-      "nameEn": "Atralia",
-      "officialUrl": "https://atraliaperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "adyan",
-      "nameEn": "Adyan",
-      "officialUrl": "https://adyanperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "bait-al-bakhoor",
-      "nameEn": "Bait Al Bakhoor",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "mamlakat-al-oud",
-      "nameEn": "Mamlakat Al Oud",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "asten",
-      "nameEn": "Asten",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-ambra",
-      "nameEn": "Al Ambra",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-fares",
-      "nameEn": "Al Fares",
-      "officialUrl": "https://emperperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "maison-des-parfums",
-      "nameEn": "Maison Des Parfums",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "emirates-pride",
-      "nameEn": "Emirates Pride",
-      "officialUrl": "https://emiratespride.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "hind-al-oud",
-      "nameEn": "Hind Al Oud",
-      "officialUrl": "https://hindaloud.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "taif-al-emarat",
-      "nameEn": "Taif Al Emarat",
-      "officialUrl": "https://taifalemarat.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "ramasat",
-      "nameEn": "Ramasat",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "widian",
-      "nameEn": "Widian",
-      "officialUrl": "https://www.widian.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "kayali",
-      "nameEn": "Kayali",
-      "officialUrl": "https://hudabeauty.com/us/en_US/kayali",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "oud-factory",
-      "nameEn": "Oud Factory",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "oudera",
-      "nameEn": "Oudera",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "le-falcone",
-      "nameEn": "Le Falcone",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "maison-milan",
-      "nameEn": "Maison Milan",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "blends-of-dubai",
-      "nameEn": "Blends of Dubai",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "jaber-kindi",
-      "nameEn": "Jaber & Kindi",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "shaikh-saeed",
-      "nameEn": "Shaikh Saeed",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "shmoukh-perfumes",
-      "nameEn": "Shmoukh Perfumes",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "anfas",
-      "nameEn": "Anfas",
-      "officialUrl": "https://anfas.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "bespoke-emirates",
-      "nameEn": "Bespoke Emirates",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "estiara",
-      "nameEn": "Estiara",
-      "officialUrl": "https://sterlingparfums.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "khadlaj-niche",
-      "nameEn": "Khadlaj Niche",
-      "officialUrl": "https://www.khadlaj-perfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "grandeur",
-      "nameEn": "Grandeur",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "aromatic-scents-lab",
-      "nameEn": "Aromatic Scents Lab",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "oud-elite-uae",
-      "nameEn": "Oud Elite UAE",
-      "officialUrl": "https://oudelite.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "arabian-oud",
-      "nameEn": "Arabian Oud",
-      "officialUrl": "https://shop.arabianoud.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "abdul-samad-al-qurashi",
-      "nameEn": "Abdul Samad Al Qurashi",
-      "officialUrl": "https://store.asqgrp.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-majed-oud",
-      "nameEn": "Al Majed Oud",
-      "officialUrl": "https://almajed4oud.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-dakheel-oud",
-      "nameEn": "Al Dakheel Oud",
-      "officialUrl": "https://aldakheeloud.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "deraah",
-      "nameEn": "Deraah",
-      "officialUrl": "https://www.deraahstore.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-musbah",
-      "nameEn": "Al Musbah",
-      "officialUrl": "https://almusbah.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "assaf",
-      "nameEn": "Assaf",
-      "officialUrl": "https://3saf.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "laverne",
-      "nameEn": "Laverne",
-      "officialUrl": "https://laverne.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "reef-perfumes",
-      "nameEn": "Reef Perfumes",
-      "officialUrl": "https://reefperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "rasees",
-      "nameEn": "Rasees",
-      "officialUrl": "https://rasees.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "faisal-al-dayel",
-      "nameEn": "Faisal Al Dayel",
-      "officialUrl": "https://faisalaldayel.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "dkhoon-alemiratia",
-      "nameEn": "Dkhoon AlEmiratia",
-      "officialUrl": "https://dkhoon.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "arabian-eagle",
-      "nameEn": "Arabian Eagle",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "banafa-for-oud",
-      "nameEn": "Banafa for Oud",
-      "officialUrl": "https://banafaforoud.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "alezz",
-      "nameEn": "Alezz",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "atyab-al-saeed",
-      "nameEn": "Atyab Al Saeed",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "match-perfumes",
-      "nameEn": "Match Perfumes",
-      "officialUrl": "https://matchperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "sarib",
-      "nameEn": "Sarib",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "stevano",
-      "nameEn": "Stevano",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "ghalati",
-      "nameEn": "Ghalati",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "cavalier-perfumes",
-      "nameEn": "Cavalier Perfumes",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "ibrahim-fuhaid",
-      "nameEn": "Ibrahim Fuhaid",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "komodo-perfume",
-      "nameEn": "Komodo Perfume",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "le-bonheur",
-      "nameEn": "Le Bonheur",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "samam",
-      "nameEn": "Samam",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "thnyan",
-      "nameEn": "Thnyan",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "two-mark",
-      "nameEn": "Two Mark",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "vemont",
-      "nameEn": "Vemont",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "khozam",
-      "nameEn": "Khozam",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "osma",
-      "nameEn": "Osma",
-      "officialUrl": "https://osmaperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "almas-perfumes",
-      "nameEn": "Almas Perfumes",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "omanluxury",
-      "nameEn": "Omanluxury",
-      "officialUrl": "https://omanluxury.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "raydan-perfumes",
-      "nameEn": "Raydan Perfumes",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "arawnaq",
-      "nameEn": "Arawnaq",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "dar-sulaiman",
-      "nameEn": "Dar Sulaiman",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "oud-muscat",
-      "nameEn": "Oud Muscat",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "gissah",
-      "nameEn": "Gissah",
-      "officialUrl": "https://gissah.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "dar-al-teeb",
-      "nameEn": "Dar Al Teeb",
-      "officialUrl": "https://daralteeb.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "sedra-perfumes",
-      "nameEn": "Sedra Perfumes",
-      "officialUrl": "https://sedraperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "marly-oud",
-      "nameEn": "Marly Oud",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "ecstopia",
-      "nameEn": "Ecstopia",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "czars",
-      "nameEn": "Czars",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-jazeera-perfumes",
-      "nameEn": "Al Jazeera Perfumes",
-      "officialUrl": "https://aljazeeraperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "designer-shaik",
-      "nameEn": "Designer Shaik",
-      "officialUrl": "https://designershaik.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "asgharali",
-      "nameEn": "Asgharali",
-      "officialUrl": "https://asgharali.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-majlis-perfumes",
-      "nameEn": "Al Majlis Perfumes",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "qatari-oud",
-      "nameEn": "Qatari Oud",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "arabian-peninsula-perfumes",
-      "nameEn": "Arabian Peninsula Perfumes",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "nilafar-du-nil",
-      "nameEn": "Nilafar du Nil",
-      "officialUrl": "https://nilafardunil.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "shabrawishi",
-      "nameEn": "Shabrawishi",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "kesma",
-      "nameEn": "Kesma",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-haramain-yemen-attars",
-      "nameEn": "Al-Haramain Yemen Attars",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "sanaa-oud-attar",
-      "nameEn": "Sanaa Oud & Attar",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "yanoor",
-      "nameEn": "Yanoor",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "ciel-dazur",
-      "nameEn": "Ciel d'Azur",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "beirut-perfumery",
-      "nameEn": "Beirut Perfumery",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "al-attar-amman",
-      "nameEn": "Al Attar Amman",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "baghdad-heritage-scents",
-      "nameEn": "Baghdad Heritage Scents",
-      "officialUrl": null,
-      "reason": "No verified independent official store URL",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
-    },
-    {
-      "id": "selcouth",
-      "nameEn": "Selcouth",
-      "officialUrl": "https://selcouthperfumes.com",
-      "reason": "Official site does not expose public Shopify/WooCommerce JSON API or uses custom storefront",
-      "nextAction": "Schedule periodic Parfumo / official catalog re-verification"
+  "tasks": [
+    {
+      "brandId": "lattafa-pride",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://lattafa.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "rue-broca",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://afnan.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "sterling-parfums",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://sterlingparfums.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "sterling-parfums",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://sterlingparfums.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "flavia",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://flaviaperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "flavia",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://flaviaperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "jenny-glow",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://sterlingparfums.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "jenny-glow",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://sterlingparfums.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ahmed-al-maghribi",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://ahmed-almaghribi.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "gulf-orchid",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://gulforchid.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "arabiyat",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://arabiyat.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "nabeel",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://www.nabeel.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "the-spirit-of-dubai",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://www.thespiritofdubai.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "naseem",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://naseemperfume.ae"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "naseem",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://naseemperfume.ae",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "emper",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://emperperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "le-chameau",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://emperperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "le-chameau",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://emperperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "khalis",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://khalisperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "surrati",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://surrati.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "surrati",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://surrati.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "volar",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "volar",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-absar",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "atralia",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://atraliaperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "atralia",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://atraliaperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "adyan",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://adyanperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "oudh-al-anfar",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://oudhalanfar.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "bait-al-bakhoor",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "bait-al-bakhoor",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "mamlakat-al-oud",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "mamlakat-al-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "asten",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "asten",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-ambra",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "al-ambra",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-fares",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://emperperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "al-fares",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://emperperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ithra-dubai",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://ardalzaafaranshop.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "niche-emarati",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://lattafa.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "maison-anthony-marmin",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://anthonymarmin.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "maison-des-parfums",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "maison-des-parfums",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ghawali",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.ghawali.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "emirates-pride",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://emiratespride.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "emirates-pride",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://emiratespride.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "hind-al-oud",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://hindaloud.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "hind-al-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://hindaloud.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "khaltat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://khaltat.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "anfasic-dokhoon",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.anfasicdokhoon.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "yas-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://yasperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "lootah",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.lootahperfumes.ae"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "taif-al-emarat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://taifalemarat.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "taif-al-emarat",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://taifalemarat.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ramasat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "ramasat",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "widian",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://www.widian.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "kayali",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://hudabeauty.com/us/en_US/kayali"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "kayali",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://hudabeauty.com/us/en_US/kayali",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "oud-factory",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "oud-factory",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "oudera",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "oudera",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "le-falcone",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "le-falcone",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "maison-milan",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "maison-milan",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "blends-of-dubai",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "blends-of-dubai",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "jaber-kindi",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "jaber-kindi",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "shaikh-saeed",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "shaikh-saeed",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "shmoukh-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "shmoukh-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "anfas",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://anfas.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "anfas",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://anfas.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "bespoke-emirates",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "bespoke-emirates",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "sapil",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://sapil.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "estiara",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://sterlingparfums.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "estiara",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://sterlingparfums.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "khadlaj-niche",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.khadlaj-perfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "khadlaj-niche",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://www.khadlaj-perfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "grandeur",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "grandeur",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "aromatic-scents-lab",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "aromatic-scents-lab",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "arcadia",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://arcadiabyamna.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "oud-elite-uae",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://oudelite.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "arabian-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://shop.arabianoud.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "abdul-samad-al-qurashi",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://store.asqgrp.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "abdul-samad-al-qurashi",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://store.asqgrp.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-majed-oud",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://almajed4oud.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "al-majed-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://almajed4oud.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-dakheel-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://aldakheeloud.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "deraah",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://www.deraahstore.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-musbah",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://almusbah.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "assaf",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://3saf.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "laverne",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://laverne.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "reef-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://reefperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "rasees",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://rasees.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "rasees",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://rasees.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "faisal-al-dayel",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://faisalaldayel.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "dkhoon-alemiratia",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://dkhoon.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "dkhoon-alemiratia",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://dkhoon.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "arabian-eagle",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "arabian-eagle",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "banafa-for-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://banafaforoud.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "faan-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "alezz",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "alezz",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "atyab-al-saeed",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "atyab-al-saeed",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "match-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://matchperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "sarib",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "sarib",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "stevano",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "stevano",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ghalati",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "ghalati",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "cavalier-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "cavalier-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ibrahim-fuhaid",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "ibrahim-fuhaid",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "komodo-perfume",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "komodo-perfume",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "le-bonheur",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "le-bonheur",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "samam",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "samam",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "thnyan",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "thnyan",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "two-mark",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "two-mark",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "vemont",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "vemont",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "khozam",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "khozam",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "osma",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://osmaperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "almas-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "almas-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "amouage",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.amouage.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "omanluxury",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://omanluxury.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "omanluxury",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://omanluxury.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ojar",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.ojarofficial.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "raydan-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "raydan-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "arawnaq",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "arawnaq",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "dar-sulaiman",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "dar-sulaiman",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "oud-muscat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "oud-muscat",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "gissah",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://gissah.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "atyab-al-marshoud",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://atyabalmarshoud.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "dar-al-teeb",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://daralteeb.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "sedra-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://sedraperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "marly-oud",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "marly-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ecstopia",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "ecstopia",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "czars",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "czars",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-jazeera-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://aljazeeraperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "junaid-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://junaidperfumes.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "designer-shaik",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://designershaik.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "asgharali",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://asgharali.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "asgharali",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://asgharali.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-majlis-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "al-majlis-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "qatari-oud",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "qatari-oud",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "arabian-peninsula-perfumes",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "arabian-peninsula-perfumes",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "nilafar-du-nil",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://nilafardunil.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "nilafar-du-nil",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://nilafardunil.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "shabrawishi",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "shabrawishi",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "kesma",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "kesma",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-haramain-yemen-attars",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "al-haramain-yemen-attars",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "sanaa-oud-attar",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "sanaa-oud-attar",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "yanoor",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "yanoor",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "ciel-dazur",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "ciel-dazur",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "beirut-perfumery",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "beirut-perfumery",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "al-attar-amman",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "al-attar-amman",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "baghdad-heritage-scents",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No officialUrl",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "not-applicable"
+    },
+    {
+      "brandId": "baghdad-heritage-scents",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "zakat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://zakatfragrances.net"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "selcouth",
+      "fragranceId": null,
+      "missingField": "brandCatalog",
+      "priority": "P7",
+      "attemptedSources": [
+        "https://selcouthperfumes.com",
+        "parfumo.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "zero-products",
+      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
+      "nextAction": "Scheduled future re-verification",
+      "verificationStatus": "source-restricted"
+    },
+    {
+      "brandId": "lord-milano",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://lordmilano.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "wasma-mansour",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://wasmamansour.com"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "abyat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/abyat"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "al-emam",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/al-emam"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "al-saqqar",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/al-saqqar"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "amaari",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/amaari"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "atyaab",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/atyaab"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "brandy",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/brandy"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "iffora",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/iffora"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "janan",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/janan"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "la-sera",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/la-sera"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "le-tresor",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/le-tresor"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "mashaer",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/mashaer"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "melite-parfums",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/melite-parfums"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "melora",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/melora"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "milestone",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/milestone"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "mirada",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/mirada"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "oud-elixir",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/oud-elixir"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "qawafi",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/qawafi"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "taj-alemarat",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/taj-alemarat"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "velixir-parfums",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/velixir-parfums"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
+    },
+    {
+      "brandId": "vibgyor",
+      "fragranceId": null,
+      "missingField": "brandLogo",
+      "priority": "P4",
+      "attemptedSources": [
+        "https://www.mydubaifragrances.com/collections/vibgyor"
+      ],
+      "attemptTimestamp": "2026-11-29T21:26:37.042Z",
+      "result": "not-acquired",
+      "blocker": "No public logo asset or site blocked",
+      "nextAction": "Manual press-kit or official social verification",
+      "verificationStatus": "research-exhausted"
     }
   ]
 }

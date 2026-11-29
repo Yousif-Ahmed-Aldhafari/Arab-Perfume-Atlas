@@ -303,5 +303,125 @@
     "id": "givenchy-linterdit",
     "nameEn": "Givenchy L’Interdit",
     "imageLocalPath": "src/assets/alternatives/givenchy-linterdit.png"
+  },
+  {
+    "id": "delina-exclusif",
+    "nameEn": "Delina Exclusif",
+    "brandEn": "Delina",
+    "imageLocalPath": null
+  },
+  {
+    "id": "parfums-de-marly-haltane",
+    "nameEn": "Parfums de Marly Haltane",
+    "brandEn": "Parfums",
+    "imageLocalPath": null
+  },
+  {
+    "id": "parfums-de-marly-layton",
+    "nameEn": "Parfums de Marly Layton",
+    "brandEn": "Parfums",
+    "imageLocalPath": null
+  },
+  {
+    "id": "burberry",
+    "nameEn": "Burberry",
+    "brandEn": "Burberry",
+    "imageLocalPath": null
+  },
+  {
+    "id": "creed-eladaria",
+    "nameEn": "Creed Eladaria",
+    "brandEn": "Creed",
+    "imageLocalPath": null
+  },
+  {
+    "id": "creed-fleurissimo",
+    "nameEn": "Creed Fleurissimo",
+    "brandEn": "Creed",
+    "imageLocalPath": null
+  },
+  {
+    "id": "creed-queen-of-silk",
+    "nameEn": "Creed Queen of Silk",
+    "brandEn": "Creed",
+    "imageLocalPath": null
+  },
+  {
+    "id": "creed-carmina",
+    "nameEn": "Creed Carmina",
+    "brandEn": "Creed",
+    "imageLocalPath": null
+  },
+  {
+    "id": "acqua-di-gio-eau-de-parfum",
+    "nameEn": "Acqua di Gio Eau de Parfum",
+    "brandEn": "Acqua",
+    "imageLocalPath": null
+  },
+  {
+    "id": "acqua-di-gio",
+    "nameEn": "Acqua di Gio",
+    "brandEn": "Acqua",
+    "imageLocalPath": null
+  },
+  {
+    "id": "creed-sublime-vanille",
+    "nameEn": "Creed Sublime Vanille",
+    "brandEn": "Creed",
+    "imageLocalPath": null
+  },
+  {
+    "id": "creed-green-irish-tweed",
+    "nameEn": "Creed Green Irish Tweed",
+    "brandEn": "Creed",
+    "imageLocalPath": null
+  },
+  {
+    "id": "parfums-de-marly-greenley",
+    "nameEn": "Parfums de Marly Greenley",
+    "brandEn": "Parfums",
+    "imageLocalPath": null
+  },
+  {
+    "id": "parfums-de-marly-pegasus",
+    "nameEn": "Parfums de Marly Pegasus",
+    "brandEn": "Parfums",
+    "imageLocalPath": null
+  },
+  {
+    "id": "montale-chocolate-greedy-top-notes",
+    "nameEn": "Montale Chocolate Greedy Top Notes",
+    "brandEn": "Montale",
+    "imageLocalPath": null
+  },
+  {
+    "id": "christian-dior-oud-ispahan",
+    "nameEn": "Christian Dior Oud Ispahan",
+    "brandEn": "Christian",
+    "imageLocalPath": null
+  },
+  {
+    "id": "baccarat-rouge-540-extrait",
+    "nameEn": "Baccarat Rouge 540 Extrait",
+    "brandEn": "Baccarat",
+    "imageLocalPath": null
+  },
+  {
+    "id": "armani-code-absolu",
+    "nameEn": "Armani Code Absolu",
+    "brandEn": "Armani",
+    "imageLocalPath": null
+  },
+  {
+    "id": "giorgio-armani-si-passione",
+    "nameEn": "Giorgio Armani Si Passione",
+    "brandEn": "Giorgio",
+    "imageLocalPath": null
+  },
+  {
+    "id": "gucci-flora",
+    "nameEn": "Gucci Flora",
+    "brandEn": "Gucci",
+    "imageLocalPath": null
   }
 ]
