@@ -2014,6 +2014,43 @@ h3 {
   justify-content: space-between;
   gap: var(--space-2);
   margin-bottom: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.detail-rating-row {
+  margin-bottom: var(--space-4);
+}
+
+.star-rating {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: var(--text-xs);
+  font-variant-numeric: tabular-nums;
+}
+
+.star-icons {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.star-filled {
+  color: var(--accent);
+}
+
+.star-empty {
+  color: var(--border-strong);
+}
+
+.star-score {
+  color: var(--text-primary);
+  font-weight: 700;
+}
+
+.star-count {
+  color: var(--text-muted);
+  font-weight: 400;
 }
 
 .rating-pill,

@@ -728,6 +728,50 @@ function Catalog(ctx: Ctx) {
   );
 }
 
+function StarRating({
+  rating,
+  votes,
+  size = 14,
+  locale = "ar",
+  showLabel = false,
+}: {
+  rating: number | null;
+  votes: number | null;
+  size?: number;
+  locale?: Locale;
+  showLabel?: boolean;
+}) {
+  const value = rating ?? 0;
+  const count = votes ?? 0;
+  const filledCount = Math.round(value);
+  const aria =
+    locale === "ar"
+      ? `التقييم ${value.toFixed(1)} من 5، عدد التقييمات ${count.toLocaleString("en-US")}`
+      : `Rated ${value.toFixed(1)} out of 5, ${count.toLocaleString("en-US")} ratings`;
+
+  return (
+    <span className="star-rating" aria-label={aria}>
+      <span className="star-icons" aria-hidden="true">
+        {[1, 2, 3, 4, 5].map((n) => (
+          <Star
+            key={n}
+            size={size}
+            className={n <= filledCount ? "star-filled" : "star-empty"}
+            fill={n <= filledCount ? "currentColor" : "none"}
+          />
+        ))}
+      </span>
+      {rating !== null && (
+        <strong className="star-score">{rating.toFixed(2)}</strong>
+      )}
+      <small className="star-count">
+        ({count.toLocaleString("en-US")}
+        {showLabel ? (locale === "ar" ? " تقييم" : " ratings") : ""})
+      </small>
+    </span>
+  );
+}
+
 function Card({
   fragrance: f,
   open,
@@ -810,20 +854,18 @@ function Card({
               <span key={x}>{x}</span>
             ))}
         </div>
-        {r && r.r !== null && (
-          <div className="card-rating-row">
-            <span className="rating-pill">
-              <Star size={13} fill="currentColor" aria-hidden="true" />
-              <strong>{r.r.toFixed(2)}</strong>
-              {r.v !== null && <small>({r.v.toLocaleString("en-US")})</small>}
+        <div className="card-rating-row">
+          <StarRating
+            rating={r?.r ?? null}
+            votes={r?.v ?? null}
+            locale={ctx.locale}
+          />
+          {r && r.fs !== null && (
+            <span className="fame-pill">
+              {ctx.locale === "ar" ? r.fa : r.fe}
             </span>
-            {r.fs !== null && (
-              <span className="fame-pill">
-                {ctx.locale === "ar" ? r.fa : r.fe}
-              </span>
-            )}
-          </div>
-        )}
+          )}
+        </div>
         <div className="price-row">
           <strong>{priceLabel(p, ctx.locale)}</strong>
           <button
@@ -904,6 +946,15 @@ function Detail(ctx: Ctx) {
               {f.nameEn}
             </p>
           )}
+          <div className="detail-rating-row">
+            <StarRating
+              rating={intel?.r ?? null}
+              votes={intel?.v ?? null}
+              size={17}
+              locale={ctx.locale}
+              showLabel
+            />
+          </div>
 
           <div className="detail-actions">
             <button
