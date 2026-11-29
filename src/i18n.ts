@@ -42,7 +42,7 @@ export const copy = {
       countSuffix: "عطر",
       searchPlaceholder: "ابحث بالاسم أو العلامة أو النغمة…",
       allGenders: "كل التصنيفات",
-      allAccords: "كل النغمات",
+      allAccords: "كل الروائح",
       allCountries: "كل الدول",
       countryLabel: "الدولة",
       sortLabel: "الترتيب",
