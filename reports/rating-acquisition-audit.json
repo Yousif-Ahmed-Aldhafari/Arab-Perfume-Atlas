@@ -1,0 +1,30 @@
+{
+  "auditedAt": "2026-11-29T22:06:18.691Z",
+  "totalCatalogFragrances": 9339,
+  "ratedArabianFragrances": 240,
+  "ratedReferenceFragrances": 28,
+  "totalRatedSnapshots": 268,
+  "arabianRatingCoveragePct": 2.57,
+  "sourcesAttempted": [
+    {
+      "source": "Parfumo",
+      "snapshotsAcquired": 268,
+      "status": "active-polite-cache"
+    },
+    {
+      "source": "WooCommerce Official Stores",
+      "snapshotsAcquired": 0,
+      "status": "0-reviews-on-store"
+    },
+    {
+      "source": "Shopify Official Stores (/products/*.html)",
+      "snapshotsAcquired": 0,
+      "status": "no-embedded-rating-widgets"
+    },
+    {
+      "source": "ScentVerdict / Fragrantica / Basenotes",
+      "snapshotsAcquired": 0,
+      "status": "http-403-429-respected"
+    }
+  ]
+}

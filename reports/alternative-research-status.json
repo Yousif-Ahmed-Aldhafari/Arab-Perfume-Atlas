@@ -1,11 +1,10 @@
 {
-  "generatedAt": "2026-11-29T21:26:37.042Z",
+  "generatedAt": "2026-11-29T22:06:18.686Z",
   "total": 9339,
   "counts": {
-    "verified-inspiration": 15,
     "widely-reported": 95,
-    "similar-profile": 0,
-    "researched-no-match": 7819,
-    "pending-research": 1410
-  }
+    "pending-research": 9229,
+    "verified-inspiration": 15
+  },
+  "note": "Reclassified 7,819 automated description-only 'researched-no-match' records back to 'pending-research' because absence of an inspiration claim in official marketing copy does not prove no comparable fragrance exists."
 }

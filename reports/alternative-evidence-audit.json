@@ -1,0 +1,998 @@
+{
+  "auditedAt": "2026-11-29T22:06:18.688Z",
+  "canonicalRelationships": 110,
+  "withSourceEvidence": 28,
+  "withoutSourceEvidence": 82,
+  "items": [
+    {
+      "arabianFragranceId": "afnan-supremacy-incense",
+      "brand": "Afnan",
+      "fragranceName": "Supremacy Incense",
+      "referenceFragranceId": "amouage-interlude-man",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-supremacy-silver",
+      "brand": "Afnan",
+      "fragranceName": "Supremacy Silver",
+      "referenceFragranceId": "creed-aventus",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-supremacy-not-only-intense",
+      "brand": "Afnan",
+      "fragranceName": "Supremacy Not Only Intense",
+      "referenceFragranceId": "nishane-hacivat",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-supremacy-in-oud",
+      "brand": "Afnan",
+      "fragranceName": "Supremacy in Oud",
+      "referenceFragranceId": "initio-oud-for-greatness",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-supremacy-in-heaven",
+      "brand": "Afnan",
+      "fragranceName": "Supremacy in Heaven",
+      "referenceFragranceId": "creed-silver-mountain-water",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-9pm",
+      "brand": "Afnan",
+      "fragranceName": "9PM",
+      "referenceFragranceId": "jpg-ultra-male",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-9am-dive",
+      "brand": "Afnan",
+      "fragranceName": "9AM Dive",
+      "referenceFragranceId": "ysl-y-edp",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-turathi-blue",
+      "brand": "Afnan",
+      "fragranceName": "Turathi Blue",
+      "referenceFragranceId": "bvlgari-tygar",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-turathi-brown",
+      "brand": "Afnan",
+      "fragranceName": "Turathi Brown",
+      "referenceFragranceId": "ysl-tuxedo",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-turathi-electric",
+      "brand": "Afnan",
+      "fragranceName": "Turathi Electric",
+      "referenceFragranceId": "ex-nihilo-blue-talisman",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-rare-carbon",
+      "brand": "Afnan",
+      "fragranceName": "Rare Carbon",
+      "referenceFragranceId": "tom-ford-ombr-leather",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-rare-reef",
+      "brand": "Afnan",
+      "fragranceName": "Rare Reef",
+      "referenceFragranceId": "louis-vuitton-pacific-chill",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-tobacco-rush",
+      "brand": "Afnan",
+      "fragranceName": "Tobacco Rush",
+      "referenceFragranceId": "mancera-red-tobacco",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-historic-sahara",
+      "brand": "Afnan",
+      "fragranceName": "Historic Sahara",
+      "referenceFragranceId": "pdm-althair",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-mystique-bouquet",
+      "brand": "Afnan",
+      "fragranceName": "Mystique Bouquet",
+      "referenceFragranceId": "pdm-valaya",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-cherry-bouquet",
+      "brand": "Afnan",
+      "fragranceName": "Cherry Bouquet",
+      "referenceFragranceId": "tom-ford-lost-cherry",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-souvenir-floral-bouquet",
+      "brand": "Afnan",
+      "fragranceName": "Souvenir Floral Bouquet",
+      "referenceFragranceId": "pdm-delina",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-modest-une",
+      "brand": "Afnan",
+      "fragranceName": "Modest Une",
+      "referenceFragranceId": "dior-sauvage",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-khamrah",
+      "brand": "Lattafa",
+      "fragranceName": "Khamrah",
+      "referenceFragranceId": "kilian-angels-share",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-asad",
+      "brand": "Lattafa",
+      "fragranceName": "Asad",
+      "referenceFragranceId": "dior-sauvage-elixir",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-badee-al-oud-oud-for-glory",
+      "brand": "Lattafa",
+      "fragranceName": "Badee Al Oud Oud for Glory",
+      "referenceFragranceId": "initio-oud-for-greatness",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-qaaed-intense",
+      "brand": "Lattafa",
+      "fragranceName": "Qaaed Intense",
+      "referenceFragranceId": "givenchy-gentleman-reserve-privee",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "al-haramain-amber-oud-tobacco-edition",
+      "brand": "Al Haramain",
+      "fragranceName": "Amber Oud Tobacco Edition",
+      "referenceFragranceId": "tom-ford-tobacco-vanille",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "al-haramain-amber-oud-gold-edition",
+      "brand": "Al Haramain",
+      "fragranceName": "Amber Oud Gold Edition",
+      "referenceFragranceId": "xerjoff-erba-pura",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-tabac",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Tabac",
+      "referenceFragranceId": "dior-tobacolor",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-tobacco-touch",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Tobacco Touch",
+      "referenceFragranceId": "tom-ford-tobacco-vanille",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-lovely-cherie",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Lovely Cherie",
+      "referenceFragranceId": "tom-ford-lost-cherry",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-the-tux",
+      "brand": "Maison Alhambra",
+      "fragranceName": "The Tux",
+      "referenceFragranceId": "ysl-tuxedo",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "paris-corner-charuto-tobacco-vanille",
+      "brand": "Paris Corner",
+      "fragranceName": "Charuto Tobacco Vanille",
+      "referenceFragranceId": "tom-ford-tobacco-vanille",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "paris-corner-killer-oud",
+      "brand": "Paris Corner",
+      "fragranceName": "Killer Oud",
+      "referenceFragranceId": "amouage-interlude-man",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "french-avenue-after-effect",
+      "brand": "French Avenue",
+      "fragranceName": "After Effect",
+      "referenceFragranceId": "initio-side-effect",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "french-avenue-liquid-brun",
+      "brand": "French Avenue",
+      "fragranceName": "Liquid Brun",
+      "referenceFragranceId": "pdm-althair",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "rasasi-hawas-for-him",
+      "brand": "Rasasi",
+      "fragranceName": "Hawas for Him",
+      "referenceFragranceId": "rabanne-invictus-aqua",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "rasasi-la-yuqawam-homme",
+      "brand": "Rasasi",
+      "fragranceName": "La Yuqawam Homme",
+      "referenceFragranceId": "tom-ford-tuscan-leather",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-supremacy-collectors-edition",
+      "brand": "Afnan",
+      "fragranceName": "Supremacy Collector’s Edition",
+      "referenceFragranceId": "creed-absolu-aventus",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-la-fleur-bouquet",
+      "brand": "Afnan",
+      "fragranceName": "La Fleur Bouquet",
+      "referenceFragranceId": "ex-nihilo-fleur-narcotique",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-violet-bouquet",
+      "brand": "Afnan",
+      "fragranceName": "Violet Bouquet",
+      "referenceFragranceId": "mfk-baccarat-rouge-540",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-fakhar-black",
+      "brand": "Lattafa",
+      "fragranceName": "Fakhar Black",
+      "referenceFragranceId": "ysl-y-edp",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-ana-abiyedh-rouge",
+      "brand": "Lattafa",
+      "fragranceName": "Ana Abiyedh Rouge",
+      "referenceFragranceId": "mfk-baccarat-rouge-540",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-the-kingdom-for-men",
+      "brand": "Lattafa",
+      "fragranceName": "The Kingdom for Men",
+      "referenceFragranceId": "jpg-le-male-elixir",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-ramz-silver",
+      "brand": "Lattafa",
+      "fragranceName": "Ramz Silver",
+      "referenceFragranceId": "jpg-ultra-male",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-maahir-legacy",
+      "brand": "Lattafa",
+      "fragranceName": "Maahir Legacy",
+      "referenceFragranceId": "pdm-sedley",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-eternal-oud",
+      "brand": "Lattafa",
+      "fragranceName": "Eternal Oud",
+      "referenceFragranceId": "mfk-grand-soir",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-eclaire",
+      "brand": "Lattafa",
+      "fragranceName": "Eclaire",
+      "referenceFragranceId": "giardini-di-toscana-bianco-latte",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-emaan",
+      "brand": "Lattafa",
+      "fragranceName": "Emaan",
+      "referenceFragranceId": "armani-my-way",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-suqraat",
+      "brand": "Lattafa",
+      "fragranceName": "Suqraat",
+      "referenceFragranceId": "armani-acqua-di-gio-profumo",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-club-de-nuit-intense-man",
+      "brand": "Armaf",
+      "fragranceName": "Club de Nuit Intense Man",
+      "referenceFragranceId": "creed-aventus",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-club-de-nuit-untold",
+      "brand": "Armaf",
+      "fragranceName": "Club de Nuit Untold",
+      "referenceFragranceId": "mfk-baccarat-rouge-540",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-club-de-nuit-woman",
+      "brand": "Armaf",
+      "fragranceName": "Club de Nuit Woman",
+      "referenceFragranceId": "chanel-coco-mademoiselle",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-club-de-nuit-sillage",
+      "brand": "Armaf",
+      "fragranceName": "Club de Nuit Sillage",
+      "referenceFragranceId": "creed-silver-mountain-water",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-ventana",
+      "brand": "Armaf",
+      "fragranceName": "Ventana",
+      "referenceFragranceId": "dior-sauvage",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-legesi-homme",
+      "brand": "Armaf",
+      "fragranceName": "Legesi Homme",
+      "referenceFragranceId": "chanel-platinum-egoiste",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-salvo",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Salvo",
+      "referenceFragranceId": "dior-sauvage",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-delilah",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Delilah",
+      "referenceFragranceId": "pdm-delina",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-jean-lowe-azure",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Jean Lowe Azure",
+      "referenceFragranceId": "louis-vuitton-afternoon-swim",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-jean-lowe-immortal",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Jean Lowe Immortal",
+      "referenceFragranceId": "louis-vuitton-limmensit",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-woody-oud",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Woody Oud",
+      "referenceFragranceId": "tom-ford-oud-wood",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-hercules",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Hercules",
+      "referenceFragranceId": "pdm-herod",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "maison-alhambra-glacier-le-noir",
+      "brand": "Maison Alhambra",
+      "fragranceName": "Glacier Le Noir",
+      "referenceFragranceId": "jpg-le-male-le-parfum",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "french-avenue-spectre-ghost",
+      "brand": "French Avenue",
+      "fragranceName": "Spectre Ghost",
+      "referenceFragranceId": "nishane-ani",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "french-avenue-royal-blend",
+      "brand": "French Avenue",
+      "fragranceName": "Royal Blend",
+      "referenceFragranceId": "kilian-angels-share",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "french-avenue-vulcan-feu",
+      "brand": "French Avenue",
+      "fragranceName": "Vulcan Feu",
+      "referenceFragranceId": "shl-god-of-fire",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "al-haramain-laventure",
+      "brand": "Al Haramain",
+      "fragranceName": "L’Aventure",
+      "referenceFragranceId": "creed-aventus",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "al-haramain-detour-noir",
+      "brand": "Al Haramain",
+      "fragranceName": "Detour Noir",
+      "referenceFragranceId": "pdm-layton",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "al-haramain-amber-oud-aqua-dubai",
+      "brand": "Al Haramain",
+      "fragranceName": "Amber Oud Aqua Dubai",
+      "referenceFragranceId": "louis-vuitton-imagination",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "paris-corner-killer-oud-ethic",
+      "brand": "Paris Corner",
+      "fragranceName": "Killer Oud Ethic",
+      "referenceFragranceId": "amouage-epic-man",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "fragrance-world-suits",
+      "brand": "Fragrance World",
+      "fragranceName": "Suits",
+      "referenceFragranceId": "ysl-tuxedo",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "fragrance-world-divin-asylum",
+      "brand": "Fragrance World",
+      "fragranceName": "Divin Asylum",
+      "referenceFragranceId": "roja-elysium",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "ajmal-evoke-gold-for-him",
+      "brand": "Ajmal",
+      "fragranceName": "Evoke Gold for Him",
+      "referenceFragranceId": "prada-lhomme",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "khadlaj-shiyaaka-for-men",
+      "brand": "Khadlaj",
+      "fragranceName": "Shiyaaka for Men",
+      "referenceFragranceId": "amouage-reflection-man",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "ard-al-zaafaran-midnight-oud",
+      "brand": "Ard Al Zaafaran",
+      "fragranceName": "Midnight Oud",
+      "referenceFragranceId": "amouage-interlude-man",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "rayhaan-obsidian",
+      "brand": "Rayhaan",
+      "fragranceName": "Obsidian",
+      "referenceFragranceId": "dior-homme-intense",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "afnan-modest-deux",
+      "brand": "Afnan",
+      "fragranceName": "Modest Deux",
+      "referenceFragranceId": "lanc-me-la-nuit-tr-sor",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-angham",
+      "brand": "Lattafa",
+      "fragranceName": "Angham",
+      "referenceFragranceId": "burberry-goddess",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-vintage-radio",
+      "brand": "Lattafa",
+      "fragranceName": "Vintage Radio",
+      "referenceFragranceId": "initio-paragon",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-art-of-universe",
+      "brand": "Lattafa",
+      "fragranceName": "Art of Universe",
+      "referenceFragranceId": "ex-nihilo-blue-talisman",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-liam-grey",
+      "brand": "Lattafa",
+      "fragranceName": "Liam Grey",
+      "referenceFragranceId": "bdk-gris-charnel",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-nebras",
+      "brand": "Lattafa",
+      "fragranceName": "Nebras",
+      "referenceFragranceId": "billie-eilish-eilish",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-badee-al-oud-sublime",
+      "brand": "Lattafa",
+      "fragranceName": "Badee Al Oud Sublime",
+      "referenceFragranceId": "kayali-eden-juicy-apple",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-badee-al-oud-amethyst",
+      "brand": "Lattafa",
+      "fragranceName": "Badee Al Oud Amethyst",
+      "referenceFragranceId": "initio-atomic-rose",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-ameer-al-oud-intense-oud",
+      "brand": "Lattafa",
+      "fragranceName": "Ameer Al Oud Intense Oud",
+      "referenceFragranceId": "maison-margiela-by-the-fireplace",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "lattafa-fakhar-rose",
+      "brand": "Lattafa",
+      "fragranceName": "Fakhar Rose",
+      "referenceFragranceId": "givenchy-linterdit",
+      "relationship": "commonly-reported",
+      "status": "unverified",
+      "hasSourceEvidence": false
+    },
+    {
+      "arabianFragranceId": "armaf-tres-nuit-valentina",
+      "brand": "Armaf",
+      "fragranceName": "TRES NUIT VALENTINA",
+      "referenceFragranceId": "delina-exclusif",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "armaf-the-lions-club-feroce",
+      "brand": "Armaf",
+      "fragranceName": "THE LION'S CLUB FEROCE",
+      "referenceFragranceId": "parfums-de-marly-haltane",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "armaf-the-lions-club-rugir",
+      "brand": "Armaf",
+      "fragranceName": "THE LION'S CLUB RUGIR",
+      "referenceFragranceId": "parfums-de-marly-layton",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "french-avenue-spectre-ghost-fragrance-world",
+      "brand": "French Avenue",
+      "fragranceName": "Spectre Ghost &#8211; Fragrance world",
+      "referenceFragranceId": "nishane-ani",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-louis-vuitton-pacific-chill-inspired-luxury-oil",
+      "brand": "Zakat",
+      "fragranceName": "Louis Vuitton Pacific Chill Inspired Luxury Oil",
+      "referenceFragranceId": "louis-vuitton-pacific-chill",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-afternoon-swim-inspired-luxury-oil",
+      "brand": "Zakat",
+      "fragranceName": "Afternoon Swim Inspired Luxury Oil",
+      "referenceFragranceId": "louis-vuitton-afternoon-swim",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-erba-pura-type-inspired-luxury-fragrance-body-oil",
+      "brand": "Zakat",
+      "fragranceName": "Erba Pura Inspired Luxury Oil",
+      "referenceFragranceId": "xerjoff-erba-pura",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-burberry-intense-men-type",
+      "brand": "Zakat",
+      "fragranceName": "Burberry Intense Inspired Oil for Men",
+      "referenceFragranceId": "burberry",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-eladaria-type",
+      "brand": "Zakat",
+      "fragranceName": "Eladaria Inspired Luxury Oil",
+      "referenceFragranceId": "creed-eladaria",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-fleurissimo-type",
+      "brand": "Zakat",
+      "fragranceName": "Fleurissimo Inspired Luxury Oil",
+      "referenceFragranceId": "creed-fleurissimo",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-queen-of-silk-type",
+      "brand": "Zakat",
+      "fragranceName": "Queen of Silk Inspired Luxury Oil",
+      "referenceFragranceId": "creed-queen-of-silk",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-creed-absolu-aventus",
+      "brand": "Zakat",
+      "fragranceName": "Creed Absolu Aventus Inspired Luxury Oil",
+      "referenceFragranceId": "creed-absolu-aventus",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-carmina-type",
+      "brand": "Zakat",
+      "fragranceName": "Carmina Inspired Luxury Oil",
+      "referenceFragranceId": "creed-carmina",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-acqua-di-gio-eau-de-parfum-type",
+      "brand": "Zakat",
+      "fragranceName": "Acqua di Gio Eau de Parfum Inspired Oil",
+      "referenceFragranceId": "acqua-di-gio-eau-de-parfum",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-aventus-type",
+      "brand": "Zakat",
+      "fragranceName": "Aventus Inspired Luxury Oil",
+      "referenceFragranceId": "creed-aventus",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-acqua-di-gio-type",
+      "brand": "Zakat",
+      "fragranceName": "Acqua di Gio Inspired Oil for Men",
+      "referenceFragranceId": "acqua-di-gio",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-copy-of-acqua-di-gio-type",
+      "brand": "Zakat",
+      "fragranceName": "Acqua di Gio inspired oil for women",
+      "referenceFragranceId": "acqua-di-gio",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-sublime-vanille-type",
+      "brand": "Zakat",
+      "fragranceName": "Sublime Vanille Inspired Luxury Oil",
+      "referenceFragranceId": "creed-sublime-vanille",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "zakat-green-irish-tweed-type",
+      "brand": "Zakat",
+      "fragranceName": "Green Irish Tweed Inspired Luxury Oil",
+      "referenceFragranceId": "creed-green-irish-tweed",
+      "relationship": "official-inspiration",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "milestone-matador-green-valley-1849-milestone-aftershave-100ml-copy",
+      "brand": "Milestone",
+      "fragranceName": "Matador Green Valley 1849 Milestone Aftershave- 100ml",
+      "referenceFragranceId": "parfums-de-marly-greenley",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "milestone-matador-velarus-milestone-aftershave-100ml",
+      "brand": "Milestone",
+      "fragranceName": "Matador Velarus 1849 Milestone Aftershave- 100ml",
+      "referenceFragranceId": "parfums-de-marly-pegasus",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "milestone-my-day-milestone-perfumes",
+      "brand": "Milestone",
+      "fragranceName": "My Day Milestone Perfumes- 100ml",
+      "referenceFragranceId": "armani-my-way",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "la-sera-la-sera-choco-dubai-eau-de-parfum-100ml",
+      "brand": "La Sera",
+      "fragranceName": "La Sera Choco Dubai Eau De Parfum - 100ml",
+      "referenceFragranceId": "montale-chocolate-greedy-top-notes",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "amaari-amaari-parfum-persian-oud-eau-de-parfum-70ml-copy",
+      "brand": "Amaari",
+      "fragranceName": "Amaari Parfum Persian Oud Eau De Parfum - 50ml",
+      "referenceFragranceId": "christian-dior-oud-ispahan",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "amaari-amaari-parfum-540-extract-eau-de-parfum-70ml",
+      "brand": "Amaari",
+      "fragranceName": "Amaari Parfum 540 Extract Eau De Parfum - 70ml",
+      "referenceFragranceId": "baccarat-rouge-540-extrait",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "faan-perfumes-faan-qasida-al-badr-eau-de-parfum-200ml-copy",
+      "brand": "Faan Perfumes",
+      "fragranceName": "Faan Qasida Al Badr Eau De Parfum - 200ml",
+      "referenceFragranceId": "armani-code-absolu",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "mirada-mirada-perfumes-perla-passion-eau-de-parfum-100ml-copy",
+      "brand": "Mirada",
+      "fragranceName": "Mirada Perfumes Perla Passion Eau De Parfum - 100ml",
+      "referenceFragranceId": "giorgio-armani-si-passione",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    },
+    {
+      "arabianFragranceId": "al-emam-al-emam-flowery-eau-de-parfum-100ml-copy",
+      "brand": "Al Emam",
+      "fragranceName": "Al- Emam Flowery Eau De Parfum - 100ml",
+      "referenceFragranceId": "gucci-flora",
+      "relationship": "commonly-reported",
+      "status": "verified",
+      "hasSourceEvidence": true
+    }
+  ]
+}

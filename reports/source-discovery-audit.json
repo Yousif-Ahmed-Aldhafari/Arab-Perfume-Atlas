@@ -1,0 +1,109 @@
+{
+  "auditedAt": "2026-11-29T22:06:18.690Z",
+  "sources": [
+    {
+      "name": "Official Brand Shopify & WooCommerce APIs",
+      "url": "39+ official brand domains (lattafa.com, afnan.com, armaf.com, swissarabian.com, etc.)",
+      "ownership": "Respective Arabian perfume houses",
+      "licensing": "Public storefront product catalog JSON",
+      "coverage": "7,000+ official catalog entries across 39 stores",
+      "metrics": [
+        "name",
+        "price",
+        "currency",
+        "bottleSizesMl",
+        "description",
+        "notes",
+        "accords",
+        "image"
+      ],
+      "freshness": "2026-11-29",
+      "independent": true,
+      "accessLimitations": "Some custom storefronts (ajmal, arabianoud) lack public JSON endpoints",
+      "feasibility": "High — integrated"
+    },
+    {
+      "name": "Parfumo",
+      "url": "https://www.parfumo.com/",
+      "ownership": "Parfumo GmbH",
+      "licensing": "Public structured HTML metadata (AggregateRating); anti-bot rate limits respected",
+      "coverage": "3,468 indexed URLs across 106 brands; 1,523 matched; 268 verified rating snapshots",
+      "metrics": [
+        "overallRating",
+        "voteCount",
+        "reviewCount",
+        "scent",
+        "longevity",
+        "sillage",
+        "bottle",
+        "notes",
+        "gender",
+        "year"
+      ],
+      "freshness": "2026-11-29",
+      "independent": true,
+      "accessLimitations": "Concurrent requests trigger Cloudflare interstitials (973 pages affected; interstitials purged from cache)",
+      "feasibility": "Medium — polite low-concurrency incremental refresh"
+    },
+    {
+      "name": "MyDubaiFragrances Authorized Distributor",
+      "url": "https://www.mydubaifragrances.com/",
+      "ownership": "MyDubaiFragrances",
+      "licensing": "Public Shopify catalog",
+      "coverage": "1,023 products across 77 brand collections",
+      "metrics": [
+        "name",
+        "price",
+        "currency",
+        "description",
+        "image"
+      ],
+      "freshness": "2026-11-29",
+      "independent": true,
+      "accessLimitations": "Collection endpoints rate-limit rapid requests (local_rate_limited)",
+      "feasibility": "High — integrated via full product dump"
+    },
+    {
+      "name": "Official WooCommerce Customer Reviews (Al Rehab, French Avenue, RiiFFS)",
+      "url": "https://www.alrehab.com/wp-json/wc/store/v1/products",
+      "ownership": "Official brand stores",
+      "licensing": "Public WooCommerce Store API",
+      "coverage": "946 products checked (currently review_count: 0 on store)",
+      "metrics": [
+        "average_rating",
+        "review_count"
+      ],
+      "freshness": "2026-11-29",
+      "independent": true,
+      "accessLimitations": "Stores currently have 0 customer reviews submitted",
+      "feasibility": "High — adapter built (acquire-woo-ratings.ts)"
+    },
+    {
+      "name": "Scento Open Perfume Dataset / API",
+      "url": "https://scento.com/",
+      "ownership": "Scento",
+      "licensing": "Open read-only API / GitHub dataset",
+      "coverage": "Global note pyramids & families",
+      "metrics": [
+        "notes",
+        "family"
+      ],
+      "freshness": "Unverified in sandbox",
+      "independent": true,
+      "accessLimitations": "Network timeout from sandbox environment",
+      "feasibility": "Pending future external network check"
+    },
+    {
+      "name": "ScentVerdict / Fragrantica / Basenotes",
+      "url": "https://scentverdict.com/ | https://www.fragrantica.com/ | https://basenotes.com/",
+      "ownership": "Respective platforms",
+      "licensing": "Restricted by Cloudflare / HTTP 403 / HTTP 429",
+      "coverage": "N/A (blocked)",
+      "metrics": [],
+      "freshness": "N/A",
+      "independent": true,
+      "accessLimitations": "HTTP 403 / 429 — strictly respected without bypassing",
+      "feasibility": "Blocked without licensed API partnership"
+    }
+  ]
+}
