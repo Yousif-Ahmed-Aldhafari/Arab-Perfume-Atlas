@@ -351,6 +351,56 @@
       "officialEvidenceUrl": "https://armaf.com/products/odyssey-mandarin-sky-body-spray",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mandarin Sky perfume.",
       "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Spray; it is not the rated standalone perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-gift-set-2",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Man Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-man-gift-set-2",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Intense Man Eau de Toilette.",
+      "rationale": "Official Armaf classifies this record as a two-piece gift set; it is not the standalone Eau de Toilette identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-man-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Man Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-man-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Man Eau de Toilette.",
+      "rationale": "Official Armaf states that this four-piece set contains EDT spray, shower gel, body spray, and shampoo; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-313544",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-mega",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Mega Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/313544",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mega perfume.",
+      "rationale": "Official Armaf identifies this as a four-piece set containing EDP, travel spray, shower gel, and body spray; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-4-pcs-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Tyrant 4 PCS Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-4-pcs-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Tyrant perfume.",
+      "rationale": "Official Armaf states that this set contains EDP, travel EDP, shower gel, and body spray; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-urban-man-elixir",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-urban-man-elixir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Urban Man Elixir Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/collections/gift-sets-for-him",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Urban Man Elixir perfume.",
+      "rationale": "The canonical database title identifies a gift set and Armaf's official gift catalog lists Club de Nuit Urban Man Elixir Gift Set separately from the standalone fragrance."
     }
   ]
 }
