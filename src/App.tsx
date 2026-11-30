@@ -3,6 +3,8 @@ import {
   ArrowLeft,
   ArrowLeftRight,
   ArrowRight,
+  Award,
+  CalendarDays,
   Check,
   ChevronDown,
   ChevronLeft,
@@ -10,17 +12,22 @@ import {
   Download,
   ExternalLink,
   Flame,
+  Gauge,
   Heart,
+  Info,
   Languages,
+  Layers3,
   Menu,
   Moon,
   Search,
   Share2,
   ShieldCheck,
+  Sparkles,
   Star,
   Sun,
   TrendingUp,
   Trophy,
+  WalletCards,
   Upload,
   X,
 } from "lucide-react";
@@ -931,7 +938,6 @@ function Detail(ctx: Ctx) {
 
   if (!f) return <NotFound {...ctx} />;
 
-  const p = f.prices[0];
   const intel = ctx.ratings[f.id];
   const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
   const isFav = ctx.favorites.includes(f.id);
@@ -940,9 +946,64 @@ function Detail(ctx: Ctx) {
     f.notes.top.length > 0 ||
     f.notes.middle.length > 0 ||
     f.notes.base.length > 0;
+  const brand = ctx.brands.find((item) => item.nameEn === f.brand || item.id === f.brandId);
+  const logo = brandLogo(f.brand);
+  const accords = splitAccords(f.mainAccords);
+  const noteTiers = [f.notes.top, f.notes.middle, f.notes.base].filter((tier) => tier.length > 0);
+  const hasPyramid = noteTiers.length > 1;
+  const related = [...f.similar, ...f.alternatives].filter(
+    (item, index, list) => list.findIndex((candidate) => candidate.name === item.name) === index,
+  );
+  const unavailable = ctx.locale === "ar" ? "لم تتوفر معلومات موثوقة حتى الآن" : "No reliable information is available yet";
+  const labels = ctx.locale === "ar" ? {
+    overview: "نظرة عامة", brand: "العلامة التجارية", rating: "التقييم", fame: "الشهرة",
+    rank: "ترتيب الشعبية", specifications: "معلومات العطر", size: "الحجم", family: "العائلة العطرية",
+    description: "وصف العطر", scent: "البصمة العطرية", accords: "الطابع العطري", notes: "النوتات العطرية",
+    flatNotes: "قائمة النوتات", performance: "الأداء", projection: "الانتشار", usage: "الاستخدام",
+    derived: "توصيات مشتقة من بيانات العطر", seasons: "المواسم", occasions: "المناسبات",
+    reviews: "التقييمات والشهرة", distribution: "توزيع التقييمات", overallRank: "الترتيب العام",
+    brandRank: "الترتيب داخل العلامة", arabRank: "الترتيب بين العطور العربية", methodology: "كيف تُحسب الشهرة؟",
+    methodologyText: "مؤشر مستقل عن جودة الرائحة، يُحسب لوغاريتميًا من عدد الأصوات الموثقة والقابلة للمقارنة. لا يُنشأ المؤشر عند غياب أدلة كافية.",
+    comparisons: "مقارنات العطور", inspiration: "العطر الأصلي أو مصدر الإلهام", arabAlternatives: "البدائل العربية",
+    sameBrand: "بدائل من العلامة نفسها", affordable: "بدائل أقل سعرًا", premium: "بدائل فاخرة",
+    sources: "مصادر المعلومات", sourceFields: "المعلومات المستخدمة", sourceType: "تصنيف المصدر",
+    verifiedDate: "تاريخ التحقق", manufacturer: "مصدر رسمي", community: "مصدر مجتمعي موثق", retailer: "متجر موثق",
+    verifiedRelationship: "علاقة موثقة", reportedRelationship: "تشابه متداول", profileRelationship: "تشابه في البصمة",
+    viewSource: "فتح المصدر", current: "هذا العطر", comparisonUnavailable: "لا توجد علاقة مقارنة موثقة لهذا العطر بعد",
+    priceSource: "السعر والحجم", ratingSource: "التقييمات والأداء", productSource: "هوية العطر ومعلومات المنتج",
+    imageSource: "صورة المنتج", relationSource: "علاقة المقارنة", verified: "موثق", unavailable,
+  } : {
+    overview: "Overview", brand: "Brand", rating: "Rating", fame: "Fame", rank: "Popularity rank",
+    specifications: "Fragrance information", size: "Bottle size", family: "Fragrance family",
+    description: "Fragrance description", scent: "Scent profile", accords: "Main accords", notes: "Fragrance notes",
+    flatNotes: "Note list", performance: "Performance", projection: "Projection", usage: "Usage",
+    derived: "Recommendations derived from fragrance data", seasons: "Seasons", occasions: "Occasions",
+    reviews: "Ratings & popularity", distribution: "Rating distribution", overallRank: "Overall popularity rank",
+    brandRank: "Brand popularity rank", arabRank: "Arabian fragrance rank", methodology: "How is fame calculated?",
+    methodologyText: "A popularity measure separate from scent quality, log-normalized from comparable verified vote counts. It is not assigned without sufficient evidence.",
+    comparisons: "Fragrance comparisons", inspiration: "Original or inspiration", arabAlternatives: "Arabian alternatives",
+    sameBrand: "Same-brand alternatives", affordable: "More affordable alternatives", premium: "Premium alternatives",
+    sources: "Information sources", sourceFields: "Information used", sourceType: "Source classification",
+    verifiedDate: "Verification date", manufacturer: "Manufacturer source", community: "Verified community source", retailer: "Verified retailer",
+    verifiedRelationship: "Verified relationship", reportedRelationship: "Commonly reported", profileRelationship: "Similar scent profile",
+    viewSource: "Open source", current: "This fragrance", comparisonUnavailable: "No documented comparison relationship is available yet",
+    priceSource: "Price and size", ratingSource: "Ratings and performance", productSource: "Identity and product information",
+    imageSource: "Product image", relationSource: "Comparison relationship", verified: "Verified", unavailable,
+  };
+  type DetailSource = { url: string; fields: string; type: string; date: string | null };
+  const sourceEntry = (url: string, fields: string, type: string, date: string | null): [string, DetailSource] => [url, { url, fields, type, date }];
+  const sourceEntries: Array<[string, DetailSource]> = [
+    ...(f.officialUrl ? [sourceEntry(f.officialUrl, labels.productSource, labels.manufacturer, f.nameVerification?.verifiedAt ?? null)] : []),
+    ...f.sources.map((url) => sourceEntry(url, labels.productSource, labels.retailer, null)),
+    ...(f.image.sourceUrl ? [sourceEntry(f.image.sourceUrl, labels.imageSource, f.image.verified ? labels.verified : labels.retailer, null)] : []),
+    ...f.prices.filter((item) => item.sourceUrl).map((item) => sourceEntry(item.sourceUrl!, labels.priceSource, labels.retailer, item.verifiedAt)),
+    ...(intel?.src ?? []).map((item) => sourceEntry(item.u, labels.ratingSource, labels.community, intel?.dt ?? null)),
+    ...related.flatMap((item) => item.sources.map((url) => sourceEntry(url, labels.relationSource, labels.community, null))),
+  ];
+  const sourceRows = Array.from(new Map<string, DetailSource>(sourceEntries).values());
 
   return (
-    <div className="detail-wrap">
+    <div className="detail-wrap fragrance-detail-page">
       <Link className="breadcrumb" to="/catalog">
         {ctx.locale === "ar" ? (
           <ArrowRight size={16} aria-hidden="true" />
@@ -952,8 +1013,8 @@ function Detail(ctx: Ctx) {
         <span>{t.detail.backToCatalog}</span>
       </Link>
 
-      <article className="detail">
-        <div className="detail-photo">
+      <article className="detail" aria-labelledby="fragrance-title">
+        <div className="detail-photo detail-hero-media">
           <button
             type="button"
             onClick={() => setViewer(true)}
@@ -972,28 +1033,24 @@ function Detail(ctx: Ctx) {
           </span>
         </div>
 
-        <div className="detail-info">
-          <Link
-            className="overline"
-            to={`/brand/${encodeURIComponent(f.brand)}`}
-          >
-            {f.brand}
+        <div className="detail-info detail-hero-copy">
+          <span className="detail-kicker"><Sparkles size={15} aria-hidden="true" />{labels.overview}</span>
+          <Link className="detail-brand" to={`/brand/${encodeURIComponent(f.brand)}`}>
+            <span className="detail-brand-logo">
+              {logo ? <img src={logo} alt="" width={112} height={48} /> : <span aria-hidden="true">{f.brand.slice(0, 2).toUpperCase()}</span>}
+            </span>
+            <span><small>{labels.brand}</small><strong>{ctx.locale === "ar" ? brand?.nameAr || f.brand : f.brand}</strong>{ctx.locale === "ar" && brand?.nameAr && <small dir="ltr">{f.brand}</small>}</span>
           </Link>
-          <h1>{f.nameAr || f.nameEn}</h1>
+          <h1 id="fragrance-title">{f.nameAr || f.nameEn}</h1>
           {f.nameAr && (
             <p className="detail-en-sub" dir="ltr">
               {f.nameEn}
             </p>
           )}
-          <div className="detail-rating-row">
-            <StarRating
-              rating={intel?.r ?? null}
-              votes={intel?.v ?? null}
-              size={17}
-              locale={ctx.locale}
-              showLabel
-            />
-            <PopularityBadge intel={intel} locale={ctx.locale} />
+          <div className="detail-signal-row">
+            <div><small>{labels.rating}</small>{intel?.r != null ? <StarRating rating={intel.r} votes={intel.v} size={17} locale={ctx.locale} showLabel /> : <span className="data-unavailable">{unavailable}</span>}</div>
+            <div><small>{labels.fame}</small><strong>{intel?.fs != null ? `${intel.fs} / 100` : unavailable}</strong></div>
+            <div><small>{labels.rank}</small><strong>{unavailable}</strong></div>
           </div>
 
           <div className="detail-actions">
@@ -1023,7 +1080,9 @@ function Detail(ctx: Ctx) {
             </button>
           </div>
 
-          <dl className="detail-specs">
+          <section className="detail-section detail-specification-section" aria-labelledby="specification-title">
+          <h2 id="specification-title"><Layers3 size={20} aria-hidden="true" />{labels.specifications}</h2>
+          <dl className="detail-specs detail-spec-grid">
             <div>
               <dt>{t.detail.classification}</dt>
               <dd>{gLabel[f.gender]}</dd>
@@ -1034,59 +1093,27 @@ function Detail(ctx: Ctx) {
             </div>
             <div>
               <dt>{t.detail.releaseYear}</dt>
-              <dd>{f.releaseYear || t.detail.unknownFem}</dd>
+              <dd>{f.releaseYear || unavailable}</dd>
             </div>
             <div>
-              <dt>{t.detail.price}</dt>
-              <dd>
-                <span dir="ltr">{priceLabel(p, ctx.locale)}</span>{" "}
-                {p && (
-                  <small>
-                    ({p.type === "estimated" ? t.detail.estimated : t.detail.verified})
-                  </small>
-                )}
-              </dd>
+              <dt>{labels.size}</dt><dd>{f.bottleSizesMl.length ? f.bottleSizesMl.map((size) => `${size} ml`).join(" · ") : unavailable}</dd>
             </div>
+            <div><dt>{labels.family}</dt><dd>{f.family || unavailable}</dd></div>
           </dl>
+          <div className="price-variants">
+            <h3><WalletCards size={18} aria-hidden="true" />{t.detail.price}</h3>
+            {f.prices.length ? f.prices.map((item, index) => <div className="price-variant" key={`${item.sourceUrl}-${index}`}><strong dir="ltr">{priceLabel(item, ctx.locale)}</strong><span>{item.sizeMl ? `${item.sizeMl} ml` : unavailable}</span><span>{item.region}</span>{item.sourceUrl ? <a href={item.sourceUrl} target="_blank" rel="noreferrer">{hostLabel(item.sourceUrl)} <ExternalLink size={12} aria-hidden="true" /></a> : <span>{unavailable}</span>}</div>) : <p className="data-unavailable">{unavailable}</p>}
+          </div></section>
 
-          {f.mainAccords.length > 0 && (
-            <>
-              <h2 className="detail-section-title">{t.detail.mainAccords}</h2>
-              <div className="chips">
-                {splitAccords(f.mainAccords).map((x) => (
-                  <span key={x}>{x}</span>
-                ))}
-              </div>
-            </>
-          )}
+          <section className="detail-section" aria-labelledby="description-title"><h2 id="description-title"><Info size={20} aria-hidden="true" />{labels.description}</h2><p className="detail-description">{(ctx.locale === "ar" ? f.descriptionAr : f.descriptionEn) || (f.descriptionAr ?? f.descriptionEn) || unavailable}</p></section>
 
-          {hasNotes && (
-            <>
-              <h2 className="detail-section-title">{t.detail.notesPyramid}</h2>
-              <div className="pyramid-grid">
-                {f.notes.top.length > 0 && (
-                  <div className="pyramid-tier">
-                    <small>{t.detail.notesTop}</small>
-                    <p>{f.notes.top.join("، ")}</p>
-                  </div>
-                )}
-                {f.notes.middle.length > 0 && (
-                  <div className="pyramid-tier">
-                    <small>{t.detail.notesMiddle}</small>
-                    <p>{f.notes.middle.join("، ")}</p>
-                  </div>
-                )}
-                {f.notes.base.length > 0 && (
-                  <div className="pyramid-tier">
-                    <small>{t.detail.notesBase}</small>
-                    <p>{f.notes.base.join("، ")}</p>
-                  </div>
-                )}
-              </div>
-            </>
-          )}
+          <section className="detail-section scent-profile" aria-labelledby="scent-title"><h2 id="scent-title"><Sparkles size={20} aria-hidden="true" />{labels.scent}</h2>
+            <div className="scent-layout"><div><h3>{labels.accords}</h3>{accords.length ? <div className="accord-bars">{accords.map((accord, index) => <div className={`accord-bar accord-tone-${index % 6}`} key={accord}><span aria-hidden="true" /><strong>{accord}</strong><small>{labels.verified}</small></div>)}</div> : <p className="data-unavailable">{unavailable}</p>}</div>
+            <div><h3>{labels.notes}</h3>{hasNotes ? hasPyramid ? <div className="pyramid-grid">{[[t.detail.notesTop, f.notes.top], [t.detail.notesMiddle, f.notes.middle], [t.detail.notesBase, f.notes.base]].filter(([, notes]) => (notes as string[]).length).map(([title, notes]) => <div className="pyramid-tier" key={title as string}><small>{title as string}</small><p>{(notes as string[]).join("، ")}</p></div>)}</div> : <div className="flat-note-list"><small>{labels.flatNotes}</small><p>{noteTiers.flat().join("، ")}</p></div> : <p className="data-unavailable">{unavailable}</p>}</div></div>
+            <div className="performance-usage"><div><h3><Gauge size={18} aria-hidden="true" />{labels.performance}</h3><dl className="performance-list">{[[t.ratings.longevity, intel?.lg], [t.ratings.sillage, intel?.sg], [labels.projection, null]].map(([name, value]) => <div key={name as string}><dt>{name as string}</dt><dd>{typeof value === "number" ? `${value.toFixed(1)} / 10` : unavailable}</dd></div>)}</dl></div><div><h3><CalendarDays size={18} aria-hidden="true" />{labels.usage}</h3><small className="derived-label">{labels.derived}</small><dl className="performance-list"><div><dt>{labels.seasons}</dt><dd>{f.seasons.length ? f.seasons.join("، ") : unavailable}</dd></div><div><dt>{labels.occasions}</dt><dd>{f.occasions.length ? f.occasions.join("، ") : unavailable}</dd></div></dl></div></div>
+          </section>
 
-          <h2 className="detail-section-title">{t.ratings.sectionTitle}</h2>
+          <section className="detail-section" aria-labelledby="ratings-title"><h2 id="ratings-title"><Award size={20} aria-hidden="true" />{labels.reviews}</h2>
           {intel ? (
             <div className="ratings-panel">
               <div className="ratings-kpis">
@@ -1171,17 +1198,24 @@ function Detail(ctx: Ctx) {
                     ))}
                   </dd>
                 </div>
+                <div><dt>{labels.distribution}</dt><dd>{unavailable}</dd></div>
+                <div><dt>{labels.overallRank}</dt><dd>{unavailable}</dd></div>
+                <div><dt>{labels.brandRank}</dt><dd>{unavailable}</dd></div>
+                <div><dt>{labels.arabRank}</dt><dd>{unavailable}</dd></div>
               </dl>
+              <details className="methodology-details"><summary>{labels.methodology}</summary><p>{labels.methodologyText}</p></details>
             </div>
           ) : (
-            <p className="muted">{t.ratings.unavailable}</p>
-          )}
+            <p className="data-unavailable">{unavailable}</p>
+          )}</section>
 
-          <h2 className="detail-section-title">{t.detail.comparisons}</h2>
-          {f.similar.length ? (
+          <section className="detail-section" aria-labelledby="comparisons-title"><h2 id="comparisons-title"><ArrowLeftRight size={20} aria-hidden="true" />{labels.comparisons}</h2>
+          {related.length ? (
             <div className="detail-comparisons-list">
-              {f.similar.map((x) => {
+              {related.map((x) => {
                 const simIntel = ctx.ratings[refKey(x.name)];
+                const atlasMatch = ctx.fragrances.find((item) => item.nameEn === x.name);
+                const relationLabel = x.relationship === "official-inspiration" ? labels.verifiedRelationship : x.relationship === "commonly-reported" ? labels.reportedRelationship : labels.profileRelationship;
                 return (
                   <div className="notice detail-comparison-card" key={x.name}>
                     <div className="detail-comparison-media">
@@ -1196,6 +1230,7 @@ function Detail(ctx: Ctx) {
                     </div>
                     <div className="detail-comparison-body">
                       <b dir="ltr">{x.name}</b>
+                      <span className="relationship-pill">{relationLabel}</span>
                       {simIntel && simIntel.r !== null && (
                         <div className="alt-rating-badge">
                           <Star size={12} fill="currentColor" aria-hidden="true" />
@@ -1203,31 +1238,24 @@ function Detail(ctx: Ctx) {
                           {simIntel.v !== null && <small>({simIntel.v})</small>}
                         </div>
                       )}
-                      <p>{t.detail.comparisonNote}</p>
+                      <p>{x.priceLabel || unavailable}</p>
+                      <div className="comparison-actions">{atlasMatch ? <><button type="button" onClick={() => ctx.toggleFavorite(atlasMatch.id)} aria-pressed={ctx.favorites.includes(atlasMatch.id)}><Heart size={15} fill={ctx.favorites.includes(atlasMatch.id) ? "currentColor" : "none"} aria-hidden="true" />{t.detail.addFav}</button><button type="button" onClick={() => ctx.toggleCompare(atlasMatch.id)} aria-pressed={ctx.compare.includes(atlasMatch.id)}><ArrowLeftRight size={15} aria-hidden="true" />{t.detail.addCompare}</button><Link to={`/fragrance/${atlasMatch.id}`}>{ctx.locale === "ar" ? "عرض التفاصيل" : "View details"}</Link></> : <span className="data-unavailable">{ctx.locale === "ar" ? "مرجع خارجي غير متاح للإضافة" : "External reference cannot be added"}</span>}</div>
                     </div>
                   </div>
                 );
               })}
             </div>
           ) : (
-            <p className="muted">{t.detail.noComparisons}</p>
+            <p className="data-unavailable">{labels.comparisonUnavailable}</p>
           )}
+          <div className="comparison-gaps">{[labels.arabAlternatives, labels.sameBrand, labels.affordable, labels.premium].map((label) => <div key={label}><strong>{label}</strong><span>{unavailable}</span></div>)}</div></section>
 
-          <h2 className="detail-section-title">{t.detail.sources}</h2>
-          {f.sources.length ? (
-            <ul className="source-list">
-              {f.sources.map((x) => (
-                <li key={x}>
-                  <a href={x} target="_blank" rel="noreferrer">
-                    <ExternalLink size={14} aria-hidden="true" />
-                    <span>{hostLabel(x)}</span>
-                  </a>
-                </li>
-              ))}
-            </ul>
+          <section className="detail-section source-section" aria-labelledby="sources-title"><h2 id="sources-title"><ShieldCheck size={20} aria-hidden="true" />{labels.sources}</h2>
+          {sourceRows.length ? (
+            <div className="source-table">{sourceRows.map((source) => <article key={source.url}><div><strong>{hostLabel(source.url)}</strong><span>{source.type}</span></div><dl><div><dt>{labels.sourceFields}</dt><dd>{source.fields}</dd></div><div><dt>{labels.verifiedDate}</dt><dd>{source.date || unavailable}</dd></div></dl><a href={source.url} target="_blank" rel="noreferrer">{labels.viewSource}<ExternalLink size={14} aria-hidden="true" /></a></article>)}</div>
           ) : (
-            <p className="muted">{t.detail.noSources}</p>
-          )}
+            <p className="data-unavailable">{unavailable}</p>
+          )}</section>
         </div>
 
         {viewer && (
@@ -1266,6 +1294,7 @@ function Viewer({
   const isFav = favorites.includes(f.id);
 
   useEffect(() => {
+    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     const old = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     ref.current?.focus();
@@ -1273,11 +1302,20 @@ function Viewer({
       if (e.key === "Escape") close();
       if (e.key === "ArrowLeft") move(1);
       if (e.key === "ArrowRight") move(-1);
+      if (e.key === "Tab" && ref.current) {
+        const controls = Array.from(ref.current.querySelectorAll<HTMLElement>('button:not([disabled]), a[href]'));
+        if (!controls.length) return;
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
     };
     addEventListener("keydown", key);
     return () => {
       document.body.style.overflow = old;
       removeEventListener("keydown", key);
+      opener?.focus();
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [f.id]);
