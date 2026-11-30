@@ -661,6 +661,46 @@
       "officialEvidenceUrl": "https://lattafa.com/product/gift-set-maahir-3-pcs-spray-deo-af/",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Maahir perfume.",
       "rationale": "Official Lattafa states that this set contains 100 ml Eau de Parfum, 200 ml perfumed spray, and 300 ml air freshener; it is a multi-product set, not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-mayar-100ml-12ml-hairmist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Lattafa Gift Set - Mayar 100ml - 12ml - Hairmist",
+      "officialEvidenceUrl": "https://lattafa.com/product/lattafa-gift-set-mayar-100ml-12ml-hairmist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Mayar Eau de Parfum.",
+      "rationale": "Official Lattafa classifies this as a multi-item gift set containing full-size and travel fragrance plus hair mist; it is not the standalone Mayar perfume identity."
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-musamam-white-intense-100ml-12ml-hairmist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/musamam-white-intense-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Lattafa Gift Set - Musamam White Intense 100ml - 12ml - Hairmist",
+      "officialEvidenceUrl": "https://lattafa.com/product/lattafa-gift-set-musamam-white-intense-100ml-12ml-hairmist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Musamam White Intense perfume.",
+      "rationale": "Official Lattafa classifies this as a multi-item gift set containing full-size and travel fragrance plus hair mist; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-the-kingdom-man-100ml-12ml-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/the-kingdom-for-men",
+      "decision": "rejected-match",
+      "canonicalProductName": "Lattafa Gift Set - The Kingdom Man 100ml - 12ml - Shower Gel",
+      "officialEvidenceUrl": "https://lattafa.com/product/lattafa-gift-set-the-kingdom-man-100ml-12ml-shower-gel/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone The Kingdom for Men perfume.",
+      "rationale": "Official Lattafa classifies this as a multi-item gift set containing full-size and travel fragrance plus shower gel; it is not the standalone perfume identity."
+    },
+    {
+      "fragranceId": "lattafa-maahir-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/maahir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Maahir - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Maahir perfume.",
+      "rationale": "Official Lattafa lists Maahir - Deo in its deodorant category separately from the standalone Maahir perfume; it is a personal-care product, not the rated fragrance identity."
     }
   ]
 }
