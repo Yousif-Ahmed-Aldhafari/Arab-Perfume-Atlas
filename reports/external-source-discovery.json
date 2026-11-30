@@ -1,0 +1,596 @@
+{
+  "generatedAt": "2026-11-30T21:43:07.090Z",
+  "methodology": "Inventory of source domains already present in canonical records; it does not assert authorization beyond recorded provenance.",
+  "domains": [
+    {
+      "domain": "intenseoud.com",
+      "count": 1963,
+      "officialCount": 1560,
+      "sampleUrls": [
+        "https://intenseoud.com/products/amber-oud-gold-edition-eau-de-parfum-spray-200ml-6-7-oz-by-al-haramain",
+        "https://intenseoud.com/products/amber-oud-gold-edition-edp-120ml-4-0-oz-by-al-haramain-luxurious-oriental-scents-of-arabia",
+        "https://intenseoud.com/products/amber-oud-gold-edition-edp-100ml-3-33-oz-by-al-haramain-refreshing-and-sweet-fragrance"
+      ]
+    },
+    {
+      "domain": "en-ae.ajmal.com",
+      "count": 1954,
+      "officialCount": 969,
+      "sampleUrls": [
+        "https://en-ae.ajmal.com/purely-orient-saffron-unisex",
+        "https://en-ae.ajmal.com/sitemap_en_ae/product.xml",
+        "https://en-ae.ajmal.com/ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-men-women-made-in-dubai"
+      ]
+    },
+    {
+      "domain": "lattafa.com",
+      "count": 1273,
+      "officialCount": 742,
+      "sampleUrls": [
+        "https://lattafa.com/product/khamrah/",
+        "https://lattafa.com/product/asad/",
+        "https://lattafa.com/product/badee-al-oud-oud-for-glory/"
+      ]
+    },
+    {
+      "domain": "hamidi.ae",
+      "count": 1158,
+      "officialCount": 637,
+      "sampleUrls": [
+        "https://hamidi.ae/products/alya-maysara-luxury-gift-set",
+        "https://hamidi.ae/products/prestige-gift-set",
+        "https://hamidi.ae/products/3piece-gift-set-pack-hamidi-luxury-shams-amber-95ml-shower-gel-body-lotion-shampoo-cum-conditioner"
+      ]
+    },
+    {
+      "domain": "oudhalanfar.com",
+      "count": 944,
+      "officialCount": 486,
+      "sampleUrls": [
+        "https://oudhalanfar.com/products/oud-lavender",
+        "https://oudhalanfar.com/products/bukhoor-malaki",
+        "https://oudhalanfar.com/products/bakhoor-al-wazeer"
+      ]
+    },
+    {
+      "domain": "tripletraders.com",
+      "count": 889,
+      "officialCount": 681,
+      "sampleUrls": [
+        "https://tripletraders.com/products/haramain-amber-oud-gold-edition-eau-de-parfum-by-al-haramain-100ml-3-4-fl-oz",
+        "https://tripletraders.com/products/club-de-nuit-woman-extrait-de-parfum-spray-by-armaf-70ml-2-3oz",
+        "https://tripletraders.com/products/haramain-amber-oud-aqua-dubai-eau-de-parfum-by-al-haramain-75ml-2-54-fl-oz"
+      ]
+    },
+    {
+      "domain": "armaf.com",
+      "count": 854,
+      "officialCount": 481,
+      "sampleUrls": [
+        "https://armaf.com/products/club-de-nuit-intense-for-man",
+        "https://armaf.com/products/cdn-intense-extrait-de-parfum-spr",
+        "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+      ]
+    },
+    {
+      "domain": "junaidperfumes.com",
+      "count": 779,
+      "officialCount": 532,
+      "sampleUrls": [
+        "https://www.junaidperfumes.com/products/duja-for-him-western-perfume-100-ml",
+        "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279",
+        "https://www.junaidperfumes.com/products/tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-perfumes"
+      ]
+    },
+    {
+      "domain": "khadlaj-perfumes.com",
+      "count": 619,
+      "officialCount": 332,
+      "sampleUrls": [
+        "https://khadlaj-perfumes.com/products/shiyaaka-for-men-spray-shop-online-best-price-in-dubai-uae",
+        "https://khadlaj-perfumes.com/sitemap_products_1.xml?from=7554095022279&to=15513625788615",
+        "https://khadlaj-perfumes.com/products/pure-musk-edp-spray-shop-online-best-price-in-dubai-uae"
+      ]
+    },
+    {
+      "domain": "alrehab.com",
+      "count": 585,
+      "officialCount": 489,
+      "sampleUrls": [
+        "https://www.alrehab.com/products/full-almadina",
+        "https://www.alrehab.com/products/choco-musk-marshmallow-3",
+        "https://www.alrehab.com/products/sara-4"
+      ]
+    },
+    {
+      "domain": "pariscornerperfumes.com",
+      "count": 568,
+      "officialCount": 314,
+      "sampleUrls": [
+        "https://www.pariscornerperfumes.com/products/charuto-tobacco-vanille",
+        "https://www.pariscornerperfumes.com/products/ministry-of-oud-nile-whispers",
+        "https://www.pariscornerperfumes.com/products/ministry-of-oud-romance-reverie"
+      ]
+    },
+    {
+      "domain": "samawa.ae",
+      "count": 538,
+      "officialCount": 525,
+      "sampleUrls": [
+        "https://samawa.ae/products/shk-i-by-armaf-perfume-for-men-and-women-ep-100ml",
+        "https://samawa.ae/products/khadlaj-nafais-sharq-edp-for-women-100ml",
+        "https://samawa.ae/products/khadlaj-titan-eau-de-parfum-fragrance-for-men-100ml"
+      ]
+    },
+    {
+      "domain": "emperperfumes.com",
+      "count": 484,
+      "officialCount": 242,
+      "sampleUrls": [
+        "https://emperperfumes.com/products/genius-victory",
+        "https://emperperfumes.com/products/genius-lover-25ml",
+        "https://emperperfumes.com/products/genius-lover-200ml"
+      ]
+    },
+    {
+      "domain": "khalisperfumes.com",
+      "count": 471,
+      "officialCount": 240,
+      "sampleUrls": [
+        "https://khalisperfumes.com/products/bukhoor-khalis-1",
+        "https://khalisperfumes.com/products/bukhoor-khalis",
+        "https://khalisperfumes.com/products/jawad-bukhoor"
+      ]
+    },
+    {
+      "domain": "myperfumes.ae",
+      "count": 395,
+      "officialCount": 204,
+      "sampleUrls": [
+        "https://myperfumes.ae/products/zahoor-al-lail-intense-edp-100ml-deo-200ml",
+        "https://myperfumes.ae/products/arabiyat-lamsat-harir-dubai-chocolate-gift-set-unisex",
+        "https://myperfumes.ae/products/arabiyat-prestige-blueberry-musk-gift-set-unisex"
+      ]
+    },
+    {
+      "domain": "mydubaifragrances.com",
+      "count": 388,
+      "officialCount": 361,
+      "sampleUrls": [
+        "https://www.mydubaifragrances.com/products/ahmed-al-maghribi-azure-royal-extrait-de-parfum-100ml-copy",
+        "https://www.mydubaifragrances.com/products/matador-green-valley-1849-milestone-aftershave-100ml-copy",
+        "https://www.mydubaifragrances.com/products/matador-velarus-milestone-aftershave-100ml"
+      ]
+    },
+    {
+      "domain": "zakatfragrances.net",
+      "count": 386,
+      "officialCount": 373,
+      "sampleUrls": [
+        "https://zakatfragrances.net/products/louis-vuitton-pacific-chill-inspired-luxury-oil",
+        "https://zakatfragrances.net/products/afternoon-swim-inspired-luxury-oil",
+        "https://zakatfragrances.net/products/erba-pura-type-inspired-luxury-fragrance-body-oil"
+      ]
+    },
+    {
+      "domain": "volareperfumes.com",
+      "count": 367,
+      "officialCount": 367,
+      "sampleUrls": [
+        "https://volareperfumes.com/products/majesta-leo",
+        "https://volareperfumes.com/products/majesta-wild",
+        "https://volareperfumes.com/products/majesta-scarface"
+      ]
+    },
+    {
+      "domain": "dumontperfumes.com",
+      "count": 349,
+      "officialCount": 172,
+      "sampleUrls": [
+        "https://dumontperfumes.com/products/celerio-oros",
+        "https://dumontperfumes.com/sitemap_products_1.xml?from=4596147814473&to=7035376042057",
+        "https://dumontperfumes.com/products/nitro-pour-homme-limited-edition"
+      ]
+    },
+    {
+      "domain": "frenchavenue.fr",
+      "count": 340,
+      "officialCount": 170,
+      "sampleUrls": [
+        "https://frenchavenue.fr/spectre-ghost-fragrance-world/",
+        "https://frenchavenue.fr/product-sitemap.xml",
+        "https://frenchavenue.fr/boutique/"
+      ]
+    },
+    {
+      "domain": "ardalzaafaranshop.com",
+      "count": 335,
+      "officialCount": 196,
+      "sampleUrls": [
+        "https://ardalzaafaranshop.com/products/midnight-oud-100-ml",
+        "https://ardalzaafaranshop.com/products/shams-al-emarat-khususi-gift-set",
+        "https://ardalzaafaranshop.com/products/mousuf-wardi-deodorant"
+      ]
+    },
+    {
+      "domain": "swissarabian.com",
+      "count": 327,
+      "officialCount": 176,
+      "sampleUrls": [
+        "https://swissarabian.com/products/shaghaf-oud-3",
+        "https://swissarabian.com/products/shaghaf-oud-tonka",
+        "https://swissarabian.com/products/shaghaf-oud-ahmar-edp-body-lotion-gift-set"
+      ]
+    },
+    {
+      "domain": "maisonasrar.com",
+      "count": 257,
+      "officialCount": 134,
+      "sampleUrls": [
+        "https://maisonasrar.com/products/icon-collection-discovery-set",
+        "https://maisonasrar.com/products/royal-collection-discovery-set",
+        "https://maisonasrar.com/products/maison-asrar-room-spray-500-ml-rose-honey"
+      ]
+    },
+    {
+      "domain": "anfasic.ae",
+      "count": 251,
+      "officialCount": 134,
+      "sampleUrls": [
+        "https://www.anfasic.ae/products/be-shay-dokhoon-170gm-30ml",
+        "https://www.anfasic.ae/products/reehet-oud-dokhoon-170g-30ml",
+        "https://www.anfasic.ae/products/spray-30ml"
+      ]
+    },
+    {
+      "domain": "amouage.com",
+      "count": 248,
+      "officialCount": 133,
+      "sampleUrls": [
+        "https://amouage.com/products/reflection-man-body-lotion",
+        "https://amouage.com/products/purpose-giftset",
+        "https://amouage.com/products/epic-man-100ml"
+      ]
+    },
+    {
+      "domain": "zimayaperfumes.com",
+      "count": 222,
+      "officialCount": 111,
+      "sampleUrls": [
+        "https://zimayaperfumes.com/products/fatima-pink-100ml",
+        "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006",
+        "https://zimayaperfumes.com/products/impulse-oud-100ml"
+      ]
+    },
+    {
+      "domain": "khaltat.com",
+      "count": 218,
+      "officialCount": 120,
+      "sampleUrls": [
+        "https://www.khaltat.com/products/essence-moment-collection-gift-set-3-x-100ml",
+        "https://www.khaltat.com/products/body-lotion-50ml-giveaway-by-khaltat",
+        "https://www.khaltat.com/products/love-oud-fume-incense-kit"
+      ]
+    },
+    {
+      "domain": "alwataniah.com",
+      "count": 217,
+      "officialCount": 127,
+      "sampleUrls": [
+        "https://www.alwataniah.com/products/perfumed-body-mist-250ml-sabah-al-ward",
+        "https://www.alwataniah.com/products/sultan-al-lail",
+        "https://www.alwataniah.com/sitemap_products_1.xml?from=7792091136069&to=8449075314757"
+      ]
+    },
+    {
+      "domain": "int.taifalemarat.com",
+      "count": 215,
+      "officialCount": 204,
+      "sampleUrls": [
+        "https://int.taifalemarat.com/products/al-etihad-box",
+        "https://int.taifalemarat.com/products/majlis-oud-violet-meduim-box",
+        "https://int.taifalemarat.com/products/jamila-box"
+      ]
+    },
+    {
+      "domain": "arabiyatprestige.com",
+      "count": 212,
+      "officialCount": 106,
+      "sampleUrls": [
+        "https://arabiyatprestige.com/",
+        "https://arabiyatprestige.com/sitemap_products_1.xml?from=10193824809270&to=15420547072310",
+        "https://arabiyatprestige.com/products/arabiyat-prestige-lutfah-the-seventh-heaven"
+      ]
+    },
+    {
+      "domain": "ojarofficial.com",
+      "count": 194,
+      "officialCount": 88,
+      "sampleUrls": [
+        "https://ojarofficial.com/products/routes-nomades-15ml",
+        "https://ojarofficial.com/products/routes-nomades-edp",
+        "https://ojarofficial.com/products/routes-nomades-absolute"
+      ]
+    },
+    {
+      "domain": "afnan.com",
+      "count": 190,
+      "officialCount": 118,
+      "sampleUrls": [
+        "https://afnan.com/products/supremacy-incense",
+        "https://afnan.com/products/supremacy-silver",
+        "https://afnan.com/products/supremacy-silver-150ml"
+      ]
+    },
+    {
+      "domain": "yasperfumes.com",
+      "count": 178,
+      "officialCount": 90,
+      "sampleUrls": [
+        "https://yasperfumes.com/products/al-maha",
+        "https://yasperfumes.com/sitemap_products_1.xml?from=9394939887913&to=15430365348137",
+        "https://yasperfumes.com/products/huboob"
+      ]
+    },
+    {
+      "domain": "mamlakat.com",
+      "count": 176,
+      "officialCount": 176,
+      "sampleUrls": [
+        "https://www.mamlakat.com/products/melt-collection-set",
+        "https://www.mamlakat.com/products/gourmand-collection-set",
+        "https://www.mamlakat.com/products/tobacco-essence-collection-set"
+      ]
+    },
+    {
+      "domain": "hind-aloud.com",
+      "count": 173,
+      "officialCount": 162,
+      "sampleUrls": [
+        "https://www.hind-aloud.com/products/tahnoun-parfum-50ml",
+        "https://www.hind-aloud.com/products/gold-is-oud-gift-set",
+        "https://www.hind-aloud.com/products/imperium-gold-gift-set"
+      ]
+    },
+    {
+      "domain": "ibraquk.com",
+      "count": 172,
+      "officialCount": 82,
+      "sampleUrls": [
+        "https://ibraquk.com/products/spanish-tobacco-edp-100ml",
+        "https://ibraquk.com/sitemap_products_1.xml?from=15403845517660&to=15975920140636",
+        "https://ibraquk.com/products/cuban-tobacco-edp-100ml"
+      ]
+    },
+    {
+      "domain": "riiffsperfumes.com",
+      "count": 149,
+      "officialCount": 147,
+      "sampleUrls": [
+        "https://www.riiffsperfumes.com/product/golden-elixir-crimson/",
+        "https://www.riiffsperfumes.com/product/virtessa/",
+        "https://www.riiffsperfumes.com/product/virtus/"
+      ]
+    },
+    {
+      "domain": "lootahperfumes.com",
+      "count": 146,
+      "officialCount": 80,
+      "sampleUrls": [
+        "https://www.lootahperfumes.com/products/al-dana-incense",
+        "https://www.lootahperfumes.com/products/hair-mist-blue",
+        "https://www.lootahperfumes.com/products/hair-mist-green"
+      ]
+    },
+    {
+      "domain": "atyabalmarshoud.com",
+      "count": 143,
+      "officialCount": 77,
+      "sampleUrls": [
+        "https://www.atyabalmarshoud.com/products/all-in-all-gift-box",
+        "https://www.atyabalmarshoud.com/",
+        "https://www.atyabalmarshoud.com/sitemap_products_1.xml?from=9337514000610&to=15494743392482"
+      ]
+    },
+    {
+      "domain": "orienticaperfumes.com",
+      "count": 136,
+      "officialCount": 74,
+      "sampleUrls": [
+        "https://www.orienticaperfumes.com/products/pistache-absolu-30ml-7-5ml",
+        "https://www.orienticaperfumes.com/products/amber-rouge-body-mist-8oz-236ml",
+        "https://www.orienticaperfumes.com/products/luxury-collection-exclusive-royal-amber"
+      ]
+    },
+    {
+      "domain": "ramasat.com",
+      "count": 130,
+      "officialCount": 130,
+      "sampleUrls": [
+        "https://ramasat.com/products/luban-ramasat",
+        "https://ramasat.com/products/luban-vanill",
+        "https://ramasat.com/products/ramasat-gift-11-11"
+      ]
+    },
+    {
+      "domain": "sapil.com",
+      "count": 124,
+      "officialCount": 62,
+      "sampleUrls": [
+        "https://sapil.com/",
+        "https://sapil.com/sitemap_products_1.xml?from=6897573265502&to=7706298253406",
+        "https://sapil.com/products/bound"
+      ]
+    },
+    {
+      "domain": "anthonymarmin.com",
+      "count": 95,
+      "officialCount": 45,
+      "sampleUrls": [
+        "https://anthonymarmin.com/products/oud-x-bakhoor-extrait-de-parfum",
+        "https://anthonymarmin.com/products/oud-x-bakhoor",
+        "https://anthonymarmin.com/products/bakhoor-al-faransi"
+      ]
+    },
+    {
+      "domain": "rayhaanperfumes.me",
+      "count": 92,
+      "officialCount": 46,
+      "sampleUrls": [
+        "https://rayhaanperfumes.me/products/elixir",
+        "https://rayhaanperfumes.me/sitemap_products_1.xml?from=7338339467311&to=8526028472367",
+        "https://rayhaanperfumes.me/products/rayhaan-tiger"
+      ]
+    },
+    {
+      "domain": "alabsar.ae",
+      "count": 67,
+      "officialCount": 67,
+      "sampleUrls": [
+        "https://alabsar.ae/products/strawbae",
+        "https://alabsar.ae/products/vanil-luxe",
+        "https://alabsar.ae/products/fruiteek"
+      ]
+    },
+    {
+      "domain": "us.afnan.com",
+      "count": 63,
+      "officialCount": 2,
+      "sampleUrls": [
+        "https://us.afnan.com/collections/all",
+        "https://us.afnan.com/products/supremacy-incense",
+        "https://us.afnan.com/collections/all"
+      ]
+    },
+    {
+      "domain": "lordmilano.com",
+      "count": 59,
+      "officialCount": 59,
+      "sampleUrls": [
+        "https://lordmilano.com/products/moon-dust-sample",
+        "https://lordmilano.com/products/al-ula-sample",
+        "https://lordmilano.com/products/musk-sillage-sample"
+      ]
+    },
+    {
+      "domain": "arcadiabyamna.com",
+      "count": 53,
+      "officialCount": 29,
+      "sampleUrls": [
+        "https://arcadiabyamna.com/products/wanderlust-incense-set",
+        "https://arcadiabyamna.com/products/gift-set",
+        "https://arcadiabyamna.com/products/edition-1-gift-set"
+      ]
+    },
+    {
+      "domain": "nusukperfumes.com",
+      "count": 46,
+      "officialCount": 23,
+      "sampleUrls": [
+        "https://nusukperfumes.com/shop/",
+        "https://nusukperfumes.com/product-sitemap.xml",
+        "https://nusukperfumes.com/product/taraf-al-oud/"
+      ]
+    },
+    {
+      "domain": "nasamatnajd.com",
+      "count": 31,
+      "officialCount": 22,
+      "sampleUrls": [
+        "https://nasamatnajd.com/product/cedar-wood/",
+        "https://nasamatnajd.com/product/guaiac-wood/",
+        "https://nasamatnajd.com/product/%d8%af%d9%87%d9%86-ginger/"
+      ]
+    },
+    {
+      "domain": "ghawali.com",
+      "count": 31,
+      "officialCount": 31,
+      "sampleUrls": [
+        "https://www.ghawali.com/products/free-10ml-love-note-worth-135-aed",
+        "https://www.ghawali.com/products/homat-al-watan-parfum",
+        "https://www.ghawali.com/products/4-walls-oud-75ml"
+      ]
+    },
+    {
+      "domain": "perfumeonline.ca",
+      "count": 11,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://perfumeonline.ca/products/amber-oud-tobacco-edition",
+        "https://perfumeonline.ca/products/hawas-men",
+        "https://perfumeonline.ca/products/fall-doorcrashers-al-haramain-detour-noir"
+      ]
+    },
+    {
+      "domain": "wasmamansour.com",
+      "count": 6,
+      "officialCount": 6,
+      "sampleUrls": [
+        "https://wasmamansour.com/products/london-fields-edp",
+        "https://wasmamansour.com/products/harlem-rose-edp",
+        "https://wasmamansour.com/products/london-fields-oil"
+      ]
+    },
+    {
+      "domain": "soghaat.co.uk",
+      "count": 4,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://soghaat.co.uk/products/shiyaaka-for-men-100ml-edp-by-khadlaj",
+        "https://soghaat.co.uk/products/midnight-oud-100ml-edp-by-ard-al-zaafaran",
+        "https://soghaat.co.uk/products/after-effect-80ml-edp-by-french-avenue-fragrance-world"
+      ]
+    },
+    {
+      "domain": "frenchavenue.com",
+      "count": 4,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://frenchavenue.com/products/liquid-brun",
+        "https://frenchavenue.com/products/spectre-ghost",
+        "https://frenchavenue.com/products/royal-blend"
+      ]
+    },
+    {
+      "domain": "rayhaanperfumes.com",
+      "count": 1,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://rayhaanperfumes.com/products/rayhaan-obsidian"
+      ]
+    },
+    {
+      "domain": "eaperfumes.co.uk",
+      "count": 1,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://eaperfumes.co.uk/products/tabac-100ml-by-maison-alhambra-eau-de-parfum"
+      ]
+    },
+    {
+      "domain": "silkperfumes.cl",
+      "count": 1,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://silkperfumes.cl/products/maison-al-hambra-tabacco-touch-edp-80-ml"
+      ]
+    },
+    {
+      "domain": "priveperfumes.com",
+      "count": 1,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://priveperfumes.com/en/products/perfume-armaf-legesi-homme-edp-m-100-ml"
+      ]
+    },
+    {
+      "domain": "oudstore.com",
+      "count": 1,
+      "officialCount": 0,
+      "sampleUrls": [
+        "https://oudstore.com/products/divin-asylum-premium-niche-edp-perfume-by-fragrance-world"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2388 @@
+{
+  "generatedAt": "2026-11-30T21:43:07.090Z",
+  "methodology": "Brand plus normalized retailer-title-stripped name. Candidates are not automatically merged.",
+  "candidates": [
+    {
+      "key": "lattafa::eclaire",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-eclaire",
+          "brand": "Lattafa",
+          "nameEn": "Eclaire",
+          "nameAr": "إكلير",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://lattafa.com/product/eclaire/",
+            "https://intenseoud.com/products/eclaire-edp-spray-100ml-3-4-oz-by-lattafa-long-lasting-enchanting-fragrance-for-women"
+          ]
+        },
+        {
+          "id": "lattafa-eclaire-perfume",
+          "brand": "Lattafa",
+          "nameEn": "Eclaire Perfume",
+          "nameAr": "يكلايري عطر",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/eclaire-perfume/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rayhaan::obsidian",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "rayhaan-obsidian",
+          "brand": "Rayhaan",
+          "nameEn": "Obsidian",
+          "nameAr": "أوبسيديان",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://rayhaanperfumes.com/products/rayhaan-obsidian"
+          ]
+        },
+        {
+          "id": "rayhaan-rayhaan-obsidian",
+          "brand": "Rayhaan",
+          "nameEn": "Rayhaan Obsidian",
+          "nameAr": "رايهاان وبسيديان",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://rayhaanperfumes.me/products/rayhaan-obsidian",
+            "https://rayhaanperfumes.me/sitemap_products_1.xml?from=7338339467311&to=8526028472367",
+            "https://intenseoud.com/products/rayhaan-obsidian-eau-de-parfum-spray-100ml-3-4-oz-by-rayhaan"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::teriaq intense",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-teriaq-intense",
+          "brand": "Lattafa",
+          "nameEn": "Teriaq Intense",
+          "nameAr": "ترياق إنتنس",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://lattafa.com/product/lattafa-teriaq-intense/",
+            "https://intenseoud.com/products/teriaq-intense-eau-de-parfum-100ml-3-4-oz-by-lattafa-perfume-luxurious-and-spicy-with-warm-sweet-undertones"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-teriaq-intense",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Teriaq Intense",
+          "nameAr": "لاتتافا تيرياق إنتنس",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product/lattafa-teriaq-intense/",
+            "https://lattafa.com/product-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::9pm",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-9pm",
+          "brand": "Afnan",
+          "nameEn": "9PM",
+          "nameAr": "٩ مساءً (9PM)",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://us.afnan.com/collections/all",
+            "https://us.afnan.com/products/9-pm"
+          ]
+        },
+        {
+          "id": "afnan-9pm-pour-femme",
+          "brand": "Afnan",
+          "nameEn": "9PM Pour Femme",
+          "nameAr": "٩ مساءً للنساء",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://us.afnan.com/collections/all",
+            "https://us.afnan.com/products/9-pm-pour-femme",
+            "https://intenseoud.com/products/9pm-pour-femme-edp-spray-100ml-3-4-oz-by-afnan-indulge-yourself-in-this-exquisitely-crafted-feminine-fragrance"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "french avenue::after effect",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "french-avenue-after-effect",
+          "brand": "French Avenue",
+          "nameEn": "After Effect",
+          "nameAr": "أفتر إفكت",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://soghaat.co.uk/products/after-effect-80ml-edp-by-french-avenue-fragrance-world"
+          ]
+        },
+        {
+          "id": "french-avenue-after-effect-french-avenue",
+          "brand": "French Avenue",
+          "nameEn": "After Effect – French Avenue",
+          "nameAr": "افتير يففيكت فرينتش افينوي",
+          "concentration": "Extrait de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://frenchavenue.fr/after-effect-french-avenue/",
+            "https://frenchavenue.fr/product-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "french avenue::liquid brun",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "french-avenue-liquid-brun",
+          "brand": "French Avenue",
+          "nameEn": "Liquid Brun",
+          "nameAr": "ليكويد بران",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://frenchavenue.com/products/liquid-brun",
+            "https://intenseoud.com/products/liquid-brun-eau-de-parfum-spray-100ml-3-4-oz-by-french-avenue"
+          ]
+        },
+        {
+          "id": "french-avenue-french-avenue-liquid-brun-perfume-for-men-edp-100ml",
+          "brand": "French Avenue",
+          "nameEn": "French Avenue Liquid Brun Perfume For Men EDP 100ml",
+          "nameAr": "فرينتش افينوي ليكويد برون عطر لـ للرجال يدب 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/french-avenue-liquid-brun-perfume-for-men-edp-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::ramz silver",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-ramz-silver",
+          "brand": "Lattafa",
+          "nameEn": "Ramz Silver",
+          "nameAr": "رمز سيلفر",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product/ramz-lattafa-silver/"
+          ]
+        },
+        {
+          "id": "lattafa-ramz-lattafa-silver",
+          "brand": "Lattafa",
+          "nameEn": "Ramz Lattafa Silver",
+          "nameAr": "رمز لاتتافا فضي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product/ramz-lattafa-silver/",
+            "https://lattafa.com/product-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "orientica::pistache absolu",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "orientica-pistache-absolu-30ml-7-5ml",
+          "brand": "Orientica",
+          "nameEn": "Pistache Absolu 30ml + 7.5ml",
+          "nameAr": "بيستاتشي ابسولو 30مل 75مل",
+          "concentration": null,
+          "sizes": [
+            5,
+            30
+          ],
+          "sources": [
+            "https://www.orienticaperfumes.com/products/pistache-absolu-30ml-7-5ml"
+          ]
+        },
+        {
+          "id": "orientica-pistache-absolu-2-7oz-80ml",
+          "brand": "Orientica",
+          "nameEn": "Pistache Absolu",
+          "nameAr": "بيستاتشي ابسولو",
+          "concentration": null,
+          "sizes": [
+            5,
+            30,
+            80
+          ],
+          "sources": [
+            "https://www.orienticaperfumes.com/products/pistache-absolu-2-7oz-80ml",
+            "https://www.orienticaperfumes.com/sitemap_products_1.xml?from=7678982619336&to=8330434805960"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::victoria",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-victoria",
+          "brand": "Lattafa",
+          "nameEn": "Victoria",
+          "nameAr": "فيكتوريا",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://lattafa.com/product/victoria/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/victoria-eau-de-parfum-spray-100ml-3-4-oz-by-lattafa-a-playful-fusion-of-zesty-lemon-soft-neroli-vanilla-for-a-sweet-aroma"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-victoria-edp-unisex-100ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Victoria EDP Unisex 100ml",
+          "nameAr": "لاتتافا فيكتوريا يدب للجنسين 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-victoria-edp-unisex-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zimaya::ramsh",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "zimaya-ramsh-pour-homme-edp-100ml",
+          "brand": "Zimaya",
+          "nameEn": "Ramsh Pour Homme",
+          "nameAr": "رامش بور أوم",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://zimayaperfumes.com/products/ramsh-pour-homme-edp-100ml",
+            "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006"
+          ]
+        },
+        {
+          "id": "zimaya-ramsh-pour-femme-edp-100ml",
+          "brand": "Zimaya",
+          "nameEn": "Ramsh Pour Femme",
+          "nameAr": "رامش بور فام",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://zimayaperfumes.com/products/ramsh-pour-femme-edp-100ml",
+            "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "rayhaan::pacific aura",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "rayhaan-pacific-aura",
+          "brand": "Rayhaan",
+          "nameEn": "Pacific Aura",
+          "nameAr": "باسيفيك اورا",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://rayhaanperfumes.me/products/pacific-aura",
+            "https://rayhaanperfumes.me/sitemap_products_1.xml?from=7338339467311&to=8526028472367",
+            "https://intenseoud.com/products/pacific-aura-eau-de-parfum-spray-100ml-3-4-oz-by-rayhaan"
+          ]
+        },
+        {
+          "id": "rayhaan-rayhaan-pacific-aura-pour-homme-eau-de-parfum-100ml-3-4-fl-oz",
+          "brand": "Rayhaan",
+          "nameEn": "Rayhaan Pacific Aura Pour Homme Eau De Parfum 100ml 3.4 fl oz",
+          "nameAr": "رايهاان باسيفيك اورا بور أوم أو دو بارفان 100مل 34 فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/rayhaan-pacific-aura-pour-homme-eau-de-parfum-100ml-3-4-fl-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::le parfait",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-le-parfait-femme",
+          "brand": "Armaf",
+          "nameEn": "LE PARFAIT POUR FEMME",
+          "nameAr": "لي بارفايت بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/le-parfait-femme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-le-pa-rfait-homme",
+          "brand": "Armaf",
+          "nameEn": "LE PARFAIT POUR HOMME",
+          "nameAr": "لي بارفايت بور أوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/le-pa-rfait-homme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::club de nuit precieux iv",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-club-de-nuit-precieux-iv",
+          "brand": "Armaf",
+          "nameEn": "CLUB DE NUIT PRECIEUX IV",
+          "nameAr": "كلوب دو نوي بريسييوكس يف",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/club-de-nuit-precieux-iv",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-armaf-club-de-nuit-precieux-iv-eau-de-parfum-1-85fl-oz-55ml",
+          "brand": "Armaf",
+          "nameEn": "ARMAF Club De Nuit Precieux IV Eau De Parfum 1.85fl oz/55ml",
+          "nameAr": "ارماف كلوب دو نوي بريسييوكس يف أو دو بارفان 185فل وز55مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            55
+          ],
+          "sources": [
+            "https://tripletraders.com/products/armaf-club-de-nuit-precieux-iv-eau-de-parfum-1-85fl-oz-55ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::club de nuit bling",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-club-de-nuit-bling",
+          "brand": "Armaf",
+          "nameEn": "CLUB DE NUIT BLING",
+          "nameAr": "كلوب دو نوي بلينغ",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            75,
+            100
+          ],
+          "sources": [
+            "https://armaf.com/products/club-de-nuit-bling",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131",
+            "https://intenseoud.com/products/club-de-nuit-bling-eau-de-parfum-spray-75ml-2-5-oz-by-armaf",
+            "https://tripletraders.com/products/club-de-nuit-bling-eau-de-parfum-spray-by-armaf-100ml-3-4oz"
+          ]
+        },
+        {
+          "id": "armaf-armaf-club-de-nuit-bling-edp-for-men-75ml",
+          "brand": "Armaf",
+          "nameEn": "Armaf Club de Nuit Bling EDP For Men 75ml",
+          "nameAr": "ارماف كلوب دو نوي بلينغ يدب لـ للرجال 75مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            75
+          ],
+          "sources": [
+            "https://samawa.ae/products/armaf-club-de-nuit-bling-edp-for-men-75ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::le parfait adika",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-le-parfait-adika",
+          "brand": "Armaf",
+          "nameEn": "LE PARFAIT ADIKA",
+          "nameAr": "لي بارفايت اديكا",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/le-parfait-adika",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-armaf-le-parfait-pour-femme-adika-eau-de-parfum-spray-3-4-oz",
+          "brand": "Armaf",
+          "nameEn": "Armaf Le Parfait Pour Femme ADIKA Eau De Parfum Spray 3.4 oz",
+          "nameAr": "ارماف لي بارفايت بور فام اديكا أو دو بارفان سبراي 34 وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://tripletraders.com/products/armaf-le-parfait-pour-femme-adika-eau-de-parfum-spray-3-4-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zakat::acqua di gio inspired oil",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "zakat-acqua-di-gio-eau-de-parfum-type",
+          "brand": "Zakat",
+          "nameEn": "Acqua di Gio Eau de Parfum Inspired Oil",
+          "nameAr": "اككوا دي غيو أو دو بارفان ينسبيريد دهن",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            10
+          ],
+          "sources": [
+            "https://zakatfragrances.net/products/acqua-di-gio-eau-de-parfum-type"
+          ]
+        },
+        {
+          "id": "zakat-acqua-di-gio-type",
+          "brand": "Zakat",
+          "nameEn": "Acqua di Gio Inspired Oil for Men",
+          "nameAr": "اككوا دي غيو ينسبيريد دهن لـ للرجال",
+          "concentration": "Perfume Oil",
+          "sizes": [
+            10
+          ],
+          "sources": [
+            "https://zakatfragrances.net/products/acqua-di-gio-type"
+          ]
+        },
+        {
+          "id": "zakat-copy-of-acqua-di-gio-type",
+          "brand": "Zakat",
+          "nameEn": "Acqua di Gio inspired oil for women",
+          "nameAr": "اككوا دي غيو ينسبيريد دهن لـ للنساء",
+          "concentration": "Perfume Oil",
+          "sizes": [
+            10
+          ],
+          "sources": [
+            "https://zakatfragrances.net/products/copy-of-acqua-di-gio-type"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::club de nuit imperiale body",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-club-de-nuit-imperiale-body-spray",
+          "brand": "Armaf",
+          "nameEn": "CLUB DE NUIT IMPERIALE BODY SPRAY",
+          "nameAr": "كلوب دو نوي يمبيريالي بودي سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/club-de-nuit-imperiale-body-spray"
+          ]
+        },
+        {
+          "id": "armaf-armaf-club-de-nuit-imperiale-body-spray-for-women-200ml",
+          "brand": "Armaf",
+          "nameEn": "Armaf Club De Nuit Imperiale Body Spray For Women 200ml",
+          "nameAr": "ارماف كلوب دو نوي يمبيريالي بودي سبراي لـ للنساء 200مل",
+          "concentration": null,
+          "sizes": [
+            200
+          ],
+          "sources": [
+            "https://samawa.ae/products/armaf-club-de-nuit-imperiale-body-spray-for-women-200ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::odyssey homme body",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-odyssey-homme-body-spray",
+          "brand": "Armaf",
+          "nameEn": "ODYSSEY HOMME BODY SPRAY",
+          "nameAr": "وديسسيي أوم بودي سبراي",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/odyssey-homme-body-spray"
+          ]
+        },
+        {
+          "id": "armaf-armaf-odyssey-homme-body-spray-for-men-200ml",
+          "brand": "Armaf",
+          "nameEn": "Armaf Odyssey Homme Body Spray For Men 200ml",
+          "nameAr": "ارماف وديسسيي أوم بودي سبراي لـ للرجال 200مل",
+          "concentration": null,
+          "sizes": [
+            200
+          ],
+          "sources": [
+            "https://samawa.ae/products/armaf-odyssey-homme-body-spray-for-men-200ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::odyssey homme white edition body",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-odyssey-homme-white-edition-body-spray",
+          "brand": "Armaf",
+          "nameEn": "ODYSSEY HOMME WHITE EDITION BODY SPRAY",
+          "nameAr": "وديسسيي أوم أبيض إصدار بودي سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/odyssey-homme-white-edition-body-spray"
+          ]
+        },
+        {
+          "id": "armaf-armaf-odyssey-homme-white-edition-perfume-body-spray-200ml-6-8fl-oz",
+          "brand": "Armaf",
+          "nameEn": "Armaf Odyssey Homme White Edition Perfume Body spray 200ml/6.8fl oz",
+          "nameAr": "ارماف وديسسيي أوم أبيض إصدار عطر بودي سبراي 200مل68فل وز",
+          "concentration": null,
+          "sizes": [
+            200
+          ],
+          "sources": [
+            "https://tripletraders.com/products/armaf-odyssey-homme-white-edition-perfume-body-spray-200ml-6-8fl-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::odyssey aqua body",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-odyssey-aqua-body-spray",
+          "brand": "Armaf",
+          "nameEn": "ODYSSEY AQUA BODY SPRAY",
+          "nameAr": "وديسسيي اكوا بودي سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/odyssey-aqua-body-spray"
+          ]
+        },
+        {
+          "id": "armaf-armaf-odyssey-aqua-body-spray-for-men-200ml",
+          "brand": "Armaf",
+          "nameEn": "Armaf Odyssey Aqua Body Spray For Men 200ml",
+          "nameAr": "ارماف وديسسيي اكوا بودي سبراي لـ للرجال 200مل",
+          "concentration": null,
+          "sizes": [
+            200
+          ],
+          "sources": [
+            "https://samawa.ae/products/armaf-odyssey-aqua-body-spray-for-men-200ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::odyssey aoud body",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-odyssey-aoud-body-spray",
+          "brand": "Armaf",
+          "nameEn": "ODYSSEY AOUD BODY SPRAY",
+          "nameAr": "وديسسيي ااود بودي سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/odyssey-aoud-body-spray"
+          ]
+        },
+        {
+          "id": "armaf-armaf-odyssey-aoud-body-spray-for-men-200ml",
+          "brand": "Armaf",
+          "nameEn": "Armaf Odyssey Aoud Body Spray For Men 200ml",
+          "nameAr": "ارماف وديسسيي ااود بودي سبراي لـ للرجال 200مل",
+          "concentration": null,
+          "sizes": [
+            200
+          ],
+          "sources": [
+            "https://samawa.ae/products/armaf-odyssey-aoud-body-spray-for-men-200ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::club de nuit iconic body",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-club-de-nuit-iconic-body-spray",
+          "brand": "Armaf",
+          "nameEn": "CLUB DE NUIT ICONIC BODY SPRAY",
+          "nameAr": "كلوب دو نوي يكونيك بودي سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/club-de-nuit-iconic-body-spray"
+          ]
+        },
+        {
+          "id": "armaf-armaf-club-de-nuit-iconic-body-spray-for-men-200ml",
+          "brand": "Armaf",
+          "nameEn": "Armaf Club De Nuit Iconic Body Spray For Men 200ml",
+          "nameAr": "ارماف كلوب دو نوي يكونيك بودي سبراي لـ للرجال 200مل",
+          "concentration": null,
+          "sizes": [
+            200
+          ],
+          "sources": [
+            "https://samawa.ae/products/armaf-club-de-nuit-iconic-body-spray-for-men-200ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al rehab::charisma",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-rehab-charisma-pour-femme",
+          "brand": "Al Rehab",
+          "nameEn": "Charisma Pour Femme",
+          "nameAr": "تشاريسما بور فام",
+          "concentration": null,
+          "sizes": [
+            120
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/charisma-pour-femme"
+          ]
+        },
+        {
+          "id": "al-rehab-charisma-pour-homme",
+          "brand": "Al Rehab",
+          "nameEn": "Charisma Pour Homme",
+          "nameAr": "تشاريسما بور أوم",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/charisma-pour-homme"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al rehab::oud maamoul",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-rehab-oud-al-rehab-maamoul",
+          "brand": "Al Rehab",
+          "nameEn": "Oud Al Rehab Maamoul",
+          "nameAr": "عود ال ريهاب مااماول",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.alrehab.com/products/oud-al-rehab-maamoul"
+          ]
+        },
+        {
+          "id": "al-rehab-oud-maamoul",
+          "brand": "Al Rehab",
+          "nameEn": "Oud Maamoul",
+          "nameAr": "عود مااماول",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.alrehab.com/product-tag/oud-maamoul/",
+            "https://www.alrehab.com/producttags-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al rehab::super scent",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-rehab-super-scent-pour-femme-100-ml",
+          "brand": "Al Rehab",
+          "nameEn": "Super Scent Pour Femme",
+          "nameAr": "سوبير سسينت بور فام",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/super-scent-pour-femme-100-ml"
+          ]
+        },
+        {
+          "id": "al-rehab-super-scent-pour-homme-100-ml",
+          "brand": "Al Rehab",
+          "nameEn": "Super Scent",
+          "nameAr": "سوبير سسينت",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/super-scent-pour-homme-100-ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al rehab::tower",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-rehab-tower",
+          "brand": "Al Rehab",
+          "nameEn": "Tower",
+          "nameAr": "تاوير",
+          "concentration": null,
+          "sizes": [
+            50
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/tower"
+          ]
+        },
+        {
+          "id": "al-rehab-al-rehab-tower",
+          "brand": "Al Rehab",
+          "nameEn": "Al Rehab Tower",
+          "nameAr": "ال ريهاب تاوير",
+          "concentration": null,
+          "sizes": [
+            10
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/al-rehab-tower"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al rehab::oud",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-rehab-al-rehab-oud-2",
+          "brand": "Al Rehab",
+          "nameEn": "Al Rehab Oud",
+          "nameAr": "ال ريهاب عود",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.alrehab.com/products/al-rehab-oud-2"
+          ]
+        },
+        {
+          "id": "al-rehab-oud",
+          "brand": "Al Rehab",
+          "nameEn": "Oud",
+          "nameAr": "عود",
+          "concentration": null,
+          "sizes": [
+            300
+          ],
+          "sources": [
+            "https://www.alrehab.com/product-tag/oud/",
+            "https://www.alrehab.com/producttags-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "riiffs::fareed",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "riiffs-fareed",
+          "brand": "RiiFFS",
+          "nameEn": "Fareed",
+          "nameAr": "فاريد",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.riiffsperfumes.com/product/fareed/"
+          ]
+        },
+        {
+          "id": "riiffs-riiffs-fareed-eau-de-parfum-for-men-100ml",
+          "brand": "RiiFFS",
+          "nameEn": "Riiffs Fareed Eau De Parfum For Men 100ml",
+          "nameAr": "رييففس فاريد أو دو بارفان لـ للرجال 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/riiffs-fareed-eau-de-parfum-for-men-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "riiffs::vision",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "riiffs-vision-pour-femme",
+          "brand": "RiiFFS",
+          "nameEn": "Vision Pour Femme",
+          "nameAr": "فيجن بور فام",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.riiffsperfumes.com/product/vision-pour-femme/"
+          ]
+        },
+        {
+          "id": "riiffs-vision-pour-homme",
+          "brand": "RiiFFS",
+          "nameEn": "Vision Pour Homme",
+          "nameAr": "فيجن بور أوم",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.riiffsperfumes.com/product/vision-pour-homme/"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mamlakat al oud::rawaah",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "mamlakat-al-oud-rawaah-pour-homme",
+          "brand": "Mamlakat Al Oud",
+          "nameEn": "Rawaah Pour Homme",
+          "nameAr": "راوااه بور أوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://www.mamlakat.com/products/rawaah-pour-homme"
+          ]
+        },
+        {
+          "id": "mamlakat-al-oud-rawaah-pour-femme",
+          "brand": "Mamlakat Al Oud",
+          "nameEn": "Rawaah Pour Femme",
+          "nameAr": "راوااه بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.mamlakat.com/products/rawaah-pour-femme"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ramasat::oud",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "ramasat-oud",
+          "brand": "Ramasat",
+          "nameEn": "Oud",
+          "nameAr": "عود",
+          "concentration": null,
+          "sizes": [
+            150
+          ],
+          "sources": [
+            "https://ramasat.com/products/oud"
+          ]
+        },
+        {
+          "id": "ramasat-oud-ramasat-12g",
+          "brand": "Ramasat",
+          "nameEn": "Oud Ramasat",
+          "nameAr": "عود راماسات",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://ramasat.com/products/oud-ramasat-12g"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::jasoor",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-jasoor",
+          "brand": "Lattafa",
+          "nameEn": "Jasoor",
+          "nameAr": "جاسور",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product/jasoor/",
+            "https://lattafa.com/product-sitemap.xml"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-jasoor-edp-unisex-100ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Jasoor EDP Unisex 100ml",
+          "nameAr": "لاتتافا جاسور يدب للجنسين 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-jasoor-edp-unisex-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::atheeri",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-atheeri",
+          "brand": "Lattafa",
+          "nameEn": "Atheeri",
+          "nameAr": "اثيري",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://lattafa.com/product/atheeri/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/atheeri-eau-de-parfum-spray-100ml-3-4-oz-by-lattafa",
+            "https://tripletraders.com/products/atheeri-eau-de-parfum-by-lattafa-100ml-3-4-fl-oz"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-atheeri-perfume-for-women-edp-100ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Atheeri Perfume For Women EDP 100ml",
+          "nameAr": "لاتتافا اثيري عطر لـ للنساء يدب 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-atheeri-perfume-for-women-edp-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::yara tous all over",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-yara-tous-all-over-spray",
+          "brand": "Lattafa",
+          "nameEn": "Yara Tous All Over Spray",
+          "nameAr": "يارا تاوس الل وفير سبراي",
+          "concentration": null,
+          "sizes": [
+            150
+          ],
+          "sources": [
+            "https://lattafa.com/product/yara-tous-all-over-spray/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/yara-tous-all-over-spray-150ml-5-07-oz-by-lattafa-a-tropical-hug-in-a-bottle"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-yara-tous-all-over-spray-150ml-5oz",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Yara Tous All Over Spray 150ml/5oz",
+          "nameAr": "لاتتافا يارا تاوس الل وفير سبراي 150مل5وز",
+          "concentration": null,
+          "sizes": [
+            150
+          ],
+          "sources": [
+            "https://tripletraders.com/products/lattafa-yara-tous-all-over-spray-150ml-5oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::mayar all over",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-mayar-all-over-spray",
+          "brand": "Lattafa",
+          "nameEn": "Mayar All Over Spray",
+          "nameAr": "ميار الل وفير سبراي",
+          "concentration": null,
+          "sizes": [
+            150
+          ],
+          "sources": [
+            "https://lattafa.com/product/mayar-all-over-spray/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/mayar-all-over-spray-150ml-5-07-oz-by-lattafa-fruity-enough-to-flirt-floral-enough-to-enchant"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-mayar-all-over-spray-for-women-150ml-5oz",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Mayar All Over Spray for Women 150ml/5oz",
+          "nameAr": "لاتتافا ميار الل وفير سبراي لـ للنساء 150مل5وز",
+          "concentration": null,
+          "sizes": [
+            150
+          ],
+          "sources": [
+            "https://tripletraders.com/products/lattafa-mayar-all-over-spray-for-women-150ml-5oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::sherif",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-sherif",
+          "brand": "Lattafa",
+          "nameEn": "Sherif",
+          "nameAr": "شيريف",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://lattafa.com/product/sherif/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/sherif-eau-de-parfum-spray-100ml-3-4-oz-by-lattafa-refined-elegance-modern-sophistication",
+            "https://tripletraders.com/products/sherif-for-men-eau-de-parfum-spray-by-lattafa-100ml-3-4oz"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-sherif-for-men-edp-100ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Sherif For Men EDP 100ml",
+          "nameAr": "لاتتافا شيريف لـ للرجال يدب 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-sherif-for-men-edp-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::layaan",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-layaan",
+          "brand": "Lattafa",
+          "nameEn": "Layaan",
+          "nameAr": "لاياان",
+          "concentration": null,
+          "sizes": [
+            75
+          ],
+          "sources": [
+            "https://lattafa.com/product/layaan/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/layaan-eau-de-parfum-spray-75ml-2-5-oz-by-lattafa",
+            "https://tripletraders.com/products/layaan-eau-de-parfum-spray-by-lattafa-75ml-2-53oz"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-layaan-perfume-for-women-edp-75ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Layaan Perfume For Women EDP 75ml",
+          "nameAr": "لاتتافا لاياان عطر لـ للنساء يدب 75مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            75
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-layaan-perfume-for-women-edp-75ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::ramaad al oud",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-ramaad-al-oud",
+          "brand": "Lattafa",
+          "nameEn": "Ramaad Al Oud",
+          "nameAr": "رامااد ال عود",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product/ramaad-al-oud/",
+            "https://lattafa.com/product-sitemap.xml"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-ramaad-al-oud-edp-unisex-100ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Ramaad Al Oud EDP Unisex 100ml",
+          "nameAr": "لاتتافا رامااد ال عود يدب للجنسين 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-ramaad-al-oud-edp-unisex-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::asad zanzibar limited edition",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-asad-zanzibar-limited-edition",
+          "brand": "Lattafa",
+          "nameEn": "Asad Zanzibar Limited Edition",
+          "nameAr": "أسد زانزيبار محدود إصدار",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://lattafa.com/product/asad-zanzibar-limited-edition/",
+            "https://lattafa.com/product-sitemap.xml",
+            "https://intenseoud.com/products/asad-zanzibar-limited-edition-eau-de-parfum-spray-100ml-3-4oz-by-lattafa-a-bold-voyage-of-spice-and-depth"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-asad-zanzibar-limited-edition-edp-for-men-100ml",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Asad Zanzibar Limited Edition EDP For Men 100ml",
+          "nameAr": "لاتتافا أسد زانزيبار محدود إصدار يدب لـ للرجال 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/lattafa-asad-zanzibar-limited-edition-edp-for-men-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::all over",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-all-over-spray",
+          "brand": "Lattafa",
+          "nameEn": "All Over Spray",
+          "nameAr": "الل وفير سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/all-over-spray/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-all-over-spray",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa All Over Spray",
+          "nameAr": "لاتتافا الل وفير سبراي",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/lattafa-all-over-spray/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::concentrated oil",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-concentrated-oil",
+          "brand": "Lattafa",
+          "nameEn": "Concentrated Oil",
+          "nameAr": "كونسينتراتيد دهن",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/concentrated-oil/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        },
+        {
+          "id": "lattafa-lattafa-concentrated-oil",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Concentrated Oil",
+          "nameAr": "لاتتافا كونسينتراتيد دهن",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/lattafa-concentrated-oil/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::mist",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-lattafa-perfume-mist",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Perfume Mist",
+          "nameAr": "لاتتافا عطر معطر",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/lattafa-perfume-mist/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        },
+        {
+          "id": "lattafa-perfume-mist",
+          "brand": "Lattafa",
+          "nameEn": "Perfume Mist",
+          "nameAr": "عطر معطر",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/perfume-mist/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "lattafa::perfumes",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "lattafa-lattafa-perfumes",
+          "brand": "Lattafa",
+          "nameEn": "Lattafa Perfumes",
+          "nameAr": "لاتتافا بيرفوميس",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/ar/product-category/lattafa-perfumes/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        },
+        {
+          "id": "lattafa-perfumes",
+          "brand": "Lattafa",
+          "nameEn": "Perfumes",
+          "nameAr": "بيرفوميس",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://lattafa.com/product-category/perfumes/",
+            "https://lattafa.com/product_cat-sitemap.xml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::ornament",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-ornament-pour-femme",
+          "brand": "Afnan",
+          "nameEn": "ORNAMENT POUR FEMME",
+          "nameAr": "ورنامينت بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/ornament-pour-femme",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069",
+            "https://tripletraders.com/products/ornament-pour-femme-eau-de-parfum-by-afnan-100ml-3-4-fl-oz"
+          ]
+        },
+        {
+          "id": "afnan-ornament-pour-homme",
+          "brand": "Afnan",
+          "nameEn": "ORNAMENT POUR HOMME",
+          "nameAr": "ورنامينت بور أوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/ornament-pour-homme",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::9 pm",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-9-pm-pour-femme",
+          "brand": "Afnan",
+          "nameEn": "9 PM - Pour Femme",
+          "nameAr": "9 بم بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/9-pm-pour-femme",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069"
+          ]
+        },
+        {
+          "id": "afnan-9-pm",
+          "brand": "Afnan",
+          "nameEn": "9 PM",
+          "nameAr": "9 بم",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/9-pm",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::9 am",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-9-am-pour-femme",
+          "brand": "Afnan",
+          "nameEn": "9 AM - Pour Femme",
+          "nameAr": "9 ام بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/9-am-pour-femme",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069"
+          ]
+        },
+        {
+          "id": "afnan-9-am",
+          "brand": "Afnan",
+          "nameEn": "9 AM",
+          "nameAr": "9 ام",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/9-am",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::lynked freedom",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-lynked-freedom",
+          "brand": "Afnan",
+          "nameEn": "Lynked Freedom",
+          "nameAr": "لينكيد فريدوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://afnan.com/products/lynked-freedom",
+            "https://afnan.com/sitemap_products_1.xml?from=7742169841757&to=15495047807069",
+            "https://tripletraders.com/products/lynked-freedom-for-men-eau-de-parfum-spray-by-afnan-100ml-3-4oz"
+          ]
+        },
+        {
+          "id": "afnan-afnan-lynked-freedom-edp-for-men-100ml",
+          "brand": "Afnan",
+          "nameEn": "Afnan Lynked Freedom EDP For Men 100ml",
+          "nameAr": "افنان لينكيد فريدوم يدب لـ للرجال 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/afnan-lynked-freedom-edp-for-men-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zimaya::charisma",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "zimaya-charisma-pour-homme-edp-100ml",
+          "brand": "Zimaya",
+          "nameEn": "Charisma Pour Homme",
+          "nameAr": "تشاريسما بور أوم",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://zimayaperfumes.com/products/charisma-pour-homme-edp-100ml",
+            "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006"
+          ]
+        },
+        {
+          "id": "zimaya-charisma-pour-femme-edp-100ml",
+          "brand": "Zimaya",
+          "nameEn": "Charisma Pour Femme",
+          "nameAr": "تشاريسما بور فام",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://zimayaperfumes.com/products/charisma-pour-femme-edp-100ml",
+            "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "zimaya::awatif",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "zimaya-awatif-pour-femme-edp-100ml",
+          "brand": "Zimaya",
+          "nameEn": "Awatif Pour Femme",
+          "nameAr": "اواتيف بور فام",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://zimayaperfumes.com/products/awatif-pour-femme-edp-100ml",
+            "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006"
+          ]
+        },
+        {
+          "id": "zimaya-awatif-pour-homme-edp-100ml",
+          "brand": "Zimaya",
+          "nameEn": "Awatif Pour Homme",
+          "nameAr": "اواتيف بور أوم",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://zimayaperfumes.com/products/awatif-pour-homme-edp-100ml",
+            "https://zimayaperfumes.com/sitemap_products_1.xml?from=7703824531526&to=10364614312006"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::niche purple amethyst",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-niche-purple-amethyst",
+          "brand": "Armaf",
+          "nameEn": "NICHE PURPLE AMETHYST",
+          "nameAr": "نيتشي بوربلي اميثيست",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/niche-purple-amethyst",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-armaf-niche-purple-amethyst-for-women-eau-de-parfum-spray-90ml-3-0oz",
+          "brand": "Armaf",
+          "nameEn": "Armaf Niche Purple Amethyst for Women Eau De Parfum Spray 90ml/3.0oz",
+          "nameAr": "ارماف نيتشي بوربلي اميثيست لـ للنساء أو دو بارفان سبراي 90مل30وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            90
+          ],
+          "sources": [
+            "https://tripletraders.com/products/armaf-niche-purple-amethyst-for-women-eau-de-parfum-spray-90ml-3-0oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::magnificent",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-magnificent-pour-femme",
+          "brand": "Armaf",
+          "nameEn": "MAGNIFICENT POUR FEMME",
+          "nameAr": "ماغنيفيسينت بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/magnificent-pour-femme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-magnificent-pour-homme",
+          "brand": "Armaf",
+          "nameEn": "MAGNIFICENT POUR HOMME",
+          "nameAr": "ماغنيفيسينت بور أوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/magnificent-pour-homme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::the pride of",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-the-pride-of-armaf-pour-femme",
+          "brand": "Armaf",
+          "nameEn": "THE PRIDE OF ARMAF POUR FEMME",
+          "nameAr": "بريدي ارماف بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://armaf.com/products/the-pride-of-armaf-pour-femme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131",
+            "https://intenseoud.com/products/the-pride-of-armaf-femme-edp-by-armaf-100ml"
+          ]
+        },
+        {
+          "id": "armaf-the-pride-of-armaf-pour-homme",
+          "brand": "Armaf",
+          "nameEn": "THE PRIDE OF ARMAF POUR HOMME",
+          "nameAr": "بريدي ارماف بور أوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/the-pride-of-armaf-pour-homme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::seduction",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-seduction-pour-homme",
+          "brand": "Armaf",
+          "nameEn": "SEDUCTION POUR HOMME",
+          "nameAr": "سيدوكشن بور أوم",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/seduction-pour-homme",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-seduction-pour-femme-1",
+          "brand": "Armaf",
+          "nameEn": "SEDUCTION POUR FEMME",
+          "nameAr": "سيدوكشن بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/seduction-pour-femme-1",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::perle d or",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-perle-dor",
+          "brand": "Armaf",
+          "nameEn": "PERLE D'OR",
+          "nameAr": "بيرلي دور",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            75
+          ],
+          "sources": [
+            "https://armaf.com/products/perle-dor",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131",
+            "https://intenseoud.com/products/perle-d-or-eau-de-parfum-75ml-2-5oz-by-armaf-grace-refined-in-every-note"
+          ]
+        },
+        {
+          "id": "armaf-armaf-perle-dor-eau-de-parfum-75ml-2-5fl-oz",
+          "brand": "Armaf",
+          "nameEn": "Armaf Perle D'or Eau De Parfum 75ml/2.5fl oz",
+          "nameAr": "ارماف بيرلي دور أو دو بارفان 75مل25فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            75
+          ],
+          "sources": [
+            "https://tripletraders.com/products/armaf-perle-dor-eau-de-parfum-75ml-2-5fl-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::orchestra legato lux",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-orchestra-legato-lux",
+          "brand": "Armaf",
+          "nameEn": "ORCHESTRA LEGATO LUX",
+          "nameAr": "ورتشيسترا ليغاتو لوكس",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/orchestra-legato-lux",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-armaf-orchestra-legato-lux-eau-de-parfum-2-7oz-80ml",
+          "brand": "Armaf",
+          "nameEn": "ARMAF Orchestra Legato Lux Eau De Parfum 2.7oz/80ml",
+          "nameAr": "ارماف ورتشيسترا ليغاتو لوكس أو دو بارفان 27وز80مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            80
+          ],
+          "sources": [
+            "https://tripletraders.com/products/armaf-orchestra-legato-lux-eau-de-parfum-2-7oz-80ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::seine amour belvico",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-seine-amour-belvico",
+          "brand": "Armaf",
+          "nameEn": "SEINE AMOUR BELVICO",
+          "nameAr": "سييني اماور بيلفيكو",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://armaf.com/products/seine-amour-belvico",
+            "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131"
+          ]
+        },
+        {
+          "id": "armaf-armaf-seine-amour-belvico-eau-de-parfum-3-4oz-100ml",
+          "brand": "Armaf",
+          "nameEn": "ARMAF Seine Amour Belvico Eau De Parfum 3.4oz/100ml",
+          "nameAr": "ارماف سييني اماور بيلفيكو أو دو بارفان 34وز100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/armaf-seine-amour-belvico-eau-de-parfum-3-4oz-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "ajmal::aristocrat",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "ajmal-ajmal-aristocrat-edp-for-men",
+          "brand": "Ajmal",
+          "nameEn": "Ajmal Aristocrat Edp For Men",
+          "nameAr": "اجمال اريستوكرات يدب لـ للرجال",
+          "concentration": "EDP",
+          "sizes": [],
+          "sources": [
+            "https://en-ae.ajmal.com/ajmal-aristocrat-edp-for-men",
+            "https://en-ae.ajmal.com/sitemap_en_ae/product.xml"
+          ]
+        },
+        {
+          "id": "ajmal-aristocrat-for-women",
+          "brand": "Ajmal",
+          "nameEn": "Aristocrat For Women",
+          "nameAr": "اريستوكرات لـ للنساء",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://en-ae.ajmal.com/aristocrat-for-women",
+            "https://en-ae.ajmal.com/sitemap_en_ae/product.xml",
+            "https://en-ae.ajmal.com/aristocrat"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "khadlaj::la fede aura manga splash",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "khadlaj-la-fede-aura-manga-splash-100-ml-edp-spray-for-women",
+          "brand": "Khadlaj",
+          "nameEn": "LA FEDE AURA MANGA SPLASH",
+          "nameAr": "لا فيدي اورا مانغا سبلاش",
+          "concentration": "EDP",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://khadlaj-perfumes.com/products/la-fede-aura-manga-splash-100-ml-edp-spray-for-women",
+            "https://khadlaj-perfumes.com/sitemap_products_1.xml?from=7554095022279&to=15513625788615",
+            "https://intenseoud.com/products/la-fede-aura-mango-splash-eau-de-parfum-spray-100ml-3-4-oz-by-khadlaj"
+          ]
+        },
+        {
+          "id": "khadlaj-khadlaj-unisex-la-fede-aura-manga-splash-edp-3-4-oz",
+          "brand": "Khadlaj",
+          "nameEn": "Khadlaj Unisex La Fede Aura Manga Splash EDP 3.4 oz",
+          "nameAr": "خادلاج للجنسين لا فيدي اورا مانغا سبلاش يدب 34 وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://tripletraders.com/products/khadlaj-unisex-la-fede-aura-manga-splash-edp-3-4-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al wataniah::sabah al ward sugar",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-wataniah-saba-al-ward-sugar",
+          "brand": "Al Wataniah",
+          "nameEn": "Sabah Al Ward Sugar",
+          "nameAr": "ساباه ال وارد سكر",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.alwataniah.com/products/saba-al-ward-sugar",
+            "https://www.alwataniah.com/sitemap_products_1.xml?from=7792091136069&to=8449075314757"
+          ]
+        },
+        {
+          "id": "al-wataniah-al-wataniah-sabah-al-ward-edp-for-women-100ml",
+          "brand": "Al Wataniah",
+          "nameEn": "Al Wataniah Sabah Al Ward Sugar EDP  For Women 100ml",
+          "nameAr": "ال واتانياه ساباه ال وارد سكر يدب لـ للنساء 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/al-wataniah-sabah-al-ward-edp-for-women-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "al wataniah::kayaan midnight",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "al-wataniah-kayaan-midnight",
+          "brand": "Al Wataniah",
+          "nameEn": "Kayaan Midnight",
+          "nameAr": "كاياان ميدنيغت",
+          "concentration": null,
+          "sizes": [],
+          "sources": [
+            "https://www.alwataniah.com/products/kayaan-midnight",
+            "https://www.alwataniah.com/sitemap_products_1.xml?from=7792091136069&to=8449075314757"
+          ]
+        },
+        {
+          "id": "al-wataniah-al-wataniah-kayaan-midnight-edp-for-men-100ml",
+          "brand": "Al Wataniah",
+          "nameEn": "Al Wataniah Kayaan Midnight EDP  For Men 100ml",
+          "nameAr": "ال واتانياه كاياان ميدنيغت يدب لـ للرجال 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://samawa.ae/products/al-wataniah-kayaan-midnight-edp-for-men-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dumont::inspiritu",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "dumont-inspiritu-pour-femme",
+          "brand": "Dumont",
+          "nameEn": "Inspiritu Pour Femme",
+          "nameAr": "ينسبيريتو بور فام",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://dumontperfumes.com/products/inspiritu-pour-femme",
+            "https://dumontperfumes.com/sitemap_products_1.xml?from=4596147814473&to=7035376042057"
+          ]
+        },
+        {
+          "id": "dumont-inspiritu-pour-homme",
+          "brand": "Dumont",
+          "nameEn": "Inspiritu Pour Homme",
+          "nameAr": "ينسبيريتو بور أوم",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://dumontperfumes.com/products/inspiritu-pour-homme",
+            "https://dumontperfumes.com/sitemap_products_1.xml?from=4596147814473&to=7035376042057"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "dumont::scapler",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "dumont-scapler-pour-femme",
+          "brand": "Dumont",
+          "nameEn": "Scapler Pour Femme",
+          "nameAr": "سكابلير بور فام",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://dumontperfumes.com/products/scapler-pour-femme",
+            "https://dumontperfumes.com/sitemap_products_1.xml?from=4596147814473&to=7035376042057"
+          ]
+        },
+        {
+          "id": "dumont-scapler-pour-homme",
+          "brand": "Dumont",
+          "nameEn": "Scapler Pour Homme",
+          "nameAr": "سكابلير بور أوم",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://dumontperfumes.com/products/scapler-pour-homme",
+            "https://dumontperfumes.com/sitemap_products_1.xml?from=4596147814473&to=7035376042057"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "khalis::jawad al layl",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "khalis-jawad-al-layl-2",
+          "brand": "Khalis",
+          "nameEn": "JAWAD AL LAYL KHALIS 100 ML",
+          "nameAr": "جاواد ال ليل خاليس 100 مل",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://khalisperfumes.com/products/jawad-al-layl-2",
+            "https://khalisperfumes.com/sitemap_products_1.xml?from=7013204066465&to=8262549766305"
+          ]
+        },
+        {
+          "id": "khalis-jawad-al-layl-30-ml",
+          "brand": "Khalis",
+          "nameEn": "JAWAD AL LAYL PERFUME SPRAY 30 ML",
+          "nameAr": "جاواد ال ليل عطر سبراي 30 مل",
+          "concentration": null,
+          "sizes": [
+            30
+          ],
+          "sources": [
+            "https://khalisperfumes.com/products/jawad-al-layl-30-ml",
+            "https://khalisperfumes.com/sitemap_products_1.xml?from=7013204066465&to=8262549766305"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "khalis::jawad al layl white",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "khalis-jawad-al-layl-white-100-ml",
+          "brand": "Khalis",
+          "nameEn": "JAWAD AL LAYL WHITE 100 ML",
+          "nameAr": "جاواد ال ليل أبيض 100 مل",
+          "concentration": null,
+          "sizes": [
+            30,
+            100
+          ],
+          "sources": [
+            "https://khalisperfumes.com/products/jawad-al-layl-white-100-ml",
+            "https://khalisperfumes.com/sitemap_products_1.xml?from=7013204066465&to=8262549766305",
+            "https://khalisperfumes.com/products/jawad-al-layl-white-30-ml-1"
+          ]
+        },
+        {
+          "id": "khalis-jawad-al-layl-white-khalis-100-ml",
+          "brand": "Khalis",
+          "nameEn": "JAWAD AL LAYL WHITE KHALIS 100 ML",
+          "nameAr": "جاواد ال ليل أبيض خاليس 100 مل",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://khalisperfumes.com/products/jawad-al-layl-white-khalis-100-ml",
+            "https://khalisperfumes.com/sitemap_products_1.xml?from=7013204066465&to=8262549766305"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "khalis::asad al emarat",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "khalis-asad-al-emarat-100-ml",
+          "brand": "Khalis",
+          "nameEn": "ASAD AL EMARAT KHALIS 100 ML",
+          "nameAr": "أسد ال يمارات خاليس 100 مل",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://khalisperfumes.com/products/asad-al-emarat-100-ml",
+            "https://khalisperfumes.com/sitemap_products_1.xml?from=7013204066465&to=8262549766305"
+          ]
+        },
+        {
+          "id": "khalis-asad-al-emarat-30-ml",
+          "brand": "Khalis",
+          "nameEn": "ASAD AL EMARAT PERFUME SPRAY 30 ML",
+          "nameAr": "أسد ال يمارات عطر سبراي 30 مل",
+          "concentration": null,
+          "sizes": [
+            30
+          ],
+          "sources": [
+            "https://khalisperfumes.com/products/asad-al-emarat-30-ml",
+            "https://khalisperfumes.com/sitemap_products_1.xml?from=7013204066465&to=8262549766305"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "oudh al anfar::la perle",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "oudh-al-anfar-la-perle-pour-femme",
+          "brand": "Oudh Al Anfar",
+          "nameEn": "La Perle (Pour Femme)",
+          "nameAr": "لا بيرلي بور فام",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://oudhalanfar.com/products/la-perle-pour-femme",
+            "https://oudhalanfar.com/sitemap_products_1.xml?from=10186676797664&to=15620773609696"
+          ]
+        },
+        {
+          "id": "oudh-al-anfar-la-perle",
+          "brand": "Oudh Al Anfar",
+          "nameEn": "La Perle",
+          "nameAr": "لا بيرلي",
+          "concentration": "Eau de Parfum",
+          "sizes": [],
+          "sources": [
+            "https://oudhalanfar.com/products/la-perle",
+            "https://oudhalanfar.com/sitemap_products_1.xml?from=10186676797664&to=15620773609696"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "faan perfumes::faan 360",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "faan-perfumes-faan-360-eau-de-parfum-100ml-copy",
+          "brand": "Faan Perfumes",
+          "nameEn": "Faan 360° Eau De Parfum - 100ml",
+          "nameAr": "فاان 360 أو دو بارفان 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.mydubaifragrances.com/products/faan-360-eau-de-parfum-100ml-copy"
+          ]
+        },
+        {
+          "id": "faan-perfumes-faan-360-pour-femme-eau-de-parfum-100ml",
+          "brand": "Faan Perfumes",
+          "nameEn": "Faan 360° Pour Femme Eau De Parfum - 100ml",
+          "nameAr": "فاان 360 بور فام أو دو بارفان 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.mydubaifragrances.com/products/faan-360-pour-femme-eau-de-parfum-100ml"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mirada::perfumes hashtag",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "mirada-mirada-perfumes-hashtag-pour-femme-eau-de-parfum-100ml-copy",
+          "brand": "Mirada",
+          "nameEn": "Mirada Perfumes Hashtag Pour Femme Eau De Parfum - 85ml",
+          "nameAr": "ميرادا بيرفوميس هاشتاغ بور فام أو دو بارفان 85مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            85
+          ],
+          "sources": [
+            "https://www.mydubaifragrances.com/products/mirada-perfumes-hashtag-pour-femme-eau-de-parfum-100ml-copy"
+          ]
+        },
+        {
+          "id": "mirada-mirada-perfumes-hashtag-pour-homme-eau-de-parfum-100ml-copy",
+          "brand": "Mirada",
+          "nameEn": "Mirada Perfumes Hashtag Pour Homme Eau De Parfum - 85ml",
+          "nameAr": "ميرادا بيرفوميس هاشتاغ بور أوم أو دو بارفان 85مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            85
+          ],
+          "sources": [
+            "https://www.mydubaifragrances.com/products/mirada-perfumes-hashtag-pour-homme-eau-de-parfum-100ml-copy"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "janan::almirah",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "janan-janan-almirah-eau-de-parfum-100ml-copy",
+          "brand": "Janan",
+          "nameEn": "Janan Almirah Eau De Parfum - 100ml",
+          "nameAr": "جانان الميراه أو دو بارفان 100مل",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.mydubaifragrances.com/products/janan-almirah-eau-de-parfum-100ml-copy"
+          ]
+        },
+        {
+          "id": "janan-janan-almirah-pour-femme",
+          "brand": "Janan",
+          "nameEn": "Janan Almirah Pour Femme",
+          "nameAr": "جانان الميراه بور فام",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://www.mydubaifragrances.com/products/janan-almirah-pour-femme"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "khadlaj::shiyaaka shadow special edition by",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "khadlaj-shiyaaka-shadow-eau-de-parfum-spray-100ml-3-4-oz-by-khadlaj",
+          "brand": "Khadlaj",
+          "nameEn": "Shiyaaka Shadow Special Edition Eau De Parfum Spray 100ml (3.4 oz) by Khadlaj",
+          "nameAr": "شييااكا شاداو سبيسيال إصدار أو دو بارفان سبراي 100مل 34 وز بي خادلاج",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://intenseoud.com/products/shiyaaka-shadow-eau-de-parfum-spray-100ml-3-4-oz-by-khadlaj"
+          ]
+        },
+        {
+          "id": "khadlaj-shiyaaka-shadow-special-edition-pour-homme-eau-de-parfum-by-khadlaj-100ml-3-4-fl",
+          "brand": "Khadlaj",
+          "nameEn": "Shiyaaka Shadow Special Edition Pour Homme Eau De Parfum by Khadlaj 100ml 3.4 FL OZ",
+          "nameAr": "شييااكا شاداو سبيسيال إصدار بور أوم أو دو بارفان بي خادلاج 100مل 34 فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/shiyaaka-shadow-special-edition-pour-homme-eau-de-parfum-by-khadlaj-100ml-3-4-fl-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "armaf::the pride of admiral rose oud femme sprays by bundle",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "armaf-the-pride-of-armaf-admiral-rose-oud-femme-pour-femme-eau-de-parfum-sprays-100ml-3-",
+          "brand": "Armaf",
+          "nameEn": "The Pride of Armaf Admiral, Rose Oud Femme & Pour Femme Eau de Parfum Sprays 100ML (3.4 oz) By Armaf (Bundle)",
+          "nameAr": "بريدي ارماف ادميرال ورد عود فام بور فام أو دو بارفان سبرايس 100مل 34 وز بي ارماف بوندلي",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://intenseoud.com/products/the-pride-of-armaf-admiral-rose-oud-femme-pour-femme-eau-de-parfum-sprays-100ml-3-4-oz-by-armaf-bundle"
+          ]
+        },
+        {
+          "id": "armaf-the-pride-of-armaf-admiral-rose-oud-femme-eau-de-parfum-spray-100ml-3-4-oz-by-arma",
+          "brand": "Armaf",
+          "nameEn": "The Pride of Armaf Admiral & Rose Oud Femme Eau De Parfum Sprays 100ml (3.4 oz) By Armaf (Bundle)",
+          "nameAr": "بريدي ارماف ادميرال ورد عود فام أو دو بارفان سبرايس 100مل 34 وز بي ارماف بوندلي",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://intenseoud.com/products/the-pride-of-armaf-admiral-rose-oud-femme-eau-de-parfum-spray-100ml-3-4-oz-by-armaf-bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "mirada::sky by perfumes",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "mirada-sky-pour-homme-by-armaf-100ml-3-4oz",
+          "brand": "Mirada",
+          "nameEn": "Sky Pour Homme by Mirada Perfumes 100ml 3.4oz",
+          "nameAr": "سكي بور أوم بي ميرادا بيرفوميس 100مل 34وز",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/sky-pour-homme-by-armaf-100ml-3-4oz"
+          ]
+        },
+        {
+          "id": "mirada-skye-pour-femme-by-armaf-100ml-3-4oz",
+          "brand": "Mirada",
+          "nameEn": "Sky Pour Femme by Mirada Perfumes 100ml 3.4oz",
+          "nameAr": "سكي بور فام بي ميرادا بيرفوميس 100مل 34وز",
+          "concentration": null,
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/skye-pour-femme-by-armaf-100ml-3-4oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::theoreme by rue broca",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-theoreme-pour-femme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz",
+          "brand": "Afnan",
+          "nameEn": "Theoreme Pour Femme Eau De Parfum By Rue Broca Afnan 90ML 3.0 FL OZ",
+          "nameAr": "ثيوريمي بور فام أو دو بارفان بي روي بروكا افنان 90مل 30 فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            90
+          ],
+          "sources": [
+            "https://tripletraders.com/products/theoreme-pour-femme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz"
+          ]
+        },
+        {
+          "id": "afnan-theoreme-pour-homme-eau-de-parfum-by-rue-broca-afnan-90ml-3-0-fl-oz",
+          "brand": "Afnan",
+          "nameEn": "Theoreme Pour Homme Eau De Parfum By Rue Broca Afnan 90ML 3.0 FL OZ",
+          "nameAr": "ثيوريمي بور أوم أو دو بارفان بي روي بروكا افنان 90مل 30 فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            90
+          ],
+          "sources": [
+            "https://tripletraders.com/products/theoreme-pour-homme-eau-de-parfum-by-rue-broca-afnan-90ml-3-0-fl-oz"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "afnan::touche by rue broca",
+      "status": "candidate-requires-individual-evidence",
+      "records": [
+        {
+          "id": "afnan-touche-pour-femme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz",
+          "brand": "Afnan",
+          "nameEn": "Touche Pour Femme Eau De Parfum By Rue Broca Afnan 100ML 3.4 FL OZ",
+          "nameAr": "تاوتشي بور فام أو دو بارفان بي روي بروكا افنان 100مل 34 فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/touche-pour-femme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz"
+          ]
+        },
+        {
+          "id": "afnan-touche-pour-homme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz",
+          "brand": "Afnan",
+          "nameEn": "Touche Pour Homme Eau De Parfum By Rue Broca 100ML 3.4 FL OZ",
+          "nameAr": "تاوتشي بور أوم أو دو بارفان بي روي بروكا 100مل 34 فل وز",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ],
+          "sources": [
+            "https://tripletraders.com/products/touche-pour-homme-eau-de-parfum-by-rue-broca-afnan-100ml-3-4-fl-oz"
+          ]
+        }
+      ]
+    }
+  ]
+}
