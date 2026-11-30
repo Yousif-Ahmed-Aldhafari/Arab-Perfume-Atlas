@@ -61,6 +61,46 @@
       "officialEvidenceUrl": "https://en-ae.ajmal.com/aristocrat-coastal",
       "secondaryEvidence": "Cached Parfumo page identifies Aristocrat, not the Coastal flanker.",
       "rationale": "Official Ajmal identifies Aristocrat Coastal as a distinct 2024 75 ml EDP; the attached Parfumo URL is the separate Aristocrat fragrance."
+    },
+    {
+      "fragranceId": "ajmal-chapter-3-by-benjamin-belizon",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/chapter-4",
+      "decision": "rejected-match",
+      "canonicalProductName": "Chapter 3 By Benjamin Belizon",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/chapter-3-by-benjamin-belizon",
+      "secondaryEvidence": "Cached Parfumo page identifies Chapter 4, not Chapter 3.",
+      "rationale": "Official Ajmal identifies Chapter 3 as its own 50 ml EDP; the attached Parfumo URL and page title explicitly identify Chapter 4."
+    },
+    {
+      "fragranceId": "ajmal-cashmere-musc-edp",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/musc",
+      "decision": "rejected-match",
+      "canonicalProductName": "Cashmere Musc",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/cashmere-musc-edp",
+      "secondaryEvidence": "Cached Parfumo page identifies Musc, not Cashmere Musc.",
+      "rationale": "Official Ajmal identifies Cashmere Musc as a distinct 2019 100 ml EDP; the attached Parfumo identity is the separately named Musc."
+    },
+    {
+      "fragranceId": "ajmal-blue-hawk-edp-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blue Hawk",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blue-hawk-edp-100-ml",
+      "secondaryEvidence": "Cached Parfumo page identifies Blu, not Blue Hawk.",
+      "rationale": "Official Ajmal identifies Blue Hawk as a distinct 100 ml EDP with its own bottle and scent composition; Blu is a different fragrance."
+    },
+    {
+      "fragranceId": "ajmal-purely-orient-saffron-unisex",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/saffron",
+      "decision": "rejected-match",
+      "canonicalProductName": "Purely Orient Saffron",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/purely-orient-saffron-unisex",
+      "secondaryEvidence": "Cached Parfumo page identifies Saffron, not Purely Orient Saffron.",
+      "rationale": "Official Ajmal identifies Purely Orient Saffron as a distinct 75 ml EDP in the Purely Orient line; the attached Parfumo identity is the separately named Saffron."
     }
   ]
 }
