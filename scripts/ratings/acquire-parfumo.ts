@@ -157,6 +157,12 @@ function norm(s: string): string {
     .trim();
 }
 
+function isRatingEligibleName(name: string): boolean {
+  return !/\b(deo(?:dorant)?|hair mist|body spray|room spray|air freshener|diffuser|nail polish|gift set|discovery set|sample|tester)\b/i.test(
+    name.replace(/&#8211;|&ndash;/gi, "-"),
+  );
+}
+
 export function parseParfumoPage(html: string, url: string) {
   const pid = html.match(/data-p_id=["'](\d+)["']/)?.[1] || null;
   const ratingStr =
@@ -326,7 +332,11 @@ async function main() {
     });
   }
 
-  for (const f of allFragrances.filter((item) => item.productCategory === "fragrance")) {
+  const eligibleArabianFragrances = allFragrances.filter(
+    (item) =>
+      item.productCategory === "fragrance" && isRatingEligibleName(item.nameEn),
+  );
+  for (const f of eligibleArabianFragrances) {
     targets.push({
       id: f.id,
       brand: f.brand,
@@ -358,17 +368,8 @@ async function main() {
         matchedUrl = idx.get(qStripped);
         break;
       }
-      for (const [k, u] of idx.entries()) {
-        if (
-          k === qNorm ||
-          k === qStripped ||
-          (qStripped.length > 4 && (k.includes(qStripped) || qStripped.includes(k)))
-        ) {
-          matchedUrl = u;
-          break;
-        }
-      }
-      if (matchedUrl) break;
+      // Do not use substring matching here: it confuses ancillary variants,
+      // flankers, and inspired oils with shorter parent-fragrance names.
     }
 
     if (matchedUrl) {
@@ -429,18 +430,25 @@ async function main() {
 
   await mkdir("data/ratings", { recursive: true });
   await mkdir("reports/ratings", { recursive: true });
-  const acquiredKeys = new Set(
-    snapshots.map((snapshot) => `${String(snapshot.fragranceId)}::Parfumo`),
+  const acquiredByKey = new Map(
+    snapshots.map((snapshot) => [
+      `${String(snapshot.fragranceId)}::Parfumo`,
+      snapshot,
+    ]),
   );
-  const mergedSnapshots = [
-    ...existingSnapshots.filter(
+  const existingKeys = new Set(
+    existingSnapshots.map(
       (snapshot) =>
-        !acquiredKeys.has(
-          `${String(snapshot.fragranceId)}::${String(snapshot.sourcePlatform)}`,
-        ),
+        `${String(snapshot.fragranceId)}::${String(snapshot.sourcePlatform)}`,
     ),
-    ...snapshots,
-  ];
+  );
+  const mergedSnapshots = existingSnapshots.map((snapshot) => {
+    const key = `${String(snapshot.fragranceId)}::${String(snapshot.sourcePlatform)}`;
+    return acquiredByKey.get(key) ?? snapshot;
+  });
+  for (const [key, snapshot] of acquiredByKey) {
+    if (!existingKeys.has(key)) mergedSnapshots.push(snapshot);
+  }
   await writeFile(
     "data/ratings/snapshots.json",
     `${JSON.stringify(mergedSnapshots, null, 2)}\n`,
@@ -457,9 +465,10 @@ async function main() {
       {
         generatedAt: new Date().toISOString(),
         indexedUniqueNormalizedUrls: globalIndex.size,
-        eligibleArabianTargets: allFragrances.filter(
-          (item) => item.productCategory === "fragrance",
-        ).length,
+        eligibleArabianTargets: eligibleArabianFragrances.length,
+        excludedByAncillaryNameMarker:
+          allFragrances.filter((item) => item.productCategory === "fragrance").length -
+          eligibleArabianFragrances.length,
         referenceTargets: refFragrances.length,
         matchedTargets: matchedTargets.length,
         unmatchedTargets: unresolved.length,
