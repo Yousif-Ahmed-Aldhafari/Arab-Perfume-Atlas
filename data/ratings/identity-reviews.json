@@ -401,6 +401,46 @@
       "officialEvidenceUrl": "https://armaf.com/collections/gift-sets-for-him",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Urban Man Elixir perfume.",
       "rationale": "The canonical database title identifies a gift set and Armaf's official gift catalog lists Club de Nuit Urban Man Elixir Gift Set separately from the standalone fragrance."
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Tyrant Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Tyrant perfume.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Spray; it is not the rated standalone perfume."
+    },
+    {
+      "fragranceId": "armaf-tag-him-uomo-rosso-gift-set-for-men",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/tag-him-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Tag Him Uomo Rosso Gift Set for Men",
+      "officialEvidenceUrl": "https://armaf.com/products/tag-him-uomo-rosso-gift-set-for-men",
+      "secondaryEvidence": "Cached Parfumo page identifies Tag Him Pour Homme Eau de Toilette, not the Uomo Rosso set.",
+      "rationale": "Official Armaf states that this four-piece set contains Uomo Rosso EDP, shower gel, body spray, and shampoo; it is neither a standalone fragrance nor the Tag Him Pour Homme identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-ventana-gift-set-for-men",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/ventana",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ventana Gift Set for Men",
+      "officialEvidenceUrl": "https://armaf.com/products/ventana-gift-set-for-men",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ventana perfume.",
+      "rationale": "Official Armaf states that this four-piece set contains fragrance spray, shower gel, body spray, and shampoo; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-odyssey-mandarin-sky-elixir-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-mandarin-sky",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Mandarin Sky Elixir Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-mandarin-sky-elixir-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mandarin Sky perfume.",
+      "rationale": "Official Armaf states that this four-piece Elixir set contains EDP, shower gel, body spray, and shampoo; it is not the standalone Mandarin Sky fragrance identity represented by the rating."
     }
   ]
 }
