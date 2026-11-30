@@ -75115,8 +75115,19 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "officialNameAr": "شيخ الشيوخ لوكس بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-sheikh-al-shuyukh-luxe-hair-mist",
@@ -75410,8 +75421,8 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مسك سكر البرقوق &#8211; مجموعة ثمين",
-    "nameAr": "8211",
+    "nameEn": "مسك سكر البرقوق – مجموعة ثمين",
+    "nameAr": "مسك سكر البرقوق – مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -75456,8 +75467,15 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مسك سكر البرقوق &#8211; مجموعة ثمين",
+    "officialNameAr": "مسك سكر البرقوق – مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-sugar-plum-thameen-collection-2",
@@ -75527,8 +75545,8 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مسك كاندي روز &#8211; مجموعة ثمين",
-    "nameAr": "8211",
+    "nameEn": "مسك كاندي روز – مجموعة ثمين",
+    "nameAr": "مسك كاندي روز – مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -75577,16 +75595,23 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مسك كاندي روز &#8211; مجموعة ثمين",
+    "officialNameAr": "مسك كاندي روز – مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9-2",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مسك سو بودريه &#8211; مجموعة ثمين",
-    "nameAr": "8211",
+    "nameEn": "مسك سو بودريه – مجموعة ثمين",
+    "nameAr": "مسك سو بودريه – مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -75631,8 +75656,15 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مسك سو بودريه &#8211; مجموعة ثمين",
+    "officialNameAr": "مسك سو بودريه – مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-so-poudree-thameen-collection-2",
@@ -75701,8 +75733,8 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مسك الفانيليا البرية &#8211; مجموعة ثمين",
-    "nameAr": "8211",
+    "nameEn": "مسك الفانيليا البرية – مجموعة ثمين",
+    "nameAr": "مسك الفانيليا البرية – مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -75749,8 +75781,15 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مسك الفانيليا البرية &#8211; مجموعة ثمين",
+    "officialNameAr": "مسك الفانيليا البرية – مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-wild-vanille-thameen-collection-2",
@@ -75819,12 +75858,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "قايد مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "قايد مزيل عرق – 200 مل",
+    "nameAr": "قايد مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -75865,20 +75906,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "قايد مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "قايد مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b1-d8-ba-d8-a8-d8-a9-d9-84-d9-84-d8-b1-d8-ac-d8-a7-d9-84-d9-85-d8-b2-d9-8a-d9",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "رغبة للرجال مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "رغبة للرجال مزيل عرق – 200 مل",
+    "nameAr": "رغبة للرجال مزيل عرق – 200 مل",
     "gender": "Men",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": "عطر 8211 200 من دار لطافة، رجالي.",
     "notes": {
@@ -75919,20 +75974,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "رغبة للرجال مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "رغبة للرجال مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b1%d8%ba%d8%a8%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d9%84-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d9",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "شيخ الشيوخ لوكس مزيل عرق &#8211; 250 مل",
-    "nameAr": "8211 250",
+    "nameEn": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
+    "nameAr": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      250
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -75973,20 +76042,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "شيخ الشيوخ لوكس مزيل عرق &#8211; 250 مل",
+    "officialNameAr": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b1-d8-ba-d8-a8-d8-a9-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "رغبة مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "رغبة مزيل عرق – 200 مل",
+    "nameAr": "رغبة مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76027,8 +76110,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "رغبة مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "رغبة مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b1%d8%ba%d8%a8%d8%a9-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-raghba-deodorant-200ml",
@@ -76116,12 +76211,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "عود مود مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "عود مود مزيل عرق – 200 مل",
+    "nameAr": "عود مود مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76162,8 +76259,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "عود مود مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "عود مود مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b9%d9%88%d8%af-%d9%85%d9%88%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-oud-mood-deodorant-200ml",
@@ -76235,12 +76344,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "نجدية مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "نجدية مزيل عرق – 200 مل",
+    "nameAr": "نجدية مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": "Lattafa Najdia is an aromatic-aquatic fragrance for both women and men. The scent opens with citrusy aromas complemented by the spiciness of cinnamon. There are also hints of aquatic notes, all combined into a harmonious whole, leaving a positive impression.",
     "descriptionAr": "عطر 8211 200 من دار لطافة، يبرز بروائح قرفة، منعش، ضمن العائلة العطرية (شرقي غورماند).",
     "notes": {
@@ -76291,8 +76402,20 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "نجدية مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "نجدية مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%86%d8%ac%d8%af%d9%8a%d8%a9-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-najdia-deodorant-200ml",
@@ -76365,12 +76488,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "محاسن كريستال فايولت مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "محاسن كريستال فايولت مزيل عرق – 200 مل",
+    "nameAr": "محاسن كريستال فايولت مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76411,20 +76536,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "محاسن كريستال فايولت مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "محاسن كريستال فايولت مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ad%d8%a7%d8%b3%d9%86-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84-%d9%81%d8%a7%d9%8a%d9%88%d9%84%d8%aa-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-ad-d8-a7-d8-b3-d9-86-d9-83-d8-b1-d9-8a-d8-b3-d8-aa-d8-a7-d9-84-d9-85-d8",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "محاسن كريستال مزيل عرق &#8211; 250 مل",
-    "nameAr": "8211 250",
+    "nameEn": "محاسن كريستال مزيل عرق – 250 مل",
+    "nameAr": "محاسن كريستال مزيل عرق – 250 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      250
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76465,20 +76604,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "محاسن كريستال مزيل عرق &#8211; 250 مل",
+    "officialNameAr": "محاسن كريستال مزيل عرق – 250 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ad%d8%a7%d8%b3%d9%86-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a8-d9-84-d9-88-d8-b9-d9-88-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-20",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "بلو عود مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "بلو عود مزيل عرق – 200 مل",
+    "nameAr": "بلو عود مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76519,20 +76672,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "بلو عود مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "بلو عود مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%a8%d9%84%d9%88-%d8%b9%d9%88%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "أنا أبيض مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "أنا أبيض مزيل عرق – 200 مل",
+    "nameAr": "أنا أبيض مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76573,8 +76740,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "أنا أبيض مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "أنا أبيض مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%a3%d9%86%d8%a7-%d8%a3%d8%a8%d9%8a%d8%b6-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ramz-lattafa-air-freshener",
@@ -76926,12 +77105,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "فيلفيت روز مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "فيلفيت روز مزيل عرق – 200 مل",
+    "nameAr": "فيلفيت روز مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -76972,8 +77153,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "فيلفيت روز مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "فيلفيت روز مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%81%d9%8a%d9%84%d9%81%d9%8a%d8%aa-%d8%b1%d9%88%d8%b2-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-velvet-rose-deo",
@@ -77043,12 +77236,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "رئيس مزيل عرق &#8211; 200 ملa",
-    "nameAr": "8211 200 ا",
+    "nameEn": "رئيس مزيل عرق – 200 ملa",
+    "nameAr": "رئيس مزيل عرق – 200 ملa",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77089,20 +77284,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "رئيس مزيل عرق &#8211; 200 ملa",
+    "officialNameAr": "رئيس مزيل عرق – 200 ملa",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d9-87-d8-b1-d8-a9-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مهرة مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "مهرة مزيل عرق – 200 مل",
+    "nameAr": "مهرة مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77143,20 +77352,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "مهرة مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "مهرة مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d9%87%d8%b1%d8%a9-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ae-d9-85-d8-b1-d8-a9-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "خمرة مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "خمرة مزيل عرق – 200 مل",
+    "nameAr": "خمرة مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77197,20 +77420,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "خمرة مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "خمرة مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%ae%d9%85%d8%b1%d8%a9-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d8-ac-d9-88-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "أجود مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "أجود مزيل عرق – 200 مل",
+    "nameAr": "أجود مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77251,8 +77488,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "أجود مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "أجود مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%a3%d8%ac%d9%88%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-khamrah-deo",
@@ -77387,12 +77636,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "يارا مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "يارا مزيل عرق – 200 مل",
+    "nameAr": "يارا مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77433,20 +77684,34 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "يارا مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "يارا مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%8a%d8%a7%d8%b1%d8%a7-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-81-d9-84-d9-81-d8-aa-d8-b9-d9-88-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "فلفت عود مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "فلفت عود مزيل عرق – 200 مل",
+    "nameAr": "فلفت عود مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77487,8 +77752,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "فلفت عود مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "فلفت عود مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%81%d9%84%d9%81%d8%aa-%d8%b9%d9%88%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-yara-deo",
@@ -77549,12 +77826,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "وشوشة مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "وشوشة مزيل عرق – 200 مل",
+    "nameAr": "وشوشة مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77595,8 +77874,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "وشوشة مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "وشوشة مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%88%d8%b4%d9%88%d8%b4%d8%a9-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-washwashah-deo-200-ml",
@@ -77659,12 +77950,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "بديع العود مزيل عرق &#8211; 200 مل",
-    "nameAr": "8211 200",
+    "nameEn": "بديع العود مزيل عرق – 200 مل",
+    "nameAr": "بديع العود مزيل عرق – 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -77693,8 +77986,20 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "personal-care",
+    "originalRetailerTitle": "بديع العود مزيل عرق &#8211; 200 مل",
+    "officialNameAr": "بديع العود مزيل عرق – 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%a8%d8%af%d9%8a%d8%b9-%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-badee-al-oud-deo-200-ml",
@@ -77854,12 +78159,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مجموعة العصور القديمة ١٥٠٥ &#8211; ٢٠ مل",
-    "nameAr": "8211",
+    "nameEn": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
+    "nameAr": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الكرز الأسود، الزعفران قلب العطر: أوسمانثوس، أوليبنانوم، أميريس قاعدة العطر: بلسم، ستيراكس، سيبريول، زيت خشب الغاياك&#8221;",
     "descriptionAr": "عطر 8211 من دار لطافة.",
     "notes": {
@@ -77912,8 +78219,15 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مجموعة العصور القديمة ١٥٠٥ &#8211; ٢٠ مل",
+    "officialNameAr": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-d-antiquites-1505-2",
@@ -78434,12 +78748,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مجموعة العصور القديمة ١٨٨٦ &#8211; ٢٠ مل",
-    "nameAr": "8211",
+    "nameEn": "مجموعة العصور القديمة ١٨٨٦ – ٢٠ مل",
+    "nameAr": "مجموعة العصور القديمة ١٨٨٦ – ٢٠ مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: برغموت، ميتة القلب: لحاء القرفة، الياسمين، السوسن، حبوب التونكا، النخالة القاعدة: الفانيليا، المسك الأبيض، الشوكولاتة البيضاء، التبغ الأبيض، الباتشولي&#8221;",
     "descriptionAr": "عطر 8211 من دار لطافة.",
     "notes": {
@@ -78495,8 +78811,15 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مجموعة العصور القديمة ١٨٨٦ &#8211; ٢٠ مل",
+    "officialNameAr": "مجموعة العصور القديمة ١٨٨٦ – ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a8%d9%a8%d9%a6-%d9%a2%d9%a0-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-d-antiquites-1886-20ml-2",
@@ -78682,12 +79005,14 @@
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
-    "nameEn": "مجموعة العصور القديمة ١٩١٠ &#8211; ٢٠ مل",
-    "nameAr": "8211",
+    "nameEn": "مجموعة العصور القديمة ١٩١٠ – ٢٠ مل",
+    "nameAr": "مجموعة العصور القديمة ١٩١٠ – ٢٠ مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: ورد، تفاح، داڤانا قلب العطر: أوسمانثوس، خشب السردار قاعدة العطر: فول التونكا، فانيليا باتشولي&#8221;",
     "descriptionAr": "عطر 8211 من دار لطافة.",
     "notes": {
@@ -78735,8 +79060,15 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "originalRetailerTitle": "مجموعة العصور القديمة ١٩١٠ &#8211; ٢٠ مل",
+    "officialNameAr": "مجموعة العصور القديمة ١٩١٠ – ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a9%d9%a1%d9%a0-%d9%a2%d9%a0-%d9%85%d9%84",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-dantiquites-1910-20ml-2",
@@ -79243,8 +79575,14 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "officialNameAr": "مجموعة العصور القديمة ١٨٨٦",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a8%d9%a8%d9%a6",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-dantiquity-1886-2",
@@ -79524,7 +79862,7 @@
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "ذهب خالص عيار 24 قيراط",
-    "nameAr": "24",
+    "nameAr": "ذهب خالص عيار 24 قيراط",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -79582,8 +79920,14 @@
     "dataTier": "expanded-verified",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "officialNameAr": "ذهب خالص عيار 24 قيراط",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/products/%d8%b0%d9%87%d8%a8-%d8%ae%d8%a7%d9%84%d8%b5-%d8%b9%d9%8a%d8%a7%d8%b1-24-%d9%82%d9%8a%d8%b1%d8%a7%d8%b7",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "afnan-supremacy-silver-deo",
@@ -265041,7 +265385,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رش الذهب الأبيض عيار 24 قيراطًا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%b4-%d8%a7%d9%84%d8%b0%d9%87%d8%a8-%d8%a7%d9%84%d8%a3%d8%a8%d9%8a%d8%b6-%d8%b9%d9%8a%d8%a7%d8%b1-24-%d9%82%d9%8a%d8%b1%d8%a7%d8%b7%d9%8b%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-24-carat-pure-gold",
@@ -265196,7 +265546,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "العود الأزرق",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d8%a7%d9%84%d8%a3%d8%b2%d8%b1%d9%82/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ameer-al-oudh-intense",
@@ -265342,7 +265698,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أمير العود مكثفة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d9%85%d9%83%d8%ab%d9%81%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d8-af-d8-b1-d8-a7-d9-84-d9-85-d9-83-d9-86-d9-88-d9-86-d8-a7-d9-84-d9",
@@ -265402,7 +265764,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "الدر المكنون الفضي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%af%d8%b1-%d8%a7%d9%84%d9%85%d9%83%d9%86%d9%88%d9%86-%d8%a7%d9%84%d9%81%d8%b6%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d8-ae-d8-aa-d9-8a-d8-a7-d8-b1-d9-8a",
@@ -265466,7 +265834,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "اختياري",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d8%ae%d8%aa%d9%8a%d8%a7%d8%b1%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-81-d8-ae-d8-a7-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-ac-d9-88-d9-84-d8-af",
@@ -265528,7 +265902,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "فخار لطافة جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d8%ae%d8%a7%d8%b1-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-fakhar-lattafa-extrait",
@@ -265679,7 +266059,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "حياتي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ad%d9%8a%d8%a7%d8%aa%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hayaati",
@@ -265814,7 +266200,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أنا أبيض روج",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%86%d8%a7-%d8%a3%d8%a8%d9%8a%d8%b6-%d8%b1%d9%88%d8%ac/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b9-d8-ac-d8-a7-d9-8a-d8-a8-d8-af-d8-a8-d9-8a",
@@ -265878,7 +266270,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عجايب دبي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d8%ac%d8%a7%d9%8a%d8%a8-%d8%af%d8%a8%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-durrah",
@@ -266881,7 +267279,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أمير العرب",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a9-d8-a7-d9-84-d8-b9-d8-b1-d8-a8",
@@ -266938,7 +267342,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أميرة العرب",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%85%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ameerat-al-arab",
@@ -267074,7 +267484,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عندليب فلورا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%86%d8%af%d9%84%d9%8a%d8%a8-%d9%81%d9%84%d9%88%d8%b1%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a9-d8-a7-d9-84-d8-b9-d8-b1-d8-a8-d8-a8-d8-b1-d9-8a-d9",
@@ -267137,7 +267553,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أميرة العرب بريفيه روز",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%85%d9%8a%d8%b1%d8%a9-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8-%d8%a8%d8%b1%d9%8a%d9%81%d9%8a%d9%87-%d8%b1%d9%88%d8%b2/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ameerat-al-arab-prive-rose",
@@ -267284,7 +267706,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بيور وايت",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d9%8a%d9%88%d8%b1-%d9%88%d8%a7%d9%8a%d8%aa/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-pure-white",
@@ -267403,7 +267831,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عندليب",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%86%d8%af%d9%84%d9%8a%d8%a8/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-andaleeb",
@@ -267500,7 +267934,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: البرغموت، الليمون، الأناناس، الفلفل، الليمون قلب العطر: الياسمين، زنبق الوادي، اللبانوم قاعدة العطر: العنبر، خشب الصندل، حبوب التونكا، الكراميل، المسك&#8221;",
     "descriptionAr": "عطر الدانة ٢٠ مل من دار لطافة.",
     "notes": {
@@ -267557,7 +267993,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "الدانة ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%af%d8%a7%d9%86%d8%a9-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-86-d8-aa-d9-8a-d9-83-d9-a2-d9-a0-d9-85-d9-84",
@@ -267569,7 +268011,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الهيل والتين وجوز الهند والشاي الأحمر. قلب العطر: القزحية و الفيتيفر و الياسمين قاعدة العطر: العنبر و خشب الصندل و حبوب التونكا و الكراميل و المسك &#8220;",
     "descriptionAr": null,
     "notes": {
@@ -267612,7 +268056,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أنتيك ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%86%d8%aa%d9%8a%d9%83-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ae-d8-a7-d9-84-d8-af-d9-a2-d9-a0-d9-85-d9-84",
@@ -267624,7 +268074,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: زعفران، لابدانوم، جلد قلب العطر: البتولا، كادي، الباتشولي القاعدة: بنزوين ، عود ، بلسم تولو ، جلد&#8221;",
     "descriptionAr": "عطر خالد ٢٠ مل من دار لطافة.",
     "notes": {
@@ -267679,7 +268131,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "خالد ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ae%d8%a7%d9%84%d8%af-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d8-ac-d9-88-d9-87-d8-b1-d8-a9-d9-a2-d9-a0-d9-85-d9-84",
@@ -267691,7 +268149,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الفلفل الوردي، الدافانا قلب العطر: القرفة، الأوسمانثوس، البرقوق قاعدة العطر: اللابدانوم، الأمبروكسان، الباتشولي، المسك&#8221;",
     "descriptionAr": "عطر الجوهرة ٢٠ مل من دار لطافة.",
     "notes": {
@@ -267746,7 +268206,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "الجوهرة ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%ac%d9%88%d9%87%d8%b1%d8%a9-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hayaam",
@@ -267894,7 +268360,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "هيام",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%87%d9%8a%d8%a7%d9%85/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d9-82-d9-84-d8-b9-d8-a9-d8-a7-d9-84-d9-82-d8-af-d9-8a-d9-85-d8-a9",
@@ -267958,7 +268430,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "القلعة القديمة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%82%d9%84%d8%b9%d8%a9-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-vintage-castle",
@@ -268188,7 +268666,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رمس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%85%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-82-d9-84-d8-b9-d8-a9-d9-85-d8-ba-d9-88-d9-84-d9-8a-d8-a9",
@@ -268252,7 +268736,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قلعة مغولية",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d9%84%d8%b9%d8%a9-%d9%85%d8%ba%d9%88%d9%84%d9%8a%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-mughal-fort",
@@ -268403,7 +268893,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "غنوى",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ba%d9%86%d9%88%d9%89/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ghinwa",
@@ -268554,7 +269050,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "الدانة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%af%d8%a7%d9%86%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-dana",
@@ -268713,7 +269215,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "خالد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ae%d8%a7%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-khalid",
@@ -268866,7 +269374,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ذكرى",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b0%d9%83%d8%b1%d9%89/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-zikra",
@@ -269098,7 +269612,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "لجين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%84%d8%ac%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-jawhara",
@@ -269255,7 +269775,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "الجوهرة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%ac%d9%88%d9%87%d8%b1%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-86-d8-aa-d9-8a-d9-83",
@@ -269324,7 +269850,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "انتيك",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%86%d8%aa%d9%8a%d9%83/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ae-d9-86-d8-ac-d8-b1",
@@ -269391,7 +269923,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "خنجر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ae%d9%86%d8%ac%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-khanjar",
@@ -269535,7 +270073,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "لوكسور مان",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%84%d9%88%d9%83%d8%b3%d9%88%d8%b1-%d9%85%d8%a7%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-86-d8-a7-d9-88-d9-84-d9-84-d9-86-d8-b3-d8-a7-d8-a1",
@@ -269620,7 +270164,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ناو للنساء",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a7%d9%88-%d9%84%d9%84%d9%86%d8%b3%d8%a7%d8%a1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-rave-now-women",
@@ -269761,7 +270311,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ناو أبيض",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a7%d9%88-%d8%a3%d8%a8%d9%8a%d8%b6/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-rave-now-white",
@@ -269894,7 +270450,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ناو روج",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a7%d9%88-%d8%b1%d9%88%d8%ac/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-rave-now-rouge",
@@ -270027,7 +270589,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ناو انتنس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a7%d9%88-%d8%a7%d9%86%d8%aa%d9%86%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-rave-now-intense",
@@ -270173,7 +270741,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ناو",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a7%d9%88/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-pisa",
@@ -270325,7 +270899,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عود أبدي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d8%a3%d8%a8%d8%af%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-87-d8-a7-d9-84-d8-a9",
@@ -270387,7 +270967,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "هالة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%87%d8%a7%d9%84%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hala",
@@ -270527,7 +271113,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "آفاق جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a2%d9%81%d8%a7%d9%82-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-afaq-gold",
@@ -270618,7 +271210,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الكرز الأسود، الزعفران قلب العطر: أوسمانثوس، أوليبنانوم، أميريس قاعدة العطر: بلسم، ستيراكس، سيبريول، زيت خشب الغاياك&#8221;",
     "descriptionAr": "عطر مجموعة العصور القديمة ١٥٠٥ ٢٠ مل من دار لطافة.",
     "notes": {
@@ -270673,7 +271267,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-d-antiquites-1505",
@@ -271071,7 +271671,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "راديو خمر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a7%d8%af%d9%8a%d9%88-%d8%ae%d9%85%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-a7-d8-b3-d8-a9-d9-a2-d9-a0-d9-85-d9-84",
@@ -271083,7 +271689,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: المانجو، الزعفران، الليمون، الفلفل الوردي القلب: أوسمانثوس، أوراق البنفسج، زهر البرتقال، الزنجبيل القاعدة: العنبر، الأملاح المعدنية، الجلد المدبوغ، الباتشولي.&#8221;",
     "descriptionAr": "عطر ماسة ٢٠ مل من دار لطافة.",
     "notes": {
@@ -271139,7 +271747,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ماسة ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%a7%d8%b3%d8%a9-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-20",
@@ -271151,7 +271765,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الكركم، البرغموت، الفلفل الوردي، الزنجبيل قلب العطر: مانجو، ياسمين، مسك روم، فلفل أسود، أوسمانثوس قاعدة العطر: خشب الصندل، المسك، البخور&#8221;",
     "descriptionAr": "عطر لين 20مل من دار لطافة.",
     "notes": {
@@ -271206,7 +271822,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "لين 20مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%84%d9%8a%d9%86-20%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-d-antiquites-1886-20ml",
@@ -271313,7 +271935,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الكرز الأسود، الزعفران قلب العطر: أوسمانثوس، أوليبنانوم، أميريس قاعدة العطر: بلسم، ستيراكس، سيبريول، زيت خشب الغاياك&#8221;",
     "descriptionAr": "عطر مجموعة العصور القديمة ١٥٠٥ ٢٠ مل 2 من دار لطافة.",
     "notes": {
@@ -271368,7 +271992,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل 2",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84-2/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-dantiquites-1910-20ml",
@@ -271464,7 +272094,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: ورد، تفاح، داڤانا قلب العطر: أوسمانثوس، خشب السردار قاعدة العطر: فول التونكا، فانيليا باتشولي&#8221;",
     "descriptionAr": "عطر غرام ٢٠ مل من دار لطافة.",
     "notes": {
@@ -271514,7 +272146,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "غرام ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ba%d8%b1%d8%a7%d9%85-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b9-d8-a7-d8-b7-d9-81-d8-a9-d9-a2-d9-a0-d9-85-d9-84",
@@ -271526,7 +272164,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: الفستق، البندق، براعم كاسيس قلب العطر: زنبق الوادي، الياسمين، توت العليق قاعدة العطر: لاكتونيك، الفانيليا، فول التونكا&#8221;",
     "descriptionAr": "عطر عاطفة ٢٠ مل من دار لطافة.",
     "notes": {
@@ -271579,7 +272219,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عاطفة ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d8%a7%d8%b7%d9%81%d8%a9-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a8-d8-b1-d9-8a-d8-b2-d9-a2-d9-a0-d9-85-d9-84",
@@ -271591,7 +272237,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: البرغموت، البخور، الهيل قلب العطر: زنبق الوادي، بخور مريم قاعدة العطر: المسك، خشب الصندل، خشب السردار &#8220;",
     "descriptionAr": "عطر بريز ٢٠ مل من دار لطافة.",
     "notes": {
@@ -271643,7 +272291,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بريز ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d8%b1%d9%8a%d8%b2-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d8-ac-d9-88-d8-a7-d8-a1-d9-a2-d9-a0-d9-85-d9-84",
@@ -271655,7 +272309,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      20
+    ],
     "descriptionEn": "&#8220;إفتتاحية العطر: برغموت، صمغ إيليمي، تمر، ليمون قلب العطر: صمغ إيليمي، عرق السوس ، المر قاعدة العطر: صمغ البنزوين، البخور، اللابدانوم، المسك، الفانيليا&#8221;",
     "descriptionAr": "عطر أجواء ٢٠ مل من دار لطافة.",
     "notes": {
@@ -271712,7 +272368,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أجواء ٢٠ مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d8%ac%d9%88%d8%a7%d8%a1-%d9%a2%d9%a0-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-raw-human",
@@ -271860,7 +272522,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "راو هيومان",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a7%d9%88-%d9%87%d9%8a%d9%88%d9%85%d8%a7%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a8-d8-b1-d9-8a-d8-b2",
@@ -271924,7 +272592,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بريز",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d8%b1%d9%8a%d8%b2/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-a7-d8-b3-d8-a9",
@@ -271992,7 +272666,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ماسة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%a7%d8%b3%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-dantiquity-1886",
@@ -272154,7 +272834,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أجواء",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d8%ac%d9%88%d8%a7%d8%a1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ajwaa",
@@ -272312,7 +272998,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عشق الشيوخ سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d8%b4%d9%82-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ishq-al-shuyukh-silver",
@@ -272466,7 +273158,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "نبراس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a8%d8%b1%d8%a7%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-khas-winners-trophy-gold",
@@ -272614,7 +273312,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "كأس الفائز جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%83%d8%a3%d8%b3-%d8%a7%d9%84%d9%81%d8%a7%d8%a6%d8%b2-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d8-b9-d8-b1-d9-8a-d9-82-d8-ac-d9-88-d9-84-d8-af",
@@ -272676,7 +273380,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "العريق جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%b9%d8%b1%d9%8a%d9%82-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-areeq-gold",
@@ -272824,7 +273534,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "شاهين سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d8%a7%d9%87%d9%8a%d9%86-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-shaheen-silver",
@@ -272971,7 +273687,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "شاهين جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d8%a7%d9%87%d9%8a%d9%86-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-shaheen-gold",
@@ -273119,7 +273841,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أوان",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%88%d8%a7%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-awaan",
@@ -273271,7 +273999,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "العريق سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d8%b9%d8%b1%d9%8a%d9%82-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-areeq-silver",
@@ -273426,7 +274160,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عشق الشيوخ جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d8%b4%d9%82-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ishq-al-shuyukh-gold",
@@ -273572,7 +274312,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "وجود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%88%d8%ac%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-wajood",
@@ -273716,7 +274462,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بلو سافير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d9%84%d9%88-%d8%b3%d8%a7%d9%81%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-blue-sapphire",
@@ -273864,7 +274616,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رويال سافير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%88%d9%8a%d8%a7%d9%84-%d8%b3%d8%a7%d9%81%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-royal-sapphire",
@@ -274011,7 +274769,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "القيام سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d9-82-d9-8a-d8-a7-d9-85-d8-ac-d9-88-d9-84-d8-af",
@@ -274079,7 +274843,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "القيام جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%82%d9%8a%d8%a7%d9%85-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-qiam-gold",
@@ -274317,7 +275087,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ثروة سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ab%d8%b1%d9%88%d8%a9-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ajwad-pink-to-pink",
@@ -274460,7 +275236,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "سحر لطافة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b3%d8%ad%d8%b1-%d9%84%d8%b7%d8%a7%d9%81%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-sehr-lattafa",
@@ -274607,7 +275389,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قائد الشباب",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-qaaed-al-shabaab",
@@ -274721,7 +275509,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "محاسن كريستال",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ad%d8%a7%d8%b3%d9%86-%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-mahasin-crystal",
@@ -274865,7 +275659,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أمير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%85%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af",
@@ -274936,7 +275736,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أمير العود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%85%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ameer-al-oud",
@@ -275089,7 +275895,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أديب",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d8%af%d9%8a%d8%a8/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-adeeb",
@@ -275244,7 +276056,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أسد زنجبار",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d8%b3%d8%af-%d8%b2%d9%86%d8%ac%d8%a8%d8%a7%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-asad-zanzibar",
@@ -275380,7 +276198,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عود نجدية",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d9%86%d8%ac%d8%af%d9%8a%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-oud-najdia",
@@ -275575,7 +276399,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مسك سكر البرقوق مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9",
@@ -275634,7 +276464,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مسك كاندي روز مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-candy-rose-thameen-collection",
@@ -275840,7 +276676,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مسك خالص",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%ae%d8%a7%d9%84%d8%b5/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-raed-silver",
@@ -275990,7 +276832,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رائد سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a7%d8%a6%d8%af-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b5-d9-81-d9-88-d8-a7-d9-86-d9-84-d9-88-d8-aa-d9-88-d8-b1-d8-b9-d9-88-d8-af",
@@ -276049,7 +276897,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "صفوان لوتور عود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b5%d9%81%d9%88%d8%a7%d9%86-%d9%84%d9%88%d8%aa%d9%88%d8%b1-%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-safwaan-lauture-oud",
@@ -276201,7 +277055,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رواة العود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%88%d8%a7%d8%a9-%d8%a7%d9%84%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-rouat-al-oud",
@@ -276350,7 +277210,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قمة للرجال",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d9%85%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-qimmah-for-men",
@@ -276498,7 +277364,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عود مود ريمينيشينس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d9%85%d9%88%d8%af-%d8%b1%d9%8a%d9%85%d9%8a%d9%86%d9%8a%d8%b4%d9%8a%d9%86%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-oud-mood-reminisence",
@@ -276644,7 +277516,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عود مود إليكسير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d9%85%d9%88%d8%af-%d8%a5%d9%84%d9%8a%d9%83%d8%b3%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-oud-mood-elixir",
@@ -276788,7 +277666,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أوبولنت ريد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%88%d8%a8%d9%88%d9%84%d9%86%d8%aa-%d8%b1%d9%8a%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b3-d9-83-d9-85-d9-88-d8-af",
@@ -276850,7 +277734,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مسك مود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%85%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-mood",
@@ -276997,7 +277887,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عود ليل ملكي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d9%84%d9%8a%d9%84-%d9%85%d9%84%d9%83%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-oud-lail-maleki",
@@ -277148,7 +278044,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "فخر لطافة للرجال",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d8%ae%d8%b1-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d9%84%d9%84%d8%b1%d8%ac%d8%a7%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-awraq-al-oud",
@@ -277291,7 +278193,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أوراق العود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%88%d8%b1%d8%a7%d9%82-%d8%a7%d9%84%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9",
@@ -277346,7 +278254,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مسك سو بودريه مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-so-poudree-thameen-collection",
@@ -277466,7 +278380,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مسك الفانيليا البرية مجموعة ثمين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musk-wild-vanille-thameen-collection",
@@ -277594,7 +278514,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رواة المسك",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%88%d8%a7%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d9%83/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-raed-oud",
@@ -277746,7 +278672,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رائد عود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a7%d8%a6%d8%af-%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-200",
@@ -277758,7 +278690,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -277801,7 +278735,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "قايد مزيل عرق 200 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-250",
@@ -277813,7 +278758,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      250
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -277856,7 +278803,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-200-a",
@@ -277868,7 +278826,9 @@
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
-    "bottleSizesMl": [],
+    "bottleSizesMl": [
+      200
+    ],
     "descriptionEn": null,
     "descriptionAr": null,
     "notes": {
@@ -277911,7 +278871,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "رئيس مزيل عرق 200 ملa",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a5-d9-83-d9-84-d9-8a-d8-b1",
@@ -277974,7 +278945,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "إكلير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a5%d9%83%d9%84%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b5-d9-81-d9-88-d8-a7-d9-86-d9-84-d9-88-d8-aa-d9-88-d8-b1-d9-85-d8-b3-d9-83",
@@ -278038,7 +279015,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "صفوان لوتور مسك",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b5%d9%81%d9%88%d8%a7%d9%86-%d9%84%d9%88%d8%aa%d9%88%d8%b1-%d9%85%d8%b3%d9%83/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-safwaan-lauture-musk",
@@ -278185,7 +279168,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بديع العود أنور أند جلوري",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d8%af%d9%8a%d8%b9-%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d8%a3%d9%86%d9%88%d8%b1-%d8%a3%d9%86%d8%af-%d8%ac%d9%84%d9%88%d8%b1%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-badee-al-oud-honor-and-glory",
@@ -278336,7 +279325,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "هيا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%87%d9%8a%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-haya",
@@ -278494,7 +279489,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ماهر ليجاسي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%a7%d9%87%d8%b1-%d9%84%d9%8a%d8%ac%d8%a7%d8%b3%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-a7-d9-87-d8-b1-d8-a7-d9-84-d8-a3-d8-b3-d9-88-d8-af",
@@ -278565,7 +279566,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ماهر الأسود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%a7%d9%87%d8%b1-%d8%a7%d9%84%d8%a3%d8%b3%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-maahir-black-edition",
@@ -278724,7 +279731,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ماهر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%a7%d9%87%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-maahir",
@@ -278874,7 +279887,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أوبولنت عود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%88%d8%a8%d9%88%d9%84%d9%86%d8%aa-%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-88-d8-a8-d9-88-d9-84-d9-86-d8-aa-d9-85-d8-b3-d9-83",
@@ -278938,7 +279957,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أوبولنت مسك",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%88%d8%a8%d9%88%d9%84%d9%86%d8%aa-%d9%85%d8%b3%d9%83/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-opulent-musk",
@@ -279080,7 +280105,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قائد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d8%a6%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-qaaed",
@@ -279229,7 +280260,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قمة للنساء",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d9%85%d8%a9-%d9%84%d9%84%d9%86%d8%b3%d8%a7%d8%a1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-raed-luxe",
@@ -279379,7 +280416,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رمز لطافة فضي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%85%d8%b2-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d9%81%d8%b6%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b1-d9-85-d8-b2-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-b0-d9-87-d8-a8-d9-8a",
@@ -279446,7 +280489,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رمز لطافة ذهبي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%85%d8%b2-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d8%b0%d9%87%d8%a8%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ramz-lattafa-gold",
@@ -279598,7 +280647,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "شيخ الشيوخ لوكس إديشين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d8%a5%d8%af%d9%8a%d8%b4%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-sheikh-al-shuyukh-luxe-edtion",
@@ -279822,7 +280877,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عود مود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d9%85%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-81-d9-8a-d9-84-d9-81-d9-8a-d8-aa-d8-b9-d9-88-d8-af",
@@ -279890,7 +280951,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "فيلفيت عود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d9%8a%d9%84%d9%81%d9%8a%d8%aa-%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d8-b3-d8-af",
@@ -279959,7 +281026,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أسد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d8%b3%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a5-d9-8a-d8-ac-d8-a7-d8-b2-d9-8a",
@@ -280023,7 +281096,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "إيجازي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a5%d9%8a%d8%ac%d8%a7%d8%b2%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ejaazi",
@@ -280174,7 +281253,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "نادية",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%86%d8%a7%d8%af%d9%8a%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-najdia",
@@ -280325,7 +281410,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ليل ملكي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%84%d9%8a%d9%84-%d9%85%d9%84%d9%83%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-lail-maleki",
@@ -280472,7 +281563,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بدية العود عود فور جلوري",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d8%af%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d8%b9%d9%88%d8%af-%d9%81%d9%88%d8%b1-%d8%ac%d9%84%d9%88%d8%b1%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-ad-d8-b1-d8-a7",
@@ -280541,7 +281638,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "محرا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ad%d8%b1%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-mohra",
@@ -280701,7 +281804,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مصمم",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b5%d9%85%d9%85/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ae-d9-85-d8-b1-d8-a9",
@@ -280772,7 +281881,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "خمرة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ae%d9%85%d8%b1%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-suqaraat",
@@ -281008,7 +282123,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "النبلاء وزير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1-%d9%88%d8%b2%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d9-86-d8-a8-d9-84-d8-a7-d8-a1-d8-b3-d9-81-d9-8a-d8-b1",
@@ -281079,7 +282200,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "النبلاء سفير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1-%d8%b3%d9%81%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-noble-safeer",
@@ -281236,7 +282363,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "النبلاء أمير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%86%d8%a8%d9%84%d8%a7%d8%a1-%d8%a3%d9%85%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-83-d9-88-d9-86-d9-81-d9-8a-d8-af-d9-86-d8-aa-d9-8a-d8-a7-d9-84-d8-a8-d8-b1-d8",
@@ -281304,7 +282437,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "كونفيدنتيال برايفت جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%83%d9%88%d9%86%d9%81%d9%8a%d8%af%d9%86%d8%aa%d9%8a%d8%a7%d9%84-%d8%a8%d8%b1%d8%a7%d9%8a%d9%81%d8%aa-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-confidential-private-gold",
@@ -281543,7 +282682,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "فيلفيت روز",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d9%8a%d9%84%d9%81%d9%8a%d8%aa-%d8%b1%d9%88%d8%b2/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b9-d9-88-d8-af-d9-8a-d9-86",
@@ -281605,7 +282750,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عودين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-82-d8-a7-d8-a6-d8-af-d8-a7-d9-84-d9-81-d8-b1-d8-b3-d8-a7-d9-86-d8-ba-d9-8a-d8",
@@ -281672,7 +282823,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قائد الفرسان غير المحدود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d9%81%d8%b1%d8%b3%d8%a7%d9%86-%d8%ba%d9%8a%d8%b1-%d8%a7%d9%84%d9%85%d8%ad%d8%af%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d9-81-d9-84-d9-88-d8-b1-d9-8a-d9-86-d8-b3",
@@ -281737,7 +282894,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "حياتي فلورينس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ad%d9%8a%d8%a7%d8%aa%d9%8a-%d9%81%d9%84%d9%88%d8%b1%d9%8a%d9%86%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hayaati-florence",
@@ -281891,7 +283054,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بديع العود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d8%af%d9%8a%d8%b9-%d8%a7%d9%84%d8%b9%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b3-d9-83-d9-8a-d9-86-d8-a9",
@@ -281957,7 +283126,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "سكينة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b3%d9%83%d9%8a%d9%86%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-sakeena",
@@ -282113,7 +283288,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "إيمان",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a5%d9%8a%d9%85%d8%a7%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ad-d9-8a-d8-a7-d8-aa-d9-8a-d8-a7-d9-84-d9-85-d9-84-d9-83-d9-8a",
@@ -282178,7 +283359,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "حياتي الملكي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ad%d9%8a%d8%a7%d8%aa%d9%8a-%d8%a7%d9%84%d9%85%d9%84%d9%83%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hayaati-al-maleky",
@@ -282421,7 +283608,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عجائب دبي بورتريه",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d8%ac%d8%a7%d8%a6%d8%a8-%d8%af%d8%a8%d9%8a-%d8%a8%d9%88%d8%b1%d8%aa%d8%b1%d9%8a%d9%87/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ac-d8-b3-d9-88-d8-b1",
@@ -282488,7 +283681,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "جسور",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ac%d8%b3%d9%88%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-jasoor",
@@ -282642,7 +283841,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ليام بلو شاين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%84%d9%8a%d8%a7%d9%85-%d8%a8%d9%84%d9%88-%d8%b4%d8%a7%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-84-d9-8a-d8-a7-d9-85-d8-ac-d8-b1-d8-a7-d9-8a",
@@ -282709,7 +283914,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ليام جراي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%84%d9%8a%d8%a7%d9%85-%d8%ac%d8%b1%d8%a7%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ae-d9-85-d8-b1-d8-a9-d9-82-d9-87-d9-88-d8-a9",
@@ -282778,7 +283989,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "خمرة قهوة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ae%d9%85%d8%b1%d8%a9-%d9%82%d9%87%d9%88%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d9-8a-d8-a7-d8-b1-d9-86-d8-a7-d8-aa-d8-b4-d9-88-d8-b1-d8-a7-d9-84-d8-a5-d9",
@@ -282846,7 +284063,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ميار ناتشورال إنتنس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d9%8a%d8%a7%d8%b1-%d9%86%d8%a7%d8%aa%d8%b4%d9%88%d8%b1%d8%a7%d9%84-%d8%a5%d9%86%d8%aa%d9%86%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-mayar-natural-intense",
@@ -282996,7 +284219,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أنا الابيض بودري",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%86%d8%a7-%d8%a7%d9%84%d8%a7%d8%a8%d9%8a%d8%b6-%d8%a8%d9%88%d8%af%d8%b1%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-aa-d8-a3-d9-88-d9-8a-d9-84",
@@ -283062,7 +284291,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "تأويل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%aa%d8%a3%d9%88%d9%8a%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-taweel",
@@ -283306,7 +284541,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أورا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%88%d8%b1%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-aa-d8-b1-d9-8a-d8-a7-d9-82",
@@ -283377,7 +284618,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ترياق",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%aa%d8%b1%d9%8a%d8%a7%d9%82/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-aa-d9-85-d9-8a-d9-85-d8-a9",
@@ -283444,7 +284691,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "تميمة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%aa%d9%85%d9%8a%d9%85%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b5-d9-85-d9-85-d8-a3-d8-a8-d9-8a-d8-b6-d8-a7-d9-86-d8-aa-d9-86-d8-b3",
@@ -283507,7 +284760,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مصمم أبيض انتنس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b5%d9%85%d9%85-%d8%a3%d8%a8%d9%8a%d8%b6-%d8%a7%d9%86%d8%aa%d9%86%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-musamam-white-intense",
@@ -283647,7 +284906,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "شهد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d9%87%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b2-d8-a7-d8-ac-d9-8a",
@@ -283715,7 +284980,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "مزاجي",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b2%d8%a7%d8%ac%d9%8a/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6",
@@ -283777,7 +285048,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أنا أبيض",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%86%d8%a7-%d8%a3%d8%a8%d9%8a%d8%b6/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ana-abiyedh",
@@ -283912,7 +285189,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "أنا أبيض بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d9%86%d8%a7-%d8%a3%d8%a8%d9%8a%d8%b6-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-81-d9-84-d9-81-d8-aa-d8-b9-d9-88-d8-af-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9-84-d8",
@@ -283967,7 +285255,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "فلفت عود بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d9%84%d9%81%d8%aa-%d8%b9%d9%88%d8%af-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a8-d9-8a-d9-88-d8-b1-d9-85-d8-b3-d9-83-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9-84-d8",
@@ -284022,7 +285321,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "بيور مسك بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d9%8a%d9%88%d8%b1-%d9%85%d8%b3%d9%83-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a8-d9-8a-d9-88-d8-b1-d8-b9-d9-88-d8-af-d9-8a-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9",
@@ -284077,7 +285387,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "بيور عودي بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d9%8a%d9%88%d8%b1-%d8%b9%d9%88%d8%af%d9%8a-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b9-d9-88-d8-af-d9-85-d9-88-d9-88-d8-af-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9-84-d8",
@@ -284132,7 +285453,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "عود موود بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af-%d9%85%d9%88%d9%88%d8%af-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b1-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d9-88-d8-af-d8-a8-d8-ae-d8-a7-d8-ae-d8",
@@ -284187,7 +285519,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "روعة العود بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d9%88%d8%af-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-ae-d9-84-d8-b7-d8-a7-d8-aa-d8-a7-d9-84-d8-b9-d8-b1-d8-a8-d9-8a-d8-a9-d8-b1-d9",
@@ -284242,7 +285585,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "خلطات العربية رويال بليند بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ae%d9%84%d8%b7%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d8%b1%d8%a8%d9%8a%d8%a9-%d8%b1%d9%88%d9%8a%d8%a7%d9%84-%d8%a8%d9%84%d9%8a%d9%86%d8%af-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-81-d8-ae-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d8-a8-d8-ae-d8-a7-d8-ae-d8-a7-d9",
@@ -284297,7 +285651,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "فخر لطافة بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d8%ae%d8%b1-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b1-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d9-85-d8-b3-d9-83-d8-a8-d8-ae-d8-a7-d8-ae-d8",
@@ -284352,7 +285717,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "officialNameAr": "روعة المسك بخاخ الشعر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d9%85%d8%b3%d9%83-%d8%a8%d8%ae%d8%a7%d8%ae-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-category",
+      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a7-d9-84-d9-86-d8-b1-d8-ac-d8-b3",
@@ -284414,7 +285790,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "النرجس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a7%d9%84%d9%86%d8%b1%d8%ac%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-narjis",
@@ -284632,7 +286014,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو رمز سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%b1%d9%85%d8%b2-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%b1%d9%85%d8%b2-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d8-b1-d8-ba-d8-a8-d8-a9",
@@ -284687,7 +286080,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو رغبة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%b1%d8%ba%d8%a8%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%b1%d8%ba%d8%a8%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d9-85-d8-ad-d8-a7-d8-b3-d9-86",
@@ -284742,7 +286146,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو محاسن",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%85%d8%ad%d8%a7%d8%b3%d9%86/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%85%d8%ad%d8%a7%d8%b3%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d8-a3-d9-86-d8-a7-d8-a3-d8-a8-d9-8a-d8-b6",
@@ -284797,7 +286212,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو أنا أبيض",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%a3%d9%86%d8%a7-%d8%a3%d8%a8%d9%8a%d8%b6/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%a3%d9%86%d8%a7-%d8%a3%d8%a8%d9%8a%d8%b6/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d9-86-d8-ac-d8-af-d9-8a-d8-a9",
@@ -284852,7 +286278,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو نجدية",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%86%d8%ac%d8%af%d9%8a%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%86%d8%ac%d8%af%d9%8a%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d9-81-d8-ae-d8-b1-d8-b3-d9-8a-d9-84-d9-81-d8",
@@ -284907,7 +286344,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو فخر سيلفر",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%81%d8%ae%d8%b1-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%81%d8%ae%d8%b1-%d8%b3%d9%8a%d9%84%d9%81%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-85-d8-b9-d8-b7-d8-b1-d8-ac-d9-88-d8-b9-d9-88-d8-af-d9-85-d9-88-d8-af",
@@ -284962,7 +286410,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو عود مود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%b9%d9%88%d8%af-%d9%85%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d8%b9%d9%88%d8%af-%d9%85%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-maahir-air-freshner",
@@ -285087,7 +286546,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "officialNameAr": "معطر جو ماهير",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%85%d8%a7%d9%87%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    },
+    "categoryVerification": {
+      "status": "verified-official-title",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b9%d8%b7%d8%b1-%d8%ac%d9%88-%d9%85%d8%a7%d9%87%d9%8a%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-kingdom-women",
@@ -294850,7 +296320,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ميار",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d9%8a%d8%a7%d8%b1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d8-ac-d9-88-d8-af",
@@ -294916,7 +296392,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "أجود",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a3%d8%ac%d9%88%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ana-abiyedh-coral",
@@ -295208,7 +296690,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "قائد الفرسان",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d8%a6%d8%af-%d8%a7%d9%84%d9%81%d8%b1%d8%b3%d8%a7%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ameer-al-arab-imperium",
@@ -295497,7 +296985,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "رغبة",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%ba%d8%a8%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-tharwah-gold",
@@ -295645,7 +297139,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "ثروة جولد",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ab%d8%b1%d9%88%d8%a9-%d8%ac%d9%88%d9%84%d8%af/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-81-d8-ae-d8-b1-d9-84-d8-b7-d8-a7-d9-81-d8-a9-d9-84-d9-84-d9-86-d8-b3-d8-a7-d8",
@@ -295707,7 +297207,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "فخر لطافة للنساء",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%81%d8%ae%d8%b1-%d9%84%d8%b7%d8%a7%d9%81%d8%a9-%d9%84%d9%84%d9%86%d8%b3%d8%a7%d8%a1/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-asad-zanzibar-limited-edition",
@@ -295936,7 +297442,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "تولين",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%aa%d9%88%d9%84%d9%8a%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-nora",
@@ -296399,7 +297911,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "يارا توس",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%8a%d8%a7%d8%b1%d8%a7-%d8%aa%d9%88%d8%b3/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d9-8a-d8-a7-d8-b1-d8-a7-d9-85-d9-88-d8-a7",
@@ -296464,7 +297982,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "يارا موا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%8a%d8%a7%d8%b1%d8%a7-%d9%85%d9%88%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-free-travel-perfume",
@@ -296571,7 +298095,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "يارا",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d9%8a%d8%a7%d8%b1%d8%a7/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-bayaan",
@@ -296726,7 +298256,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "بيان",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%a8%d9%8a%d8%a7%d9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hayaati-gold-elixir",
@@ -296878,7 +298414,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "حياتي إكسير الذهب",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%ad%d9%8a%d8%a7%d8%aa%d9%8a-%d8%a5%d9%83%d8%b3%d9%8a%d8%b1-%d8%a7%d9%84%d8%b0%d9%87%d8%a8/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-petra",
@@ -297027,7 +298569,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameAr": "عودي خالص",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/ar/product/%d8%b9%d9%88%d8%af%d9%8a-%d8%ae%d8%a7%d9%84%d8%b5/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-uncategorized",
@@ -298101,8 +299649,14 @@
     "dataTier": "sitemap-acquired",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "officialNameAr": "عطور العناية الشخصية",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/product-category/%d8%b9%d8%b7%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%8a%d8%a9-%d8%a7%d9%84%d8%b4%d8%ae%d8%b5%d9%8a%d8%a9/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b9-d8-b7-d9-88-d8-b1-d8-a7-d9-84-d8-b9-d9-86-d8-a7-d9-8a-d8-a9-d8-a8-d8-a7-d9",
@@ -298144,8 +299698,14 @@
     "dataTier": "sitemap-acquired",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "officialNameAr": "عطور العناية بالمنزل",
+    "nameVerification": {
+      "status": "verified-official-arabic",
+      "sourceUrl": "https://lattafa.com/product-category/%d8%b9%d8%b7%d9%88%d8%b1-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d9%85%d9%86%d8%b2%d9%84/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "afnan-afnan-com",

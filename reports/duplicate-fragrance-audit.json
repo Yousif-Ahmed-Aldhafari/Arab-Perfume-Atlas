@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:57:58.153Z",
+  "generatedAt": "2026-11-30T15:03:12.064Z",
   "exactSourceCollisions": [
     {
       "sourceUrl": "https://lattafa.com/product/kingdom-men",
@@ -291,7 +291,7 @@
         },
         {
           "id": "ajmal-ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-",
-          "nameEn": "Ajmal Amber Santal Eau De Perfume 100ml Long Lasting Scent Spray Perfume Gift For Men Women Made In Dubai",
+          "nameEn": "Amber Santal",
           "productCategory": "fragrance"
         },
         {
@@ -601,7 +601,7 @@
         },
         {
           "id": "ajmal-ajmal-evoke-silver-edition-her-edp-75ml-long-lasting-scent-spray-citrus-perfume-gi",
-          "nameEn": "Ajmal Evoke Silver Edition Her Edp 75ml Long Lasting Scent Spray Citrus Perfume Gift For Women Made In Dubai",
+          "nameEn": "Evoke Silver Edition Her",
           "productCategory": "fragrance"
         },
         {
@@ -681,17 +681,17 @@
         },
         {
           "id": "ajmal-ajmal-patchouli-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man",
-          "nameEn": "Ajmal Patchouli Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+          "nameEn": "Patchouli Wood",
           "productCategory": "fragrance"
         },
         {
           "id": "ajmal-ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-",
-          "nameEn": "Ajmal Rose Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+          "nameEn": "Rose Wood",
           "productCategory": "fragrance"
         },
         {
           "id": "ajmal-ajmal-hatkora-wood-eau-de-perfume-100ml-long-lasting-scent-spray-gift-for-man-and-",
-          "nameEn": "Ajmal Hatkora Wood Eau De Perfume 100ml Long Lasting Scent Spray Gift For Man And Women Made In Dubai",
+          "nameEn": "Hatkora Wood",
           "productCategory": "fragrance"
         },
         {
@@ -9734,6 +9734,28 @@
       ]
     },
     {
+      "identityKey": "ajmal::amber santal",
+      "confidence": "candidate-needs-evidence",
+      "records": [
+        {
+          "id": "ajmal-ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-",
+          "nameEn": "Amber Santal",
+          "officialUrl": "https://en-ae.ajmal.com/ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-men-women-made-in-dubai",
+          "concentration": "Eau de Parfum",
+          "sizes": [
+            100
+          ]
+        },
+        {
+          "id": "ajmal-amber-santal",
+          "nameEn": "Amber Santal",
+          "officialUrl": "https://en-ae.ajmal.com/amber-santal",
+          "concentration": null,
+          "sizes": []
+        }
+      ]
+    },
+    {
       "identityKey": "al-rehab::perfume",
       "confidence": "candidate-needs-evidence",
       "records": [
@@ -10162,7 +10184,7 @@
       "records": [
         {
           "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9-2",
-          "nameEn": "مسك سكر البرقوق &#8211; مجموعة ثمين",
+          "nameEn": "مسك سكر البرقوق – مجموعة ثمين",
           "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
           "concentration": null,
           "sizes": []
@@ -10202,7 +10224,7 @@
       "records": [
         {
           "id": "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9-2",
-          "nameEn": "مسك كاندي روز &#8211; مجموعة ثمين",
+          "nameEn": "مسك كاندي روز – مجموعة ثمين",
           "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
           "concentration": null,
           "sizes": []
@@ -10222,7 +10244,7 @@
       "records": [
         {
           "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9-2",
-          "nameEn": "مسك سو بودريه &#8211; مجموعة ثمين",
+          "nameEn": "مسك سو بودريه – مجموعة ثمين",
           "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
           "concentration": null,
           "sizes": []
@@ -10262,7 +10284,7 @@
       "records": [
         {
           "id": "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9-2",
-          "nameEn": "مسك الفانيليا البرية &#8211; مجموعة ثمين",
+          "nameEn": "مسك الفانيليا البرية – مجموعة ثمين",
           "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
           "concentration": null,
           "sizes": []
@@ -10302,17 +10324,21 @@
       "records": [
         {
           "id": "lattafa-d9-82-d8-a7-d9-8a-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
-          "nameEn": "قايد مزيل عرق &#8211; 200 مل",
+          "nameEn": "قايد مزيل عرق – 200 مل",
           "officialUrl": "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            200
+          ]
         },
         {
           "id": "lattafa-200",
           "nameEn": "قايد مزيل عرق 200 مل",
           "officialUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            200
+          ]
         }
       ]
     },
@@ -10322,17 +10348,21 @@
       "records": [
         {
           "id": "lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d9",
-          "nameEn": "شيخ الشيوخ لوكس مزيل عرق &#8211; 250 مل",
+          "nameEn": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
           "officialUrl": "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            250
+          ]
         },
         {
           "id": "lattafa-250",
           "nameEn": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
           "officialUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            250
+          ]
         }
       ]
     },
@@ -10342,17 +10372,21 @@
       "records": [
         {
           "id": "lattafa-d8-b1-d8-a6-d9-8a-d8-b3-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
-          "nameEn": "رئيس مزيل عرق &#8211; 200 ملa",
+          "nameEn": "رئيس مزيل عرق – 200 ملa",
           "officialUrl": "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            200
+          ]
         },
         {
           "id": "lattafa-200-a",
           "nameEn": "رئيس مزيل عرق 200 ملa",
           "officialUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            200
+          ]
         }
       ]
     },
@@ -10362,17 +10396,21 @@
       "records": [
         {
           "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-2",
-          "nameEn": "مجموعة العصور القديمة ١٥٠٥ &#8211; ٢٠ مل",
+          "nameEn": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
           "officialUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            20
+          ]
         },
         {
           "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9",
           "nameEn": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
           "officialUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
           "concentration": null,
-          "sizes": []
+          "sizes": [
+            20
+          ]
         }
       ]
     },

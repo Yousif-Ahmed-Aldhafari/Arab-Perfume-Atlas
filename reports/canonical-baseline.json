@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T14:59:24.795Z",
+  "generatedAt": "2026-11-30T15:03:13.267Z",
   "canonicalFiles": [
     "data/brands/brands.json",
     "data/fragrances/fragrances.json",
@@ -15,12 +15,13 @@
     "unlinkedLogoAssetFiles": 45,
     "totalLogoAssetFiles": 60,
     "canonicalRecords": 12994,
-    "inScopeFragrances": 11283,
-    "outOfScopeOrAncillaryRecords": 1711,
+    "inScopeFragrances": 11243,
+    "outOfScopeOrAncillaryRecords": 1751,
     "categoryCounts": {
-      "fragrance": 11283,
+      "fragrance": 11243,
       "gift-set": 1084,
-      "home-fragrance": 500,
+      "home-fragrance": 508,
+      "personal-care": 32,
       "sample-tester": 127
     },
     "dataTierCounts": {
@@ -38,7 +39,7 @@
     "prices": 10884,
     "verifiedGender": 6906,
     "concentrations": 6309,
-    "bottleSizes": 7710,
+    "bottleSizes": 7747,
     "officialUrls": 12934,
     "sourceAttribution": 12994,
     "authenticImageCandidates": 12790,

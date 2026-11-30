@@ -9,6 +9,15 @@ describe("catalog helpers", () => {
     expect(searchText(f)).toContain(f.brand.toLowerCase());
     expect(searchText(f)).toContain("بخور");
   });
+  it("keeps corrected retailer titles searchable as aliases", () => {
+    const corrected = {
+      ...fragrances[0],
+      nameAliases: ["Original Retailer Listing 100ml"],
+      originalRetailerTitle: "Legacy SEO Product Title",
+    };
+    expect(searchText(corrected)).toContain("original retailer listing 100ml");
+    expect(searchText(corrected)).toContain("legacy seo product title");
+  });
   it("labels ranges without inventing a point price", () => {
     expect(priceLabel(fragrances[1].prices[0])).toBe("25–50 USD");
     expect(priceLabel(undefined, "ar")).toBe("السعر غير موثق");

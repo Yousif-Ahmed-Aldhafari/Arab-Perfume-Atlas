@@ -73,6 +73,8 @@ export const searchText = (f: Fragrance) =>
     f.brand,
     f.nameEn,
     f.nameAr,
+    ...(f.nameAliases ?? []),
+    f.originalRetailerTitle,
     ...f.mainAccords,
     f.family,
     ...f.notes.top,

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-30T14:57:58.264Z",
-  "missingApplicableFieldInstances": 58891,
+  "generatedAt": "2026-11-30T15:03:12.171Z",
+  "missingApplicableFieldInstances": 58852,
   "missingByField": {
-    "bottleSizesMl": 5284,
-    "concentration": 6687,
+    "bottleSizesMl": 5247,
+    "concentration": 6685,
     "descriptionAr": 1406,
     "descriptionEn": 1771,
     "family": 2194,
@@ -17,6 +17,6 @@
     "similar": 12884
   },
   "recordsWithoutAnySource": 0,
-  "recordsWithVerifiedArabicOrigin": 395,
-  "recordsWithTransliteratedArabicOrigin": 12599
+  "recordsWithVerifiedArabicOrigin": 426,
+  "recordsWithTransliteratedArabicOrigin": 12568
 }

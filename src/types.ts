@@ -65,6 +65,15 @@ export type Fragrance = {
   countryCode?: string;
   nameEn: string;
   nameAr: string | null;
+  officialNameEn?: string | null;
+  officialNameAr?: string | null;
+  nameAliases?: string[];
+  originalRetailerTitle?: string | null;
+  nameVerification?: {
+    status: string;
+    sourceUrl: string;
+    verifiedAt: string;
+  } | null;
   gender: Gender;
   releaseYear: number | null;
   concentration: string | null;
