@@ -281,6 +281,36 @@
       "officialEvidenceUrl": "https://shop.alharamainperfumes.com/bangladesh/product/haramain-amber-oud-60-ml-spray-tobacco-edition",
       "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Tobacco Edition by Al Haramain.",
       "rationale": "The official Al Haramain listing and catalog identify Amber Oud Tobacco Edition with product code AHP1217; brand and edition agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "armaf-hunter",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/hunter-killer",
+      "decision": "rejected-match",
+      "canonicalProductName": "Hunter",
+      "officialEvidenceUrl": "https://armaf.com/products/hunter",
+      "secondaryEvidence": "Cached Parfumo page identifies Hunter Killer, not Hunter.",
+      "rationale": "Official Armaf identifies Hunter as its own fragrance with a distinct product page and scent composition; the attached Parfumo URL explicitly belongs to Hunter Killer."
+    },
+    {
+      "fragranceId": "lattafa-musamam",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/musamam-black-intense",
+      "decision": "rejected-match",
+      "canonicalProductName": "Musamam",
+      "officialEvidenceUrl": "https://lattafa.com/product/musamam/",
+      "secondaryEvidence": "Cached Parfumo page identifies Musamam Black Intense, not Musamam.",
+      "rationale": "Official Lattafa identifies Musamam as a standalone 100 ml unisex fragrance launched in 2022; Musamam Black Intense is a differently named edition."
+    },
+    {
+      "fragranceId": "zimaya-oscar",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/zimaya/oscar-platinum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Oscar",
+      "officialEvidenceUrl": "https://us.zimayaperfumes.com/products/oscar-perfume",
+      "secondaryEvidence": "Cached Parfumo page identifies Oscar Platinum, not Oscar.",
+      "rationale": "Official Zimaya identifies Oscar as a standalone 100 ml Eau de Parfum for men; the attached Parfumo URL explicitly belongs to the distinct Oscar Platinum fragrance."
     }
   ]
 }
