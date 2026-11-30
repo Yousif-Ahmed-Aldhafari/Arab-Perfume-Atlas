@@ -9,6 +9,7 @@ type Fragrance = {
   image: { localPath: string | null; sourceUrl: string | null; verified: boolean };
   officialUrl: string | null; sources: string[]; similar: unknown[];
   verificationStatus: string; productCategory?: string; nameArOrigin?: string;
+  identityResolution?: { status: string; evidence?: string; verifiedAt?: string; reason?: string };
 };
 type Reference = { id: string; nameEn: string; [key: string]: unknown };
 
@@ -106,7 +107,10 @@ async function main() {
     if (key.endsWith("::")) continue;
     const group = identityGroups.get(key) ?? []; group.push(f); identityGroups.set(key, group);
   }
-  const duplicateCandidates = [...identityGroups].filter(([, group]) => group.length > 1)
+  const repeatedIdentities = [...identityGroups].filter(([, group]) => group.length > 1);
+  const reviewedDistinct = repeatedIdentities.filter(([, group]) => group.every((f) => f.identityResolution?.status === "verified-distinct-variant"))
+    .map(([identityKey, records]) => ({ identityKey, status: "verified-distinct-variants", records: records.map((f) => ({ id: f.id, nameEn: f.nameEn, evidence: f.identityResolution?.evidence, reason: f.identityResolution?.reason })) }));
+  const duplicateCandidates = repeatedIdentities.filter(([, group]) => !group.every((f) => f.identityResolution?.status === "verified-distinct-variant"))
     .map(([identityKey, records]) => ({ identityKey, confidence: "candidate-needs-evidence", records: records.map((f) => ({ id: f.id, nameEn: f.nameEn, officialUrl: f.officialUrl, concentration: f.concentration, sizes: f.bottleSizesMl })) }));
 
   const missingRows = fragrances.flatMap((f) => missingFields(f).map((field) => ({
@@ -122,7 +126,7 @@ async function main() {
   await Promise.all([
     writeFile("reports/fragrance-name-audit.json", JSON.stringify({ generatedAt: new Date().toISOString(), totalFragrances: fragrances.length, totalReferences: references.length, inspected: fragrances.length + references.length, suspiciousFragrances: suspicious.length, reasonCounts: byReason, exactSourceCollisionGroups: exactSourceCollisions.length, normalizedDuplicateCandidateGroups: duplicateCandidates.length }, null, 2) + "\n"),
     writeFile("reports/suspicious-fragrance-names.csv", ["Fragrance ID,Brand,Current Name,Reasons,Official URL,Status", ...suspicious.map(({ f, reasons: why }) => [f.id, f.brand, f.nameEn, why.join("|"), f.officialUrl, "pending-research"].map(csv).join(","))].join("\n") + "\n"),
-    writeFile("reports/duplicate-fragrance-audit.json", JSON.stringify({ generatedAt: new Date().toISOString(), exactSourceCollisions: exactSourceCollisions.map((x) => ({ sourceUrl: x.sourceUrl, records: x.records.map((f) => ({ id: f.id, nameEn: f.nameEn, productCategory: f.productCategory })) })), normalizedIdentityCandidates: duplicateCandidates }, null, 2) + "\n"),
+    writeFile("reports/duplicate-fragrance-audit.json", JSON.stringify({ generatedAt: new Date().toISOString(), exactSourceCollisions: exactSourceCollisions.map((x) => ({ sourceUrl: x.sourceUrl, records: x.records.map((f) => ({ id: f.id, nameEn: f.nameEn, productCategory: f.productCategory })) })), normalizedIdentityCandidates: duplicateCandidates, reviewedDistinctIdentityGroups: reviewedDistinct }, null, 2) + "\n"),
     writeFile("reports/fragrance-identity-conflicts.json", JSON.stringify({ generatedAt: new Date().toISOString(), conflicts: exactSourceCollisions.map((x) => ({ type: "multiple-canonical-records-share-product-source", sourceUrl: x.sourceUrl, status: "pending-investigation", fragranceIds: x.records.map((f) => f.id), names: x.records.map((f) => f.nameEn) })) }, null, 2) + "\n"),
     writeFile("reports/missing-field-inventory.csv", ["Fragrance ID,Brand,Name,Field,Status,Existing Source Count", ...missingRows.map((r) => [r.fragranceId, r.brand, r.name, r.field, r.status, r.sourceCount].map(csv).join(","))].join("\n") + "\n"),
     writeFile("reports/field-provenance-audit.json", JSON.stringify({ generatedAt: new Date().toISOString(), missingApplicableFieldInstances: missingRows.length, missingByField: byField, recordsWithoutAnySource: fragrances.filter((f) => f.sources.length === 0).length, recordsWithVerifiedArabicOrigin: fragrances.filter((f) => f.nameArOrigin === "verified-arabic").length, recordsWithTransliteratedArabicOrigin: fragrances.filter((f) => f.nameArOrigin === "transliterated-from-en").length }, null, 2) + "\n"),

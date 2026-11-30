@@ -23171,6 +23171,12 @@
       "status": "verified-official",
       "sourceUrl": "https://en-ae.ajmal.com/ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-men-women-made-in-dubai",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-men-women-made-in-dubai",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -27531,78 +27537,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "al-rehab-perfume",
-    "brand": "Al Rehab",
-    "brandId": "al-rehab",
-    "countryCode": "SA",
-    "nameEn": "Perfume",
-    "nameAr": "عطر",
-    "gender": "Men",
-    "releaseYear": 2002,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر عطر من دار الرحاب، رجالي، يبرز بروائح مسك، حمضيات، باتشولي، ياسمين، ضمن العائلة العطرية (حمضي منعش).",
-    "notes": {
-      "top": [
-        "Blackcurrant",
-        "Grapefruit",
-        "Lily",
-        "Marine notes",
-        "Musk"
-      ],
-      "middle": [
-        "Bay leaf",
-        "Gaiac wood",
-        "Jasmine"
-      ],
-      "base": [
-        "Cedar",
-        "Oakmoss",
-        "Patchouli",
-        "Thrumvoxeldran"
-      ]
-    },
-    "mainAccords": [
-      "مسك",
-      "حمضيات",
-      "باتشولي",
-      "ياسمين",
-      "خشب الأرز",
-      "أخشاب"
-    ],
-    "family": "حمضي منعش",
-    "seasons": [
-      "صيف",
-      "ربيع"
-    ],
-    "occasions": [
-      "يومي",
-      "صباحي"
-    ],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://media.parfumo.com/perfume_social/47/473efe-cambridge-knight-eau-de-parfum-english-laundry_1200.jpg?format=jpg&quality=90",
-      "licenseStatus": "parfumo-og-image",
-      "verified": true
-    },
-    "officialUrl": "https://www.alrehab.com/product-tag/perfume/",
-    "sources": [
-      "https://www.alrehab.com/product-tag/perfume/",
-      "https://www.alrehab.com/producttags-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "amouage-epic-man-100ml",
     "brand": "Amouage",
     "brandId": "amouage",
@@ -30408,7 +30342,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://zakatfragrances.net/products/acqua-di-gio-eau-de-parfum-type",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "zakat-aventus-type",
@@ -30622,7 +30562,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://zakatfragrances.net/products/acqua-di-gio-type",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "zakat-copy-of-acqua-di-gio-type",
@@ -30729,7 +30675,13 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://zakatfragrances.net/products/copy-of-acqua-di-gio-type",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "zakat-sublime-vanille-type",
@@ -73383,85 +73335,6 @@
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
     "productCategory": "gift-set"
-  },
-  {
-    "id": "lattafa-ameerat-al-arab-all-over-spray-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Ameerat Al Arab &#8211; All Over Spray",
-    "nameAr": "أميرة ال اراب 8211 الل وفير سبراي",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Basil, Cardamon, Mint. Heart: Honeysuckle, Lavender Base: Saffron, pepper, Jasmine",
-    "descriptionAr": "عطر أميرة ال اراب 8211 الل وفير سبراي من دار لطافة، يبرز بروائح زعفران، ياسمين، لافندر، توابل، ضمن العائلة العطرية (زهري).",
-    "notes": {
-      "top": [
-        "Basil",
-        "Cardamon",
-        "Mint"
-      ],
-      "middle": [
-        "Honeysuckle",
-        "Lavender Base Saffron",
-        "pepper",
-        "Jasmine"
-      ],
-      "base": [
-        "Saffron",
-        "pepper",
-        "Jasmine"
-      ]
-    },
-    "mainAccords": [
-      "زعفران",
-      "ياسمين",
-      "لافندر",
-      "توابل"
-    ],
-    "family": "زهري",
-    "seasons": [
-      "ربيع",
-      "خريف"
-    ],
-    "occasions": [
-      "يومي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 64,
-        "min": 64,
-        "max": 64,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/ameerat-al-arab-all-over-spray",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/06/Ameerat-Al-Arab-150ml-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/ameerat-al-arab-all-over-spray",
-    "sources": [
-      "https://lattafa.com/products/ameerat-al-arab-all-over-spray"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
   },
   {
     "id": "lattafa-lattafa-pride-kids-play",
@@ -130990,7 +130863,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "home-fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.alrehab.com/products/oud-rose-air-freshener",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "al-rehab-che-bella-100-ml",
@@ -137922,7 +137801,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.alrehab.com/products/oud-rose",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "al-rehab-gentle",
@@ -268454,6 +268339,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/ameerat-al-arab-all-over-spray/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 64,
+        "min": 64,
+        "max": 64,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/ameerat-al-arab-all-over-spray",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -268465,7 +268361,8 @@
     "officialUrl": "https://lattafa.com/product/ameerat-al-arab-all-over-spray/",
     "sources": [
       "https://lattafa.com/product/ameerat-al-arab-all-over-spray/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/ameerat-al-arab-all-over-spray"
     ],
     "similar": [],
     "alternatives": [],
@@ -268475,7 +268372,16 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "nameAliases": [
+      "Ameerat Al Arab &#8211; All Over Spray"
+    ],
+    "identityResolution": {
+      "status": "verified-merged",
+      "evidence": "https://lattafa.com/product/ameerat-al-arab-all-over-spray/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Lattafa product and identical official image"
+    }
   },
   {
     "id": "lattafa-mayar-cherry-intense-perfume-mist",
@@ -381746,7 +381652,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/mystic-wave-for-her-edp",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-enchanted-for-her-edp",
@@ -381789,7 +381701,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/enchanted-for-her-edp",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-mystic-wave-for-him-edp",
@@ -381832,7 +381750,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/mystic-wave-for-him-edp",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-enchanted-for-him-edp",
@@ -381875,7 +381799,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/enchanted-for-him-edp",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-wisal-eau-de-parfum-50ml",
@@ -382572,7 +382502,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "gift-set",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/delightful-musk-gift-pack-for-her",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-ajmal-best-seller-gift-pack-for-her",
@@ -382615,7 +382551,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "gift-set",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/ajmal-best-seller-gift-pack-for-her",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-gentleman-s-giftpack-for-him",
@@ -382709,7 +382651,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "gift-set",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/delightful-musk-gift-pack-for-him",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-ajmal-best-seller-gift-pack-for-him",
@@ -382752,7 +382700,13 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "gift-set",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/ajmal-best-seller-gift-pack-for-him",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-exquisite-gift-pack-for-him-her",
@@ -402769,7 +402723,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://en-ae.ajmal.com/amber-santal",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "ajmal-shadow-ii-him-spray-75ml",
@@ -486580,7 +486540,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://arabiyatprestige.com/products/marasi-for-her-edp-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "arabiyat-prestige-marasi-for-him-eau-de-parfum-100-ml",
@@ -486651,7 +486617,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://arabiyatprestige.com/products/marasi-for-him-eau-de-parfum-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "arabiyat-prestige-elaf-fleur-eau-de-parfum-100ml",
@@ -632874,49 +632846,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "al-rehab-unisex-perfume",
-    "brand": "Al Rehab",
-    "brandId": "al-rehab",
-    "countryCode": "SA",
-    "nameEn": "Unisex Perfume",
-    "nameAr": "للجنسين عطر",
-    "gender": "Unisex",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر للجنسين عطر من دار الرحاب، للجنسين.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://www.alrehab.com/product-tag/unisex-perfume/",
-    "sources": [
-      "https://www.alrehab.com/product-tag/unisex-perfume/",
-      "https://www.alrehab.com/producttags-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "al-rehab-vanilla",
     "brand": "Al Rehab",
     "brandId": "al-rehab",
@@ -648448,6 +648377,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/musk-for-him-and-her-western-perfume-oil-12-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/musk-for-him-and-her-western-perfume-oil-12-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -648536,6 +648471,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/musk-for-her-western-perfume-50-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/musk-for-her-western-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -648777,86 +648718,6 @@
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/nashwa-for-her-western-perfume-100-ml",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "junaid-perfumes-her-collection-for-her-western-collection-50-ml",
-    "brand": "Junaid Perfumes",
-    "brandId": "junaid-perfumes",
-    "countryCode": "BH",
-    "nameEn": "Her Collection",
-    "nameAr": "تشكيلة النساء",
-    "gender": "Women",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      50
-    ],
-    "descriptionEn": "مجموعة نسائية مكونه من ٣ عطور أنثوية بنفحات عطرية فريدة وأنيقة تتضمن المجموعة : سلفر ذهبي بلاك العطر غربي جنس للنساء كمية 50 مل",
-    "descriptionAr": "عطر هير مجموعة لـ هير ويستيرن مجموعة 50 مل من دار جنيد للعطور، نسائي.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 20,
-        "min": 20,
-        "max": 20,
-        "currency": "BHD",
-        "region": "Bahrain",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
-        "verifiedAt": "2026-11-29"
-      },
-      {
-        "amount": 20,
-        "min": 20,
-        "max": 20,
-        "currency": "BHD",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://cdn.shopify.com/s/files/1/0671/7331/8807/files/here-colaction.webp?v=1765016435",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
-    "sources": [
-      "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Her Collection",
-    "officialNameAr": "تشكيلة النساء",
-    "originalRetailerTitle": "Her Collection For Her Western Collection 50 Ml",
-    "nameAliases": [
-      "Her Collection For Her Western Collection 50 Ml",
-      "تشكيلة النساء  - نسائي - عطر غربي - 50 مل"
-    ],
-    "identityVerification": {
-      "status": "verified-merged-bilingual-duplicate",
-      "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -649277,6 +649138,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/thulooj-for-her-western-perfume-150-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/thulooj-for-her-western-perfume-150-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -649524,7 +649391,7 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
+    "productCategory": "gift-set",
     "officialNameEn": "Asala",
     "officialNameAr": "مجموعة أصالة",
     "originalRetailerTitle": "Asala For Him And Her Arabic Collection 6 Ml",
@@ -649536,6 +649403,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-collection-6-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-collection-6-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -649638,6 +649511,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/rimaal-for-him-and-her-western-perfume-200-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/rimaal-for-him-and-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -650036,7 +649915,7 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
+    "productCategory": "gift-set",
     "officialNameEn": "Musk Collection",
     "officialNameAr": "مسك كولكشن",
     "originalRetailerTitle": "Musk Collection For Him And Her Perfume Spray Collection 30 Ml",
@@ -650048,6 +649927,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -650128,6 +650013,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/aseel-for-him-and-her-arabic-perfume-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -650466,6 +650357,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/oud-hindi-for-him-and-her-arabic-perfume-50-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/oud-hindi-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -651624,6 +651521,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-150-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-150-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -651637,6 +651540,7 @@
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [
+      50,
       100
     ],
     "descriptionEn": "عطر رافا متطور وجذاب ومثالي للصيف، وهو عطر يقدم جاذبية منعشة وحيوية واستوائية مع مزيج متطور من روائح القلب الخشبية، وقاعدة جلدية مكثفة تحمل رائحتك خلال الأيام المشمسة والليالي الهادئة. يتمتع هذا العطر للجنسين بجاذبية متساوية، حيث يتم تقديمه في زجاجة رذاذ منقوشة بالذهب سعة 50 مل. العطر: غربي الجنس: للجنسين الكمية: 100 مل الروائح : الأعلى: الحمضيات الحمضيات عبارة عن روائح منعشة من الليمون والبرغموت والبرتقال والليمون واليوسفي وزهر البرتقال التي تمنح أي عطر لمسة من البهجة المتلألئة. القلب: وودي الأسفل: جلد",
@@ -651675,6 +651579,28 @@
         "type": "verified-retailer",
         "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 17,
+        "min": 17,
+        "max": 17,
+        "currency": "BHD",
+        "region": "Bahrain",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 17,
+        "min": 17,
+        "max": 17,
+        "currency": "BHD",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -651686,7 +651612,8 @@
     "officialUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
     "sources": [
       "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
+      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279",
+      "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -651701,12 +651628,32 @@
     "originalRetailerTitle": "Rafa For Him And Her Western Perfume 100 Ml",
     "nameAliases": [
       "Rafa For Him And Her Western Perfume 100 Ml",
-      "رفا - للجنسين -عطر غربي - 100مل"
+      "رفا - للجنسين -عطر غربي - 100مل",
+      "Rafa"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "productVariants": [
+      {
+        "sizeMl": 50,
+        "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml"
+      },
+      {
+        "sizeMl": 100,
+        "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml"
+      }
+    ],
+    "identityResolution": {
+      "status": "verified-merged-size-variants",
+      "evidence": [
+        "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
+        "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml"
+      ],
+      "verifiedAt": "2026-11-30",
+      "reason": "Official descriptions and scent profiles identify the same fragrance in two bottle sizes"
     }
   },
   {
@@ -652136,6 +652083,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-fragrance",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-fragrance",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -652507,6 +652460,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/razji-for-him-and-her-perfume-oil-6-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/razji-for-him-and-her-perfume-oil-6-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -653018,6 +652977,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/moattar-dhahab-for-him-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -653197,6 +653162,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-10-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-10-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -653299,6 +653270,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-french-perfume-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-french-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -654350,6 +654327,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/sakura-for-her-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/sakura-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official pages distinguish a 100 ml floral perfume from a 40 g perfumed gel"
     }
   },
   {
@@ -654781,8 +654764,8 @@
     "brandId": "junaid-perfumes",
     "countryCode": "BH",
     "nameEn": "Natural Oud Laos",
-    "nameAr": "عود طبيعي",
-    "gender": "Men",
+    "nameAr": "عود طبيعي لوسي",
+    "gender": "Unisex",
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [],
@@ -654827,6 +654810,28 @@
         "type": "verified-retailer",
         "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 40,
+        "min": 40,
+        "max": 40,
+        "currency": "BHD",
+        "region": "Bahrain",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 40,
+        "min": 40,
+        "max": 40,
+        "currency": "BHD",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -654838,7 +654843,8 @@
     "officialUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
     "sources": [
       "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
+      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279",
+      "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola"
     ],
     "similar": [],
     "alternatives": [],
@@ -654848,19 +654854,38 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
+    "productCategory": "home-fragrance",
     "officialNameEn": "Natural Oud Laos",
-    "officialNameAr": "عود طبيعي",
+    "officialNameAr": "عود طبيعي لوسي",
     "originalRetailerTitle": "Natural Oud Laos 20 Tola",
     "nameAliases": [
       "Natural Oud Laos 20 Tola",
-      "عود طبيعي 20 تولا"
+      "عود طبيعي 20 تولا",
+      "Natural Oud Laos"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
       "verifiedAt": "2026-11-30"
-    }
+    },
+    "identityResolution": {
+      "status": "verified-merged",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Natural Oud Laos incense offered as 10- and 20-tola weight variants"
+    },
+    "productVariants": [
+      {
+        "label": "10 Tola",
+        "weightGrams": 116.6,
+        "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola"
+      },
+      {
+        "label": "20 Tola",
+        "weightGrams": 240,
+        "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola"
+      }
+    ]
   },
   {
     "id": "junaid-perfumes-reham-for-him-and-her-60-ml",
@@ -655551,6 +655576,7 @@
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [
+      50,
       100
     ],
     "descriptionEn": "...حدد شخصيتك مع عتيق للرجال... هذا العطر الشرقي للرجال يطلق النضارة في نفحاته الخفيفة من الفانيليا والورد التي تكثف على العنبر والأرز. عطر شرقي رجال الجنس الكمية 100 مل الروائح: الأعلى: الفانيليا تعد الفانيليا الناعمة والحلوة واحدة من أكثر المكونات شعبية المستخدمة في العطور، وتشتهر بصفاتها الأنثوية المثيرة. القلب : الورد تختلف رائحة الورد من شخص لآخر ولكنها دائمًا ذكرى لرائحة حلوة دافئة. الجزء السفلي: العنبر/خشب الأرز يتمتع العنبر برائحة دافئة، مسكية، غنية تشبه العسل، وأيضًا رائحة ترابية إلى حد ما.",
@@ -655562,7 +655588,8 @@
       ],
       "middle": [
         "Floral notes",
-        "Rose"
+        "Rose",
+        "الورد تختلف رائحة الورد من شخص لآخر"
       ],
       "base": [
         "Tropical notes",
@@ -655608,6 +655635,28 @@
         "type": "verified-retailer",
         "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 9,
+        "min": 9,
+        "max": 9,
+        "currency": "BHD",
+        "region": "Bahrain",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 9,
+        "min": 9,
+        "max": 9,
+        "currency": "BHD",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -655619,7 +655668,8 @@
     "officialUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
     "sources": [
       "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
+      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279",
+      "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -655635,12 +655685,32 @@
     "originalRetailerTitle": "Ateeq For Him Oriental Perfume 100 Ml",
     "nameAliases": [
       "Ateeq For Him Oriental Perfume 100 Ml",
-      "عتيق - رجالي - عطر شرقي - 100مل"
+      "عتيق - رجالي - عطر شرقي - 100مل",
+      "Ateeq"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "productVariants": [
+      {
+        "sizeMl": 50,
+        "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml"
+      },
+      {
+        "sizeMl": 100,
+        "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml"
+      }
+    ],
+    "identityResolution": {
+      "status": "verified-merged-size-variants",
+      "evidence": [
+        "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
+        "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml"
+      ],
+      "verifiedAt": "2026-11-30",
+      "reason": "Official descriptions and scent profiles identify the same fragrance in two bottle sizes"
     }
   },
   {
@@ -655741,7 +655811,7 @@
     "nameAr": "فتينه",
     "gender": "Women",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Perfume Spray",
     "bottleSizesMl": [
       100
     ],
@@ -655810,6 +655880,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/futaina-for-her-french-perfume-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/futaina-for-her-french-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official pages distinguish the 100 ml spray from the 25 ml perfume oil"
     }
   },
   {
@@ -657676,93 +657752,6 @@
     }
   },
   {
-    "id": "junaid-perfumes-natural-oud-laos-10-tola",
-    "brand": "Junaid Perfumes",
-    "brandId": "junaid-perfumes",
-    "countryCode": "BH",
-    "nameEn": "Natural Oud Laos",
-    "nameAr": "العود الطبيعي لود",
-    "gender": "Men",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "مواصفات عود بخور لوسي النوع: بخور عربي الفئة: مناسب للرجال والنساء الوزن: 116.6 جرام مكونات الرائحة القلب: عود طبيعي عود البخور لوسي هو بخور عود طبيعي فاخر يتميز برائحة خشبية دافئة بطابع شرقي أصيل. يمنح المكان أجواء راقية ومناسبة للمجالس والمناسبات لمحبي بخور عربي بعود طبيعي عالي الجودة.",
-    "descriptionAr": "عطر ناتورال عود لاوس 10 تولا من دار جنيد للعطور، رجالي، يبرز بروائح عود، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [
-      "عود"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 40,
-        "min": 40,
-        "max": 40,
-        "currency": "BHD",
-        "region": "Bahrain",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
-        "verifiedAt": "2026-11-29"
-      },
-      {
-        "amount": 40,
-        "min": 40,
-        "max": 40,
-        "currency": "BHD",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://cdn.shopify.com/s/files/1/0671/7331/8807/files/Natural-Oud-Laos-10-Tola_2064c1a9-19ba-4e82-a406-959e5231526c.jpg?v=1762849956",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
-    "sources": [
-      "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Natural Oud Laos",
-    "officialNameAr": "العود الطبيعي لود",
-    "originalRetailerTitle": "Natural Oud Laos 10 Tola",
-    "nameAliases": [
-      "Natural Oud Laos 10 Tola",
-      "العود الطبيعي لود"
-    ],
-    "identityVerification": {
-      "status": "verified-merged-bilingual-duplicate",
-      "sourceUrl": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
     "id": "junaid-perfumes-nameer-for-him-her-100ml",
     "brand": "Junaid Perfumes",
     "brandId": "junaid-perfumes",
@@ -658013,6 +658002,7 @@
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [
+      50,
       100
     ],
     "descriptionEn": "مواصفات عطر سفاير نوع العطر: شرقي الفئة: مناسب للرجال والنساء السعة: 100 مل مكوّنات الرائحة الروائح العليا: فواكه / ورد / مسك افتتاحية مشرقة تجمع بين حلاوة الفواكه ونعومة الورد مع لمسة مسكية تضيف انتعاشًا وأناقة منذ الرشة الأولى. قلب العطر: باتشولي / عنبر / زعفران قلب عطري غني ودافئ يعكس عمق العطر الشرقي بلمسات فاخرة ومتوازنة. الروائح القاعدية: عود / جلد / خشب / نجيل الهند قاعدة عميقة وقوية تمنح العطر ثباتًا عاليًا وحضورًا شرقيًا فاخرًا يدوم طويلًا. مميزات عطر سفاير تركيبة شرقية فاكهية تجمع بين الحلاوة والدفء مناسب للرجال والنساء ولمختلف المناسبات مزيج متوازن من النفحات الفاكهية والروائح الشرق",
@@ -658048,6 +658038,28 @@
         "type": "verified-retailer",
         "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 18,
+        "min": 18,
+        "max": 18,
+        "currency": "BHD",
+        "region": "Bahrain",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 18,
+        "min": 18,
+        "max": 18,
+        "currency": "BHD",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -658059,7 +658071,8 @@
     "officialUrl": "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
     "sources": [
       "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
+      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279",
+      "https://www.junaidperfumes.com/products/sapphire-unisex-50ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -658074,12 +658087,32 @@
     "originalRetailerTitle": "Sapphire For Him And Her 100 Ml",
     "nameAliases": [
       "Sapphire For Him And Her 100 Ml",
-      "سفاير - للجنسين -عطر شرقي - 100 مل"
+      "سفاير - للجنسين -عطر شرقي - 100 مل",
+      "Sapphire Unisex"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "productVariants": [
+      {
+        "sizeMl": 50,
+        "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml"
+      },
+      {
+        "sizeMl": 100,
+        "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml"
+      }
+    ],
+    "identityResolution": {
+      "status": "verified-merged-size-variants",
+      "evidence": [
+        "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
+        "https://www.junaidperfumes.com/products/sapphire-unisex-50ml"
+      ],
+      "verifiedAt": "2026-11-30",
+      "reason": "Official descriptions and scent profiles identify the same fragrance in two bottle sizes"
     }
   },
   {
@@ -658248,166 +658281,6 @@
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/mazaya-for-him-and-her-arabic-perfume-50-ml",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "junaid-perfumes-sapphire-unisex-50ml",
-    "brand": "Junaid Perfumes",
-    "brandId": "junaid-perfumes",
-    "countryCode": "BH",
-    "nameEn": "Sapphire Unisex",
-    "nameAr": "سفاير",
-    "gender": "Unisex",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      50
-    ],
-    "descriptionEn": "وصف المنتج عطر شرقي الجنس للجنسين الكمية 50 مل الروائح قمة الفواكه / الورد / المسك تتميز روائح الفواكه بأنها حلوة ولاذعة بعد الرائحة، وهي لطيفة جدًا عند ارتدائها خلال فصل الصيف. تختلف رائحة الورد من شخص لآخر ولكنها دائمًا ذكرى لرائحة حلوة دافئة. المسك عبارة عن رائحة ثقيلة يتم مقارنتها عادةً بالروائح الخشبية والترابية. القلب الباتشولي / العنبر / الزعفران يتمتع العنبر برائحة دافئة، مسكية، غنية تشبه العسل، وأيضًا رائحة ترابية إلى حد ما. الجزء السفلي عود / جلد / خشبي العود هو رائحة عطرية معقدة. حلاوة دافئة ممزوجة بالنكهات الخشبية والبلسمية.",
-    "descriptionAr": "عطر صفير للجنسين 50مل من دار جنيد للعطور، للجنسين.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 18,
-        "min": 18,
-        "max": 18,
-        "currency": "BHD",
-        "region": "Bahrain",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
-        "verifiedAt": "2026-11-29"
-      },
-      {
-        "amount": 18,
-        "min": 18,
-        "max": 18,
-        "currency": "BHD",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://cdn.shopify.com/s/files/1/0671/7331/8807/files/Sapphire-50ml-Perfume_0abdfd4f-e0ac-459e-aa26-69f533ab71b8.jpg?v=1762849925",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
-    "sources": [
-      "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Sapphire Unisex",
-    "officialNameAr": "سفاير",
-    "originalRetailerTitle": "Sapphire Unisex 50ml",
-    "nameAliases": [
-      "Sapphire Unisex 50ml",
-      "سفاير - للجنسين -عطر شرقي -  50 مل"
-    ],
-    "identityVerification": {
-      "status": "verified-merged-bilingual-duplicate",
-      "sourceUrl": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "junaid-perfumes-rafa-for-him-and-her-50-ml",
-    "brand": "Junaid Perfumes",
-    "brandId": "junaid-perfumes",
-    "countryCode": "BH",
-    "nameEn": "Rafa",
-    "nameAr": "رفا",
-    "gender": "Unisex",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      50
-    ],
-    "descriptionEn": "عطر رافا متطور وجذاب ومثالي للصيف، وهو عطر يقدم جاذبية منعشة وحيوية واستوائية مع مزيج متطور من روائح القلب الخشبية، وقاعدة جلدية مكثفة تحمل رائحتك خلال الأيام المشمسة والليالي الهادئة. يتمتع هذا العطر للجنسين بجاذبية متساوية، حيث يتم تقديمه في زجاجة رذاذ منقوشة بالذهب سعة 50 مل. عطر غربي للجنسين الكمية 50 مل الروائح الحمضية العليا الحمضيات هي روائح منعشة من الليمون والبرغموت والبرتقال والليمون واليوسفي وزهر البرتقال التي تعطي أي عطر لمسة من البهجة المتلألئة. جلد سفلي خشبي على شكل قلب",
-    "descriptionAr": "عطر رافا لـ هيم و هير 50 مل من دار جنيد للعطور، للجنسين.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 17,
-        "min": 17,
-        "max": 17,
-        "currency": "BHD",
-        "region": "Bahrain",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
-        "verifiedAt": "2026-11-29"
-      },
-      {
-        "amount": 17,
-        "min": 17,
-        "max": 17,
-        "currency": "BHD",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://cdn.shopify.com/s/files/1/0671/7331/8807/files/Rafa-For-him-and-her-50-ML_e6b9ea73-9779-4794-bdd4-3edfc0fe8842.jpg?v=1762849924",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
-    "sources": [
-      "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Rafa",
-    "officialNameAr": "رفا",
-    "originalRetailerTitle": "Rafa For Him And Her 50 Ml",
-    "nameAliases": [
-      "Rafa For Him And Her 50 Ml",
-      "رفا - للجنسين -عطر غربي - 50 مل"
-    ],
-    "identityVerification": {
-      "status": "verified-merged-bilingual-duplicate",
-      "sourceUrl": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -659257,88 +659130,6 @@
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/tijan-for-him-and-her-58-ml",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml",
-    "brand": "Junaid Perfumes",
-    "brandId": "junaid-perfumes",
-    "countryCode": "BH",
-    "nameEn": "Ateeq",
-    "nameAr": "عتيق",
-    "gender": "Men",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      50
-    ],
-    "descriptionEn": "عطر عتيق للرجال يضفي رونقا لشخصية الرجل هذا العطر الشرقي الذي ينشر النضارة بمكوناته المعتدلة من الفانيلا والورد ليتكثف على العنبر والأرز العطر : غربي شرقي الجنس : للرجال الكمية: 50 مل الروائح : الأعلى : فانيلا نعومة حلوة ، الفانيليا هي واحدة من أكثر الروائح شيوعًا المستخدمة في العطور ، والتي يتم الاحتفال بها لصفاتها الأنثوية . القلب : الورد تختلف رائحة الورد من شخص لآخر ، لكنها دائمًا ما تتذكر رائحة حلوة دافئة . الأسفل : عنبر العنبر لديه رائحة دافئة ، مسك ، غنية وعسلية ، وكذلك رائحة ترابية إلى حد ما .",
-    "descriptionAr": "عطر اتيق لـ هيم فرينتش و وريينتال عطر 50مل من دار جنيد للعطور، رجالي.",
-    "notes": {
-      "top": [],
-      "middle": [
-        "الورد تختلف رائحة الورد من شخص لآخر"
-      ],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 9,
-        "min": 9,
-        "max": 9,
-        "currency": "BHD",
-        "region": "Bahrain",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
-        "verifiedAt": "2026-11-29"
-      },
-      {
-        "amount": 9,
-        "min": 9,
-        "max": 9,
-        "currency": "BHD",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://cdn.shopify.com/s/files/1/0671/7331/8807/files/Ateeq_2050ml_201_fc1ce716-d007-424e-95d1-9b00bc9bbbc2.jpg?v=1762849887",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
-    "sources": [
-      "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Ateeq",
-    "officialNameAr": "عتيق",
-    "originalRetailerTitle": "Ateeq For Him French And Oriental Perfume 50ml",
-    "nameAliases": [
-      "Ateeq For Him French And Oriental Perfume 50ml",
-      "عتيق - رجالي - عطر غربي شرقي - 50 مل"
-    ],
-    "identityVerification": {
-      "status": "verified-merged-bilingual-duplicate",
-      "sourceUrl": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -660381,6 +660172,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/thulooj-for-her-40-grams",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/thulooj-for-her-40-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -660485,7 +660282,7 @@
     "nameAr": "فتينه",
     "gender": "Women",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Perfume Oil",
     "bottleSizesMl": [
       25
     ],
@@ -660563,6 +660360,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/futaina-for-her-25-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/futaina-for-her-25-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official pages distinguish the 100 ml spray from the 25 ml perfume oil"
     }
   },
   {
@@ -660643,6 +660446,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/razji-for-him-and-her-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/razji-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -662657,13 +662466,13 @@
     "brand": "Junaid Perfumes",
     "brandId": "junaid-perfumes",
     "countryCode": "BH",
-    "nameEn": "Blue Luxury",
+    "nameEn": "Oud Collection",
     "nameAr": "مجموعة عود كولكشن",
     "gender": "Unisex",
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [
-      200
+      50
     ],
     "descriptionEn": "تفاصيل مجموعة عود كولكشن نوع المنتج: مجموعة عطور بخاخ الفئة: مناسبة للرجال والنساء فئة الروائح: عطور عود عربية الاستخدام: يومي ومناسبات خاصة محتويات مجموعة عود كولكشن تضم المجموعة أربع عطور بخاخ مستوحاة من أفخم روائح العود: عودي عود عود مبخر عود هندي الطابع العطري للمجموعة تتنوع روائح المجموعة بين العود النقي، العود الدخاني، والعود العميق الدافئ، لتقدّم تجربة متكاملة تعبّر عن الأصالة الشرقية بأسلوب عصري أنيق. مميزات مجموعة عود كولكشن تشكيلة فاخرة من عطور العود البخاخ تنوّع عطري يلبّي مختلف الأذواق روائح قوية وأصيلة بثبات جيد مناسبة للاستخدام اليومي والمناسبات الراقية خيار مثالي لمحبي العود بجم",
     "descriptionAr": "عطر أزرق لوكسوري لـ هيم و هير عطر سبراي مجموعة 200 مل كوبي من دار جنيد للعطور، للجنسين.",
@@ -662718,17 +662527,23 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Blue Luxury",
+    "productCategory": "gift-set",
+    "officialNameEn": "Oud Collection",
     "officialNameAr": "مجموعة عود كولكشن",
     "originalRetailerTitle": "Blue Luxury For Him And Her Perfume Spray Collection 200 Ml Copy",
     "nameAliases": [
       "Blue Luxury For Him And Her Perfume Spray Collection 200 Ml Copy",
-      "مجموعة عود كولكشن - للجنسين - مجموعة عطور بخاخ - 50 مل"
+      "مجموعة عود كولكشن - للجنسين - مجموعة عطور بخاخ - 50 مل",
+      "Blue Luxury"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy",
+      "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-corrected-identity",
+      "evidence": "https://www.junaidperfumes.com/products/blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -662737,11 +662552,11 @@
     "brand": "Junaid Perfumes",
     "brandId": "junaid-perfumes",
     "countryCode": "BH",
-    "nameEn": "Oud Junaid Oil",
+    "nameEn": "Oud Siyoufi",
     "nameAr": "عود سيوفي",
     "gender": "Unisex",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Perfume Oil",
     "bottleSizesMl": [
       3
     ],
@@ -662808,16 +662623,22 @@
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "official-arabic",
     "productCategory": "fragrance",
-    "officialNameEn": "Oud Junaid Oil",
+    "officialNameEn": "Oud Siyoufi",
     "officialNameAr": "عود سيوفي",
     "originalRetailerTitle": "Oud Junaid Oil For Him And Her Arabic Oil 3 Ml Copy",
     "nameAliases": [
       "Oud Junaid Oil For Him And Her Arabic Oil 3 Ml Copy",
-      "عود سيوفي - للجنسين - زيت عربي - 3مل"
+      "عود سيوفي - للجنسين - زيت عربي - 3مل",
+      "Oud Junaid Oil"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy",
+      "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-corrected-identity",
+      "evidence": "https://www.junaidperfumes.com/products/oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -662826,11 +662647,11 @@
     "brand": "Junaid Perfumes",
     "brandId": "junaid-perfumes",
     "countryCode": "BH",
-    "nameEn": "Oud Siyoufi",
+    "nameEn": "Oud Cambodi",
     "nameAr": "عود كمبودي",
     "gender": "Unisex",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Perfume Oil",
     "bottleSizesMl": [
       3
     ],
@@ -662897,17 +662718,24 @@
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "official-arabic",
     "productCategory": "fragrance",
-    "officialNameEn": "Oud Siyoufi",
+    "officialNameEn": "Oud Cambodi",
     "officialNameAr": "عود كمبودي",
     "originalRetailerTitle": "Oud Siyoufi For Him And Her Arabic Oil 3 Ml Copy",
     "nameAliases": [
       "Oud Siyoufi For Him And Her Arabic Oil 3 Ml Copy",
-      "عود كمبودي - للجنسين - زيت عربي - 3مل"
+      "عود كمبودي - للجنسين - زيت عربي - 3مل",
+      "Oud Siyoufi"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-corrected-identity",
+      "evidence": "https://www.junaidperfumes.com/products/oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official product content identifies Oud Cambodi despite stale copied URL slug"
     }
   },
   {
@@ -663383,6 +663211,28 @@
         "type": "verified-retailer",
         "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 20,
+        "min": 20,
+        "max": 20,
+        "currency": "BHD",
+        "region": "Bahrain",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 20,
+        "min": 20,
+        "max": 20,
+        "currency": "BHD",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -663394,7 +663244,8 @@
     "officialUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
     "sources": [
       "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
-      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279"
+      "https://www.junaidperfumes.com/sitemap_products_1.xml?from=8748598132887&to=15515738800279",
+      "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -663403,18 +663254,25 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
+    "productCategory": "gift-set",
     "officialNameEn": "Her Collection",
     "officialNameAr": "مجموعة تشكيلة للنساء",
     "originalRetailerTitle": "Her Collection For Her Western Collection 50 Ml 1",
     "nameAliases": [
       "Her Collection For Her Western Collection 50 Ml 1",
-      "مجموعة تشكيلة للنساء - نسائي - عطر غربي - 50 مل"
+      "مجموعة تشكيلة للنساء - نسائي - عطر غربي - 50 مل",
+      "Her Collection"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-merged",
+      "evidence": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate Junaid Her Collection listing; current official page documents the same 50 ml three-fragrance set"
     }
   },
   {
@@ -663504,6 +663362,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/oud-hindi-for-him-her-arabic-oil-3-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/oud-hindi-for-him-her-arabic-oil-3-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -664811,6 +664675,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/rimaal-for-him-her-western-perfume-oil-21-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/rimaal-for-him-her-western-perfume-oil-21-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -667692,6 +667562,12 @@
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/aseel-for-him-her-western-arabic-perfume-100-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-for-him-her-western-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
     }
   },
   {
@@ -667861,11 +667737,11 @@
     "brand": "Junaid Perfumes",
     "brandId": "junaid-perfumes",
     "countryCode": "BH",
-    "nameEn": "Sakura",
-    "nameAr": "ساكورا",
+    "nameEn": "Sakura Gel",
+    "nameAr": "جل ساكورا المعطر",
     "gender": "Unknown",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Perfumed Gel",
     "bottleSizesMl": [],
     "descriptionEn": null,
     "descriptionAr": null,
@@ -667897,7 +667773,19 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "personal-care",
+    "nameAliases": [
+      "Sakura"
+    ],
+    "officialNameEn": "Sakura Gel",
+    "officialNameAr": "جل ساكورا المعطر",
+    "productWeightGrams": 40,
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.junaidperfumes.com/en/products/sakura",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official pages distinguish a 100 ml floral perfume from a 40 g perfumed gel"
+    }
   },
   {
     "id": "junaid-perfumes-hadeel",
@@ -686403,7 +686291,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.mydubaifragrances.com/products/jannan-wasim-akram-502-eau-de-parfum-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "janan-janan-almirah-eau-de-parfum-100ml-copy",
@@ -691976,7 +691870,13 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://www.mydubaifragrances.com/products/janan-wasim-akram-502-for-her",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "janan-janan-liliane-pour-femme",
@@ -846327,7 +846227,13 @@
     "dataTier": "expanded-verified",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://tripletraders.com/products/la-di-da-for-her-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "riiffs-prive-platinum-eau-de-parfum-spray-by-riiffs-100ml-3-4oz",
@@ -847046,7 +846952,13 @@
     "dataTier": "expanded-verified",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityResolution": {
+      "status": "verified-distinct-variant",
+      "evidence": "https://tripletraders.com/products/la-di-da-for-him-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz",
+      "verifiedAt": "2026-11-30",
+      "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+    }
   },
   {
     "id": "arabiyat-prestige-lutfah-first-love-eau-de-parfum-spray-by-arabiyat-prestige-80ml-2-7oz",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:21:09.495Z",
+  "generatedAt": "2026-11-30T15:26:48.148Z",
   "merges": [
     {
       "canonicalId": "lattafa-badee-al-oud-oud-for-glory",
@@ -4213,6 +4213,84 @@
       "evidence": "https://lattafa.com/product/fakhar-lattafa-women",
       "verifiedAt": "2026-11-30",
       "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-ameerat-al-arab-all-over-spray",
+      "mergedIds": [
+        "lattafa-ameerat-al-arab-all-over-spray-2"
+      ],
+      "reason": "Same official Lattafa product and identical official image",
+      "evidence": "https://lattafa.com/product/ameerat-al-arab-all-over-spray/",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "canonicalId": "junaid-perfumes-her-collection-for-her-western-collection-50-ml-1",
+      "mergedIds": [
+        "junaid-perfumes-her-collection-for-her-western-collection-50-ml"
+      ],
+      "reason": "Duplicate Junaid Her Collection listing; current official page documents the same 50 ml three-fragrance set",
+      "evidence": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "canonicalId": "junaid-perfumes-natural-oud-laos-20-tola",
+      "mergedIds": [
+        "junaid-perfumes-natural-oud-laos-10-tola"
+      ],
+      "reason": "Same official Natural Oud Laos incense offered as 10- and 20-tola weight variants",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rafa-for-him-and-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-rafa-for-him-and-her-50-ml"
+      ],
+      "canonicalName": "Rafa",
+      "sizesMl": [
+        50,
+        100
+      ],
+      "evidence": [
+        "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
+        "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml"
+      ],
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official fragrance offered in multiple bottle sizes"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ateeq-for-him-oriental-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml"
+      ],
+      "canonicalName": "Ateeq",
+      "sizesMl": [
+        50,
+        100
+      ],
+      "evidence": [
+        "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
+        "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml"
+      ],
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official fragrance offered in multiple bottle sizes"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sapphire-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-sapphire-unisex-50ml"
+      ],
+      "canonicalName": "Sapphire",
+      "sizesMl": [
+        50,
+        100
+      ],
+      "evidence": [
+        "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
+        "https://www.junaidperfumes.com/products/sapphire-unisex-50ml"
+      ],
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official fragrance offered in multiple bottle sizes"
     }
   ],
   "redirects": {
@@ -4567,7 +4645,13 @@
     "lattafa-fakhar-lattafa-men": "lattafa-fakhar-black",
     "lattafa-ramz-lattafa-silver": "lattafa-ramz-silver",
     "lattafa-ameer-al-oudh-intense": "lattafa-ameer-al-oud-intense-oud",
-    "lattafa-fakhar-lattafa-women": "lattafa-fakhar-rose"
+    "lattafa-fakhar-lattafa-women": "lattafa-fakhar-rose",
+    "lattafa-ameerat-al-arab-all-over-spray-2": "lattafa-ameerat-al-arab-all-over-spray",
+    "junaid-perfumes-her-collection-for-her-western-collection-50-ml": "junaid-perfumes-her-collection-for-her-western-collection-50-ml-1",
+    "junaid-perfumes-natural-oud-laos-10-tola": "junaid-perfumes-natural-oud-laos-20-tola",
+    "junaid-perfumes-rafa-for-him-and-her-50-ml": "junaid-perfumes-rafa-for-him-and-her-western-perfume-100-ml",
+    "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml": "junaid-perfumes-ateeq-for-him-oriental-perfume-100-ml",
+    "junaid-perfumes-sapphire-unisex-50ml": "junaid-perfumes-sapphire-for-him-and-her-100-ml"
   },
   "rejectedRatings": [
     {
@@ -4623,6 +4707,20 @@
       "verificationStatus": "verified-source",
       "rejectedReason": "Conflicting duplicate-source snapshot during verified identity merge",
       "canonicalId": "lattafa-anniversary-edition-yara-and-yara-candy"
+    }
+  ],
+  "exclusions": [
+    {
+      "id": "al-rehab-perfume",
+      "reason": "Product-tag index ingested as a fragrance; attached Parfumo snapshot reassigned to its explicit Choco Musk identity",
+      "evidence": "https://www.alrehab.com/product-tag/perfume/",
+      "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "al-rehab-unisex-perfume",
+      "reason": "Product-tag index ingested as a fragrance rather than a real-world product",
+      "evidence": "https://www.alrehab.com/product-tag/unisex-perfume/",
+      "verifiedAt": "2026-11-30"
     }
   ]
 }
