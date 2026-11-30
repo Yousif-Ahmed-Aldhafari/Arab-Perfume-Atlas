@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-11-29T23:42:51.208Z",
+  "generatedAt": "2026-11-30T00:06:00.353Z",
   "summary": {
     "brands": 176,
     "brandsWithLogo": 60,
-    "fragrances": 12719,
+    "fragrances": 13849,
     "recoveredImages": 0,
     "multilingualNotesAdded": 0,
-    "withImage": 12516,
-    "withNotesPyramid": 5660,
-    "withAccords": 10658,
-    "withDescriptionAr": 11352,
-    "withDescriptionEn": 10894,
-    "withPrices": 10467,
-    "withGender": 6962,
-    "arabianRated": 269,
+    "withImage": 13643,
+    "withNotesPyramid": 6148,
+    "withAccords": 11720,
+    "withDescriptionAr": 12415,
+    "withDescriptionEn": 11977,
+    "withPrices": 11595,
+    "withGender": 7307,
+    "arabianRated": 312,
     "withAlternative": 110,
     "alternativeResearchStatus": {
       "verified-inspiration": 15,
       "widely-reported": 95,
       "similar-profile": 0,
       "researched-no-match": 0,
-      "pending-research": 12609
+      "pending-research": 13739
     },
-    "brandLevelBacklogTasks": 194
+    "brandLevelBacklogTasks": 190
   },
   "tasks": [
     {
@@ -33,7 +33,7 @@
       "attemptedSources": [
         "https://lattafa.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -47,7 +47,7 @@
       "attemptedSources": [
         "https://sterlingparfums.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -62,7 +62,7 @@
         "https://sterlingparfums.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -76,7 +76,7 @@
       "attemptedSources": [
         "https://flaviaperfumes.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -91,7 +91,7 @@
         "https://flaviaperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -105,7 +105,7 @@
       "attemptedSources": [
         "https://sterlingparfums.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -120,7 +120,7 @@
         "https://sterlingparfums.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -134,7 +134,7 @@
       "attemptedSources": [
         "https://ahmed-almaghribi.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -149,7 +149,7 @@
         "https://www.thespiritofdubai.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -163,7 +163,7 @@
       "attemptedSources": [
         "https://naseemperfume.ae"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -178,7 +178,7 @@
         "https://naseemperfume.ae",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -193,7 +193,7 @@
         "https://emperperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -207,7 +207,7 @@
       "attemptedSources": [
         "https://surrati.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -219,25 +219,11 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
       "verificationStatus": "not-applicable"
-    },
-    {
-      "brandId": "volar",
-      "fragranceId": null,
-      "missingField": "brandCatalog",
-      "priority": "P7",
-      "attemptedSources": [
-        "parfumo.com"
-      ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
-      "result": "zero-products",
-      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
-      "nextAction": "Scheduled future re-verification",
-      "verificationStatus": "source-restricted"
     },
     {
       "brandId": "al-absar",
@@ -247,7 +233,7 @@
       "attemptedSources": [
         "https://alabsar.ae"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -261,7 +247,7 @@
       "attemptedSources": [
         "https://atraliaperfumes.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -276,7 +262,7 @@
         "https://atraliaperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -291,7 +277,7 @@
         "https://adyanperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -305,7 +291,7 @@
       "attemptedSources": [
         "https://oudhalanfar.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -317,7 +303,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -331,7 +317,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -345,34 +331,19 @@
       "attemptedSources": [
         "https://www.mamlakat.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
       "verificationStatus": "research-exhausted"
     },
     {
-      "brandId": "mamlakat-al-oud",
-      "fragranceId": null,
-      "missingField": "brandCatalog",
-      "priority": "P7",
-      "attemptedSources": [
-        "https://www.mamlakat.com",
-        "parfumo.com"
-      ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
-      "result": "zero-products",
-      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
-      "nextAction": "Scheduled future re-verification",
-      "verificationStatus": "source-restricted"
-    },
-    {
       "brandId": "asten",
       "fragranceId": null,
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -386,7 +357,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -398,7 +369,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -412,7 +383,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -426,7 +397,7 @@
       "attemptedSources": [
         "https://emperperfumes.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -441,7 +412,7 @@
         "https://emperperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -455,7 +426,7 @@
       "attemptedSources": [
         "https://ardalzaafaranshop.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -469,7 +440,7 @@
       "attemptedSources": [
         "https://lattafa.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -483,7 +454,7 @@
       "attemptedSources": [
         "https://anthonymarmin.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -495,7 +466,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -509,7 +480,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -523,7 +494,7 @@
       "attemptedSources": [
         "https://www.ghawali.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -537,7 +508,7 @@
       "attemptedSources": [
         "https://emiratespride.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -552,7 +523,7 @@
         "https://emiratespride.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -566,7 +537,7 @@
       "attemptedSources": [
         "https://hindaloud.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -580,7 +551,7 @@
       "attemptedSources": [
         "https://khaltat.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -594,7 +565,7 @@
       "attemptedSources": [
         "https://www.anfasicdokhoon.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -608,7 +579,7 @@
       "attemptedSources": [
         "https://yasperfumes.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -622,7 +593,7 @@
       "attemptedSources": [
         "https://www.lootahperfumes.ae"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -636,26 +607,11 @@
       "attemptedSources": [
         "https://taifalemarat.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
       "verificationStatus": "research-exhausted"
-    },
-    {
-      "brandId": "taif-al-emarat",
-      "fragranceId": null,
-      "missingField": "brandCatalog",
-      "priority": "P7",
-      "attemptedSources": [
-        "https://taifalemarat.com",
-        "parfumo.com"
-      ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
-      "result": "zero-products",
-      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
-      "nextAction": "Scheduled future re-verification",
-      "verificationStatus": "source-restricted"
     },
     {
       "brandId": "ramasat",
@@ -665,26 +621,11 @@
       "attemptedSources": [
         "https://ramasat.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
       "verificationStatus": "research-exhausted"
-    },
-    {
-      "brandId": "ramasat",
-      "fragranceId": null,
-      "missingField": "brandCatalog",
-      "priority": "P7",
-      "attemptedSources": [
-        "https://ramasat.com",
-        "parfumo.com"
-      ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
-      "result": "zero-products",
-      "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
-      "nextAction": "Scheduled future re-verification",
-      "verificationStatus": "source-restricted"
     },
     {
       "brandId": "widian",
@@ -695,7 +636,7 @@
         "https://www.widian.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -709,7 +650,7 @@
       "attemptedSources": [
         "https://hudabeauty.com/us/en_US/kayali"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -721,7 +662,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -735,7 +676,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -747,7 +688,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -761,7 +702,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -773,7 +714,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -785,7 +726,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -799,7 +740,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -811,7 +752,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -825,7 +766,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -837,7 +778,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -851,7 +792,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -863,7 +804,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -875,7 +816,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -889,7 +830,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -903,7 +844,7 @@
       "attemptedSources": [
         "https://anfas.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -918,7 +859,7 @@
         "https://anfas.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -930,7 +871,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -944,7 +885,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -958,7 +899,7 @@
       "attemptedSources": [
         "https://sapil.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -972,7 +913,7 @@
       "attemptedSources": [
         "https://sterlingparfums.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -987,7 +928,7 @@
         "https://sterlingparfums.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1001,7 +942,7 @@
       "attemptedSources": [
         "https://www.khadlaj-perfumes.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1016,7 +957,7 @@
         "https://www.khadlaj-perfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1028,7 +969,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1040,7 +981,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1054,7 +995,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1068,7 +1009,7 @@
       "attemptedSources": [
         "https://arcadiabyamna.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1083,7 +1024,7 @@
         "https://oudelite.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1097,7 +1038,7 @@
       "attemptedSources": [
         "https://store.asqgrp.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1111,7 +1052,7 @@
       "attemptedSources": [
         "https://almajed4oud.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1126,7 +1067,7 @@
         "https://aldakheeloud.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1141,7 +1082,7 @@
         "https://www.deraahstore.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1156,7 +1097,7 @@
         "https://almusbah.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1171,7 +1112,7 @@
         "https://laverne.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1185,7 +1126,7 @@
       "attemptedSources": [
         "https://rasees.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1200,7 +1141,7 @@
         "https://rasees.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1215,7 +1156,7 @@
         "https://faisalaldayel.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1229,7 +1170,7 @@
       "attemptedSources": [
         "https://dkhoon.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1244,7 +1185,7 @@
         "https://dkhoon.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1256,7 +1197,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1270,7 +1211,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1282,7 +1223,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1294,7 +1235,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1308,7 +1249,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1320,7 +1261,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1334,7 +1275,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1349,7 +1290,7 @@
         "https://matchperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1361,7 +1302,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1375,7 +1316,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1387,7 +1328,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1401,7 +1342,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1413,7 +1354,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1427,7 +1368,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1439,7 +1380,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1453,7 +1394,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1465,7 +1406,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1479,7 +1420,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1491,7 +1432,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1505,7 +1446,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1517,7 +1458,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1529,7 +1470,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1543,7 +1484,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1555,7 +1496,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1569,7 +1510,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1581,7 +1522,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1595,7 +1536,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1607,7 +1548,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1621,7 +1562,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1633,7 +1574,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1647,7 +1588,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1659,7 +1600,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1673,7 +1614,7 @@
       "attemptedSources": [
         "https://www.amouage.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1687,7 +1628,7 @@
       "attemptedSources": [
         "https://omanluxury.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1701,7 +1642,7 @@
       "attemptedSources": [
         "https://www.ojarofficial.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1713,7 +1654,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1727,7 +1668,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1739,7 +1680,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1753,7 +1694,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1765,7 +1706,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1779,7 +1720,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1791,7 +1732,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1805,7 +1746,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1819,7 +1760,7 @@
       "attemptedSources": [
         "https://atyabalmarshoud.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1834,7 +1775,7 @@
         "https://daralteeb.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1849,7 +1790,7 @@
         "https://sedraperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1861,7 +1802,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1875,7 +1816,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1887,7 +1828,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1901,7 +1842,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1913,7 +1854,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -1927,7 +1868,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1942,7 +1883,7 @@
         "https://aljazeeraperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1956,7 +1897,7 @@
       "attemptedSources": [
         "https://junaidperfumes.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1971,7 +1912,7 @@
         "https://designershaik.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -1985,7 +1926,7 @@
       "attemptedSources": [
         "https://asgharali.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -1997,7 +1938,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2011,7 +1952,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2023,7 +1964,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2037,7 +1978,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2049,7 +1990,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2063,7 +2004,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2077,7 +2018,7 @@
       "attemptedSources": [
         "https://nilafardunil.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2092,7 +2033,7 @@
         "https://nilafardunil.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2104,7 +2045,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2118,7 +2059,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2130,7 +2071,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2144,7 +2085,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2156,7 +2097,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2170,7 +2111,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2182,7 +2123,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2196,7 +2137,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2208,7 +2149,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2222,7 +2163,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2234,7 +2175,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2248,7 +2189,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2260,7 +2201,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2274,7 +2215,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2286,7 +2227,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2300,7 +2241,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2312,7 +2253,7 @@
       "missingField": "brandLogo",
       "priority": "P4",
       "attemptedSources": [],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No officialUrl",
       "nextAction": "Manual press-kit or official social verification",
@@ -2326,7 +2267,7 @@
       "attemptedSources": [
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2340,7 +2281,7 @@
       "attemptedSources": [
         "https://zakatfragrances.net"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2355,7 +2296,7 @@
         "https://selcouthperfumes.com",
         "parfumo.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "zero-products",
       "blocker": "No public Shopify/WooCommerce JSON API or Parfumo matches",
       "nextAction": "Scheduled future re-verification",
@@ -2369,7 +2310,7 @@
       "attemptedSources": [
         "https://lordmilano.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2383,7 +2324,7 @@
       "attemptedSources": [
         "https://wasmamansour.com"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2397,7 +2338,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/abyat"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2411,7 +2352,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/al-emam"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2425,7 +2366,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/al-saqqar"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2439,7 +2380,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/amaari"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2453,7 +2394,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/atyaab"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2467,7 +2408,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/brandy"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2481,7 +2422,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/iffora"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2495,7 +2436,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/janan"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2509,7 +2450,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/la-sera"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2523,7 +2464,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/le-tresor"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2537,7 +2478,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/mashaer"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2551,7 +2492,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/melite-parfums"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2565,7 +2506,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/melora"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2579,7 +2520,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/milestone"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2593,7 +2534,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/mirada"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2607,7 +2548,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/oud-elixir"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2621,7 +2562,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/qawafi"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2635,7 +2576,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/taj-alemarat"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2649,7 +2590,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/velixir-parfums"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",
@@ -2663,7 +2604,7 @@
       "attemptedSources": [
         "https://www.mydubaifragrances.com/collections/vibgyor"
       ],
-      "attemptTimestamp": "2026-11-29T23:42:51.208Z",
+      "attemptTimestamp": "2026-11-30T00:06:00.353Z",
       "result": "not-acquired",
       "blocker": "No public logo asset or site blocked",
       "nextAction": "Manual press-kit or official social verification",

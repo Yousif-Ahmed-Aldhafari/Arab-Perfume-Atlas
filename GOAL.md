@@ -5,17 +5,17 @@
 
 ## Verified Baseline (Post-Batch Acquisition)
 - **Verified Brands:** `176` (`60` with locally stored authentic logos)
-- **Unique Fragrances:** `12,719` (`0` duplicate IDs)
-- **Authentic Fragrance Images:** `12,516` (`98.4%`, `0` broken local images, `0` invalid URLs)
-- **Verified Notes Pyramids (`notesMode: "pyramid"`):** `5,660` (`44.5%`)
-- **Arabic Accords (`mainAccords`):** `10,658` (`83.8%`)
-- **Factual Arabic Descriptions (`descriptionAr`):** `11,352` (`89.3%`)
-- **Official English Descriptions (`descriptionEn`):** `10,894` (`85.7%`)
-- **Verified Prices (`prices`):** `10,467` (`82.3%`)
-- **Verified Gender (`Men`/`Women`/`Unisex`):** `6,962` (`54.7%`)
-- **Arabian Fragrance Ratings (Parfumo):** `269` (`+35` international references = `304` total rated)
+- **Unique Fragrances:** `13,849` (`0` duplicate IDs)
+- **Authentic Fragrance Images:** `13,643` (`98.5%`, `0` broken local images, `0` invalid URLs)
+- **Verified Notes Pyramids (`notesMode: "pyramid"`):** `6,148` (`44.4%`)
+- **Arabic Accords (`mainAccords`):** `11,720` (`84.6%`)
+- **Factual Arabic Descriptions (`descriptionAr`):** `12,415` (`89.6%`)
+- **Official English Descriptions (`descriptionEn`):** `11,977` (`86.5%`)
+- **Verified Prices (`prices`):** `11,595` (`83.7%`)
+- **Verified Gender (`Men`/`Women`/`Unisex`):** `7,307` (`52.8%`)
+- **Arabian Fragrance Ratings (Parfumo):** `312` (`+37` international references = `349` total rated)
 - **Canonical Alternative Relationships:** `110` across `81` reference fragrances
-- **Alternative Research Status:** `verified-inspiration: 15`, `widely-reported: 95`, `pending-research: 12,609`
+- **Alternative Research Status:** `verified-inspiration: 15`, `widely-reported: 95`, `pending-research: 13,739`
 
 ## Persistent Completion Engine
 All remaining actionable gaps and documented source blockers are tracked in:

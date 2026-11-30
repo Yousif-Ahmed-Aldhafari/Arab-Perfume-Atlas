@@ -1,10 +1,10 @@
 {
-  "auditedAt": "2026-11-29T23:30:10.011Z",
-  "totalCatalogFragrances": 12719,
+  "auditedAt": "2026-11-30T00:05:58.784Z",
+  "totalCatalogFragrances": 13849,
   "ratedArabianFragrances": 240,
   "ratedReferenceFragrances": 28,
   "totalRatedSnapshots": 268,
-  "arabianRatingCoveragePct": 1.89,
+  "arabianRatingCoveragePct": 1.73,
   "sourcesAttempted": [
     {
       "source": "Parfumo",
