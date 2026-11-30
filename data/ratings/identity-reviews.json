@@ -241,6 +241,46 @@
       "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic-2pcs-gift-set",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Iconic perfume.",
       "rationale": "Official Armaf identifies this as a two-piece gift set containing EDP and body spray; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "ajmal-sacrifice-for-her-edp",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Sacrifice_for_Her_Eau_de_Parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Sacrifice for Her",
+      "officialEvidenceUrl": "https://en-kwt.ajmal.com/sacrifice-for-her",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Sacrifice for Her Eau de Parfum by Ajmal.",
+      "rationale": "Official Ajmal identifies Sacrifice for Her as a women's Eau de Parfum; brand, canonical identity, concentration, and gender agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "al-haramain-amber-oud-aqua-dubai",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Haramain/haramain-amber-oud-aqua-dubai",
+      "decision": "verified-match",
+      "canonicalProductName": "Haramain Amber Oud Aqua Dubai",
+      "officialEvidenceUrl": "https://shop.alharamainperfumes.com/eu/haramain-amber-oud-aqua-dubai-200ml-extrait-de-parfum.html",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Aqua Dubai by Al Haramain.",
+      "rationale": "The official Al Haramain listing names the fragrance Amber Oud Aqua Dubai and classifies it as Extrait de Parfum; the added Haramain brand prefix in the Parfumo slug does not change identity."
+    },
+    {
+      "fragranceId": "al-haramain-amber-oud-gold-edition",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Haramain/haramain-amber-oud-gold-edition",
+      "decision": "verified-match",
+      "canonicalProductName": "Haramain Amber Oud Gold Edition",
+      "officialEvidenceUrl": "https://dev.alharamainperfumes.com/E-Catalog/e-catalog.pdf#page=9",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Gold Edition by Al Haramain.",
+      "rationale": "The official Al Haramain catalog names Amber Oud Gold Edition and provides product code AHP1171; the Parfumo page represents the same brand and edition."
+    },
+    {
+      "fragranceId": "al-haramain-amber-oud-tobacco-edition",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Haramain/haramain-amber-oud-tobacco-edition",
+      "decision": "verified-match",
+      "canonicalProductName": "Haramain Amber Oud Tobacco Edition",
+      "officialEvidenceUrl": "https://shop.alharamainperfumes.com/bangladesh/product/haramain-amber-oud-60-ml-spray-tobacco-edition",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Tobacco Edition by Al Haramain.",
+      "rationale": "The official Al Haramain listing and catalog identify Amber Oud Tobacco Edition with product code AHP1217; brand and edition agree with the Parfumo page."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "auditedAt": "2026-11-30T22:09:45.460Z",
+  "auditedAt": "2026-11-30T22:17:51.491Z",
   "readOnlyAudit": true,
   "indexed": {
     "cachedBrandPages": 277,
@@ -79,10 +79,10 @@
   "snapshots": {
     "total": 453,
     "fuzzyDerivedCandidates": 260,
-    "identityReviewed": 24,
-    "verifiedFuzzyMatches": 3,
+    "identityReviewed": 28,
+    "verifiedFuzzyMatches": 7,
     "rejectedFuzzyMatches": 21,
-    "remainingQuarantine": 257,
+    "remainingQuarantine": 253,
     "lowTokenOverlapRequiringPriorityReview": 119,
     "reconstructionConflicts": 0
   },

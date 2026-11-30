@@ -18,7 +18,7 @@
 | Records with prices | 10,884 | 10,805 have at least one price source URL |
 | Verified gender classification | 6,906 | Excludes `Unknown` |
 | Raw Parfumo snapshots | 453 | Preserved as acquisition evidence; not all are identity-eligible |
-| Identity-eligible rating intelligence | 196 | 162 Arabian and 34 reference IDs after source-specific review and quarantine |
+| Identity-eligible rating intelligence | 200 | 166 Arabian and 34 reference IDs after source-specific review and quarantine |
 | Identity-quarantined snapshots | 257 | Retained raw and excluded from ratings, fame, rankings, and public output; includes 3 confirmed mismatches |
 | Canonical alternative classifications completed | 110 | All other records remain pending unless individually evidenced |
 
@@ -63,7 +63,7 @@ The earlier 3,468 / 2,651 / 349 narrative is not a reproducible current populati
 | Brands without a configured mapping | 43 |
 | Truncated cache filename collisions | 6, affecting multiple target IDs |
 
-Only 530 target matches are exact or exact after removing a brand prefix. The remaining 1,812 target matches use substring rules and are not sufficient proof of identity. Among the 453 stored rating snapshots, 193 have exact-method identity matches and 260 are associated with fuzzy match paths; 119 of the fuzzy group have token overlap below 0.5 and require priority review. Twenty-four fuzzy snapshots have now undergone individual official-source review: 3 were verified and 21 were rejected. Twelve rejected Armaf records are also Priority-0 scope conflicts: 9 bath/body products and 3 multi-product gift sets currently represented as individual fragrance records. The 257 unresolved or rejected fuzzy snapshots remain in the immutable raw collection but are source-specifically excluded from rating intelligence, fame, rankings, and public output.
+Only 530 target matches are exact or exact after removing a brand prefix. The remaining 1,812 target matches use substring rules and are not sufficient proof of identity. Among the 453 stored rating snapshots, 193 have exact-method identity matches and 260 are associated with fuzzy match paths; 119 of the fuzzy group have token overlap below 0.5 and require priority review. Twenty-eight fuzzy snapshots have now undergone individual official-source review: 7 were verified and 21 were rejected. Twelve rejected Armaf records are also Priority-0 scope conflicts: 9 bath/body products and 3 multi-product gift sets currently represented as individual fragrance records. The 253 unresolved or rejected fuzzy snapshots remain in the immutable raw collection but are source-specifically excluded from rating intelligence, fame, rankings, and public output.
 
 The replacement auditor is read-only. It no longer mutates `data/ratings/snapshots.json` while claiming to audit it.
 
