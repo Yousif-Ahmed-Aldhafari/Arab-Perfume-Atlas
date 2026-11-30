@@ -881,6 +881,86 @@
       "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/gift-sets",
       "secondaryEvidence": "The Ard Al Zaafaran storefront lists Turab Al Dhahab Gift Set in its dedicated Gift Sets collection; the cached Parfumo page identifies the standalone fragrance.",
       "rationale": "This is a multi-product gift set, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-amber-noir-gift-set-1",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/amber-noir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Amber Noir Gift Set",
+      "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
+      "secondaryEvidence": "Orientica's official UK gifting catalog states that this set contains 80 ml Eau de Parfum, 115 ml body mist, 115 ml body lotion, and a 10 ml travel spray; the cached Parfumo page identifies the standalone Amber Noir fragrance.",
+      "rationale": "This is a four-product gift set, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-amber-rouge-body-mist-8oz-236ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/amber-rouge-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Amber Rouge Body Mist",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/collections/body-mist/products/amber-rouge-body-mist-8oz-236ml",
+      "secondaryEvidence": "Orientica's official page specifies concentration Body Mist and size 8 oz / 236 ml; the cached Parfumo page identifies Amber Rouge Eau de Parfum.",
+      "rationale": "This is a body mist product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-nardo-oud-30ml-7-5ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/nardo-oud",
+      "decision": "rejected-match",
+      "canonicalProductName": "Nardo Oud 30ml + 7.5ml",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/products/nardo-oud-30ml-7-5ml",
+      "secondaryEvidence": "Orientica's official page calls this a 30 ml + 7.5 ml gift set; the cached Parfumo page identifies the underlying standalone Nardo Oud fragrance.",
+      "rationale": "This dual-size presentation is a product variant/set and must not remain a separately rated real-world fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-oud-saffron-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/oud-saffron",
+      "decision": "rejected-match",
+      "canonicalProductName": "Oud Saffron Gift Set",
+      "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
+      "secondaryEvidence": "Orientica's official gifting catalog identifies Oud Saffron Premium Gift Set; authorized retailer evidence lists 80 ml Eau de Parfum, 7.5 ml travel spray, atomizer, and bag.",
+      "rationale": "This is a multi-item gift set, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-pack-of-3-royal-bleu-amber-rouge-royal-amber",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/royal-bleu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Pack of 3 (Royal Bleu, Amber Rouge, Royal Amber)",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/products/pack-of-3-royal-bleu-amber-rouge-royal-amber",
+      "secondaryEvidence": "Orientica's official page classifies this as a Gift Set containing three different 30 ml fragrances; the cached Parfumo page identifies only Royal Bleu Eau de Parfum.",
+      "rationale": "This is a three-fragrance assortment, not the standalone Royal Bleu fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-pack-of-3-velvet-gold-amber-rouge-royal-amber",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/velvet-gold",
+      "decision": "rejected-match",
+      "canonicalProductName": "Pack of 3 (Velvet Gold, Amber Rouge, Royal Amber)",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/products/pack-of-3-velvet-gold-amber-rouge-royal-amber",
+      "secondaryEvidence": "Orientica's official page classifies this as a Gift Set containing three different 30 ml fragrances; the cached Parfumo page identifies only Velvet Gold.",
+      "rationale": "This is a three-fragrance assortment, not the standalone Velvet Gold fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-pistache-absolu-30ml-7-5ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/pistache-absolu",
+      "decision": "rejected-match",
+      "canonicalProductName": "Pistache Absolu 30ml + 7.5ml",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/products/pistache-absolu-30ml-7-5ml",
+      "secondaryEvidence": "Orientica's official page calls this a Luxury Collection gift set with 30 ml spray plus 7.5 ml splash; the cached Parfumo page identifies the underlying standalone Pistache Absolu fragrance.",
+      "rationale": "This dual-size presentation is a product variant/set and must not remain a separately rated real-world fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-royal-bleu-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/royal-bleu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Royal Bleu Gift Set",
+      "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
+      "secondaryEvidence": "Orientica's official gifting catalog identifies Royal Bleu Premium Gift Set; catalog evidence shows a full-size bottle, miniature, atomizer, and presentation bag.",
+      "rationale": "This is a multi-item gift set, not the standalone Royal Bleu Eau de Parfum represented by the rating."
     }
   ]
 }
