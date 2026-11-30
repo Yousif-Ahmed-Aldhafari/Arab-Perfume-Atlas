@@ -161,6 +161,46 @@
       "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-milestone-deodorant-stick",
       "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Milestone Eau de Parfum.",
       "rationale": "Official Armaf classifies this product under Bath & Body with concentration Deodorant Stick; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Man Shower Gel",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-man-shower-gel",
+      "secondaryEvidence": "Cached Parfumo page identifies Club de Nuit Intense Man Eau de Toilette.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Shower Gel; it is not the rated perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-woman-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-woman-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Woman All Over Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-woman-all-over-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies Club de Nuit Intense Woman Eau de Parfum.",
+      "rationale": "Official Armaf classifies this item under Bath & Body as an All Over Spray; it is not the rated Eau de Parfum."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-man-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Man Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-man-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies Club de Nuit Man Eau de Toilette.",
+      "rationale": "Official Armaf identifies this product as a Body Spray; it is not the rated Eau de Toilette."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-maleka-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Maleka Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Maleka perfume.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Lotion; it is not the rated perfume."
     }
   ]
 }
