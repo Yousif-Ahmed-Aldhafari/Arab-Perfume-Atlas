@@ -441,6 +441,46 @@
       "officialEvidenceUrl": "https://armaf.com/products/odyssey-mandarin-sky-elixir-gift-set",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mandarin Sky perfume.",
       "rationale": "Official Armaf states that this four-piece Elixir set contains EDP, shower gel, body spray, and shampoo; it is not the standalone Mandarin Sky fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-love-delight-giftset",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/love-delight-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Love Delight Gift Set",
+      "officialEvidenceUrl": "https://amouage.com/products/love-delight-giftset",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Love Delight Eau de Parfum.",
+      "rationale": "Official Amouage states that this gift set contains a 100 ml EDP, 60 ml bath and shower gel, and 60 ml body lotion; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "amouage-purpose-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/purpose-50",
+      "decision": "rejected-match",
+      "canonicalProductName": "Purpose Body Lotion",
+      "officialEvidenceUrl": "https://amouage.com/products/purpose-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Purpose 50 perfume.",
+      "rationale": "Official Amouage identifies this as a 360 ml moisturising body lotion; it is neither a standalone perfume nor the Purpose 50 identity represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-purpose-giftset",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/purpose-50",
+      "decision": "rejected-match",
+      "canonicalProductName": "Purpose Gift Set",
+      "officialEvidenceUrl": "https://amouage.com/collections/giftsets",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Purpose 50 perfume.",
+      "rationale": "Official Amouage lists Purpose Gift Set in its gift-set collection as a separate multi-product retail identity; it is not the standalone Purpose 50 perfume represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-reflection-man-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Reflection_Man",
+      "decision": "rejected-match",
+      "canonicalProductName": "Reflection Man Body Lotion",
+      "officialEvidenceUrl": "https://amouage.com/en-africa/products/reflection-man-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Reflection Man perfume.",
+      "rationale": "Official Amouage identifies this as a 360 ml moisturising body lotion; it is not the standalone Reflection Man fragrance represented by the rating."
     }
   ]
 }
