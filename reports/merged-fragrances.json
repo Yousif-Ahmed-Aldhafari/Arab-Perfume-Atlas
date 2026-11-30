@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:18:02.306Z",
+  "generatedAt": "2026-11-30T15:21:09.495Z",
   "merges": [
     {
       "canonicalId": "lattafa-badee-al-oud-oud-for-glory",
@@ -4115,6 +4115,104 @@
       "evidence": "https://ardalzaafaranshop.com/products/mango-100ml-ithra-dubai-musk",
       "verifiedAt": "2026-11-30",
       "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "armaf-ventana",
+      "mergedIds": [
+        "armaf-ventana-pour-homme"
+      ],
+      "previousNames": [
+        "Ventana",
+        "VENTANA POUR HOMME PARFUM"
+      ],
+      "canonicalName": "Ventana Pour Homme",
+      "evidence": "https://armaf.com/products/ventana-pour-homme",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-badee-al-oud-honor-glory",
+      "mergedIds": [
+        "lattafa-badee-al-oud-honor-and-glory"
+      ],
+      "previousNames": [
+        "Badee Al Oud Honor & Glory",
+        "Badee Al Oud Honor And Glory"
+      ],
+      "canonicalName": "Badee Al Oud Honor & Glory",
+      "evidence": "https://lattafa.com/product/badee-al-oud-honor-and-glory",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-teriaq-intense",
+      "mergedIds": [
+        "lattafa-lattafa-teriaq-intense"
+      ],
+      "previousNames": [
+        "Teriaq Intense",
+        "Lattafa Teriaq Intense"
+      ],
+      "canonicalName": "Teriaq Intense",
+      "evidence": "https://lattafa.com/product/lattafa-teriaq-intense",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-fakhar-black",
+      "mergedIds": [
+        "lattafa-fakhar-lattafa-men"
+      ],
+      "previousNames": [
+        "Fakhar Black",
+        "Fakhar Lattafa Men"
+      ],
+      "canonicalName": "Fakhar Lattafa Men",
+      "evidence": "https://lattafa.com/product/fakhar-lattafa-men",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-ramz-silver",
+      "mergedIds": [
+        "lattafa-ramz-lattafa-silver"
+      ],
+      "previousNames": [
+        "Ramz Silver",
+        "Ramz Lattafa Silver"
+      ],
+      "canonicalName": "Ramz Lattafa Silver",
+      "evidence": "https://lattafa.com/product/ramz-lattafa-silver",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-ameer-al-oud-intense-oud",
+      "mergedIds": [
+        "lattafa-ameer-al-oudh-intense"
+      ],
+      "previousNames": [
+        "Ameer Al Oud Intense Oud",
+        "Ameer Al Oudh Intense"
+      ],
+      "canonicalName": "Ameer Al Oudh Intense",
+      "evidence": "https://lattafa.com/product/ameer-al-oudh-intense",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
+    },
+    {
+      "canonicalId": "lattafa-fakhar-rose",
+      "mergedIds": [
+        "lattafa-fakhar-lattafa-women"
+      ],
+      "previousNames": [
+        "Fakhar Rose",
+        "Fakhar Lattafa Women"
+      ],
+      "canonicalName": "Fakhar Lattafa Women",
+      "evidence": "https://lattafa.com/product/fakhar-lattafa-women",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate records resolve to one official product page and identity"
     }
   ],
   "redirects": {
@@ -4462,7 +4560,14 @@
     "ard-al-zaafaran-pomegranate-100ml-ithra-dubai-musk": "ithra-dubai-pomegranate-100ml-ithra-dubai-musk",
     "ard-al-zaafaran-cotton-candy-100ml-ithra-dubai-musk": "ithra-dubai-cotton-candy-100ml-ithra-dubai-musk",
     "ard-al-zaafaran-pistachio-100ml-ithra-dubai-musk": "ithra-dubai-pistachio-100ml-ithra-dubai-musk",
-    "ard-al-zaafaran-mango-100ml-ithra-dubai-musk": "ithra-dubai-mango-100ml-ithra-dubai-musk"
+    "ard-al-zaafaran-mango-100ml-ithra-dubai-musk": "ithra-dubai-mango-100ml-ithra-dubai-musk",
+    "armaf-ventana-pour-homme": "armaf-ventana",
+    "lattafa-badee-al-oud-honor-and-glory": "lattafa-badee-al-oud-honor-glory",
+    "lattafa-lattafa-teriaq-intense": "lattafa-teriaq-intense",
+    "lattafa-fakhar-lattafa-men": "lattafa-fakhar-black",
+    "lattafa-ramz-lattafa-silver": "lattafa-ramz-silver",
+    "lattafa-ameer-al-oudh-intense": "lattafa-ameer-al-oud-intense-oud",
+    "lattafa-fakhar-lattafa-women": "lattafa-fakhar-rose"
   },
   "rejectedRatings": [
     {

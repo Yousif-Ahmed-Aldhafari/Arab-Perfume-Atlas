@@ -1078,25 +1078,58 @@
   {
     "id": "armaf-ventana",
     "brand": "Armaf",
-    "nameEn": "Ventana",
+    "nameEn": "Ventana Pour Homme",
     "nameAr": "فنتانا",
     "gender": "Men",
     "releaseYear": 2018,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "concentration": "Parfum",
+    "bottleSizesMl": [
+      100
+    ],
+    "descriptionEn": "A bright and invigorating fragrance that embodies effortless freshness. Opening with Bergamot, Grapefruit, Mandarin, Lemon, Red fruit, the heart reveals Geranium, Lavender, Patchouli, Vetiver, resting on a base of Cedar, Precious Woods, Labdanum, Amber.",
+    "descriptionAr": "عطر فينتانا بور أوم بارفان من دار أرماف، رجالي بتركيز Parfum، يبرز بروائح عنبر، برغموت، حمضيات، باتشولي، ضمن العائلة العطرية (حمضي منعش).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Grapefruit",
+        "Lemon",
+        "Geranium",
+        "Vetiver",
+        "Patchouli Base Notes Cedar",
+        "Amber",
+        "Precious Woods UPC 6294015102260"
+      ],
+      "middle": [
+        "Lavender",
+        "Geranium",
+        "Vetiver",
+        "Patchouli Base Notes Cedar",
+        "Amber",
+        "Precious Woods UPC 6294015102260"
+      ],
+      "base": [
+        "Cedar",
+        "Amber",
+        "Precious Woods UPC 6294015102260"
+      ]
     },
     "mainAccords": [
-      "حمضيات وتوابل وأخشاب"
+      "حمضيات وتوابل وأخشاب",
+      "عنبر",
+      "برغموت",
+      "حمضيات",
+      "باتشولي",
+      "لافندر",
+      "خشب الأرز"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "حمضي منعش",
+    "seasons": [
+      "صيف",
+      "ربيع"
+    ],
+    "occasions": [
+      "يومي",
+      "صباحي"
+    ],
     "prices": [
       {
         "amount": null,
@@ -1108,6 +1141,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 45,
+        "min": 45,
+        "max": 45,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://armaf.com/products/ventana-pour-homme",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -1116,9 +1160,11 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://armaf.com/products/ventana-pour-homme",
     "sources": [
-      "https://armaf.com/products/ventana-pour-homme"
+      "https://armaf.com/products/ventana-pour-homme",
+      "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131",
+      "https://tripletraders.com/products/ventana-pour-homme-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz"
     ],
     "similar": [
       {
@@ -1137,7 +1183,18 @@
     "alternativeResearchStatus": "widely-reported",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Ventana Pour Homme",
+    "originalRetailerTitle": "VENTANA POUR HOMME PARFUM",
+    "nameAliases": [
+      "Ventana",
+      "VENTANA POUR HOMME PARFUM"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://armaf.com/products/ventana-pour-homme",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "al-haramain-detour-noir",
@@ -1993,19 +2050,47 @@
     "releaseYear": 2023,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "descriptionEn": "Top: Pineapple Brûlée Heart: Turmeric, Cinnamon, Black Pepper, Benzoin Base: Vanilla, Cashmeran, Sandalwood, Moss",
+    "descriptionAr": "عطر بديع ال عود هونور و غلوري من دار لطافة، يبرز بروائح عود، ضمن العائلة العطرية (شرقي خشبي).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Pineapple Brûlée Heart Turmeric",
+        "Cinnamon",
+        "Black Pepper",
+        "Benzoin Base Vanilla",
+        "Cashmeran",
+        "Sandalwood",
+        "Moss"
+      ],
+      "middle": [
+        "Turmeric",
+        "Cinnamon",
+        "Black Pepper",
+        "Benzoin Base Vanilla",
+        "Cashmeran",
+        "Sandalwood",
+        "Moss"
+      ],
+      "base": [
+        "Vanilla",
+        "Cashmeran",
+        "Sandalwood",
+        "Moss"
+      ]
     },
     "mainAccords": [
-      "أناناس وكريمة وتوابل"
+      "أناناس وكريمة وتوابل",
+      "عود"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "شرقي خشبي",
+    "seasons": [
+      "شتاء",
+      "خريف"
+    ],
+    "occasions": [
+      "مسائي",
+      "مناسبات"
+    ],
     "prices": [
       {
         "amount": null,
@@ -2017,6 +2102,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 134,
+        "min": 134,
+        "max": 134,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/product/badee-al-oud-honor-and-glory/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -2025,9 +2121,11 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://lattafa.com/product/badee-al-oud-honor-and-glory",
     "sources": [
-      "https://lattafa.com/product/badee-al-oud-honor-and-glory/"
+      "https://lattafa.com/product/badee-al-oud-honor-and-glory/",
+      "https://lattafa.com/product/badee-al-oud-honor-and-glory",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
     "alternatives": [],
@@ -2038,7 +2136,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Badee Al Oud Honor & Glory",
+    "originalRetailerTitle": "Badee Al Oud Honor And Glory",
+    "nameAliases": [
+      "Badee Al Oud Honor & Glory",
+      "Badee Al Oud Honor And Glory"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://lattafa.com/product/badee-al-oud-honor-and-glory",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "swiss-arabian-shaghaf-oud",
@@ -2279,20 +2388,23 @@
       100
     ],
     "descriptionEn": "Teriaq Intense Eau de Parfum Spray 100ml by Lattafa This fragrance opens with a bright and spicy blend of bergamot and saffron, offering a vibrant and captivating introduction. The heart is rich and indulgent, featuring the sweet warmth of plum liquor and the spicy depth of cinnamon. As it settles, the base brings a comforting blend of tonka bean, amber, and benzoin, creating a creamy, resinous finish that lingers beautifully. This perfume is perfect for those who love a luxurious, spicy-sweet scent with a warm, sensual base. Top Notes - Bergamot, Saffron Heart Notes - Plum Liquor, Cinnamon Ba",
-    "descriptionAr": null,
+    "descriptionAr": "عطر لاتتافا تيرياق إنتنس من دار لطافة، يبرز بروائح عنبر، زعفران، قرفة، برغموت، ضمن العائلة العطرية (شرقي غورماند).",
     "notes": {
       "top": [
         "Bergamot",
         "Saffron Heart Notes - Plum Liquor",
         "Cinnamon Base Notes - Tonka Bean",
         "Amber",
-        "Benzoin"
+        "Benzoin",
+        "Saffron Middle Notes Plum Liquor",
+        "Cinnamon Base Notes Tonka Bean"
       ],
       "middle": [
         "Plum Liquor",
         "Cinnamon Base Notes - Tonka Bean",
         "Amber",
-        "Benzoin"
+        "Benzoin",
+        "Cinnamon Base Notes Tonka Bean"
       ],
       "base": [
         "Tonka Bean",
@@ -2301,11 +2413,23 @@
       ]
     },
     "mainAccords": [
-      "برقوق وقرفة وعنبر"
+      "برقوق وقرفة وعنبر",
+      "عنبر",
+      "زعفران",
+      "قرفة",
+      "برغموت",
+      "فاكهي",
+      "تونكا"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "شرقي غورماند",
+    "seasons": [
+      "شتاء",
+      "خريف"
+    ],
+    "occasions": [
+      "مسائي",
+      "يومي"
+    ],
     "prices": [
       {
         "amount": null,
@@ -2317,6 +2441,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 184,
+        "min": 184,
+        "max": 184,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/product/lattafa-teriaq-intense/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -2325,10 +2460,12 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://lattafa.com/product/lattafa-teriaq-intense",
     "sources": [
       "https://lattafa.com/product/lattafa-teriaq-intense/",
-      "https://intenseoud.com/products/teriaq-intense-eau-de-parfum-100ml-3-4-oz-by-lattafa-perfume-luxurious-and-spicy-with-warm-sweet-undertones"
+      "https://intenseoud.com/products/teriaq-intense-eau-de-parfum-100ml-3-4-oz-by-lattafa-perfume-luxurious-and-spicy-with-warm-sweet-undertones",
+      "https://lattafa.com/product/lattafa-teriaq-intense",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
     "alternatives": [],
@@ -2339,7 +2476,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Teriaq Intense",
+    "originalRetailerTitle": "Lattafa Teriaq Intense",
+    "nameAliases": [
+      "Teriaq Intense",
+      "Lattafa Teriaq Intense"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://lattafa.com/product/lattafa-teriaq-intense",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-yara-tous",
@@ -4701,25 +4849,50 @@
   {
     "id": "lattafa-fakhar-black",
     "brand": "Lattafa",
-    "nameEn": "Fakhar Black",
+    "nameEn": "Fakhar Lattafa Men",
     "nameAr": "فخر بلاك",
     "gender": "Men",
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "descriptionEn": "Top: Bergamot, Orris, Marine Heart: Violet, Amber Base: Oak Moss, Patchouli",
+    "descriptionAr": "عطر فخر لاتتافا للرجال من دار لطافة، يبرز بروائح عنبر، برغموت، باتشولي، منعش، ضمن العائلة العطرية (حمضي منعش).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Bergamot",
+        "Orris",
+        "Marine Heart Violet",
+        "Amber Base Oak Moss",
+        "Patchouli"
+      ],
+      "middle": [
+        "Violet",
+        "Amber Base Oak Moss",
+        "Patchouli"
+      ],
+      "base": [
+        "Oak Moss",
+        "Patchouli"
+      ]
     },
     "mainAccords": [
-      "تفاح ومريمية وأخشاب"
+      "تفاح ومريمية وأخشاب",
+      "عنبر",
+      "برغموت",
+      "باتشولي",
+      "منعش",
+      "بنفسج",
+      "سوسن"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "حمضي منعش",
+    "seasons": [
+      "صيف",
+      "ربيع"
+    ],
+    "occasions": [
+      "يومي",
+      "صباحي"
+    ],
     "prices": [
       {
         "amount": null,
@@ -4731,6 +4904,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 84,
+        "min": 84,
+        "max": 84,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/product/fakhar-lattafa-men/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -4739,9 +4923,11 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://lattafa.com/product/fakhar-lattafa-men",
     "sources": [
-      "https://lattafa.com/product/fakhar-lattafa-men/"
+      "https://lattafa.com/product/fakhar-lattafa-men/",
+      "https://lattafa.com/product/fakhar-lattafa-men",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [
       {
@@ -4760,30 +4946,67 @@
     "alternativeResearchStatus": "widely-reported",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Fakhar Lattafa Men",
+    "originalRetailerTitle": "Fakhar Lattafa Men",
+    "nameAliases": [
+      "Fakhar Black",
+      "Fakhar Lattafa Men"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://lattafa.com/product/fakhar-lattafa-men",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-ramz-silver",
     "brand": "Lattafa",
-    "nameEn": "Ramz Silver",
+    "nameEn": "Ramz Lattafa Silver",
     "nameAr": "رمز سيلفر",
     "gender": "Men",
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "descriptionEn": "Top: Lavender, Mint, Bergamot, Pear Heart: Sage, Cardamom Base: Vanilla, Amber Patchouli Musk",
+    "descriptionAr": "عطر رمز لاتتافا فضي من دار لطافة، للجنسين، يبرز بروائح فانيليا، عنبر، مسك، برغموت، ضمن العائلة العطرية (شرقي غورماند).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Lavender",
+        "Mint",
+        "Bergamot",
+        "Pear Heart Sage",
+        "Cardamom Base Vanilla",
+        "Amber Patchouli Musk"
+      ],
+      "middle": [
+        "Sage",
+        "Cardamom Base Vanilla",
+        "Amber Patchouli Musk"
+      ],
+      "base": [
+        "Vanilla",
+        "Amber Patchouli Musk"
+      ]
     },
     "mainAccords": [
-      "كمثرى وفانيليا"
+      "كمثرى وفانيليا",
+      "فانيليا",
+      "عنبر",
+      "مسك",
+      "برغموت",
+      "باتشولي",
+      "لافندر"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "شرقي غورماند",
+    "seasons": [
+      "شتاء",
+      "خريف"
+    ],
+    "occasions": [
+      "مسائي",
+      "يومي"
+    ],
     "prices": [
       {
         "amount": null,
@@ -4795,6 +5018,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 64,
+        "min": 64,
+        "max": 64,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/product/ramz-lattafa-silver/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -4803,9 +5037,11 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://lattafa.com/product/ramz-lattafa-silver",
     "sources": [
-      "https://lattafa.com/product/ramz-lattafa-silver/"
+      "https://lattafa.com/product/ramz-lattafa-silver/",
+      "https://lattafa.com/product/ramz-lattafa-silver",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [
       {
@@ -4824,7 +5060,18 @@
     "alternativeResearchStatus": "widely-reported",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Ramz Lattafa Silver",
+    "originalRetailerTitle": "Ramz Lattafa Silver",
+    "nameAliases": [
+      "Ramz Silver",
+      "Ramz Lattafa Silver"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://lattafa.com/product/ramz-lattafa-silver",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-eternal-oud",
@@ -6388,25 +6635,54 @@
   {
     "id": "lattafa-ameer-al-oud-intense-oud",
     "brand": "Lattafa",
-    "nameEn": "Ameer Al Oud Intense Oud",
+    "nameEn": "Ameer Al Oudh Intense",
     "nameAr": "أمير العود إنتنس عود",
     "gender": "Unisex",
-    "releaseYear": null,
+    "releaseYear": 2010,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "descriptionEn": "Top: Saffron, Nutmeg Heart: Geranium, Woody Notes, Labdanum Base: Oud, Vanilla, Leather",
+    "descriptionAr": "عطر أمير ال عود إنتنس من دار لطافة، نسائي، يبرز بروائح عود، ضمن العائلة العطرية (شرقي خشبي).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Saffron",
+        "Nutmeg Heart Geranium",
+        "Woody Notes",
+        "Labdanum Base Oud",
+        "Vanilla",
+        "Leather"
+      ],
+      "middle": [
+        "Geranium",
+        "Woody Notes",
+        "Labdanum Base Oud",
+        "Vanilla",
+        "Leather"
+      ],
+      "base": [
+        "Oud",
+        "Vanilla",
+        "Leather"
+      ]
     },
     "mainAccords": [
-      "أخشاب مدخنة وفانيليا"
+      "أخشاب مدخنة وفانيليا",
+      "عود",
+      "فانيليا",
+      "زعفران",
+      "جلد",
+      "أخشاب",
+      "توابل"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "شرقي خشبي",
+    "seasons": [
+      "شتاء",
+      "خريف"
+    ],
+    "occasions": [
+      "مسائي",
+      "مناسبات"
+    ],
     "prices": [
       {
         "amount": null,
@@ -6418,6 +6694,28 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 64,
+        "min": 64,
+        "max": 64,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 64,
+        "min": 64,
+        "max": 64,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/ameer-al-oudh-intense",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -6426,9 +6724,12 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://lattafa.com/product/ameer-al-oudh-intense",
     "sources": [
-      "https://lattafa.com/product/ameer-al-oudh-intense/"
+      "https://lattafa.com/product/ameer-al-oudh-intense/",
+      "https://lattafa.com/product/ameer-al-oudh-intense",
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/ameer-al-oudh-intense"
     ],
     "similar": [
       {
@@ -6447,30 +6748,63 @@
     "alternativeResearchStatus": "widely-reported",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Ameer Al Oudh Intense",
+    "originalRetailerTitle": "Ameer Al Oudh Intense",
+    "nameAliases": [
+      "Ameer Al Oud Intense Oud",
+      "Ameer Al Oudh Intense"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://lattafa.com/product/ameer-al-oudh-intense",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-fakhar-rose",
     "brand": "Lattafa",
-    "nameEn": "Fakhar Rose",
+    "nameEn": "Fakhar Lattafa Women",
     "nameAr": "فخر روز",
     "gender": "Women",
-    "releaseYear": null,
+    "releaseYear": 2017,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "descriptionEn": "Top: Orange Blossom Heart: Tuberose , Jasmine Base: Vetiver , Patchouli",
+    "descriptionAr": "عطر فخر لاتتافا للنساء من دار لطافة، رجالي، يبرز بروائح حمضيات، باتشولي، ياسمين، زهور، ضمن العائلة العطرية (حمضي منعش).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Orange Blossom Heart Tuberose",
+        "Jasmine Base Vetiver",
+        "Patchouli"
+      ],
+      "middle": [
+        "Tuberose",
+        "Jasmine Base Vetiver",
+        "Patchouli"
+      ],
+      "base": [
+        "Vetiver",
+        "Patchouli"
+      ]
     },
     "mainAccords": [
-      "زهور بيضاء وفانيليا"
+      "زهور بيضاء وفانيليا",
+      "حمضيات",
+      "باتشولي",
+      "ياسمين",
+      "زهور",
+      "فيتيفر"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "حمضي منعش",
+    "seasons": [
+      "صيف",
+      "ربيع"
+    ],
+    "occasions": [
+      "يومي",
+      "صباحي"
+    ],
     "prices": [
       {
         "amount": null,
@@ -6482,6 +6816,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 84,
+        "min": 84,
+        "max": 84,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/product/fakhar-lattafa-women/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -6490,9 +6835,11 @@
       "licenseStatus": "official-source-reuse-unverified",
       "verified": true
     },
-    "officialUrl": null,
+    "officialUrl": "https://lattafa.com/product/fakhar-lattafa-women",
     "sources": [
-      "https://lattafa.com/product/fakhar-lattafa-women/"
+      "https://lattafa.com/product/fakhar-lattafa-women/",
+      "https://lattafa.com/product/fakhar-lattafa-women",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [
       {
@@ -6511,7 +6858,18 @@
     "alternativeResearchStatus": "widely-reported",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Fakhar Lattafa Women",
+    "originalRetailerTitle": "Fakhar Lattafa Women",
+    "nameAliases": [
+      "Fakhar Rose",
+      "Fakhar Lattafa Women"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-official-url-duplicate",
+      "sourceUrl": "https://lattafa.com/product/fakhar-lattafa-women",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "ibraq-spanish-tobacco",
@@ -11901,171 +12259,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-fakhar-lattafa-men",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Fakhar Lattafa Men",
-    "nameAr": "فخر لاتتافا للرجال",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Bergamot, Orris, Marine Heart: Violet, Amber Base: Oak Moss, Patchouli",
-    "descriptionAr": "عطر فخر لاتتافا للرجال من دار لطافة، يبرز بروائح عنبر، برغموت، باتشولي، منعش، ضمن العائلة العطرية (حمضي منعش).",
-    "notes": {
-      "top": [
-        "Bergamot",
-        "Orris",
-        "Marine Heart Violet",
-        "Amber Base Oak Moss",
-        "Patchouli"
-      ],
-      "middle": [
-        "Violet",
-        "Amber Base Oak Moss",
-        "Patchouli"
-      ],
-      "base": [
-        "Oak Moss",
-        "Patchouli"
-      ]
-    },
-    "mainAccords": [
-      "عنبر",
-      "برغموت",
-      "باتشولي",
-      "منعش",
-      "بنفسج",
-      "سوسن"
-    ],
-    "family": "حمضي منعش",
-    "seasons": [
-      "صيف",
-      "ربيع"
-    ],
-    "occasions": [
-      "يومي",
-      "صباحي"
-    ],
-    "prices": [
-      {
-        "amount": 84,
-        "min": 84,
-        "max": 84,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/fakhar-lattafa-men/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/2-11.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/fakhar-lattafa-men/",
-    "sources": [
-      "https://lattafa.com/product/fakhar-lattafa-men/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-ramz-lattafa-silver",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Ramz Lattafa Silver",
-    "nameAr": "رمز لاتتافا فضي",
-    "gender": "Unisex",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Lavender, Mint, Bergamot, Pear Heart: Sage, Cardamom Base: Vanilla, Amber Patchouli Musk",
-    "descriptionAr": "عطر رمز لاتتافا فضي من دار لطافة، للجنسين، يبرز بروائح فانيليا، عنبر، مسك، برغموت، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Lavender",
-        "Mint",
-        "Bergamot",
-        "Pear Heart Sage",
-        "Cardamom Base Vanilla",
-        "Amber Patchouli Musk"
-      ],
-      "middle": [
-        "Sage",
-        "Cardamom Base Vanilla",
-        "Amber Patchouli Musk"
-      ],
-      "base": [
-        "Vanilla",
-        "Amber Patchouli Musk"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "عنبر",
-      "مسك",
-      "برغموت",
-      "باتشولي",
-      "لافندر"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 64,
-        "min": 64,
-        "max": 64,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/ramz-lattafa-silver/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/3-92.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/ramz-lattafa-silver/",
-    "sources": [
-      "https://lattafa.com/product/ramz-lattafa-silver/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-musamam",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -14003,85 +14196,6 @@
     "notesMode": "pyramid",
     "nameArOrigin": "transliterated-from-en",
     "classificationOrigin": "derived-from-accords",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-fakhar-lattafa-women",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Fakhar Lattafa Women",
-    "nameAr": "فخر لاتتافا للنساء",
-    "gender": "Men",
-    "releaseYear": 2017,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Orange Blossom Heart: Tuberose , Jasmine Base: Vetiver , Patchouli",
-    "descriptionAr": "عطر فخر لاتتافا للنساء من دار لطافة، رجالي، يبرز بروائح حمضيات، باتشولي، ياسمين، زهور، ضمن العائلة العطرية (حمضي منعش).",
-    "notes": {
-      "top": [
-        "Orange Blossom Heart Tuberose",
-        "Jasmine Base Vetiver",
-        "Patchouli"
-      ],
-      "middle": [
-        "Tuberose",
-        "Jasmine Base Vetiver",
-        "Patchouli"
-      ],
-      "base": [
-        "Vetiver",
-        "Patchouli"
-      ]
-    },
-    "mainAccords": [
-      "حمضيات",
-      "باتشولي",
-      "ياسمين",
-      "زهور",
-      "فيتيفر"
-    ],
-    "family": "حمضي منعش",
-    "seasons": [
-      "صيف",
-      "ربيع"
-    ],
-    "occasions": [
-      "يومي",
-      "صباحي"
-    ],
-    "prices": [
-      {
-        "amount": 84,
-        "min": 84,
-        "max": 84,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/fakhar-lattafa-women/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/07/Fakhar-Lattafa-Women-01.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/fakhar-lattafa-women/",
-    "sources": [
-      "https://lattafa.com/product/fakhar-lattafa-women/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
     "productCategory": "fragrance"
   },
   {
@@ -244328,112 +244442,6 @@
     }
   },
   {
-    "id": "lattafa-ameer-al-oudh-intense",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Ameer Al Oudh Intense",
-    "nameAr": "أمير ال عود إنتنس",
-    "gender": "Women",
-    "releaseYear": 2010,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Saffron, Nutmeg Heart: Geranium, Woody Notes, Labdanum Base: Oud, Vanilla, Leather",
-    "descriptionAr": "عطر أمير ال عود إنتنس من دار لطافة، نسائي، يبرز بروائح عود، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [
-        "Saffron",
-        "Nutmeg Heart Geranium",
-        "Woody Notes",
-        "Labdanum Base Oud",
-        "Vanilla",
-        "Leather"
-      ],
-      "middle": [
-        "Geranium",
-        "Woody Notes",
-        "Labdanum Base Oud",
-        "Vanilla",
-        "Leather"
-      ],
-      "base": [
-        "Oud",
-        "Vanilla",
-        "Leather"
-      ]
-    },
-    "mainAccords": [
-      "عود",
-      "فانيليا",
-      "زعفران",
-      "جلد",
-      "أخشاب",
-      "توابل"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 64,
-        "min": 64,
-        "max": 64,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
-        "verifiedAt": "2026-11-29"
-      },
-      {
-        "amount": 64,
-        "min": 64,
-        "max": 64,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/ameer-al-oudh-intense",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/04/Ameer-Al-Oudh-%E2%80%93-Intense-01.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
-    "sources": [
-      "https://lattafa.com/product/ameer-al-oudh-intense/",
-      "https://lattafa.com/product-sitemap.xml",
-      "https://lattafa.com/products/ameer-al-oudh-intense"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance",
-    "nameAliases": [
-      "Ameer Al Oudh &#8211; Intense"
-    ],
-    "identityVerification": {
-      "status": "verified-merged-duplicate",
-      "sourceUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
     "id": "lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af-d9-85-d9-83-d8-ab-d9-81-d8",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -257757,91 +257765,6 @@
     }
   },
   {
-    "id": "lattafa-badee-al-oud-honor-and-glory",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Badee Al Oud Honor And Glory",
-    "nameAr": "بديع ال عود هونور و غلوري",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Pineapple Brûlée Heart: Turmeric, Cinnamon, Black Pepper, Benzoin Base: Vanilla, Cashmeran, Sandalwood, Moss",
-    "descriptionAr": "عطر بديع ال عود هونور و غلوري من دار لطافة، يبرز بروائح عود، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [
-        "Pineapple Brûlée Heart Turmeric",
-        "Cinnamon",
-        "Black Pepper",
-        "Benzoin Base Vanilla",
-        "Cashmeran",
-        "Sandalwood",
-        "Moss"
-      ],
-      "middle": [
-        "Turmeric",
-        "Cinnamon",
-        "Black Pepper",
-        "Benzoin Base Vanilla",
-        "Cashmeran",
-        "Sandalwood",
-        "Moss"
-      ],
-      "base": [
-        "Vanilla",
-        "Cashmeran",
-        "Sandalwood",
-        "Moss"
-      ]
-    },
-    "mainAccords": [
-      "عود"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 134,
-        "min": 134,
-        "max": 134,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/badee-al-oud-honor-and-glory/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/3-120.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/badee-al-oud-honor-and-glory/",
-    "sources": [
-      "https://lattafa.com/product/badee-al-oud-honor-and-glory/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-d9-87-d9-8a-d8-a7",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -265217,8 +265140,7 @@
     "officialUrl": "https://lattafa.com/product/kingdom-women/",
     "sources": [
       "https://lattafa.com/product/kingdom-women/",
-      "https://lattafa.com/product-sitemap.xml",
-      "https://lattafa.com/product/kingdom-men/"
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
     "alternatives": [],
@@ -265228,7 +265150,12 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "identityVerification": {
+      "status": "verified-distinct-corrected-source",
+      "sourceUrl": "https://lattafa.com/product/kingdom-women/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-al-nashama-caprice",
@@ -266111,90 +266038,6 @@
     "officialUrl": "https://lattafa.com/product/badee-al-oud-noble-blush/",
     "sources": [
       "https://lattafa.com/product/badee-al-oud-noble-blush/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-lattafa-teriaq-intense",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Lattafa Teriaq Intense",
-    "nameAr": "لاتتافا تيرياق إنتنس",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Bergamot, Saffron Middle Notes: Plum Liquor, Cinnamon Base Notes: Tonka Bean, Amber, Benzoin",
-    "descriptionAr": "عطر لاتتافا تيرياق إنتنس من دار لطافة، يبرز بروائح عنبر، زعفران، قرفة، برغموت، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Bergamot",
-        "Saffron Middle Notes Plum Liquor",
-        "Cinnamon Base Notes Tonka Bean",
-        "Amber",
-        "Benzoin"
-      ],
-      "middle": [
-        "Plum Liquor",
-        "Cinnamon Base Notes Tonka Bean",
-        "Amber",
-        "Benzoin"
-      ],
-      "base": [
-        "Tonka Bean",
-        "Amber",
-        "Benzoin"
-      ]
-    },
-    "mainAccords": [
-      "عنبر",
-      "زعفران",
-      "قرفة",
-      "برغموت",
-      "فاكهي",
-      "تونكا"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 184,
-        "min": 184,
-        "max": 184,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/lattafa-teriaq-intense/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/11/WhatsApp-Image-2024-11-18-at-11.25.59.jpeg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/lattafa-teriaq-intense/",
-    "sources": [
-      "https://lattafa.com/product/lattafa-teriaq-intense/",
       "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
@@ -301840,97 +301683,6 @@
     "dataTier": "sitemap-acquired",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "armaf-ventana-pour-homme",
-    "brand": "Armaf",
-    "brandId": "armaf",
-    "countryCode": "AE",
-    "nameEn": "VENTANA POUR HOMME PARFUM",
-    "nameAr": "فينتانا بور أوم بارفان",
-    "gender": "Men",
-    "releaseYear": null,
-    "concentration": "Parfum",
-    "bottleSizesMl": [
-      100
-    ],
-    "descriptionEn": "A bright and invigorating fragrance that embodies effortless freshness. Opening with Bergamot, Grapefruit, Mandarin, Lemon, Red fruit, the heart reveals Geranium, Lavender, Patchouli, Vetiver, resting on a base of Cedar, Precious Woods, Labdanum, Amber.",
-    "descriptionAr": "عطر فينتانا بور أوم بارفان من دار أرماف، رجالي بتركيز Parfum، يبرز بروائح عنبر، برغموت، حمضيات، باتشولي، ضمن العائلة العطرية (حمضي منعش).",
-    "notes": {
-      "top": [
-        "Grapefruit",
-        "Lemon",
-        "Geranium",
-        "Vetiver",
-        "Patchouli Base Notes Cedar",
-        "Amber",
-        "Precious Woods UPC 6294015102260"
-      ],
-      "middle": [
-        "Lavender",
-        "Geranium",
-        "Vetiver",
-        "Patchouli Base Notes Cedar",
-        "Amber",
-        "Precious Woods UPC 6294015102260"
-      ],
-      "base": [
-        "Cedar",
-        "Amber",
-        "Precious Woods UPC 6294015102260"
-      ]
-    },
-    "mainAccords": [
-      "عنبر",
-      "برغموت",
-      "حمضيات",
-      "باتشولي",
-      "لافندر",
-      "خشب الأرز"
-    ],
-    "family": "حمضي منعش",
-    "seasons": [
-      "صيف",
-      "ربيع"
-    ],
-    "occasions": [
-      "يومي",
-      "صباحي"
-    ],
-    "prices": [
-      {
-        "amount": 45,
-        "min": 45,
-        "max": 45,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://armaf.com/products/ventana-pour-homme",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://cdn.shopify.com/s/files/1/0875/1513/6299/files/VENTANAPOURHOMME-100ML_ARMAFSERIES_FIF_0276143c-8c72-44a0-acb5-34241f49b0c4.jpg?v=1739111262",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://armaf.com/products/ventana-pour-homme",
-    "sources": [
-      "https://armaf.com/products/ventana-pour-homme",
-      "https://armaf.com/sitemap_products_1.xml?from=9284842357035&to=15541156217131",
-      "https://tripletraders.com/products/ventana-pour-homme-eau-de-parfum-by-armaf-100-ml-3-4-fl-oz"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
     "productCategory": "fragrance"

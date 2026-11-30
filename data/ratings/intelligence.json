@@ -1,6 +1,6 @@
 {
   "methodologyVersion": "atlas-intel-v1.0",
-  "generatedAt": "2026-11-30T15:17:25.702Z",
+  "generatedAt": "2026-11-30T15:20:17.488Z",
   "populationMeanC": 3.702,
   "voteThresholdM": 25,
   "items": {
@@ -4756,8 +4756,8 @@
         }
       ]
     },
-    "lattafa-fakhar-lattafa-men": {
-      "fragranceId": "lattafa-fakhar-lattafa-men",
+    "lattafa-fakhar-black": {
+      "fragranceId": "lattafa-fakhar-black",
       "methodologyVersion": "atlas-intel-v1.0",
       "populationMeanC": 3.702,
       "voteThresholdM": 25,
@@ -4792,8 +4792,8 @@
         }
       ]
     },
-    "lattafa-ramz-lattafa-silver": {
-      "fragranceId": "lattafa-ramz-lattafa-silver",
+    "lattafa-ramz-silver": {
+      "fragranceId": "lattafa-ramz-silver",
       "methodologyVersion": "atlas-intel-v1.0",
       "populationMeanC": 3.702,
       "voteThresholdM": 25,
@@ -5656,8 +5656,8 @@
         }
       ]
     },
-    "lattafa-fakhar-lattafa-women": {
-      "fragranceId": "lattafa-fakhar-lattafa-women",
+    "lattafa-fakhar-rose": {
+      "fragranceId": "lattafa-fakhar-rose",
       "methodologyVersion": "atlas-intel-v1.0",
       "populationMeanC": 3.702,
       "voteThresholdM": 25,

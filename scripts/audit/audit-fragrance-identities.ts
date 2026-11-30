@@ -36,6 +36,10 @@ function normalizeUrl(value: string): string {
   }
 }
 
+function isProductSpecificSource(url: string): boolean {
+  return !/(?:sitemap|\/collections?(?:\/|$)|\/product-category\/|\/category\/)/i.test(url);
+}
+
 function decodeHtml(value: string): string {
   return value.replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
     .replace(/&#x([\da-f]+);/gi, (_, n: string) => String.fromCodePoint(Number.parseInt(n, 16)))
@@ -87,7 +91,7 @@ async function main() {
   for (const f of fragrances) {
     for (const raw of new Set([f.officialUrl, ...f.sources].filter((x): x is string => Boolean(x)))) {
       const url = normalizeUrl(raw);
-      if (!/^https?:/.test(url) || /sitemap[^/]*\.xml/i.test(url)) continue;
+      if (!/^https?:/.test(url) || !isProductSpecificSource(url)) continue;
       const group = sourceGroups.get(url) ?? [];
       group.push(f); sourceGroups.set(url, group);
     }
