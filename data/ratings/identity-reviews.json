@@ -1241,6 +1241,66 @@
       "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-34766",
       "secondaryEvidence": "Armaf and Parfumo both identify Odyssey Tyrant and share grapefruit/citrus, pepper/lavender/geranium/elemi, and vetiver/cedar/woody/ambroxan notes.",
       "rationale": "The trailing 34766 is Armaf's storefront identifier; brand, fragrance name, concentration, gender, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "al-wataniah-kayaan-terra",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Wataniah/kayaan-terra-terra",
+      "decision": "verified-match",
+      "canonicalProductName": "Kayaan Terra",
+      "officialEvidenceUrl": "https://www.alwataniah.com/products/kayaan-terra",
+      "secondaryEvidence": "Al Wataniah and Parfumo both identify Kayaan Terra and share the incense/leather, myrrh/patchouli, and cedarwood/davana note pyramid.",
+      "rationale": "Brand, full fragrance name, Eternal collection identity, and complete note pyramid agree; the repeated Terra token in the source slug does not represent a different edition."
+    },
+    {
+      "fragranceId": "orientica-fleur-de-orientica",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/fleur-de-orientica",
+      "decision": "verified-match",
+      "canonicalProductName": "Fleur de Orientica",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/products/fleur-de-orientica",
+      "secondaryEvidence": "Orientica's official Fleur page calls the composition Fleur de Orientica and matches Parfumo's water blossom/bergamot/tangerine, white peach/fruit tea, and white rose/musk/tonka pyramid.",
+      "rationale": "Brand, full fragrance identity, 90 ml Eau de Parfum format, and complete note pyramid agree; the official storefront shortens the display heading to Fleur."
+    },
+    {
+      "fragranceId": "swiss-arabian-rakaan-2",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/Rakaan_Eau_de_Parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Rakaan Eau de Parfum",
+      "officialEvidenceUrl": "https://us.swissarabian.com/products/rakaan-2",
+      "secondaryEvidence": "Swiss Arabian and Parfumo both identify the men's Rakaan Eau de Parfum and share grapefruit/lime, lotus, and cedarwood/sandalwood/oud/amber notes.",
+      "rationale": "Brand, fragrance name, Eau de Parfum format, gender, 50 ml size, and complete note pyramid agree; the storefront's trailing 2 is only a route identifier."
+    },
+    {
+      "fragranceId": "swiss-arabian-vanilla-01",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/vanilla-01",
+      "decision": "rejected-match",
+      "canonicalProductName": "Vanilla 01",
+      "officialEvidenceUrl": "https://swissarabian.com/collections/heritage/products/vanilla-01",
+      "secondaryEvidence": "The acquisition-time Parfumo cache identifies a 2010 unisex Vanilla 01 with bergamot/petitgrain, aquatic notes/black pepper, and cedarwood/vetiver, while Swiss Arabian's current Heritage Collection product is a 2025 feminine Honorine Blanc composition with coconut/florals/cappuccino/caramel and a vanilla-tonka base.",
+      "rationale": "The shared brand/name and reused source URL conceal distinct historical and current compositions. The canonical record itself merges the 2010 year and notes with the 2025 official description, image, and URL, so the historical rating must remain quarantined until the identities are split."
+    },
+    {
+      "fragranceId": "swiss-arabian-jasmine-and-vanilla",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/vanilla-01",
+      "decision": "rejected-match",
+      "canonicalProductName": "Jasmine and Vanilla",
+      "officialEvidenceUrl": "https://swissarabian.com/products/jasmine-and-vanilla",
+      "secondaryEvidence": "The acquisition-time Parfumo cache labels the source page Vanilla 01 (2011), while Swiss Arabian's official product is named Jasmine and Vanilla; a second raw snapshot also maps the same normalized source URL to another canonical Vanilla 01 record.",
+      "rationale": "The source name does not match Jasmine and Vanilla, and retaining this mapping would double-count a reused Parfumo URL across distinct Swiss Arabian products."
+    },
+    {
+      "fragranceId": "yas-perfumes-huboob",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Yas_Perfumes/Huboob_Yas",
+      "decision": "rejected-match",
+      "canonicalProductName": "Huboob",
+      "officialEvidenceUrl": "https://yasperfumes.com/products/huboob",
+      "secondaryEvidence": "The current official Huboob is a 100 ml perfume described around sandalwood, jasmine, vanilla, and iris, while the acquisition-time Parfumo cache presents a synthetic-citrusy pyramid of bergamot/mandarin/nutmeg, Petalia/musk/Taif rose/cashmere, and bakhoor plus an unidentified note.",
+      "rationale": "The shared brand and root name are insufficient because the documented scent structures conflict materially and the cached page has since changed again; treat the rating as an unresolved historical edition or volatile source identity rather than attaching it to the current canonical product."
     }
   ]
 }
