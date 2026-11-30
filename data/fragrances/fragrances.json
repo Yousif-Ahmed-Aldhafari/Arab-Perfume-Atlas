@@ -23017,11 +23017,11 @@
     "brand": "Ajmal",
     "brandId": "ajmal",
     "countryCode": "AE",
-    "nameEn": "Ajmal Amber Santal Eau De Perfume 100ml Long Lasting Scent Spray Perfume Gift For Men Women Made In Dubai",
+    "nameEn": "Amber Santal",
     "nameAr": "اجمال عنبر سانتال أو دو عطر 100مل لونغ لاستينغ سسينت سبراي عطر هدية لـ للرجال للنساء مادي ين دبي",
-    "gender": "Men",
+    "gender": "Unisex",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Eau de Parfum",
     "bottleSizesMl": [
       100
     ],
@@ -23063,7 +23063,17 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Amber Santal",
+    "originalRetailerTitle": "Ajmal Amber Santal Eau De Perfume 100ml Long Lasting Scent Spray Perfume Gift For Men Women Made In Dubai",
+    "nameAliases": [
+      "Ajmal Amber Santal Eau De Perfume 100ml Long Lasting Scent Spray Perfume Gift For Men Women Made In Dubai"
+    ],
+    "nameVerification": {
+      "status": "verified-official",
+      "sourceUrl": "https://en-ae.ajmal.com/ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-men-women-made-in-dubai",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "ajmal-cashmere-musc-edp",
@@ -385409,11 +385419,11 @@
     "brand": "Ajmal",
     "brandId": "ajmal",
     "countryCode": "AE",
-    "nameEn": "Ajmal Evoke Silver Edition Her Edp 75ml Long Lasting Scent Spray Citrus Perfume Gift For Women Made In Dubai",
+    "nameEn": "Evoke Silver Edition Her",
     "nameAr": "اجمال يفوكي فضي إصدار هير يدب 75مل لونغ لاستينغ سسينت سبراي سيتروس عطر هدية لـ للنساء مادي ين دبي",
     "gender": "Women",
     "releaseYear": null,
-    "concentration": "EDP",
+    "concentration": "Eau de Parfum",
     "bottleSizesMl": [
       75
     ],
@@ -385456,7 +385466,17 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Evoke Silver Edition Her",
+    "originalRetailerTitle": "Ajmal Evoke Silver Edition Her Edp 75ml Long Lasting Scent Spray Citrus Perfume Gift For Women Made In Dubai",
+    "nameAliases": [
+      "Ajmal Evoke Silver Edition Her Edp 75ml Long Lasting Scent Spray Citrus Perfume Gift For Women Made In Dubai"
+    ],
+    "nameVerification": {
+      "status": "verified-official",
+      "sourceUrl": "https://en-ae.ajmal.com/ajmal-evoke-silver-edition-her-edp-75ml-long-lasting-scent-spray-citrus-perfume-gift-for-women-made-in-dubai",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "ajmal-aurum-french-edp-75ml",
@@ -386148,11 +386168,11 @@
     "brand": "Ajmal",
     "brandId": "ajmal",
     "countryCode": "AE",
-    "nameEn": "Ajmal Patchouli Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+    "nameEn": "Patchouli Wood",
     "nameAr": "اجمال باتتشاولي خشب يدب 100مل لونغ لاستينغ سسينت سبراي وودي عطر هدية لـ للرجال و للنساء مادي ين دبي",
-    "gender": "Men",
+    "gender": "Unisex",
     "releaseYear": null,
-    "concentration": "EDP",
+    "concentration": "Eau de Parfum",
     "bottleSizesMl": [
       100
     ],
@@ -386196,18 +386216,28 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Patchouli Wood",
+    "originalRetailerTitle": "Ajmal Patchouli Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+    "nameAliases": [
+      "Ajmal Patchouli Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai"
+    ],
+    "nameVerification": {
+      "status": "verified-official",
+      "sourceUrl": "https://en-ae.ajmal.com/ajmal-patchouli-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-women-made-in-dubai",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "ajmal-ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-",
     "brand": "Ajmal",
     "brandId": "ajmal",
     "countryCode": "AE",
-    "nameEn": "Ajmal Rose Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+    "nameEn": "Rose Wood",
     "nameAr": "اجمال ورد خشب يدب 100مل لونغ لاستينغ سسينت سبراي وودي عطر هدية لـ للرجال و للنساء مادي ين دبي",
-    "gender": "Men",
+    "gender": "Unisex",
     "releaseYear": null,
-    "concentration": "EDP",
+    "concentration": "Eau de Parfum",
     "bottleSizesMl": [
       100
     ],
@@ -386251,18 +386281,28 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Rose Wood",
+    "originalRetailerTitle": "Ajmal Rose Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+    "nameAliases": [
+      "Ajmal Rose Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai"
+    ],
+    "nameVerification": {
+      "status": "verified-official",
+      "sourceUrl": "https://en-ae.ajmal.com/ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-women-made-in-dubai",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "ajmal-ajmal-hatkora-wood-eau-de-perfume-100ml-long-lasting-scent-spray-gift-for-man-and-",
     "brand": "Ajmal",
     "brandId": "ajmal",
     "countryCode": "AE",
-    "nameEn": "Ajmal Hatkora Wood Eau De Perfume 100ml Long Lasting Scent Spray Gift For Man And Women Made In Dubai",
+    "nameEn": "Hatkora Wood",
     "nameAr": "اجمال هاتكورا خشب أو دو عطر 100مل لونغ لاستينغ سسينت سبراي هدية لـ للرجال و للنساء مادي ين دبي",
-    "gender": "Men",
+    "gender": "Unisex",
     "releaseYear": null,
-    "concentration": null,
+    "concentration": "Eau de Parfum",
     "bottleSizesMl": [
       100
     ],
@@ -386305,7 +386345,17 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "officialNameEn": "Hatkora Wood",
+    "originalRetailerTitle": "Ajmal Hatkora Wood Eau De Perfume 100ml Long Lasting Scent Spray Gift For Man And Women Made In Dubai",
+    "nameAliases": [
+      "Ajmal Hatkora Wood Eau De Perfume 100ml Long Lasting Scent Spray Gift For Man And Women Made In Dubai"
+    ],
+    "nameVerification": {
+      "status": "verified-official",
+      "sourceUrl": "https://en-ae.ajmal.com/ajmal-hatkora-wood-eau-de-perfume-100ml-long-lasting-scent-spray-gift-for-man-and-women-made-in-dubai",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "ajmal-shiro-for-men",

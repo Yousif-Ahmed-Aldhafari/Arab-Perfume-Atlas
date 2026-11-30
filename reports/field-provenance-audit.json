@@ -1,0 +1,22 @@
+{
+  "generatedAt": "2026-11-30T14:57:58.264Z",
+  "missingApplicableFieldInstances": 58891,
+  "missingByField": {
+    "bottleSizesMl": 5284,
+    "concentration": 6687,
+    "descriptionAr": 1406,
+    "descriptionEn": 1771,
+    "family": 2194,
+    "mainAccords": 2067,
+    "notes": 7227,
+    "occasions": 2194,
+    "officialUrl": 60,
+    "prices": 2110,
+    "releaseYear": 12813,
+    "seasons": 2194,
+    "similar": 12884
+  },
+  "recordsWithoutAnySource": 0,
+  "recordsWithVerifiedArabicOrigin": 395,
+  "recordsWithTransliteratedArabicOrigin": 12599
+}
