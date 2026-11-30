@@ -701,6 +701,46 @@
       "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-deo/",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Maahir perfume.",
       "rationale": "Official Lattafa lists Maahir - Deo in its deodorant category separately from the standalone Maahir perfume; it is a personal-care product, not the rated fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-azure-pour-femme-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Azure Pour Femme Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-azure-pour-femme-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Lotion; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-femme-1",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Femme Woman Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-femme-1",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Spray; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-panache-pour-femme-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Panache Pour Femme Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-panache-pour-femme-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Lotion; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-odyssey-aoud-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Aoud Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-aoud-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the separate Armaf Oud perfume.",
+      "rationale": "Official Armaf classifies Odyssey Aoud Body Spray under Bath & Body with concentration Body Spray; it is neither a standalone perfume nor the Oud identity represented by the rating."
     }
   ]
 }
