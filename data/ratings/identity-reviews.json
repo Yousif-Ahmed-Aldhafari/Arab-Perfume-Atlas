@@ -541,6 +541,46 @@
       "officialEvidenceUrl": "https://swissarabian.com/collections/giftsets-gifts",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Rose 01 Eau de Parfum.",
       "rationale": "Official Swiss Arabian lists Rose 01 EDP + Body Lotion in its gift-set collection as a bundled retail product; it is not the standalone Rose 01 identity represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ana-abiyedh-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/ana-abiyedh-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ana Abiyedh Air Freshener",
+      "officialEvidenceUrl": "https://lattafa.com/product/ana-abiyedh-air-freshener/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ana Abiyedh Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 300 ml air freshener in its home-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-fakhar-lattafa-men-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/fakhar-lattafa-men",
+      "decision": "rejected-match",
+      "canonicalProductName": "Fakhar Lattafa Men Air Freshener",
+      "officialEvidenceUrl": "https://lattafa.com/product/fakhar-lattafa-men-air-freshener/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Fakhar Lattafa Men perfume.",
+      "rationale": "Official Lattafa identifies this as a 300 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ramz-lattafa-silver-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/Ramz_Lattafa_Silver",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ramz Lattafa Silver - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/ramz-lattafa-silver-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ramz Lattafa Silver perfume.",
+      "rationale": "Official Lattafa identifies this as a 200 ml deodorant in its personal-care range; it is not the standalone fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-rouat-al-musk-hair-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/rouat-al-musk-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Rouat Al Musk Hair Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/rouat-al-musk-hair-mist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Rouat Al Musk Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 50 ml hair mist in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
     }
   ]
 }
