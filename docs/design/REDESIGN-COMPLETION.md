@@ -35,7 +35,7 @@
 ## Honest limitations
 
 - Figma integration was unavailable. No Figma file is claimed; the implemented application, tokens, documentation and screenshots are the reviewable deliverables.
-- The environment's system Firefox closes before Playwright can connect, and a compatible WebKit runtime is not installed. Chromium is fully verified; Firefox/WebKit remain environment-blocked rather than reported as passing.
+- Chromium and Firefox both pass the complete functional browser suite. WebKit remains environment-blocked because its bundled MiniBrowser cannot load the host dependency `libavif.so.16`; no WebKit application result is claimed.
 - Short motion recordings were not produced because repository tooling has no stable video encoder. Motion states are covered by browser tests and the live implementation.
 - The JavaScript entry is above Vite's advisory size threshold; see `PERFORMANCE-REPORT.md`.
 
