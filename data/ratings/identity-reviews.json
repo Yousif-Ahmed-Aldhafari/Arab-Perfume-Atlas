@@ -621,6 +621,46 @@
       "officialEvidenceUrl": "https://lattafa.com/product/atheeri-air-freshener-200ml/",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Atheeri perfume.",
       "rationale": "Official Lattafa identifies this as a 200 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-khamrah-qahwa-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/khamrah",
+      "decision": "rejected-match",
+      "canonicalProductName": "Khamrah Qahwa - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/khamrah-qahwa-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Khamrah perfume, not Khamrah Qahwa deodorant.",
+      "rationale": "Official Lattafa identifies this as a 200 ml men's deodorant; it is a personal-care product and a different Khamrah variant from the attached perfume rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/yara-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 200 ml women's deodorant; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-tous-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara Tous - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/yara-tous-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone original Yara Eau de Parfum, not Yara Tous.",
+      "rationale": "Official Lattafa identifies this as a 200 ml women's deodorant in the Yara Tous variant; it is neither a standalone perfume nor the original Yara identity represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-gift-set-maahir-3-pcs-spray-deo-af",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/maahir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Gift Set Maahir - 3 Pcs (Spray - Deo - AF)",
+      "officialEvidenceUrl": "https://lattafa.com/product/gift-set-maahir-3-pcs-spray-deo-af/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Maahir perfume.",
+      "rationale": "Official Lattafa states that this set contains 100 ml Eau de Parfum, 200 ml perfumed spray, and 300 ml air freshener; it is a multi-product set, not a standalone fragrance identity."
     }
   ]
 }
