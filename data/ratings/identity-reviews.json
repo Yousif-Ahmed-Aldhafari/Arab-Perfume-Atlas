@@ -961,6 +961,86 @@
       "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
       "secondaryEvidence": "Orientica's official gifting catalog identifies Royal Bleu Premium Gift Set; catalog evidence shows a full-size bottle, miniature, atomizer, and presentation bag.",
       "rationale": "This is a multi-item gift set, not the standalone Royal Bleu Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-asad-5ml-collection",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/asad-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Asad 5ml Collection",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/gift-sets/",
+      "secondaryEvidence": "Lattafa lists Asad 5ml Collection in its official Gift Sets category and on a separate 5 ml collection product page; the cached Parfumo page identifies the standalone Asad fragrance.",
+      "rationale": "This is a miniature collection/gift-set presentation, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-sublime-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/sublime-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Badee Al Oud Sublime All Over Spray",
+      "officialEvidenceUrl": "https://lattafa.com/product/badee-al-oud-sublime-all-over-spray/",
+      "secondaryEvidence": "Lattafa's official page specifies a 150 ml All Over Spray and lists it in the personal-care spray category; the cached Parfumo page identifies Sublime Eau de Parfum.",
+      "rationale": "This is an all-over body spray, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-mayar-cherry-intense-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mayar Cherry Intense Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/mayar-cherry-intense-perfume-mist/",
+      "secondaryEvidence": "Lattafa's official page identifies this as a 250 ml perfume mist in the Cherry Intense variant; the cached Parfumo page identifies the original Mayar Eau de Parfum.",
+      "rationale": "This is both a personal-care mist and a different Mayar variant from the rated standalone fragrance."
+    },
+    {
+      "fragranceId": "lattafa-mayar-natural-intense-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mayar Natural Intense Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-perfume-mist/",
+      "secondaryEvidence": "Lattafa lists this product in its official Perfume Mist category and identifies the Natural Intense variant; the cached Parfumo page identifies the original Mayar Eau de Parfum.",
+      "rationale": "This is both a personal-care mist and a different Mayar variant from the rated standalone fragrance."
+    },
+    {
+      "fragranceId": "lattafa-sehr-lattafa-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/sehr-lattafa-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Sehr Lattafa Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-perfume-mist/",
+      "secondaryEvidence": "Lattafa lists Sehr Lattafa in its official Perfume Mist category; the cached Parfumo page identifies Sehr Lattafa Eau de Parfum.",
+      "rationale": "This is a perfume mist, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-5ml-collection",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara 5ml Collection",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/gift-sets/",
+      "secondaryEvidence": "Lattafa's official Gift Sets category establishes miniature collections as set products; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "This is a miniature collection/gift-set presentation, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-yara-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara All Over Spray",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/all-over-spray/",
+      "secondaryEvidence": "Lattafa lists Yara All Over Spray in its official All Over Spray category; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "This is an all-over body spray, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/yara-perfume-mist/",
+      "secondaryEvidence": "Lattafa's official page specifies a 250 ml Yara Perfume Mist; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "This is a perfume mist, not the standalone Eau de Parfum represented by the rating."
     }
   ]
 }
