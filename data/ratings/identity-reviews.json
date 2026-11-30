@@ -1,0 +1,66 @@
+{
+  "schemaVersion": "atlas-rating-identity-review-v1",
+  "reviewedAt": "2026-12-01T00:00:00.000Z",
+  "entries": [
+    {
+      "fragranceId": "ajmal-ajmal-mizyaan-concentrated-oriental-perfumes",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Mizyaan",
+      "decision": "verified-match",
+      "canonicalProductName": "Mizyaan",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/ajmal-mizyaan-concentrated-oriental-perfumes",
+      "secondaryEvidence": "Cached Parfumo canonical page and h1 both identify Mizyaan by Ajmal.",
+      "rationale": "Official Ajmal product identity, brand, oil format, and canonical fragrance name agree with the Parfumo page; remaining title words are retailer metadata."
+    },
+    {
+      "fragranceId": "ajmal-ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Rose_Wood",
+      "decision": "verified-match",
+      "canonicalProductName": "Rose Wood",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-women-made-in-dubai",
+      "secondaryEvidence": "Cached Parfumo canonical page and h1 both identify Rose Wood by Ajmal.",
+      "rationale": "Official Ajmal identity, EDP concentration, 100 ml size, brand, and canonical name agree with the Parfumo page; the extra database title text is marketing metadata."
+    },
+    {
+      "fragranceId": "ajmal-amir-two-edp-50ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/amir-two",
+      "decision": "verified-match",
+      "canonicalProductName": "Amir Two",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/amir-two-edp-50ml",
+      "secondaryEvidence": "Cached Parfumo canonical page and h1 both identify Amir Two by Ajmal.",
+      "rationale": "Official Ajmal identity, EDP concentration, 50 ml size, brand, and canonical name agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "ajmal-amber-in-love",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/amber-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Amber In Love",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/amber-in-love",
+      "secondaryEvidence": "Cached Parfumo page identifies Amber Eau de Parfum, not Amber In Love.",
+      "rationale": "Official Ajmal identifies Amber In Love as a distinct oil-and-EDP gift set; the attached Parfumo URL is a different Ajmal fragrance."
+    },
+    {
+      "fragranceId": "ajmal-artic-blue",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Artic Blue",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/artic-blue",
+      "secondaryEvidence": "Cached Parfumo page identifies Blu Eau de Parfum, not Artic Blue.",
+      "rationale": "Official Ajmal identifies Artic Blue as a distinct perfume oil in 12, 24, and 60 ml sizes; Blu EDP is a different fragrance."
+    },
+    {
+      "fragranceId": "ajmal-aristocrat-coastal",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Aristocrat",
+      "decision": "rejected-match",
+      "canonicalProductName": "Aristocrat Coastal",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/aristocrat-coastal",
+      "secondaryEvidence": "Cached Parfumo page identifies Aristocrat, not the Coastal flanker.",
+      "rationale": "Official Ajmal identifies Aristocrat Coastal as a distinct 2024 75 ml EDP; the attached Parfumo URL is the separate Aristocrat fragrance."
+    }
+  ]
+}

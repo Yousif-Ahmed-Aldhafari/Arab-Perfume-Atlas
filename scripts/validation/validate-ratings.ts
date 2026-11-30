@@ -46,7 +46,7 @@ async function main() {
     errors.push("Duplicate identity quarantine entries detected");
   }
   for (const entry of quarantine.entries) {
-    if (entry.status !== "pending-identity-review") {
+    if (!["pending-identity-review", "rejected-identity"].includes(entry.status)) {
       errors.push(`Invalid identity quarantine status on ${entry.fragranceId}`);
     }
     if (!entry.fragranceId || !entry.sourcePlatform || !entry.sourceUrl) {

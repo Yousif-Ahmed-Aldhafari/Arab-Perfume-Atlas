@@ -11,7 +11,7 @@ export type RatingIdentityQuarantineEntry = SnapshotIdentity & {
   targetBrand: string;
   tokenOverlap: number;
   reason: string;
-  status: "pending-identity-review";
+  status: "pending-identity-review" | "rejected-identity";
   auditedAt: string;
 };
 

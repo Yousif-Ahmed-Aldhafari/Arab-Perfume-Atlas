@@ -25,10 +25,11 @@ function findReferenceBrand(name: string, mappings: Record<string, string[]>): s
 }
 
 async function main() {
-  const [fragrances, references, snapshots, acquisitionSource, files] = await Promise.all([
+  const [fragrances, references, snapshots, identityReviews, acquisitionSource, files] = await Promise.all([
     readFile("data/fragrances/fragrances.json", "utf8").then((x) => JSON.parse(x) as Array<{ id: string; brand: string; nameEn: string }>),
     readFile("data/reference-fragrances/references.json", "utf8").then((x) => JSON.parse(x) as Array<{ id: string; nameEn: string }>),
     readFile("data/ratings/snapshots.json", "utf8").then((x) => JSON.parse(x) as Array<{ fragranceId: string; sourcePlatform: string; sourceUrl: string; sourceFragranceId: string | null }>),
+    readFile("data/ratings/identity-reviews.json", "utf8").then((x) => JSON.parse(x) as { entries: Array<{ fragranceId: string; sourcePlatform: string; sourceUrl: string; decision: "verified-match" | "rejected-match" }> }),
     readFile("scripts/ratings/acquire-parfumo.ts", "utf8"),
     readdir(CACHE),
   ]);
@@ -93,6 +94,8 @@ async function main() {
   const matchById = new Map(matches.map((x) => [x.id, x]));
   const fuzzySnapshotCandidates = snapshots.map((snapshot) => ({ snapshot, match: matchById.get(snapshot.fragranceId) })).filter((x) => x.match && !x.match.method.startsWith("exact"));
   const normalizeUrl = (value: string) => value.trim().replace(/\/+$/, "");
+  const reviewKey = (value: { fragranceId: string; sourcePlatform: string; sourceUrl: string }) => `${value.fragranceId}::${value.sourcePlatform.toLowerCase()}::${normalizeUrl(value.sourceUrl)}`;
+  const reviewsByKey = new Map(identityReviews.entries.map((review) => [reviewKey(review), review]));
   const fuzzySnapshots = fuzzySnapshotCandidates.filter(({ snapshot, match }) => normalizeUrl(snapshot.sourceUrl) === normalizeUrl(match!.url));
   const reconstructionConflicts = fuzzySnapshotCandidates.filter(({ snapshot, match }) => normalizeUrl(snapshot.sourceUrl) !== normalizeUrl(match!.url)).map(({ snapshot, match }) => ({
     fragranceId: snapshot.fragranceId,
@@ -111,7 +114,7 @@ async function main() {
     schemaVersion: "atlas-rating-identity-quarantine-v1",
     matcherVersion: "parfumo-normalized-name-v1",
     generatedAt: auditTime,
-    entries: fuzzySnapshots.map(({ snapshot, match }) => ({
+    entries: fuzzySnapshots.filter(({ snapshot }) => reviewsByKey.get(reviewKey(snapshot))?.decision !== "verified-match").map(({ snapshot, match }) => ({
       fragranceId: snapshot.fragranceId,
       sourcePlatform: snapshot.sourcePlatform,
       sourceUrl: snapshot.sourceUrl,
@@ -120,8 +123,8 @@ async function main() {
       targetName: match!.nameEn,
       targetBrand: match!.brand,
       tokenOverlap: tokenOverlapFor(match!),
-      reason: "Substring-derived candidate requires individual fragrance identity verification.",
-      status: "pending-identity-review" as const,
+      reason: reviewsByKey.get(reviewKey(snapshot))?.decision === "rejected-match" ? "Individual review found that the source page belongs to a different fragrance identity." : "Substring-derived candidate requires individual fragrance identity verification.",
+      status: reviewsByKey.get(reviewKey(snapshot))?.decision === "rejected-match" ? "rejected-identity" as const : "pending-identity-review" as const,
       auditedAt: auditTime,
     })).sort((a, b) => a.fragranceId.localeCompare(b.fragranceId) || a.sourceUrl.localeCompare(b.sourceUrl)),
   };
@@ -145,7 +148,7 @@ async function main() {
     targets: { total: targets.length, arabian: fragrances.length, references: references.length },
     matching: { matched: matches.length, unmatched: unmatched.length, methodCounts, uncachedMatched: uncachedMatches.length },
     cache: { perfumePages: perfumeFiles.length, challengePages, ratedPages, validPagesWithoutRatingMetadata: unratedPages, filenameCollisions: collisions },
-    snapshots: { total: snapshots.length, fuzzyDerivedRequiringIdentityReview: fuzzySnapshots.length, lowTokenOverlapRequiringPriorityReview: lowTokenOverlap.length, reconstructionConflicts: reconstructionConflicts.length },
+    snapshots: { total: snapshots.length, fuzzyDerivedCandidates: fuzzySnapshots.length, identityReviewed: identityReviews.entries.length, verifiedFuzzyMatches: identityReviews.entries.filter((x) => x.decision === "verified-match").length, rejectedFuzzyMatches: identityReviews.entries.filter((x) => x.decision === "rejected-match").length, remainingQuarantine: identityQuarantine.entries.length, lowTokenOverlapRequiringPriorityReview: lowTokenOverlap.length, reconstructionConflicts: reconstructionConflicts.length },
     reconstructionConflicts,
     missingBrandMappings, riskySnapshotCandidates: lowTokenOverlap,
     conclusions: [
