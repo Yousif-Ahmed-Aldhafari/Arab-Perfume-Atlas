@@ -1101,6 +1101,46 @@
       "officialEvidenceUrl": "https://en-ae.ajmal.com/blanche-collection-and-song-of-oud-fragrance-set",
       "secondaryEvidence": "Ajmal's official page identifies this as a bundle of Blanche Collection and Song of Oud; corroborating catalog evidence specifies one 100 ml and one 75 ml fragrance.",
       "rationale": "This is a two-fragrance bundle, not the standalone Song of Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-azraq-miniature",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Azraq Mini - 25 ml",
+      "officialEvidenceUrl": "https://uae.swissarabian.com/collections/shaghaf-mini",
+      "secondaryEvidence": "Swiss Arabian's official Mini Perfumes collection identifies this as the 25 ml miniature of Shaghaf Oud Azraq; the cached Parfumo URL points to the separate original Shaghaf Oud Eau de Parfum.",
+      "rationale": "This is a size variant of Shaghaf Oud Azraq and a different flanker from the original Shaghaf Oud rating; it must not remain a separately rated fragrance identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-royale-75-ml-shaghaf-amber-infusion-25-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Royale 75 ml + Shaghaf Amber Infusion 25 ml",
+      "officialEvidenceUrl": "https://us.swissarabian.com/products/shaghaf-oud-royale-75-ml-shaghaf-amber-infusion-25-ml",
+      "secondaryEvidence": "Swiss Arabian's official page describes this pairing as 75 ml Shaghaf Oud Royale plus 25 ml Shaghaf Amber Infusion; the cached Parfumo URL points to the separate original Shaghaf Oud fragrance.",
+      "rationale": "This is a two-fragrance bundle containing different Shaghaf flankers, not the original standalone Shaghaf Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-royale-miniature",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Royale Mini - 25 ml",
+      "officialEvidenceUrl": "https://uae.swissarabian.com/collections/shaghaf-mini",
+      "secondaryEvidence": "Swiss Arabian's official Mini Perfumes collection identifies this as the 25 ml miniature of Shaghaf Oud Royale; the cached Parfumo URL points to the separate original Shaghaf Oud Eau de Parfum.",
+      "rationale": "This is a size variant of Shaghaf Oud Royale and a different flanker from the original Shaghaf Oud rating; it must not remain a separately rated fragrance identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-vanilla-toffee-75-ml-shaghaf-oud-ahmar-25-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Vanilla Toffee 75 ml + Shaghaf Oud Ahmar 25 ml",
+      "officialEvidenceUrl": "https://swissarabian.com/collections/shaghaf/",
+      "secondaryEvidence": "Swiss Arabian's official catalog lists Shaghaf Vanilla Toffee and Shaghaf Oud Ahmar as distinct Shaghaf fragrances and offers mini sizes separately; the product title combines two different variants while the cached Parfumo URL points to original Shaghaf Oud.",
+      "rationale": "This is a two-fragrance bundle of distinct flankers, not the original standalone Shaghaf Oud identity represented by the rating."
     }
   ]
 }
