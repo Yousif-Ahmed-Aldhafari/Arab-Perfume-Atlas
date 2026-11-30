@@ -1191,6 +1191,56 @@
       "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/shams-al-emarat-khususi-glaze-glow-100-ml",
       "secondaryEvidence": "Official and Parfumo pages both identify Shams Al Emarat Khususi Glaze & Glow and share cinnamon/apple, pear/vanilla/sugar, and caramel/cedarwood/tonka notes.",
       "rationale": "Brand, full flanker name, product identity, and complete note pyramid agree; the appended 100 ml size does not change identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-woman",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/Club_de_Nuit_Woman_Eau_de_Parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Club de Nuit Woman",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-w",
+      "secondaryEvidence": "Armaf and Parfumo both identify Club de Nuit Woman Eau de Parfum and share the citrus/peach opening, rose/jasmine/litchi/geranium heart, and patchouli/musk/vanilla/vetiver base.",
+      "rationale": "Brand, full fragrance name, concentration, gender, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "armaf-armaf-niche-black-onyx",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/black-onyx",
+      "decision": "verified-match",
+      "canonicalProductName": "Niche Black Onyx",
+      "officialEvidenceUrl": "https://armaf.com/products/armaf-niche-black-onyx",
+      "secondaryEvidence": "Armaf's official page identifies Niche Black Onyx as a unisex Eau de Toilette and provides its cardamom/lemon/cinnamon, myrrh/oud/rose, and amber/musk/patchouli pyramid.",
+      "rationale": "The Niche collection prefix is present in the official product name; brand and distinctive Black Onyx identity agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-sillage-3-6",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-sillage-eau-de-parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Club de Nuit Sillage 3.6",
+      "officialEvidenceUrl": "https://armaf.com/products/armaf-club-de-nuit-silage-men",
+      "secondaryEvidence": "Armaf identifies Club de Nuit Sillage Eau de Parfum in multiple sizes including 3.6 oz, with the same citrus/ginger/blackcurrant, floral, sandalwood/cedar/musk/ambroxan structure represented by Parfumo.",
+      "rationale": "The trailing 3.6 is only the official bottle-size variant; brand, fragrance, concentration, and note pyramid agree."
+    },
+    {
+      "fragranceId": "armaf-odyssey-aqua-34767",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-aqua",
+      "decision": "verified-match",
+      "canonicalProductName": "Odyssey Aqua 34767",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-aqua-34767",
+      "secondaryEvidence": "Armaf and Parfumo both identify Odyssey Aqua and share grapefruit/orange/artemisia, lavender/mint, and cypress/patchouli/ambroxan notes.",
+      "rationale": "The trailing 34767 is Armaf's storefront identifier; brand, fragrance name, concentration, gender, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-34766",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "decision": "verified-match",
+      "canonicalProductName": "Odyssey Tyrant 34766",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-34766",
+      "secondaryEvidence": "Armaf and Parfumo both identify Odyssey Tyrant and share grapefruit/citrus, pepper/lavender/geranium/elemi, and vetiver/cedar/woody/ambroxan notes.",
+      "rationale": "The trailing 34766 is Armaf's storefront identifier; brand, fragrance name, concentration, gender, and complete note pyramid agree."
     }
   ]
 }

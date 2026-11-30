@@ -18,8 +18,8 @@
 | Records with prices | 10,884 | 10,805 have at least one price source URL |
 | Verified gender classification | 6,906 | Excludes `Unknown` |
 | Raw Parfumo snapshots | 453 | Preserved as acquisition evidence; not all are identity-eligible |
-| Identity-eligible rating intelligence | 203 | 169 Arabian and 34 reference IDs after source-specific review and quarantine |
-| Identity-quarantined snapshots | 250 | Retained raw and excluded from ratings, fame, rankings, and public output; includes 109 confirmed mismatches |
+| Identity-eligible rating intelligence | 208 | 174 Arabian and 34 reference IDs after source-specific review and quarantine |
+| Identity-quarantined snapshots | 245 | Retained raw and excluded from ratings, fame, rankings, and public output; includes 109 confirmed mismatches |
 | Canonical alternative classifications completed | 110 | All other records remain pending unless individually evidenced |
 
 ## Identity and scope audit
@@ -63,7 +63,7 @@ The earlier 3,468 / 2,651 / 349 narrative is not a reproducible current populati
 | Brands without a configured mapping | 43 |
 | Truncated cache filename collisions | 6, affecting multiple target IDs |
 
-Only 530 target matches are exact or exact after removing a brand prefix. The remaining 1,812 target matches use substring rules and are not sufficient proof of identity. Among the 453 stored rating snapshots, 193 have exact-method identity matches and 260 are associated with fuzzy match paths; 119 of the fuzzy group have token overlap below 0.5 and require priority review. One hundred nineteen fuzzy snapshots have now undergone individual source review: 10 were verified and 109 were rejected. Thirty-two rejected Armaf records are also Priority-0 scope conflicts: 17 bath/body products and 15 multi-product gift or travel sets currently represented as individual fragrance records. Five rejected Amouage records add three bath/body products and two gift sets; five Ajmal bundles or duo packs, eight Swiss Arabian bundle or separately ingested miniature records, twenty-four Lattafa home/personal-care, miniature-collection, or gift-set products, one Anfasic body spray, ten Ard Al Zaafaran home/personal-care or bundle records, eight Orientica body-mist, gift-set, multipack, or dual-size records, and two Al Wataniah body mists bring the documented non-standalone scope-conflict population to 95. Fourteen further rejections are wrong-flanker or other identity mismatches rather than product-scope conflicts. The 250 unresolved or rejected fuzzy snapshots remain in the immutable raw collection but are source-specifically excluded from rating intelligence, fame, rankings, and public output.
+Only 530 target matches are exact or exact after removing a brand prefix. The remaining 1,812 target matches use substring rules and are not sufficient proof of identity. Among the 453 stored rating snapshots, 193 have exact-method identity matches and 260 are associated with fuzzy match paths; 119 of the fuzzy group have token overlap below 0.5 and require priority review. One hundred twenty-four fuzzy snapshots have now undergone individual source review: 15 were verified and 109 were rejected. Thirty-two rejected Armaf records are also Priority-0 scope conflicts: 17 bath/body products and 15 multi-product gift or travel sets currently represented as individual fragrance records. Five rejected Amouage records add three bath/body products and two gift sets; five Ajmal bundles or duo packs, eight Swiss Arabian bundle or separately ingested miniature records, twenty-four Lattafa home/personal-care, miniature-collection, or gift-set products, one Anfasic body spray, ten Ard Al Zaafaran home/personal-care or bundle records, eight Orientica body-mist, gift-set, multipack, or dual-size records, and two Al Wataniah body mists bring the documented non-standalone scope-conflict population to 95. Fourteen further rejections are wrong-flanker or other identity mismatches rather than product-scope conflicts. The 245 unresolved or rejected fuzzy snapshots remain in the immutable raw collection but are source-specifically excluded from rating intelligence, fame, rankings, and public output.
 
 The replacement auditor is read-only. It no longer mutates `data/ratings/snapshots.json` while claiming to audit it.
 
@@ -75,7 +75,7 @@ All returned valid PNG assets from official storefront HTML. They remain `authen
 
 ## Active blockers and next controls
 
-1. Continue individual review of the 250 quarantined fuzzy-derived rating matches and remove entries from quarantine only when fragrance identity evidence is recorded.
+1. Continue individual review of the 245 quarantined fuzzy-derived rating matches and remove entries from quarantine only when fragrance identity evidence is recorded.
 2. Replace substring acceptance with brand-aware, category-compatible scored candidates.
 3. Persist a collision-safe per-run Parfumo manifest containing target ID, URL, match method, score, page title, outcome, and timestamp.
 4. Reconcile the 431 product-scope conflicts before further catalog growth.
@@ -88,7 +88,7 @@ All returned valid PNG assets from official storefront HTML. They remain `authen
 - Identity report generator: passed ESLint and produced parseable JSON/CSV artifacts.
 - Parfumo audit: passed ESLint and reproduced the counts above from current cache and canonical data.
 - Unit tests: 12 passed, including source-specific identity quarantine behavior.
-- Ratings validator: 453 raw snapshots, 250 quarantine entries, and 203 intelligence items checked with zero errors.
+- Ratings validator: 453 raw snapshots, 245 quarantine entries, and 208 intelligence items checked with zero errors.
 - Database validator: 176 brands, 12,994 fragrances, 81 references, 110 relationships, zero reported structural errors.
 
 The final acceptance gate is **not met**. Research reports are checkpoints, not substitutes for completing the underlying investigations.
