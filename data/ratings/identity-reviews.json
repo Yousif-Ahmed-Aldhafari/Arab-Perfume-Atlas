@@ -311,6 +311,46 @@
       "officialEvidenceUrl": "https://us.zimayaperfumes.com/products/oscar-perfume",
       "secondaryEvidence": "Cached Parfumo page identifies Oscar Platinum, not Oscar.",
       "rationale": "Official Zimaya identifies Oscar as a standalone 100 ml Eau de Parfum for men; the attached Parfumo URL explicitly belongs to the distinct Oscar Platinum fragrance."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-iconic1",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-iconic",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Iconic 4PC Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic1",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Iconic perfume.",
+      "rationale": "Official Armaf classifies this record as a four-piece gift set; it is not the standalone fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-untold-2pcs-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-untold",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Untold 2PCS Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-untold-2pcs-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Untold perfume.",
+      "rationale": "Official Armaf states that this set contains a 3.4 oz Eau de Parfum spray and a 6.8 oz body spray; it is a multi-product gift set, not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-urban-man-elixir-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-urban-man-elixir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Urban Man Elixir All Over Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-urban-man-elixir-all-over-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Urban Man Elixir perfume.",
+      "rationale": "Official Armaf classifies this 8.4 oz product under Bath & Body as an All Over Spray; it is not the rated standalone perfume."
+    },
+    {
+      "fragranceId": "armaf-odyssey-mandarin-sky-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-mandarin-sky",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Mandarin Sky Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-mandarin-sky-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mandarin Sky perfume.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Spray; it is not the rated standalone perfume."
     }
   ]
 }
