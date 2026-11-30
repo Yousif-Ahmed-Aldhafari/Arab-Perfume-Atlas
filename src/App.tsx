@@ -1,29 +1,29 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import {
   ArrowLeft,
-  ArrowLeftRight,
+  ArrowsLeftRight as ArrowLeftRight,
   ArrowRight,
   Check,
-  ChevronDown,
-  ChevronLeft,
-  ChevronRight,
-  Download,
-  ExternalLink,
+  CaretDown as ChevronDown,
+  CaretLeft as ChevronLeft,
+  CaretRight as ChevronRight,
+  DownloadSimple as Download,
+  ArrowSquareOut as ExternalLink,
   Flame,
   Heart,
-  Languages,
-  Menu,
+  Translate as Languages,
+  List as Menu,
   Moon,
-  Search,
-  Share2,
+  MagnifyingGlass as Search,
+  ShareNetwork as Share2,
   ShieldCheck,
   Star,
   Sun,
-  TrendingUp,
+  TrendUp as TrendingUp,
   Trophy,
-  Upload,
+  UploadSimple as Upload,
   X,
-} from "lucide-react";
+} from "@phosphor-icons/react";
 import {
   Link,
   NavLink,
@@ -311,6 +311,28 @@ function Home(ctx: Ctx) {
   }, [ctx.fragrances]);
 
   const featured = useMemo(() => ctx.fragrances.slice(0, 4), [ctx.fragrances]);
+  const rated = useMemo(
+    () =>
+      [...ctx.fragrances]
+        .filter((item) => ctx.ratings[item.id]?.r != null)
+        .sort((a, b) => (ctx.ratings[b.id]?.wr ?? ctx.ratings[b.id]?.r ?? 0) - (ctx.ratings[a.id]?.wr ?? ctx.ratings[a.id]?.r ?? 0))
+        .slice(0, 4),
+    [ctx.fragrances, ctx.ratings],
+  );
+  const featuredBrands = useMemo(
+    () =>
+      ctx.brands
+        .map((item) => ({
+          item,
+          count: ctx.fragrances.filter((fragrance) => fragrance.brand === item.nameEn).length,
+        }))
+        .sort((a, b) => b.count - a.count)
+        .slice(0, 6),
+    [ctx.brands, ctx.fragrances],
+  );
+  const scentLinks = ctx.locale === "ar"
+    ? [["عود", "عود"], ["عنبر", "عنبر"], ["خشبي", "خشبي"], ["زهري", "زهري"], ["مسكي", "مسكي"], ["حمضي", "حمضي"]]
+    : [["Oud", "oud"], ["Amber", "amber"], ["Woody", "woody"], ["Floral", "floral"], ["Musky", "musk"], ["Citrus", "citrus"]];
 
   return (
     <>
@@ -322,6 +344,7 @@ function Home(ctx: Ctx) {
             <span>{t.hero.titleLine2}</span>
           </h1>
           <p className="hero-subtitle">{t.hero.subtitle}</p>
+          <HomeSearch {...ctx} />
           <div className="actions">
             <Link className="primary" to="/catalog">
               {t.hero.ctaPrimary}
@@ -404,6 +427,14 @@ function Home(ctx: Ctx) {
         </div>
       </section>
 
+      <section className="manifesto" aria-label={ctx.locale === "ar" ? "رؤية الأطلس" : "Atlas vision"}>
+        <p>
+          {ctx.locale === "ar"
+            ? "العطر ليس سلعة عابرة. إنه ذاكرة، مكان، وحكاية موثّقة. نرتّب المعرفة لتصل إلى الرائحة التي تشبهك."
+            : "Fragrance is not a passing commodity. It is memory, place and a documented story — organised to help you find the scent that feels like yours."}
+        </p>
+      </section>
+
       <section className="section-band">
         <div className="section-inner">
           <header className="section-title">
@@ -428,6 +459,55 @@ function Home(ctx: Ctx) {
         </div>
       </section>
 
+      {rated.length > 0 && (
+        <section className="section-band section-band-forest">
+          <div className="section-inner">
+            <header className="section-title">
+              <div>
+                <span className="eyebrow">{ctx.locale === "ar" ? "اختيارات موثّقة" : "Documented picks"}</span>
+                <h2>{ctx.locale === "ar" ? "الأعلى تقييمًا" : "Highest rated"}</h2>
+              </div>
+              <Link className="section-link" to="/rankings">{ctx.locale === "ar" ? "عرض الترتيب" : "View rankings"}</Link>
+            </header>
+            <div className="cards">
+              {rated.map((f) => <Card key={f.id} fragrance={f} {...ctx} />)}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <section className="discovery-section">
+        <div className="discovery-copy">
+          <span className="eyebrow">{ctx.locale === "ar" ? "استكشف بطريقتك" : "Explore your way"}</span>
+          <h2>{ctx.locale === "ar" ? "ابدأ من الإحساس، لا من الاسم" : "Begin with a feeling, not a name"}</h2>
+          <p>{ctx.locale === "ar" ? "انتقل مباشرة إلى الروائح والعائلات التي تهمك، ثم ضيّق النتائج بالمصدر والسعر والتقييم." : "Go directly to the scent families that matter, then refine by source, price and rating."}</p>
+        </div>
+        <div className="scent-index">
+          {scentLinks.map(([label, value], index) => (
+            <Link key={value} to={`/catalog?accord=${encodeURIComponent(value)}`}>
+              <span>0{index + 1}</span><strong>{label}</strong><ArrowLeft size={20} aria-hidden="true" />
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      <section className="section-band brands-feature">
+        <div className="section-inner">
+          <header className="section-title">
+            <div><span className="eyebrow">{ctx.locale === "ar" ? "بيوت عربية" : "Arabian houses"}</span><h2>{ctx.locale === "ar" ? "علامات تستحق الاكتشاف" : "Houses worth discovering"}</h2></div>
+            <Link className="section-link" to="/brands">{ctx.locale === "ar" ? "جميع العلامات" : "All brands"}</Link>
+          </header>
+          <div className="brand-editorial-grid">
+            {featuredBrands.map(({ item, count }) => (
+              <Link key={item.nameEn} to={`/brand/${encodeURIComponent(item.nameEn)}`} className="brand-editorial-card">
+                <img src={brandLogo(item.nameEn) || FALLBACK_IMG} alt="" width="112" height="72" loading="lazy" onError={onImgError} />
+                <div><strong>{item.nameAr || item.nameEn}</strong><span dir="ltr">{item.nameEn}</span><small>{count} {ctx.locale === "ar" ? "عطر" : "fragrances"}</small></div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
       <section className="trust">
         <div className="trust-item">
           <Check size={18} aria-hidden="true" />
@@ -443,6 +523,51 @@ function Home(ctx: Ctx) {
         </div>
       </section>
     </>
+  );
+}
+
+function HomeSearch(ctx: Ctx) {
+  const navigate = useNavigate();
+  const [query, setQuery] = useState("");
+  const [active, setActive] = useState(-1);
+  const results = useMemo(() => {
+    const needle = query.trim().toLocaleLowerCase("ar");
+    if (needle.length < 2) return [];
+    return ctx.fragrances.filter((item) => searchText(item).includes(needle)).slice(0, 6);
+  }, [ctx.fragrances, query]);
+  const choose = (item: Fragrance) => navigate(`/fragrance/${item.id}`);
+
+  return (
+    <div className="hero-search">
+      <form onSubmit={(event) => { event.preventDefault(); if (active >= 0 && results[active]) choose(results[active]); else navigate(`/catalog?q=${encodeURIComponent(query)}`); }}>
+        <Search size={21} aria-hidden="true" />
+        <input
+          value={query}
+          onChange={(event) => { setQuery(event.target.value); setActive(-1); }}
+          onKeyDown={(event) => {
+            if (event.key === "ArrowDown") { event.preventDefault(); setActive((value) => Math.min(value + 1, results.length - 1)); }
+            if (event.key === "ArrowUp") { event.preventDefault(); setActive((value) => Math.max(value - 1, 0)); }
+            if (event.key === "Escape") { setQuery(""); setActive(-1); }
+          }}
+          placeholder={ctx.locale === "ar" ? "ابحث باسم العطر، العلامة، أو النوتة" : "Search fragrance, house or note"}
+          aria-label={ctx.locale === "ar" ? "البحث في الأطلس" : "Search the atlas"}
+          aria-autocomplete="list"
+          aria-controls="hero-search-results"
+          aria-activedescendant={active >= 0 ? `hero-result-${active}` : undefined}
+        />
+        <button type="submit">{ctx.locale === "ar" ? "اكتشف" : "Discover"}</button>
+      </form>
+      {results.length > 0 && (
+        <div className="hero-search-results" id="hero-search-results" role="listbox">
+          {results.map((item, index) => (
+            <button id={`hero-result-${index}`} role="option" aria-selected={index === active} className={index === active ? "active" : ""} type="button" key={item.id} onClick={() => choose(item)}>
+              <img src={imagePath(item)} alt="" width="44" height="52" onError={onImgError} />
+              <span><strong>{item.nameAr || item.nameEn}</strong><small dir="ltr">{item.brand} · {item.nameEn}</small></span>
+            </button>
+          ))}
+        </div>
+      )}
+    </div>
   );
 }
 
@@ -910,6 +1035,7 @@ function Detail(ctx: Ctx) {
   const [viewer, setViewer] = useState(false);
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
+  const unavailable = ctx.locale === "ar" ? "لم تتوفر معلومات موثوقة حتى الآن" : "No reliable information is available yet";
 
   if (!f) return <NotFound {...ctx} />;
 
@@ -918,6 +1044,7 @@ function Detail(ctx: Ctx) {
   const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
   const isFav = ctx.favorites.includes(f.id);
   const isCompare = ctx.compare.includes(f.id);
+  const brandRecord = ctx.brands.find((item) => item.nameEn === f.brand);
   const hasNotes =
     f.notes.top.length > 0 ||
     f.notes.middle.length > 0 ||
@@ -955,10 +1082,12 @@ function Detail(ctx: Ctx) {
         </div>
 
         <div className="detail-info">
+          <div className="detail-overview">
           <Link
-            className="overline"
+            className="overline detail-brand"
             to={`/brand/${encodeURIComponent(f.brand)}`}
           >
+            {brandRecord && <img src={brandLogo(brandRecord.nameEn) || FALLBACK_IMG} alt="" width="56" height="32" onError={onImgError} />}
             {f.brand}
           </Link>
           <h1>{f.nameAr || f.nameEn}</h1>
@@ -1029,7 +1158,21 @@ function Detail(ctx: Ctx) {
                 )}
               </dd>
             </div>
+            <div>
+              <dt>{ctx.locale === "ar" ? "الحجم" : "Bottle size"}</dt>
+              <dd>{f.bottleSizesMl.length ? f.bottleSizesMl.map((size) => `${size} ml`).join("، ") : t.detail.unknown}</dd>
+            </div>
+            <div>
+              <dt>{ctx.locale === "ar" ? "العائلة العطرية" : "Fragrance family"}</dt>
+              <dd>{f.family || t.detail.unknownFem}</dd>
+            </div>
           </dl>
+
+          </div>
+          <div className="detail-content">
+
+          <h2 className="detail-section-title">{ctx.locale === "ar" ? "وصف العطر" : "Fragrance description"}</h2>
+          <p className="detail-description">{(ctx.locale === "ar" ? f.descriptionAr : f.descriptionEn) || unavailable}</p>
 
           {f.mainAccords.length > 0 && (
             <>
@@ -1067,6 +1210,14 @@ function Detail(ctx: Ctx) {
               </div>
             </>
           )}
+
+          <h2 className="detail-section-title">{ctx.locale === "ar" ? "الاستخدام" : "Usage"}</h2>
+          {(f.seasons.length || f.occasions.length) ? (
+            <div className="usage-grid">
+              <div><small>{ctx.locale === "ar" ? "المواسم" : "Seasons"}</small><p>{f.seasons.join("، ") || unavailable}</p></div>
+              <div><small>{ctx.locale === "ar" ? "المناسبات" : "Occasions"}</small><p>{f.occasions.join("، ") || unavailable}</p></div>
+            </div>
+          ) : <p className="muted">{unavailable}</p>}
 
           <h2 className="detail-section-title">{t.ratings.sectionTitle}</h2>
           {intel ? (
@@ -1210,6 +1361,7 @@ function Detail(ctx: Ctx) {
           ) : (
             <p className="muted">{t.detail.noSources}</p>
           )}
+          </div>
         </div>
 
         {viewer && (
