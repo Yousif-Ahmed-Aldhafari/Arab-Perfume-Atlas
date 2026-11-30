@@ -1,47 +1,1105 @@
 {
-  "auditedAt": "2026-11-29T21:18:08.380Z",
-  "totalCachedPerfumePages": 1478,
-  "validNonChallengePages": 505,
-  "cloudflareChallengeRestrictedPages": 973,
-  "totalVerifiedSnapshotsAfterRecovery": 262,
-  "newlyRecoveredFromParserFix": 0,
-  "validPagesWithoutCommunityRatingYet": 274,
-  "bottleneckRootCause": "1) parseParfumoPage missed <meta itemprop=\"ratingValue\" content=\"...\"> on low-vote Parfumo pages (fixed & recovered); 2) 6-way concurrent curl requests triggered Cloudflare 'Just a moment...' interstitials on 973 pages, which were previously cached to disk (fixed to never cache interstitials).",
-  "outcomeSamples": {
-    "recovered": [],
-    "cloudflareRestricted": [
-      "ahmed-al-maghribi-ahmed-al-maghribi-joud-extrait-de-parfum-100ml-copy",
-      "ahmed-al-maghribi-ahmed-al-maghribi-royal-cherry-eau-de-parfum-100-ml",
-      "ahmed-al-maghribi-blue-by-ahmed-al-maghribi-extrait-de-parfum-100ml-copy",
-      "ahmed-al-maghribi-marj-by-ahmed-al-maghribi-extrait-de-parfum-100ml-copy",
-      "ajmal-1001-nights-alif-laila",
-      "ajmal-adorable-amber",
-      "ajmal-ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-g",
-      "ajmal-ajmal-amir-one-1",
-      "ajmal-ajmal-amir-one",
-      "ajmal-ajmal-aristocrat-edp-for-men",
-      "ajmal-ajmal-blu-eau-de-parfum-90-ml-for-men-gift-pack",
-      "ajmal-ajmal-evoke-gold-edition-edp-for-women",
-      "ajmal-ajmal-hatkora-wood-eau-de-perfume-100ml-long-lasting-scent-spray-gift-for-",
-      "ajmal-ajmal-kuro-edp-for-men",
-      "ajmal-ajmal-mosha-a-eau-de-perfume-for-men-and-women"
-    ],
-    "unrated": [
-      "ahmed-al-maghribi-ahmed-al-maghribi-blu-oud-extrait-de-parfum",
-      "ajmal-1001-nights-alf",
-      "ajmal-1001-nights",
-      "ajmal-ajmal-patchouli-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift",
-      "ajmal-ajmal-raindrops-edp",
-      "ajmal-amber-leather",
-      "ajmal-amber-musc-1",
-      "ajmal-amber-rose",
-      "ajmal-aristocrat",
-      "ajmal-blu-eau-de-parfum-90-ml",
-      "ajmal-blu-tie-up-autumn-fair-25",
-      "ajmal-blue-star",
-      "ajmal-chapter-5-by-coralie-spicher-fabrice-pellegrin",
-      "ajmal-cherry-wood",
-      "ajmal-dahn-oudh-al-shams-tester"
+  "auditedAt": "2026-11-30T21:47:06.150Z",
+  "readOnlyAudit": true,
+  "indexed": {
+    "cachedBrandPages": 277,
+    "uniqueUrls": 3608,
+    "uniqueNormalizedKeys": 3468
+  },
+  "targets": {
+    "total": 13075,
+    "arabian": 12994,
+    "references": 81
+  },
+  "matching": {
+    "matched": 2342,
+    "unmatched": 10733,
+    "methodCounts": {
+      "exact": 512,
+      "query-contains-index": 1723,
+      "index-contains-query": 89,
+      "exact-brand-stripped": 18
+    },
+    "uncachedMatched": 1454
+  },
+  "cache": {
+    "perfumePages": 903,
+    "challengePages": 0,
+    "ratedPages": 453,
+    "validPagesWithoutRatingMetadata": 450,
+    "filenameCollisions": [
+      {
+        "file": "perf_khadlaj-khadlaj-island-gift-set-for-him-her-edp-100-ml-body-spray-travel-size-ed.html",
+        "ids": [
+          "khadlaj-khadlaj-island-gift-set-for-him-her-edp-100-ml-body-spray-travel-size-edp-8-ml-c",
+          "khadlaj-khadlaj-island-gift-set-for-him-her-edp-100-ml-body-spray-travel-size-edp-8-ml"
+        ]
+      },
+      {
+        "file": "perf_ard-al-zaafaran-shams-al-emarat-khususi-pink-blush-glaze-glow-iced-petal-eau-de-.html",
+        "ids": [
+          "ard-al-zaafaran-shams-al-emarat-khususi-pink-blush-glaze-glow-iced-petal-eau-de-parfum-s",
+          "ard-al-zaafaran-shams-al-emarat-khususi-pink-blush-glaze-glow-iced-petal-eau-de-parfum-s-2"
+        ]
+      },
+      {
+        "file": "perf_ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-eau-de-parfum-spray-100ml-3-4.html",
+        "ids": [
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-eau-de-parfum-spray-100ml-3-4-oz-50ml",
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-eau-de-parfum-spray-100ml-3-4oz-50ml-",
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-eau-de-parfum-spray-100ml-3-4-oz-by-a"
+        ]
+      },
+      {
+        "file": "perf_ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-roll-on-perfume-oil-10ml-0-34.html",
+        "ids": [
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-roll-on-perfume-oil-10ml-0-34-oz-by-a",
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-roll-on-perfume-oil-10ml-0-34-oz-by-a-2",
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-roll-on-perfume-oil-10ml-0-34-oz-by-a-3",
+          "ard-al-zaafaran-pink-blush-shams-al-emarat-khususi-roll-on-perfume-oil-10ml-0-34-oz-by-a-4"
+        ]
+      },
+      {
+        "file": "perf_lattafa-eclaire-edp-spray-100ml-3-4-oz-by-lattafa-long-lasting-enchanting-fragra.html",
+        "ids": [
+          "lattafa-eclaire-edp-spray-100ml-3-4-oz-by-lattafa-long-lasting-enchanting-fragrance-for-",
+          "lattafa-eclaire-edp-spray-100ml-3-4-oz-by-lattafa-long-lasting-enchanting-fragrance-for--2"
+        ]
+      },
+      {
+        "file": "perf_al-rehab-french-coffee-perfume-oil-6ml-0-2oz-by-al-rehab-sweet-creamy-spicy-gour.html",
+        "ids": [
+          "al-rehab-french-coffee-perfume-oil-6ml-0-2oz-by-al-rehab-sweet-creamy-spicy-gourmand",
+          "al-rehab-french-coffee-perfume-oil-6ml-0-2oz-by-al-rehab-sweet-creamy-spicy-gourmand-pac",
+          "al-rehab-french-coffee-perfume-oil-6ml-0-2oz-by-al-rehab-sweet-creamy-spicy-gourmand-pac-2"
+        ]
+      }
     ]
-  }
+  },
+  "snapshots": {
+    "total": 453,
+    "fuzzyDerivedRequiringIdentityReview": 260,
+    "lowTokenOverlapRequiringPriorityReview": 119
+  },
+  "missingBrandMappings": [
+    {
+      "brand": "Oudh Al Anfar",
+      "fragrances": 486
+    },
+    {
+      "brand": "Volaré",
+      "fragrances": 367
+    },
+    {
+      "brand": "Mamlakat Al Oud",
+      "fragrances": 176
+    },
+    {
+      "brand": "Ramasat",
+      "fragrances": 130
+    },
+    {
+      "brand": "Khaltat",
+      "fragrances": 120
+    },
+    {
+      "brand": "Al Absar",
+      "fragrances": 85
+    },
+    {
+      "brand": "Sapil",
+      "fragrances": 62
+    },
+    {
+      "brand": "Lord Milano",
+      "fragrances": 59
+    },
+    {
+      "brand": "Lattafa Pride",
+      "fragrances": 59
+    },
+    {
+      "brand": "Maison Anthony Marmin",
+      "fragrances": 45
+    },
+    {
+      "brand": "Janan",
+      "fragrances": 43
+    },
+    {
+      "brand": "Emir",
+      "fragrances": 36
+    },
+    {
+      "brand": "Faan Perfumes",
+      "fragrances": 32
+    },
+    {
+      "brand": "Arcadia",
+      "fragrances": 29
+    },
+    {
+      "brand": "Velixir Parfums",
+      "fragrances": 27
+    },
+    {
+      "brand": "Le Bonheur",
+      "fragrances": 24
+    },
+    {
+      "brand": "Nasamat Najd",
+      "fragrances": 22
+    },
+    {
+      "brand": "Brandy",
+      "fragrances": 19
+    },
+    {
+      "brand": "Melite Parfums",
+      "fragrances": 18
+    },
+    {
+      "brand": "Amaari",
+      "fragrances": 16
+    },
+    {
+      "brand": "Qawafi",
+      "fragrances": 16
+    },
+    {
+      "brand": "La Sera",
+      "fragrances": 13
+    },
+    {
+      "brand": "Le Falcone",
+      "fragrances": 13
+    },
+    {
+      "brand": "Al Emam",
+      "fragrances": 12
+    },
+    {
+      "brand": "Masha’er",
+      "fragrances": 9
+    },
+    {
+      "brand": "Osma",
+      "fragrances": 8
+    },
+    {
+      "brand": "Wasma Mansour",
+      "fragrances": 6
+    },
+    {
+      "brand": "Grandeur",
+      "fragrances": 5
+    },
+    {
+      "brand": "Shaikh Saeed",
+      "fragrances": 5
+    },
+    {
+      "brand": "Ithra Dubai",
+      "fragrances": 4
+    },
+    {
+      "brand": "Oud Elixir",
+      "fragrances": 4
+    },
+    {
+      "brand": "Vibgyor",
+      "fragrances": 4
+    },
+    {
+      "brand": "Atyaab",
+      "fragrances": 4
+    },
+    {
+      "brand": "Melora",
+      "fragrances": 4
+    },
+    {
+      "brand": "Almas Perfumes",
+      "fragrances": 4
+    },
+    {
+      "brand": "Taj Alemarat",
+      "fragrances": 3
+    },
+    {
+      "brand": "Le Trésor",
+      "fragrances": 3
+    },
+    {
+      "brand": "Niche Emarati",
+      "fragrances": 2
+    },
+    {
+      "brand": "Iffora",
+      "fragrances": 2
+    },
+    {
+      "brand": "Abyat",
+      "fragrances": 2
+    },
+    {
+      "brand": "Al Saqqar",
+      "fragrances": 2
+    },
+    {
+      "brand": "Banafa for Oud",
+      "fragrances": 1
+    },
+    {
+      "brand": "Asgharali",
+      "fragrances": 1
+    }
+  ],
+  "riskySnapshotCandidates": [
+    {
+      "fragranceId": "al-rehab-jasmina-15-ml",
+      "nameEn": "Jasmina",
+      "url": "https://www.parfumo.com/Perfumes/Al_Rehab/Jasmin",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "armaf-shk-ii-by-saoud-alkaabi",
+      "nameEn": "SHK II BY SAOUD ALKAABI",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "armaf-shk-iv-by-saoud-alkaabi",
+      "nameEn": "SHK IV BY SAOUD ALKAABI",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "atyab-al-marshoud-www-atyabalmarshoud-com",
+      "nameEn": "Www.atyabalmarshoud.com",
+      "url": "https://www.parfumo.com/Perfumes/Atyab_Al_Marshoud/marshoud-2",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "armaf-odyssey-aoud-body-spray",
+      "nameEn": "ODYSSEY AOUD BODY SPRAY",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "armaf-cloud-9",
+      "nameEn": "CLOUD 9",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "ajmal-tropical-blue",
+      "nameEn": "Tropical Blue",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "ajmal-artic-blue",
+      "nameEn": "Artic Blue",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "ajmal-blue-hawk-edp-100-ml",
+      "nameEn": "Blue Hawk Edp 100 Ml",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "ajmal-oudh-blue",
+      "nameEn": "Oudh Blue",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0
+    },
+    {
+      "fragranceId": "ajmal-ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-",
+      "nameEn": "Ajmal Amber Santal Eau De Perfume 100ml Long Lasting Scent Spray Perfume Gift For Men Women Made In Dubai",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/santal",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.063
+    },
+    {
+      "fragranceId": "junaid-perfumes-tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-per",
+      "nameEn": "Tabahy For Him And Her Western Arabic Perfume 100 Ml The King Of Oud Perfumes",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/tabahy",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.067
+    },
+    {
+      "fragranceId": "junaid-perfumes-taif-for-him-her-western-perfume-oil-23-ml",
+      "nameEn": "Taif For Him Her Western Perfume Oil 23 Ml",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/taif",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.111
+    },
+    {
+      "fragranceId": "ajmal-ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-",
+      "nameEn": "Ajmal Rose Wood Edp 100ml Long Lasting Scent Spray Woody Perfume Gift For Man And Women Made In Dubai",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Rose_Wood",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.111
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-mayar-100ml-12ml-hairmist",
+      "nameEn": "Lattafa Gift Set &#8211; Mayar 100Ml &#8211; 12ml &#8211; Hairmist",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.125
+    },
+    {
+      "fragranceId": "armaf-profumi-d-art-04-the-one-and-only-oud",
+      "nameEn": "PROFUMI D'ART 04 THE ONE AND ONLY OUD",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.125
+    },
+    {
+      "fragranceId": "ajmal-ajmal-musk-silk-oil-vision-premium-scent-set",
+      "nameEn": "Ajmal Musk Silk Oil Vision Premium Scent Set",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Vision",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.125
+    },
+    {
+      "fragranceId": "lattafa-gift-set-maahir-3-pcs-spray-deo-af",
+      "nameEn": "Gift Set Maahir – 3 Pcs (Spray – Deo – Af)",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/maahir",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.125
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-sublime-all-over-spray",
+      "nameEn": "Badee Al Oud Sublime All Over Spray",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/sublime-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.143
+    },
+    {
+      "fragranceId": "junaid-perfumes-duja-for-him-western-perfume-100-ml",
+      "nameEn": "Duja For Him Western Perfume 100 Ml",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/Duja",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.143
+    },
+    {
+      "fragranceId": "junaid-perfumes-meni-lek-carbon-200ml-thulooj-gents-hajar",
+      "nameEn": "Meni Lek Carbon 200ml Thulooj Gents Hajar",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/Hajar",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.143
+    },
+    {
+      "fragranceId": "armaf-odyssey-wheel-mandarin-sky-mandarin-elixir-mandarin-vintage-30ml",
+      "nameEn": "ODYSSEY WHEEL MANDARIN SKY + MANDARIN ELIXIR + MANDARIN VINTAGE 30ML",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/elixir",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.143
+    },
+    {
+      "fragranceId": "ajmal-mizyaan-and-musk-silk-perfume-oil-collection",
+      "nameEn": "Mizyaan And Musk Silk Perfume Oil Collection",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Mizyaan",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.143
+    },
+    {
+      "fragranceId": "armaf-uniq-oud-forever-2-0-oz",
+      "nameEn": "UNIQ OUD FOREVER 2.0 oz",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.167
+    },
+    {
+      "fragranceId": "armaf-venetian-girl-from-venice-with-love",
+      "nameEn": "VENETIAN GIRL FROM VENICE WITH LOVE",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/venetian",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.167
+    },
+    {
+      "fragranceId": "junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool",
+      "nameEn": "Taif Al Madinah Rasikh Tuhfat Al Mamool",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/Rasikh",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.167
+    },
+    {
+      "fragranceId": "lattafa-anniversary-edition-yara-and-yara-candy-2",
+      "nameEn": "Anniversary Edition &#8211; Yara and Yara Candy",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.167
+    },
+    {
+      "fragranceId": "armaf-the-pride-of-armaf-rose-oud",
+      "nameEn": "THE PRIDE OF ARMAF ROSE OUD",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.167
+    },
+    {
+      "fragranceId": "ajmal-ajmal-blu-eau-de-parfum-90-ml-for-men-gift-pack",
+      "nameEn": "Ajmal Blu Eau De Parfum 90 Ml For Men Gift Pack",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.167
+    },
+    {
+      "fragranceId": "lattafa-atheeri-air-freshener-200ml",
+      "nameEn": "Atheeri &#8211; Air Freshener 200ML",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/atheeri-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-the-kingdom-man-100ml-12ml-shower-gel",
+      "nameEn": "Lattafa Gift Set – The Kingdom Man 100Ml – 12ml – Shower Gel",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/the-kingdom-for-men",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "lattafa-anniversary-edition-yara-and-yara-candy",
+      "nameEn": "Anniversary Edition Yara And Yara Candy",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "lattafa-mayar-natural-intense-perfume-mist",
+      "nameEn": "Mayar Natural Intense Perfume Mist",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-amethyst-fusion",
+      "nameEn": "Badee Al Oud Amethyst Fusion",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/amethyst",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "ajmal-ajmal-mizyaan-concentrated-oriental-perfumes",
+      "nameEn": "Ajmal Mizyaan Concentrated Oriental Perfumes",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Mizyaan",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "ajmal-amber-ajmal-1-4-tola",
+      "nameEn": "Amber Ajmal 1 4 Tola",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/amber-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "ajmal-chapter-3-by-benjamin-belizon",
+      "nameEn": "Chapter 3 By Benjamin Belizon",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/chapter-4",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "junaid-perfumes-bloom-for-girls-50-ml",
+      "nameEn": "Bloom For Girls 50 Ml",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/bloom-2025",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "junaid-perfumes-banafsaj-spring-for-her-100ml",
+      "nameEn": "Banafsaj Spring For Her 100ml",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/banafsaj-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "junaid-perfumes-sehr-al-oud-tabahy-sapphire",
+      "nameEn": "Sehr Al Oud Tabahy Sapphire",
+      "url": "https://www.parfumo.com/Perfumes/Junaid_Perfumes/tabahy",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-miniature-gift-set-i",
+      "nameEn": "Shaghaf Mini Gift Set - I",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-for-men",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "lattafa-mayar-cherry-intense-perfume-mist",
+      "nameEn": "Mayar Cherry Intense Perfume Mist",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "ajmal-shadow-ii-him-spray-75ml",
+      "nameEn": "Shadow Ii Him Spray 75ml",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Shadow",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.2
+    },
+    {
+      "fragranceId": "ojar-halwa-kiss-ciel-d-orage-2-100-fr-ml",
+      "nameEn": "Halwa Kiss Ciel D Orage 2 100 Fr Ml",
+      "url": "https://www.parfumo.com/Perfumes/ojar/halwa-kiss-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.222
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-sublime",
+      "nameEn": "Badee Al Oud Sublime",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/sublime-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-amethyst",
+      "nameEn": "Badee Al Oud Amethyst",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/amethyst",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "lattafa-asad-air-freshener",
+      "nameEn": "Asad &#8211; Air Freshener",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/asad-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "lattafa-khamrah-qahwa-deo",
+      "nameEn": "Khamrah Qahwa &#8211; Deo",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/khamrah",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "lattafa-yara-moi-concentrated-oil",
+      "nameEn": "Yara Moi Concentrated Oil",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "armaf-venetian-ambre-edition",
+      "nameEn": "VENETIAN AMBRE EDITION MAN",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/venetian",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "orientica-pack-of-3-velvet-gold-amber-rouge-royal-amber",
+      "nameEn": "Pack of 3 (Velvet Gold, Amber Rouge, Royal Amber)",
+      "url": "https://www.parfumo.com/Perfumes/Orientica/velvet-gold",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "swiss-arabian-dehn-el-oud-shaheen",
+      "nameEn": "DEHN EL OUD SHAHEEN",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/oud-07",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-vanilla-toffee-75-ml-shaghaf-oud-ahmar-25-ml",
+      "nameEn": "SHAGHAF VANILLA TOFFEE 75 ML + SHAGHAF OUD AHMAR 25 ML",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "ajmal-purely-orient-saffron-unisex",
+      "nameEn": "Purely Orient Saffron Unisex",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/saffron",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-gold-100-ml",
+      "nameEn": "DIRHAM GOLD 100 ML",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-ramadi-100-ml",
+      "nameEn": "MOUSUF RAMADI 100 ML",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "lattafa-yara-tous-deo",
+      "nameEn": "Yara Tous &#8211; Deo",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "amouage-decision-bath-shower-gel",
+      "nameEn": "Decision Bath & Shower Gel",
+      "url": "https://www.parfumo.com/Perfumes/Amouage/decision",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "lattafa-yara-all-over-spray",
+      "nameEn": "Yara All Over Spray",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-royale-75-ml-shaghaf-amber-infusion-25-ml",
+      "nameEn": "SHAGHAF OUD ROYALE 75 ML + SHAGHAF AMBER INFUSION 25 ML",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-new-100-ml",
+      "nameEn": "DIRHAM NEW 100 ML",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.25
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-ahmar-edp-body-lotion-gift-set",
+      "nameEn": "SHAGHAF OUD AHMAR EDP + BODY LOTION GIFT SET",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.286
+    },
+    {
+      "fragranceId": "armaf-le-parfait-azure-anti-perspirant-roll-on",
+      "nameEn": "LE PARFAIT AZURE ANTI-PERSPIRANT ROLL ON",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.286
+    },
+    {
+      "fragranceId": "orientica-pack-of-3-royal-bleu-amber-rouge-royal-amber",
+      "nameEn": "Pack of 3 (Royal Bleu, Amber Rouge, Royal Amber)",
+      "url": "https://www.parfumo.com/Perfumes/Orientica/royal-bleu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.286
+    },
+    {
+      "fragranceId": "khadlaj-sky",
+      "nameEn": "COMBO OFFER – SHIYAAKA SKY, EMPIRE REGENT & EXPERIENCE",
+      "url": "https://www.parfumo.com/Perfumes/Khadlaj/shiyaaka-sky",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.286
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-tonka-edp-body-lotion-gift-set",
+      "nameEn": "SHAGHAF OUD TONKA EDP + BODY LOTION GIFT SET",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.286
+    },
+    {
+      "fragranceId": "lattafa-maahir-deo",
+      "nameEn": "Maahir &#8211; Deo",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/maahir",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-musamam-white-intense-100ml-12ml-hairmist",
+      "nameEn": "Lattafa Gift Set – Musamam White Intense 100Ml – 12ml – Hairmist",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/musamam-white-intense-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-tag-him-uomo-rosso-gift-set-for-men",
+      "nameEn": "TAG HIM UOMO ROSSO GIFT SET FOR MEN",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/tag-him-pour-homme-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-azraq-miniature",
+      "nameEn": "SHAGHAF OUD AZRAQ MINI - 25 ML",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-wardi-deodorant",
+      "nameEn": "Mousuf Wardi Deodorant",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-gold-deodorant",
+      "nameEn": "Dirham Gold Deodorant",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "amouage-purpose-giftset",
+      "nameEn": "Purpose Gift Set",
+      "url": "https://www.parfumo.com/Perfumes/Amouage/purpose-50",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-raghba-air-freshner",
+      "nameEn": "Raghba Air Freshner",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/raghba-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-mayar-cherry-intense",
+      "nameEn": "Mayar Cherry Intense",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-yara-perfume-mist",
+      "nameEn": "Yara Perfume Mist",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-yara-5ml-collection",
+      "nameEn": "Yara 5ml Collection",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-liam-blue-shine",
+      "nameEn": "Liam Blue Shine",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/liam",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-eclaire-pistache-eclaire-bonaffi",
+      "nameEn": "Eclaire Pistache Eclaire Bonaffi",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/eclaire",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "zimaya-fatima-velvet-love-edp-100ml-perfume",
+      "nameEn": "Fatima Velvet Love",
+      "url": "https://www.parfumo.com/Perfumes/zimaya/fatima",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-special-amber-oud-pour-homme",
+      "nameEn": "SPECIAL AMBER OUD POUR HOMME",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-royal-amber-oud-pour-homme",
+      "nameEn": "ROYAL AMBER OUD POUR HOMME",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-tag-him-anti-perspirant-roll-on",
+      "nameEn": "TAG HIM ANTI-PERSPIRANT ROLL ON",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/tag-him-pour-homme-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "orientica-cuir-de-orientica-edition-noir",
+      "nameEn": "Cuir Edition Noir",
+      "url": "https://www.parfumo.com/Perfumes/Orientica/noir",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "orientica-xo-xclusif-oud-emerald",
+      "nameEn": "Xclusif Oud Emerald",
+      "url": "https://www.parfumo.com/Perfumes/Orientica/emerald",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "swiss-arabian-rose-and-patchouli",
+      "nameEn": "ROSE AND PATCHOULI",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/patchouli-01",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "swiss-arabian-jasmine-and-vanilla",
+      "nameEn": "JASMINE AND VANILLA",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/vanilla-01",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "swiss-arabian-gharaam-edp-cpo",
+      "nameEn": "GHARAAM PERFUME + OIL",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/gharaam-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-royale-miniature",
+      "nameEn": "SHAGHAF OUD ROYALE MINI - 25 ML",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ajmal-blu-femme-spray",
+      "nameEn": "Blu Femme Spray",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ajmal-amber-in-love",
+      "nameEn": "Amber In Love",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/amber-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ajmal-vision-duo-pack",
+      "nameEn": "Vision Duo Pack",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Vision",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-riqqa-100-ml-ard",
+      "nameEn": "RIQQA 100 ML",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/riqqa",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "dumont-nitro-pour-homme-limited-edition",
+      "nameEn": "Nitro Pour Homme Limited Edition",
+      "url": "https://www.parfumo.com/Perfumes/Dumont/nitro",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "atyab-al-marshoud-musk-al-marshoud",
+      "nameEn": "Musk Al Marshoud",
+      "url": "https://www.parfumo.com/Perfumes/Atyab_Al_Marshoud/marshoud-2",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ahmed-al-maghribi-ahmed-al-maghribi-azure-royal-extrait-de-parfum-100ml-copy",
+      "nameEn": "Ahmed Al Maghribi Azure Royal Extrait De Parfum - 100ml",
+      "url": "https://www.parfumo.com/Perfumes/Ahmed_Al_Maghribi/azure-royal",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "lattafa-asad-5ml-collection",
+      "nameEn": "Asad 5ml Collection",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/asad-1",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-4-pcs-gift-set",
+      "nameEn": "ODYSSEY TYRANT 4 PCS GIFT SET",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-ventana-gift-set-for-men",
+      "nameEn": "VENTANA GIFT SET FOR MEN",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/ventana",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "armaf-le-parfait-femme-1",
+      "nameEn": "LE PARFAIT FEMME WOMAN BODY SPRAY",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-air-freshener",
+      "nameEn": "Mousuf Air Freshener",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "al-rehab-oud-al-aseel-300ml",
+      "nameEn": "Oud Al Aseel",
+      "url": "https://www.parfumo.com/Perfumes/Al_Rehab/aseel-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "amouage-purpose-body-lotion",
+      "nameEn": "Purpose Body Lotion",
+      "url": "https://www.parfumo.com/Perfumes/Amouage/purpose-50",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ajmal-shadow-duo-pack",
+      "nameEn": "Shadow Duo Pack",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/Shadow",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ajmal-blu-duo-pack",
+      "nameEn": "Blu Duo Pack",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.333
+    },
+    {
+      "fragranceId": "ajmal-blanche-collection-and-song-of-oud-fragrance-set",
+      "nameEn": "Blanche Collection And Song Of Oud Fragrance Set",
+      "url": "https://www.parfumo.com/Perfumes/Ajmal/song-of-oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.375
+    },
+    {
+      "fragranceId": "ojar-kashmir-print-stallion-soul-2-100-de-ml",
+      "nameEn": "Kashmir Print Stallion Soul 2 100 De Ml",
+      "url": "https://www.parfumo.com/Perfumes/ojar/stallion-soul-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.375
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-honor-glory",
+      "nameEn": "Badee Al Oud Honor & Glory",
+      "url": "https://www.parfumo.com/Perfumes/Lattafa/honor-glory",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "orientica-pistache-absolu-30ml-7-5ml",
+      "nameEn": "Pistache Absolu 30ml + 7.5ml",
+      "url": "https://www.parfumo.com/Perfumes/Orientica/pistache-absolu",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-ahmar-edp-cpo",
+      "nameEn": "SHAGHAF OUD AHMAR PERFUME + OIL",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "swiss-arabian-private-collectors-i",
+      "nameEn": "ROSE 01  + SHAGHAF OUD AHMAR",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "armaf-le-parfait-azure-pour-femme-body-lotion",
+      "nameEn": "LE PARFAIT AZURE POUR FEMME BODY LOTION",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "armaf-le-parfait-panache-pour-femme-body-lotion",
+      "nameEn": "LE PARFAIT PANACHE POUR FEMME BODY LOTION",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "orientica-nardo-oud-30ml-7-5ml",
+      "nameEn": "Nardo Oud 30ml + 7.5ml",
+      "url": "https://www.parfumo.com/Perfumes/Orientica/nardo-oud",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-collectors-2",
+      "nameEn": "SHAGHAF VANILLA TOFFEE + SHAGHAF OUD AZRAQ",
+      "url": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.4
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-100ml-with-deo-50ml",
+      "nameEn": "TURAB AL DHAHAB 100ML WITH DEO 50ML",
+      "url": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.429
+    },
+    {
+      "fragranceId": "al-wataniah-perfumed-body-mist-250ml-sabah-al-ward",
+      "nameEn": "Perfumed Body Mist 250ml - Sabah Al Ward",
+      "url": "https://www.parfumo.com/Perfumes/Al_Wataniah/sabah-al-ward",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.429
+    },
+    {
+      "fragranceId": "al-wataniah-perfumed-body-mist-250ml-attar-al-wesal",
+      "nameEn": "Perfumed Body Mist 250ml - Attar Al Wesal",
+      "url": "https://www.parfumo.com/Perfumes/Al_Wataniah/attar-al-wesal",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.429
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-gift-set",
+      "nameEn": "CLUB DE NUIT INTENSE MAN GIFT SET + BODY SPRAY 4 PCS",
+      "url": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "method": "query-contains-index",
+      "tokenOverlap": 0.455
+    }
+  ],
+  "conclusions": [
+    "Historical indexed/matched/snapshot populations cannot be reconstructed without persisted per-run manifests.",
+    "Valid cached pages without rating metadata must not be repeatedly fetched merely because no rating exists.",
+    "Substring-derived snapshots require identity review; a URL match is not proof of fragrance identity.",
+    "Cache filenames truncated to 80 characters are not collision-safe."
+  ],
+  "requiredNextControls": [
+    "Replace substring acceptance with brand-aware scored candidates and explicit category compatibility.",
+    "Persist target ID, URL, match method, score, page title, outcome, and timestamp for every run.",
+    "Use full identity plus URL hash for collision-free cache keys.",
+    "Quarantine fuzzy-derived snapshots before using them for rankings or fame."
+  ]
 }

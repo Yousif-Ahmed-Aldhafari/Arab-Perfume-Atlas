@@ -1,0 +1,79 @@
+{
+  "auditedAt": "2026-12-01T00:00:00+03:00",
+  "status": "authenticity-verified-permission-pending",
+  "methodology": "Each candidate asset is referenced by the brand's first-party storefront HTML, returned HTTP 200, and was validated as a real RGBA PNG. Public reachability is not treated as an open reuse license.",
+  "permissionPolicy": "Do not store or display locally until the Atlas nominative-use policy or explicit permission supports reuse. Preserve the canonical source URL and verification date; do not imply endorsement.",
+  "candidates": [
+    {
+      "brand": "Yas Perfumes",
+      "officialPage": "https://yasperfumes.com",
+      "assetUrl": "https://yasperfumes.com/cdn/shop/files/logo_df36bd05-e1a3-4c00-95cd-c990e259bb0a.png?v=1726853852",
+      "evidence": "Official header reference; 300x137 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Ghawali",
+      "officialPage": "https://www.ghawali.com",
+      "assetUrl": "https://ae.ghawali.com/cdn/shop/files/New_logo_1.png?v=1724152915",
+      "evidence": "Official storefront responsive header asset; 3508x746 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Khaltat",
+      "officialPage": "https://khaltat.com",
+      "assetUrl": "https://www.khaltat.com/cdn/shop/files/Khaltat_EN_Logo_Blue_RGB.png?v=1768500464&width=1200",
+      "evidence": "Official header reference and explicit English RGB logo filename; 1200x275 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Maison Anthony Marmin",
+      "officialPage": "https://anthonymarmin.com",
+      "assetUrl": "https://anthonymarmin.com/cdn/shop/files/Logo_Black_Transparent_copy.png?v=1794253463&width=600",
+      "evidence": "Official transparent header logo; 600x600 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Arcadia by Amna",
+      "officialPage": "https://arcadiabyamna.com",
+      "assetUrl": "https://arcadiabyamna.com/cdn/shop/files/Arcadia_Logo___Hint-02.png?v=1685029254&width=1200",
+      "evidence": "Official responsive header logo; 1200x472 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Junaid Perfumes",
+      "officialPage": "https://junaidperfumes.com",
+      "assetUrl": "https://www.junaidperfumes.com/cdn/shop/t/5/assets/junaid-brand-logo-2026.png?v=146348005783135373811792575681",
+      "evidence": "Official theme asset explicitly named brand logo; 1788x1378 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Khadlaj Niche",
+      "officialPage": "https://www.khadlaj-perfumes.com",
+      "assetUrl": "https://khadlaj-perfumes.com/cdn/shop/t/55/assets/purple-logo.png?v=29945647654262560821795954399",
+      "evidence": "Official parent storefront header asset; 477x404 RGBA PNG; HTTP 200. Parent-versus-Niche identity requires confirmation.",
+      "identityStatus": "parent-mark-needs-confirmation",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Taif Al Emarat",
+      "officialPage": "https://taifalemarat.com",
+      "assetUrl": "https://int.taifalemarat.com/cdn/shop/files/logo_1.png?v=1773648600&width=600",
+      "evidence": "Official international storefront header/metadata asset; 600x372 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Ramasat",
+      "officialPage": "https://ramasat.com",
+      "assetUrl": "https://ramasat.com/cdn/shop/files/ramasat_logo_1.png?v=1794999877",
+      "evidence": "Official storefront metadata asset explicitly named Ramasat logo; 1200x630 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    },
+    {
+      "brand": "Al Absar",
+      "officialPage": "https://alabsar.ae",
+      "assetUrl": "https://alabsar.ae/cdn/shop/files/Al_Absar_logo.png?v=1781681583&width=760",
+      "evidence": "Official responsive header logo; 760x999 RGBA PNG; HTTP 200.",
+      "permissionStatus": "pending-policy-or-explicit-permission"
+    }
+  ]
+}
