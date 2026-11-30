@@ -201,6 +201,46 @@
       "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-body-lotion",
       "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Maleka perfume.",
       "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Lotion; it is not the rated perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-imperiale-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-imperiale",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Imperiale All Over Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-imperiale-all-over-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Imperiale perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body as an All Over Spray; it is not the rated perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-maleka-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Maleka Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Maleka perfume.",
+      "rationale": "Official Armaf identifies this as a four-piece gift set containing EDP, body spray, body lotion, and body mist; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Man Gift Set + Body Spray 4 PCS",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-man-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Intense Man Eau de Toilette.",
+      "rationale": "Official Armaf identifies this as a four-piece set containing EDP, travel spray, shower gel, and body spray; it is not the standalone EDT represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-iconic-2pcs-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-iconic",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Iconic 2PCS Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic-2pcs-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Iconic perfume.",
+      "rationale": "Official Armaf identifies this as a two-piece gift set containing EDP and body spray; it is not a standalone fragrance identity."
     }
   ]
 }
