@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:08:15.494Z",
+  "generatedAt": "2026-11-30T15:14:39.934Z",
   "merges": [
     {
       "canonicalId": "lattafa-badee-al-oud-oud-for-glory",
@@ -289,6 +289,3139 @@
       "evidence": "https://lattafa.com/ar/product/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-200-%D9%85%D9%84a/",
       "verifiedAt": "2026-11-30",
       "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "junaid-perfumes-duja-for-him-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-duja-for-him-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Duja For Him Western Perfume 100 Ml",
+      "previousArabicTitle": "دجى- للرجال - عطر غربي - 100 مل",
+      "canonicalEnglish": "Duja",
+      "canonicalArabic": "دجى- للرجال",
+      "evidence": "https://www.junaidperfumes.com/products/duja-for-him-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-per",
+      "mergedIds": [
+        "junaid-perfumes-tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-per-2"
+      ],
+      "previousEnglishTitle": "Tabahy For Him And Her Western Arabic Perfume 100 Ml The King Of Oud Perfumes",
+      "previousArabicTitle": "عطر تباهي - للجنسين - عطر عربي غربي - 100 مل - ملك عطور العود",
+      "canonicalEnglish": "Tabahy",
+      "canonicalArabic": "تباهي",
+      "evidence": "https://www.junaidperfumes.com/products/tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-perfumes",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-bloom-for-girls-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-bloom-for-girls-50-ml-2"
+      ],
+      "previousEnglishTitle": "Bloom For Girls 50 Ml",
+      "previousArabicTitle": "بلوم - للبنات - 50 مل",
+      "canonicalEnglish": "Bloom For Girls",
+      "canonicalArabic": "بلوم",
+      "evidence": "https://www.junaidperfumes.com/products/bloom-for-girls-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-banafsaj-spring-for-her-100ml",
+      "mergedIds": [
+        "junaid-perfumes-banafsaj-spring-for-her-100ml-2"
+      ],
+      "previousEnglishTitle": "Banafsaj Spring For Her 100ml",
+      "previousArabicTitle": "بنفسج الربيع - نسائي - 100 مل",
+      "canonicalEnglish": "Banafsaj Spring",
+      "canonicalArabic": "بنفسج الربيع",
+      "evidence": "https://www.junaidperfumes.com/products/banafsaj-spring-for-her-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-taif-for-him-her-western-perfume-oil-23-ml",
+      "mergedIds": [
+        "junaid-perfumes-taif-for-him-her-western-perfume-oil-23-ml-2"
+      ],
+      "previousEnglishTitle": "Taif For Him Her Western Perfume Oil 23 Ml",
+      "previousArabicTitle": "دهن طيف - للرجال والنساء - زيت غربي - 23 مل",
+      "canonicalEnglish": "Taif",
+      "canonicalArabic": "دهن طيف",
+      "evidence": "https://www.junaidperfumes.com/products/taif-for-him-her-western-perfume-oil-23-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sehr-al-oud-tabahy-sapphire",
+      "mergedIds": [
+        "junaid-perfumes-sehr-al-oud-tabahy-sapphire-2"
+      ],
+      "previousEnglishTitle": "Sehr Al Oud Tabahy Sapphire",
+      "previousArabicTitle": "مجموعة سحر العود - عطر تباهي و سفاير",
+      "canonicalEnglish": "Sehr Al Oud Tabahy Sapphire",
+      "canonicalArabic": "مجموعة سحر العود",
+      "evidence": "https://www.junaidperfumes.com/products/sehr-al-oud-tabahy-sapphire",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool",
+      "mergedIds": [
+        "junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool-2"
+      ],
+      "previousEnglishTitle": "Taif Al Madinah Rasikh Tuhfat Al Mamool",
+      "previousArabicTitle": "مجموعة نسيم العود - عطر راسخ وتحفة المعمول",
+      "canonicalEnglish": "Taif Al Madinah Rasikh Tuhfat Al Mamool",
+      "canonicalArabic": "مجموعة نسيم العود",
+      "evidence": "https://www.junaidperfumes.com/products/taif-al-madinah-rasikh-tuhfat-al-mamool",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-meni-lek-carbon-200ml-thulooj-gents-hajar",
+      "mergedIds": [
+        "junaid-perfumes-meni-lek-carbon-200ml-thulooj-gents-hajar-2"
+      ],
+      "previousEnglishTitle": "Meni Lek Carbon 200ml Thulooj Gents Hajar",
+      "previousArabicTitle": "مجموعة مني لك - كربون 200 مل - ثلوج رجالي - حجر",
+      "canonicalEnglish": "Meni Lek Carbon 200ml Thulooj Gents Hajar",
+      "canonicalArabic": "مجموعة مني لك",
+      "evidence": "https://www.junaidperfumes.com/products/meni-lek-carbon-200ml-thulooj-gents-hajar",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-for-him-her-western-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-for-him-her-western-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel For Him Her Western Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر أصيل - للجنسين - عطر غربي عربي - 100 مل",
+      "canonicalEnglish": "Aseel",
+      "canonicalArabic": "أصيل",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-for-him-her-western-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-abadia-for-him-her-western-perfume-90-ml",
+      "mergedIds": [
+        "junaid-perfumes-abadia-for-him-her-western-perfume-90-ml-2"
+      ],
+      "previousEnglishTitle": "Abadia For Him Her Western Perfume 90 Ml",
+      "previousArabicTitle": "عطر ابديه - للجنسين - عطر غربي - 90 مل",
+      "canonicalEnglish": "Abadia",
+      "canonicalArabic": "ابديه",
+      "evidence": "https://www.junaidperfumes.com/products/abadia-for-him-her-western-perfume-90-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-prestige-for-him-her-western-oriental-perfume-200-ml-each",
+      "mergedIds": [
+        "junaid-perfumes-prestige-for-him-her-western-oriental-perfume-200-ml-each-2"
+      ],
+      "previousEnglishTitle": "Prestige For Him Her Western Oriental Perfume 200 Ml Each",
+      "previousArabicTitle": "مجموعة برستيج - للجنسين - عطور غربيه شرقيه - 200 مل ",
+      "canonicalEnglish": "Prestige",
+      "canonicalArabic": "مجموعة برستيج",
+      "evidence": "https://www.junaidperfumes.com/products/prestige-for-him-her-western-oriental-perfume-200-ml-each",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-truffle-oud-for-him-her-western-arabic-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-truffle-oud-for-him-her-western-arabic-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Truffle Oud For Him Her Western Arabic Perfume 200 Ml",
+      "previousArabicTitle": "عطر ترافل عود - للجنسين - عطر غربي عربي - 200 مل ",
+      "canonicalEnglish": "Truffle Oud",
+      "canonicalArabic": "ترافل عود",
+      "evidence": "https://www.junaidperfumes.com/products/truffle-oud-for-him-her-western-arabic-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-layali-al-sharq-ghuroob-albait-alkhaleeji-almalaki",
+      "mergedIds": [
+        "junaid-perfumes-layali-al-sharq-ghuroob-albait-alkhaleeji-almalaki-2"
+      ],
+      "previousEnglishTitle": "Layali Al Sharq Ghuroob Albait Alkhaleeji Almalaki",
+      "previousArabicTitle": "مجموعة ليالي الشرق - غروب - بخور البيت الخليجي",
+      "canonicalEnglish": "Layali Al Sharq Ghuroob Albait Alkhaleeji Almalaki",
+      "canonicalArabic": "مجموعة ليالي الشرق",
+      "evidence": "https://www.junaidperfumes.com/products/layali-al-sharq-ghuroob-albait-alkhaleeji-almalaki",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sayedat-al-galb-figi-bahrain-moatar-dahab",
+      "mergedIds": [
+        "junaid-perfumes-sayedat-al-galb-figi-bahrain-moatar-dahab-2"
+      ],
+      "previousEnglishTitle": "Sayedat Al Galb Figi Bahrain Moatar Dahab",
+      "previousArabicTitle": "مجموعة سيدة القلب - فيجي بحرين - معطر ذهب",
+      "canonicalEnglish": "Sayedat Al Galb Figi Bahrain Moatar Dahab",
+      "canonicalArabic": "مجموعة سيدة القلب",
+      "evidence": "https://www.junaidperfumes.com/products/sayedat-al-galb-figi-bahrain-moatar-dahab",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ahl-al-eiz-emerald-saja-rajwah",
+      "mergedIds": [
+        "junaid-perfumes-ahl-al-eiz-emerald-saja-rajwah-2"
+      ],
+      "previousEnglishTitle": "Ahl Al Eiz Emerald Saja Rajwah",
+      "previousArabicTitle": "مجموعة أهل العز - إميرالد - سجى - رجوة",
+      "canonicalEnglish": "Ahl Al Eiz Emerald Saja Rajwah",
+      "canonicalArabic": "مجموعة أهل العز",
+      "evidence": "https://www.junaidperfumes.com/products/ahl-al-eiz-emerald-saja-rajwah",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-reqah-wa-unothah-nashwa-baidaa-hanako",
+      "mergedIds": [
+        "junaid-perfumes-reqah-wa-unothah-nashwa-baidaa-hanako-2"
+      ],
+      "previousEnglishTitle": "Reqah Wa Unothah Nashwa Baidaa Hanako",
+      "previousArabicTitle": "مجموعة رقه و أنوثة - نشوة - بيداء - هناكو",
+      "canonicalEnglish": "Reqah Wa Unothah Nashwa Baidaa Hanako",
+      "canonicalArabic": "مجموعة رقه و أنوثة",
+      "evidence": "https://www.junaidperfumes.com/products/reqah-wa-unothah-nashwa-baidaa-hanako",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-al-ghawali-oud-hindi-al-junaid-oud-junaid",
+      "mergedIds": [
+        "junaid-perfumes-oud-al-ghawali-oud-hindi-al-junaid-oud-junaid-2"
+      ],
+      "previousEnglishTitle": "Oud Al Ghawali Oud Hindi Al Junaid Oud Junaid",
+      "previousArabicTitle": "مجموعة عود الغوالي - عود هندي - الجنيد - عود جنيد",
+      "canonicalEnglish": "Oud Al Ghawali Oud Hindi Al Junaid Oud Junaid",
+      "canonicalArabic": "مجموعة عود الغوالي",
+      "evidence": "https://www.junaidperfumes.com/products/oud-al-ghawali-oud-hindi-al-junaid-oud-junaid",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-enwan-al-fakhamah-mokhalat-oud-saja-oud-junaid-oil",
+      "mergedIds": [
+        "junaid-perfumes-enwan-al-fakhamah-mokhalat-oud-saja-oud-junaid-oil-2"
+      ],
+      "previousEnglishTitle": "Enwan Al Fakhamah Mokhalat Oud Saja Oud Junaid Oil",
+      "previousArabicTitle": "مجموعة عنوان الفخامة - مخلط عود - سجى - عود جنيد 3 مل",
+      "canonicalEnglish": "Enwan Al Fakhamah Mokhalat Oud Saja Oud Junaid Oil",
+      "canonicalArabic": "مجموعة عنوان الفخامة",
+      "evidence": "https://www.junaidperfumes.com/products/enwan-al-fakhamah-mokhalat-oud-saja-oud-junaid-oil",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-basmat-rajul-rafa-rasikh-carbon-100ml",
+      "mergedIds": [
+        "junaid-perfumes-basmat-rajul-rafa-rasikh-carbon-100ml-2"
+      ],
+      "previousEnglishTitle": "Basmat Rajul Rafa Rasikh Carbon 100ml",
+      "previousArabicTitle": "مجموعة بصمة رجل - رفا - راسخ - كربون 100مل",
+      "canonicalEnglish": "Basmat Rajul Rafa Rasikh Carbon",
+      "canonicalArabic": "مجموعة بصمة رجل",
+      "evidence": "https://www.junaidperfumes.com/products/basmat-rajul-rafa-rasikh-carbon-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ela-abi-sprint-carbon-200ml-hajar",
+      "mergedIds": [
+        "junaid-perfumes-ela-abi-sprint-carbon-200ml-hajar-2"
+      ],
+      "previousEnglishTitle": "Ela Abi Sprint Carbon 200ml Hajar",
+      "previousArabicTitle": "مجموعة إلى أبي - سبرنت - كربون 200مل - حجر",
+      "canonicalEnglish": "Ela Abi Sprint Carbon 200ml Hajar",
+      "canonicalArabic": "مجموعة إلى أبي",
+      "evidence": "https://www.junaidperfumes.com/products/ela-abi-sprint-carbon-200ml-hajar",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-lahadhat-farah-araik-nazeeh-mashrabiyah",
+      "mergedIds": [
+        "junaid-perfumes-lahadhat-farah-araik-nazeeh-mashrabiyah-2"
+      ],
+      "previousEnglishTitle": "Lahadhat Farah Araik Nazeeh Mashrabiyah",
+      "previousArabicTitle": "مجموعة لحظة فرح - أرائك - نزيه - مشربيه",
+      "canonicalEnglish": "Lahadhat Farah Araik Nazeeh Mashrabiyah",
+      "canonicalArabic": "مجموعة لحظة فرح",
+      "evidence": "https://www.junaidperfumes.com/products/lahadhat-farah-araik-nazeeh-mashrabiyah",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-lamsat-um-mint-futaina-baidaa",
+      "mergedIds": [
+        "junaid-perfumes-lamsat-um-mint-futaina-baidaa-2"
+      ],
+      "previousEnglishTitle": "Lamsat Um Mint Futaina Baidaa",
+      "previousArabicTitle": "مجموعة لمسة أم - منت - فتينة - بيداء",
+      "canonicalEnglish": "Lamsat Um Mint Futaina Baidaa",
+      "canonicalArabic": "مجموعة لمسة أم",
+      "evidence": "https://www.junaidperfumes.com/products/lamsat-um-mint-futaina-baidaa",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-khayal-western-arabic-collection-1",
+      "mergedIds": [
+        "junaid-perfumes-khayal-western-arabic-collection-1-2"
+      ],
+      "previousEnglishTitle": "Khayal Western Arabic Collection 1",
+      "previousArabicTitle": "مجموعة خيال - مجموعة عربية غربية",
+      "canonicalEnglish": "Khayal Western Arabic Collection 1",
+      "canonicalArabic": "مجموعة خيال",
+      "evidence": "https://www.junaidperfumes.com/products/khayal-western-arabic-collection-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-raqa-for-him-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-raqa-for-him-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Raqa For Him Her Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر رقاء - له ولها - عطر غربي - 100 مل",
+      "canonicalEnglish": "Raqa",
+      "canonicalArabic": "رقاء",
+      "evidence": "https://www.junaidperfumes.com/products/raqa-for-him-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sanaya40-more-intensity-more-presence-for-him-and-her-western-perfume-10",
+      "mergedIds": [
+        "junaid-perfumes-sanaya40-more-intensity-more-presence-for-him-and-her-western-perfume-10-2"
+      ],
+      "previousEnglishTitle": "Sanaya40 More Intensity More Presence For Him And Her Western Perfume 100 Ml",
+      "previousArabicTitle": "سنايا40 - تركيز أعلى حضور أكبر - للجنسين - عطر غربي- 100 مل",
+      "canonicalEnglish": "Sanaya40 More Intensity More Presence",
+      "canonicalArabic": "سنايا40",
+      "evidence": "https://www.junaidperfumes.com/products/sanaya40-more-intensity-more-presence-for-him-and-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-bareea-bloom-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-bareea-bloom-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Bareea Bloom For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر بريئة بلوم - نسائي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Bareea Bloom",
+      "canonicalArabic": "بريئة بلوم",
+      "evidence": "https://www.junaidperfumes.com/products/bareea-bloom-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-velour-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gra",
+      "mergedIds": [
+        "junaid-perfumes-velour-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gra-2"
+      ],
+      "previousEnglishTitle": "Velour Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram",
+      "previousArabicTitle": "مجموعة فيلور - للجنسين - عطور بخاخ وبخور - 100 مل و 60 جرام",
+      "canonicalEnglish": "Velour Collection",
+      "canonicalArabic": "مجموعة فيلور",
+      "evidence": "https://www.junaidperfumes.com/products/velour-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-midnight-collection-for-him-and-her-perfume-spray-collection-100-ml-60-g",
+      "mergedIds": [
+        "junaid-perfumes-midnight-collection-for-him-and-her-perfume-spray-collection-100-ml-60-g-2"
+      ],
+      "previousEnglishTitle": "Midnight Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram",
+      "previousArabicTitle": "مجموعة ميدنايت - للجنسين - عطور بخاخ و بخور - 100 مل - 60 جرام",
+      "canonicalEnglish": "Midnight Collection",
+      "canonicalArabic": "مجموعة ميدنايت",
+      "evidence": "https://www.junaidperfumes.com/products/midnight-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nafahat-al-mashaer",
+      "mergedIds": [
+        "junaid-perfumes-nafahat-al-mashaer-2"
+      ],
+      "previousEnglishTitle": "Nafahat Al Mashaer",
+      "previousArabicTitle": "مجموعة نفحات الطيب - عطر اميرالد و تباهي ",
+      "canonicalEnglish": "Nafahat Al Mashaer",
+      "canonicalArabic": "مجموعة نفحات الطيب",
+      "evidence": "https://www.junaidperfumes.com/products/nafahat-al-mashaer",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-bahjat-al-teeb-emerald-iyoon",
+      "mergedIds": [
+        "junaid-perfumes-bahjat-al-teeb-emerald-iyoon-2"
+      ],
+      "previousEnglishTitle": "Bahjat Al Teeb Emerald Iyoon",
+      "previousArabicTitle": "مجموعة بهجة الطيب - عطر اميرالد و عيون",
+      "canonicalEnglish": "Bahjat Al Teeb Emerald Iyoon",
+      "canonicalArabic": "مجموعة بهجة الطيب",
+      "evidence": "https://www.junaidperfumes.com/products/bahjat-al-teeb-emerald-iyoon",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-teeb-al-mawasem-tabahy-rajwah",
+      "mergedIds": [
+        "junaid-perfumes-teeb-al-mawasem-tabahy-rajwah-2"
+      ],
+      "previousEnglishTitle": "Teeb Al Mawasem Tabahy Rajwah",
+      "previousArabicTitle": "مجموعة طيب المواسم - عطر تباهي و رجوة",
+      "canonicalEnglish": "Teeb Al Mawasem Tabahy Rajwah",
+      "canonicalArabic": "مجموعة طيب المواسم",
+      "evidence": "https://www.junaidperfumes.com/products/teeb-al-mawasem-tabahy-rajwah",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nafhat-farah-hadarah-solitaire",
+      "mergedIds": [
+        "junaid-perfumes-nafhat-farah-hadarah-solitaire-2"
+      ],
+      "previousEnglishTitle": "Nafhat Farah Hadarah Solitaire",
+      "previousArabicTitle": "مجموعة نفحة فرح - عطر حضارة و سوليتير",
+      "canonicalEnglish": "Nafhat Farah Hadarah Solitaire",
+      "canonicalArabic": "مجموعة نفحة فرح",
+      "evidence": "https://www.junaidperfumes.com/products/nafhat-farah-hadarah-solitaire",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nafahat-al-eid-nashwa-hanako-ful",
+      "mergedIds": [
+        "junaid-perfumes-nafahat-al-eid-nashwa-hanako-ful-2"
+      ],
+      "previousEnglishTitle": "Nafahat Al Eid Nashwa Hanako Ful",
+      "previousArabicTitle": "مجموعة نفحات الصيف - عطر نشوة - هناكو - فل",
+      "canonicalEnglish": "Nafahat Al Eid Nashwa Hanako Ful",
+      "canonicalArabic": "مجموعة نفحات الصيف",
+      "evidence": "https://www.junaidperfumes.com/products/nafahat-al-eid-nashwa-hanako-ful",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-taraf-al-eid-rajwah-oud-junaid",
+      "mergedIds": [
+        "junaid-perfumes-taraf-al-eid-rajwah-oud-junaid-2"
+      ],
+      "previousEnglishTitle": "Taraf Al Eid Rajwah Oud Junaid",
+      "previousArabicTitle": "مجموعة ترف - عطر رجوة و عود جنيد",
+      "canonicalEnglish": "Taraf Al Eid Rajwah Oud Junaid",
+      "canonicalArabic": "مجموعة ترف",
+      "evidence": "https://www.junaidperfumes.com/products/taraf-al-eid-rajwah-oud-junaid",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-etr-al-habayeb-emerald-oud-junaid",
+      "mergedIds": [
+        "junaid-perfumes-etr-al-habayeb-emerald-oud-junaid-2"
+      ],
+      "previousEnglishTitle": "Etr Al Habayeb Emerald Oud Junaid",
+      "previousArabicTitle": "مجموعة عطر الحبايب - عطر اميرالد و عود جنيد",
+      "canonicalEnglish": "Etr Al Habayeb Emerald Oud Junaid",
+      "canonicalArabic": "مجموعة عطر الحبايب",
+      "evidence": "https://www.junaidperfumes.com/products/etr-al-habayeb-emerald-oud-junaid",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-karezma-al-eid-hajar-ocean-musk",
+      "mergedIds": [
+        "junaid-perfumes-karezma-al-eid-hajar-ocean-musk-2"
+      ],
+      "previousEnglishTitle": "Karezma Al Eid Hajar Ocean Musk",
+      "previousArabicTitle": "مجموعة كاريزما  - عطر حجر و اوشن مسك",
+      "canonicalEnglish": "Karezma Al Eid Hajar Ocean Musk",
+      "canonicalArabic": "مجموعة كاريزما",
+      "evidence": "https://www.junaidperfumes.com/products/karezma-al-eid-hajar-ocean-musk",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sehr-al-eid-tabahy-araik",
+      "mergedIds": [
+        "junaid-perfumes-sehr-al-eid-tabahy-araik-2"
+      ],
+      "previousEnglishTitle": "Sehr Al Eid Tabahy Araik",
+      "previousArabicTitle": "مجموعة رحيق العود - عطر تباهي و ارائك ",
+      "canonicalEnglish": "Sehr Al Eid Tabahy Araik",
+      "canonicalArabic": "مجموعة رحيق العود",
+      "evidence": "https://www.junaidperfumes.com/products/sehr-al-eid-tabahy-araik",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-abeq-al-majalis-azure-duja",
+      "mergedIds": [
+        "junaid-perfumes-abeq-al-majalis-azure-duja-2"
+      ],
+      "previousEnglishTitle": "Abeq Al Majalis Azure Duja",
+      "previousArabicTitle": "مجموعة عبق المجالس - عطر ازور و دجى",
+      "canonicalEnglish": "Abeq Al Majalis Azure Duja",
+      "canonicalArabic": "مجموعة عبق المجالس",
+      "evidence": "https://www.junaidperfumes.com/products/abeq-al-majalis-azure-duja",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil",
+      "mergedIds": [
+        "junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil-2"
+      ],
+      "previousEnglishTitle": "Eshraqat Al Eid Tabahy Hadarah Oil",
+      "previousArabicTitle": "مجموعة نفحات الشرق - عطر تباهي و دهن حضارة",
+      "canonicalEnglish": "Eshraqat Al Eid Tabahy Hadarah Oil",
+      "canonicalArabic": "مجموعة نفحات الشرق",
+      "evidence": "https://www.junaidperfumes.com/products/eshraqat-al-eid-tabahy-hadarah-oil",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil",
+      "mergedIds": [
+        "junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil-2"
+      ],
+      "previousEnglishTitle": "Rawnaq Al Eid Hajar 130ml Hadarah Oil",
+      "previousArabicTitle": "مجموعة نسمة عطر - عطر حجر و دهن حضارة",
+      "canonicalEnglish": "Rawnaq Al Eid Hajar 130ml Hadarah Oil",
+      "canonicalArabic": "مجموعة نسمة عطر",
+      "evidence": "https://www.junaidperfumes.com/products/rawnaq-al-eid-hajar-130ml-hadarah-oil",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-roah-al-teeb-oud-junaid-moatar-dahab",
+      "mergedIds": [
+        "junaid-perfumes-roah-al-teeb-oud-junaid-moatar-dahab-2"
+      ],
+      "previousEnglishTitle": "Roah Al Teeb Oud Junaid Moatar Dahab",
+      "previousArabicTitle": "مجموعة روح الطيب - عود جنيد و معطر ذهب",
+      "canonicalEnglish": "Roah Al Teeb Oud Junaid Moatar Dahab",
+      "canonicalArabic": "مجموعة روح الطيب",
+      "evidence": "https://www.junaidperfumes.com/products/roah-al-teeb-oud-junaid-moatar-dahab",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nile-for-him-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-nile-for-him-100-ml-2"
+      ],
+      "previousEnglishTitle": "Nile For Him 100 Ml",
+      "previousArabicTitle": "النيل - رجالي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Nile",
+      "canonicalArabic": "النيل",
+      "evidence": "https://www.junaidperfumes.com/products/nile-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-amethyst-for-him-her-western-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-amethyst-for-him-her-western-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Amethyst For Him Her Western Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر آماثيست - للجنسين - غربي عربي - 100مل",
+      "canonicalEnglish": "Amethyst",
+      "canonicalArabic": "آماثيست",
+      "evidence": "https://www.junaidperfumes.com/products/amethyst-for-him-her-western-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ghasha-for-him-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-ghasha-for-him-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Ghasha For Him Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر غشى - رجالي - غربي - 100 مل",
+      "canonicalEnglish": "Ghasha",
+      "canonicalArabic": "غشى",
+      "evidence": "https://www.junaidperfumes.com/products/ghasha-for-him-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-rose-for-her-western-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-rose-for-her-western-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Musk Rose For Her Western Perfume 50 Ml",
+      "previousArabicTitle": "عطر مسك روز - نسائي - غربي - 50 مل",
+      "canonicalEnglish": "Musk Rose",
+      "canonicalArabic": "مسك روز",
+      "evidence": "https://www.junaidperfumes.com/products/musk-rose-for-her-western-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-aqua-for-him-western-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-aqua-for-him-western-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Musk Aqua For Him Western Perfume 50 Ml",
+      "previousArabicTitle": "عطر مسك أكوا - رجالي - غربي - 50 مل",
+      "canonicalEnglish": "Musk Aqua",
+      "canonicalArabic": "مسك أكوا",
+      "evidence": "https://www.junaidperfumes.com/products/musk-aqua-for-him-western-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-chiffon-linen-collection-180-ml",
+      "mergedIds": [
+        "junaid-perfumes-chiffon-linen-collection-180-ml-2"
+      ],
+      "previousEnglishTitle": "Chiffon Linen Collection 180 Ml",
+      "previousArabicTitle": "شيفون - مجموعة لينين - معطر للمنزل - 180 مل",
+      "canonicalEnglish": "Chiffon Linen Collection",
+      "canonicalArabic": "شيفون",
+      "evidence": "https://www.junaidperfumes.com/products/chiffon-linen-collection-180-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-areez-for-her-western-perfume-50ml",
+      "mergedIds": [
+        "junaid-perfumes-areez-for-her-western-perfume-50ml-2"
+      ],
+      "previousEnglishTitle": "Areez For Her Western Perfume 50ml",
+      "previousArabicTitle": "عطر أريز - نسائي - 50مل",
+      "canonicalEnglish": "Areez",
+      "canonicalArabic": "أريز",
+      "evidence": "https://www.junaidperfumes.com/products/areez-for-her-western-perfume-50ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rimaal-for-him-her-western-perfume-oil-21-ml",
+      "mergedIds": [
+        "junaid-perfumes-rimaal-for-him-her-western-perfume-oil-21-ml-2"
+      ],
+      "previousEnglishTitle": "Rimaal For Him Her Western Perfume Oil 21 Ml",
+      "previousArabicTitle": "دهن رمال - للرجال و النساء - زيت غربي - 21مل",
+      "canonicalEnglish": "Rimaal",
+      "canonicalArabic": "دهن رمال",
+      "evidence": "https://www.junaidperfumes.com/products/rimaal-for-him-her-western-perfume-oil-21-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-horizon-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gr",
+      "mergedIds": [
+        "junaid-perfumes-horizon-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gr-2"
+      ],
+      "previousEnglishTitle": "Horizon Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram",
+      "previousArabicTitle": "مجموعة هوريزن - للجنسين - مجموعة بخور وعطور - 100مل و 60 جرام ",
+      "canonicalEnglish": "Horizon Collection",
+      "canonicalArabic": "مجموعة هوريزن",
+      "evidence": "https://www.junaidperfumes.com/products/horizon-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ghuroob-for-him-her-oriental-perfume-100ml",
+      "mergedIds": [
+        "junaid-perfumes-ghuroob-for-him-her-oriental-perfume-100ml-2"
+      ],
+      "previousEnglishTitle": "Ghuroob For Him Her Oriental Perfume 100ml",
+      "previousArabicTitle": "عطر غروب - للرجال و النساء - عطر شرقي - 100 مل ",
+      "canonicalEnglish": "Ghuroob",
+      "canonicalArabic": "غروب",
+      "evidence": "https://www.junaidperfumes.com/products/ghuroob-for-him-her-oriental-perfume-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-kunooz-for-him-her-3-5-ml-each-and-17-5-gram-1",
+      "mergedIds": [
+        "junaid-perfumes-kunooz-for-him-her-3-5-ml-each-and-17-5-gram-1-2"
+      ],
+      "previousEnglishTitle": "Kunooz For Him Her 3 5 Ml Each And 17 5 Gram 1",
+      "previousArabicTitle": "كنوز - للرجال والنساء - 3.5 مل و17.5 جرام",
+      "canonicalEnglish": "Kunooz",
+      "canonicalArabic": "كنوز",
+      "evidence": "https://www.junaidperfumes.com/products/kunooz-for-him-her-3-5-ml-each-and-17-5-gram-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sairaa-for-him-her-western-perfume-70ml",
+      "mergedIds": [
+        "junaid-perfumes-sairaa-for-him-her-western-perfume-70ml-2"
+      ],
+      "previousEnglishTitle": "Sairaa For Him Her Western Perfume 70ml",
+      "previousArabicTitle": "سيراء – للرجال والنساء – عطر شرقي عربي – 70 مل",
+      "canonicalEnglish": "Sairaa",
+      "canonicalArabic": "سيراء – للرجال والنساء – عطر شرقي عربي –",
+      "evidence": "https://www.junaidperfumes.com/products/sairaa-for-him-her-western-perfume-70ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-al-aroos-for-her-western-perfume-oil-12-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-al-aroos-for-her-western-perfume-oil-12-ml-2"
+      ],
+      "previousEnglishTitle": "Musk Al Aroos For Her Western Perfume Oil 12 Ml",
+      "previousArabicTitle": "دهن مسك العروس - نسائي - زيت غربي - 12 مل",
+      "canonicalEnglish": "Musk Al Aroos",
+      "canonicalArabic": "دهن مسك العروس",
+      "evidence": "https://www.junaidperfumes.com/products/musk-al-aroos-for-her-western-perfume-oil-12-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-al-ward-for-her-western-perfume-oil-12-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-al-ward-for-her-western-perfume-oil-12-ml-2"
+      ],
+      "previousEnglishTitle": "Musk Al Ward For Her Western Perfume Oil 12 Ml",
+      "previousArabicTitle": "دهن مسك الورد - نسائي - زيت غربي - 12 مل ",
+      "canonicalEnglish": "Musk Al Ward",
+      "canonicalArabic": "دهن مسك الورد",
+      "evidence": "https://www.junaidperfumes.com/products/musk-al-ward-for-her-western-perfume-oil-12-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-vanilla-musk-for-her-western-perfume-oil-12-ml",
+      "mergedIds": [
+        "junaid-perfumes-vanilla-musk-for-her-western-perfume-oil-12-ml-2"
+      ],
+      "previousEnglishTitle": "Vanilla Musk For Her Western Perfume Oil 12 Ml",
+      "previousArabicTitle": "دهن مسك الفانيلا - نسائي - زيت غربي - 12مل ",
+      "canonicalEnglish": "Vanilla Musk",
+      "canonicalArabic": "دهن مسك الفانيلا",
+      "evidence": "https://www.junaidperfumes.com/products/vanilla-musk-for-her-western-perfume-oil-12-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-natural-oud-vietnam-116-6-gram",
+      "mergedIds": [
+        "junaid-perfumes-natural-oud-vietnam-116-6-gram-2"
+      ],
+      "previousEnglishTitle": "Natural Oud Vietnam 116 6 Gram",
+      "previousArabicTitle": "عود طبيعي فيتنامي- بخور عربي - 116.6 جم",
+      "canonicalEnglish": "Natural Oud Vietnam 116",
+      "canonicalArabic": "عود طبيعي فيتنامي- بخور عربي",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-vietnam-116-6-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-carbon-for-him-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-carbon-for-him-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Carbon For Him Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر كربون - رجالي - غربي - 100 مل",
+      "canonicalEnglish": "Carbon",
+      "canonicalArabic": "كربون",
+      "evidence": "https://www.junaidperfumes.com/products/carbon-for-him-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-and-ward-for-him-and-her-arabic-oil-5-8-ml-each",
+      "mergedIds": [
+        "junaid-perfumes-oud-and-ward-for-him-and-her-arabic-oil-5-8-ml-each-2"
+      ],
+      "previousEnglishTitle": "Oud And Ward For Him And Her Arabic Oil 5 8 Ml Each",
+      "previousArabicTitle": "العود والورد - له ولها - الزيت العربي - 5.8 مل لكل منهما",
+      "canonicalEnglish": "Oud And Ward",
+      "canonicalArabic": "العود والورد",
+      "evidence": "https://www.junaidperfumes.com/products/oud-and-ward-for-him-and-her-arabic-oil-5-8-ml-each",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ruby-for-him-and-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-ruby-for-him-and-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Ruby For Him And Her Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر روبي - للجنسين - عطر غربي - 100 مل",
+      "canonicalEnglish": "Ruby",
+      "canonicalArabic": "روبي",
+      "evidence": "https://www.junaidperfumes.com/products/ruby-for-him-and-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ivory-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "mergedIds": [
+        "junaid-perfumes-ivory-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram-2"
+      ],
+      "previousEnglishTitle": "Ivory Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram",
+      "previousArabicTitle": "مجموعة ايفوري  - للجنسين - مجموعة عطور بخاخ - 100 مل - 60 جرام",
+      "canonicalEnglish": "Ivory Collection",
+      "canonicalArabic": "مجموعة ايفوري",
+      "evidence": "https://www.junaidperfumes.com/products/ivory-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-atlal-men-s-100ml",
+      "mergedIds": [
+        "junaid-perfumes-atlal-men-s-100ml-2"
+      ],
+      "previousEnglishTitle": "Atlal Men S 100ml",
+      "previousArabicTitle": "أطلال - للرجال - 100 مل",
+      "canonicalEnglish": "Atlal Men S",
+      "canonicalArabic": "أطلال",
+      "evidence": "https://www.junaidperfumes.com/products/atlal-men-s-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rafa-for-him-and-her-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-rafa-for-him-and-her-50-ml-2"
+      ],
+      "previousEnglishTitle": "Rafa For Him And Her 50 Ml",
+      "previousArabicTitle": "رفا - للجنسين -عطر غربي - 50 مل",
+      "canonicalEnglish": "Rafa",
+      "canonicalArabic": "رفا",
+      "evidence": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-taariikh-black-for-him-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-taariikh-black-for-him-100-ml-2"
+      ],
+      "previousEnglishTitle": "Taariikh Black For Him 100 Ml",
+      "previousArabicTitle": "تاريخ أسود - رجالي -عطر غربي - 100 مل",
+      "canonicalEnglish": "Taariikh Black",
+      "canonicalArabic": "تاريخ أسود",
+      "evidence": "https://www.junaidperfumes.com/products/taariikh-black-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-tiyoob-for-him-oriental-perfume-100ml",
+      "mergedIds": [
+        "junaid-perfumes-tiyoob-for-him-oriental-perfume-100ml-2"
+      ],
+      "previousEnglishTitle": "Tiyoob For Him Oriental Perfume 100ml",
+      "previousArabicTitle": "طيوب - للجنسين - عطر شرقي - 100 مل",
+      "canonicalEnglish": "Tiyoob",
+      "canonicalArabic": "طيوب",
+      "evidence": "https://www.junaidperfumes.com/products/tiyoob-for-him-oriental-perfume-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-jawharat-al-oud-al-muattar-for-him-and-her-54-grams",
+      "mergedIds": [
+        "junaid-perfumes-jawharat-al-oud-al-muattar-for-him-and-her-54-grams-2"
+      ],
+      "previousEnglishTitle": "Jawharat Al Oud Al Muattar For Him And Her 54 Grams",
+      "previousArabicTitle": "جوهرة العود المعطر - للجنسين - 54 جم",
+      "canonicalEnglish": "Jawharat Al Oud Al Muattar",
+      "canonicalArabic": "جوهرة العود المعطر",
+      "evidence": "https://www.junaidperfumes.com/products/jawharat-al-oud-al-muattar-for-him-and-her-54-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml",
+      "mergedIds": [
+        "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml-2"
+      ],
+      "previousEnglishTitle": "Ateeq For Him French And Oriental Perfume 50ml",
+      "previousArabicTitle": "عتيق - رجالي - عطر غربي شرقي - 50 مل",
+      "canonicalEnglish": "Ateeq",
+      "canonicalArabic": "عتيق",
+      "evidence": "https://www.junaidperfumes.com/products/ateeq-for-him-french-and-oriental-perfume-50ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-naba-for-him-and-her-50ml",
+      "mergedIds": [
+        "junaid-perfumes-naba-for-him-and-her-50ml-2"
+      ],
+      "previousEnglishTitle": "Naba For Him And Her 50ml",
+      "previousArabicTitle": "نبأ - للجنسين - عطر غربي - 50 مل",
+      "canonicalEnglish": "Naba",
+      "canonicalArabic": "نبأ",
+      "evidence": "https://www.junaidperfumes.com/products/naba-for-him-and-her-50ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-murano-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-murano-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Murano For Her 100 Ml",
+      "previousArabicTitle": "مورانو - لها - عطر غربي - 100 مل",
+      "canonicalEnglish": "Murano",
+      "canonicalArabic": "مورانو",
+      "evidence": "https://www.junaidperfumes.com/products/murano-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mazaya-for-him-and-her-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-mazaya-for-him-and-her-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Mazaya For Him And Her Arabic Perfume 50 Ml",
+      "previousArabicTitle": "مزايا - للجنسين - عطر عربي - 50 مل",
+      "canonicalEnglish": "Mazaya",
+      "canonicalArabic": "مزايا",
+      "evidence": "https://www.junaidperfumes.com/products/mazaya-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-murano-bloom-for-her-western-perfume-100ml-1",
+      "mergedIds": [
+        "junaid-perfumes-murano-bloom-for-her-western-perfume-100ml-1-2"
+      ],
+      "previousEnglishTitle": "Murano Bloom For Her Western Perfume 100ml 1",
+      "previousArabicTitle": "مورانو بلوم - لها - عطر غربي - 100 مل",
+      "canonicalEnglish": "Murano Bloom",
+      "canonicalArabic": "مورانو بلوم",
+      "evidence": "https://www.junaidperfumes.com/products/murano-bloom-for-her-western-perfume-100ml-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-marej-oud-for-him-and-her-western-arabic-perfume-100ml-1",
+      "mergedIds": [
+        "junaid-perfumes-marej-oud-for-him-and-her-western-arabic-perfume-100ml-1-2"
+      ],
+      "previousEnglishTitle": "Marej Oud For Him And Her Western Arabic Perfume 100ml 1",
+      "previousArabicTitle": "مارج عود- للجنسين - عطر غربي - 100 مل",
+      "canonicalEnglish": "Marej Oud",
+      "canonicalArabic": "مارج عود- للجنسين",
+      "evidence": "https://www.junaidperfumes.com/products/marej-oud-for-him-and-her-western-arabic-perfume-100ml-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-peach-for-her-western-perfume-50ml",
+      "mergedIds": [
+        "junaid-perfumes-peach-for-her-western-perfume-50ml-2"
+      ],
+      "previousEnglishTitle": "Peach For Her Western Perfume 50ml",
+      "previousArabicTitle": "بيج - نسائي - عطر غربي - 50 مل",
+      "canonicalEnglish": "Peach",
+      "canonicalArabic": "بيج",
+      "evidence": "https://www.junaidperfumes.com/products/peach-for-her-western-perfume-50ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sahil-for-him-western-perfume-90ml",
+      "mergedIds": [
+        "junaid-perfumes-sahil-for-him-western-perfume-90ml-2"
+      ],
+      "previousEnglishTitle": "Sahil For Him Western Perfume 90ml",
+      "previousArabicTitle": "ساحل - رجالي - عطر غربي - 90 مل",
+      "canonicalEnglish": "Sahil",
+      "canonicalArabic": "ساحل",
+      "evidence": "https://www.junaidperfumes.com/products/sahil-for-him-western-perfume-90ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-marej-for-him-and-her-western-perfume-100ml",
+      "mergedIds": [
+        "junaid-perfumes-marej-for-him-and-her-western-perfume-100ml-2"
+      ],
+      "previousEnglishTitle": "Marej For Him And Her Western Perfume 100ml",
+      "previousArabicTitle": "عطر مارج - له ولها - عطر غربي - 100 مل",
+      "canonicalEnglish": "Marej",
+      "canonicalArabic": "مارج",
+      "evidence": "https://www.junaidperfumes.com/products/marej-for-him-and-her-western-perfume-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-jade-western-perfume-for-her-1",
+      "mergedIds": [
+        "junaid-perfumes-jade-western-perfume-for-her-1-2"
+      ],
+      "previousEnglishTitle": "Jade Western Perfume For Her 1",
+      "previousArabicTitle": "جايد - لها - عطر غربي - 100 مل",
+      "canonicalEnglish": "Jade Western Perfume",
+      "canonicalArabic": "جايد",
+      "evidence": "https://www.junaidperfumes.com/products/jade-western-perfume-for-her-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sprint-for-boys-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-sprint-for-boys-50-ml-2"
+      ],
+      "previousEnglishTitle": "Sprint For Boys 50 Ml",
+      "previousArabicTitle": "سبرينت - للأولاد - 50 مل",
+      "canonicalEnglish": "Sprint For Boys",
+      "canonicalArabic": "سبرينت",
+      "evidence": "https://www.junaidperfumes.com/products/sprint-for-boys-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mint-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-mint-50-ml-2"
+      ],
+      "previousEnglishTitle": "Mint 50 Ml",
+      "previousArabicTitle": "مينت  - عطر غربي - 50 مل",
+      "canonicalEnglish": "Mint",
+      "canonicalArabic": "مينت",
+      "evidence": "https://www.junaidperfumes.com/products/mint-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-layan-for-her-100ml",
+      "mergedIds": [
+        "junaid-perfumes-layan-for-her-100ml-2"
+      ],
+      "previousEnglishTitle": "Layan For Her 100ml",
+      "previousArabicTitle": "ليان - للنساء - عطر غربي - 100 مل",
+      "canonicalEnglish": "Layan",
+      "canonicalArabic": "ليان",
+      "evidence": "https://www.junaidperfumes.com/products/layan-for-her-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-zawaya-for-him-her-100ml",
+      "mergedIds": [
+        "junaid-perfumes-zawaya-for-him-her-100ml-2"
+      ],
+      "previousEnglishTitle": "Zawaya For Him Her 100ml",
+      "previousArabicTitle": "زوايا - له ولها - 100 مل",
+      "canonicalEnglish": "Zawaya",
+      "canonicalArabic": "زوايا",
+      "evidence": "https://www.junaidperfumes.com/products/zawaya-for-him-her-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-utair-for-him-her-100ml",
+      "mergedIds": [
+        "junaid-perfumes-utair-for-him-her-100ml-2"
+      ],
+      "previousEnglishTitle": "Utair For Him Her 100ml",
+      "previousArabicTitle": "عطر عطير له ولها - 100 مل",
+      "canonicalEnglish": "Utair",
+      "canonicalArabic": "عطير له ولها",
+      "evidence": "https://www.junaidperfumes.com/products/utair-for-him-her-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-maeen-for-her-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-maeen-for-her-50-ml-2"
+      ],
+      "previousEnglishTitle": "Maeen For Her 50 Ml",
+      "previousArabicTitle": "معين - للنساء - 50 مل",
+      "canonicalEnglish": "Maeen",
+      "canonicalArabic": "معين",
+      "evidence": "https://www.junaidperfumes.com/products/maeen-for-her-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-his-collection-for-him-10-ml",
+      "mergedIds": [
+        "junaid-perfumes-his-collection-for-him-10-ml-2"
+      ],
+      "previousEnglishTitle": "His Collection For Him 10 Ml",
+      "previousArabicTitle": "مجموعته - للرجال - 10 مل",
+      "canonicalEnglish": "His Collection",
+      "canonicalArabic": "مجموعته",
+      "evidence": "https://www.junaidperfumes.com/products/his-collection-for-him-10-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-iris-gel-for-her-floral-perfume-40-grams",
+      "mergedIds": [
+        "junaid-perfumes-iris-gel-for-her-floral-perfume-40-grams-2"
+      ],
+      "previousEnglishTitle": "Iris Gel For Her Floral Perfume 40 Grams",
+      "previousArabicTitle": "آیریس جل - نسائي - 40 جم",
+      "canonicalEnglish": "Iris Gel",
+      "canonicalArabic": "آیریس جل",
+      "evidence": "https://www.junaidperfumes.com/products/iris-gel-for-her-floral-perfume-40-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-baidaa-gel-for-her-french-floral-gel-50-grams",
+      "mergedIds": [
+        "junaid-perfumes-baidaa-gel-for-her-french-floral-gel-50-grams-2"
+      ],
+      "previousEnglishTitle": "Baidaa Gel For Her French Floral Gel 50 Grams",
+      "previousArabicTitle": "بیداء جل - نسائي - جم 50",
+      "canonicalEnglish": "Baidaa Gel",
+      "canonicalArabic": "بیداء جل",
+      "evidence": "https://www.junaidperfumes.com/products/baidaa-gel-for-her-french-floral-gel-50-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sahar-purple-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-sahar-purple-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Sahar Purple For Her 100 Ml",
+      "previousArabicTitle": "سحر بيربل - للنساء - عطر غربي - 100 مل",
+      "canonicalEnglish": "Sahar Purple",
+      "canonicalArabic": "سحر بيربل",
+      "evidence": "https://www.junaidperfumes.com/products/sahar-purple-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-floral-collection-for-her-10-ml",
+      "mergedIds": [
+        "junaid-perfumes-floral-collection-for-her-10-ml-2"
+      ],
+      "previousEnglishTitle": "Floral Collection For Her 10 Ml",
+      "previousArabicTitle": "مجموعة الأزهار - للنساء - 10 مل",
+      "canonicalEnglish": "Floral Collection",
+      "canonicalArabic": "مجموعة الأزهار",
+      "evidence": "https://www.junaidperfumes.com/products/floral-collection-for-her-10-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-deher-royal-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-deher-royal-for-him-and-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Deher Royal For Him And Her 100 Ml",
+      "previousArabicTitle": "عطر دهر رويال - عطر فرنسي عربي للجنسين - للرجال والنساء - 100 مل",
+      "canonicalEnglish": "Deher Royal",
+      "canonicalArabic": "دهر رويال",
+      "evidence": "https://www.junaidperfumes.com/products/deher-royal-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-deher-leather-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-deher-leather-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Deher Leather For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر دهر ليذر - له ولها - عطر عربي - 100 مل",
+      "canonicalEnglish": "Deher Leather",
+      "canonicalArabic": "دهر ليذر",
+      "evidence": "https://www.junaidperfumes.com/products/deher-leather-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-gold-musk-unisex-10ml",
+      "mergedIds": [
+        "junaid-perfumes-gold-musk-unisex-10ml-2"
+      ],
+      "previousEnglishTitle": "Gold Musk Unisex 10ml",
+      "previousArabicTitle": "قولد مسك - للجنسين - 10 مل",
+      "canonicalEnglish": "Gold Musk Unisex",
+      "canonicalArabic": "قولد مسك",
+      "evidence": "https://www.junaidperfumes.com/products/gold-musk-unisex-10ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sajaya-grey-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-sajaya-grey-for-him-and-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Sajaya Grey For Him And Her 100 Ml",
+      "previousArabicTitle": "سجايا جراي - له ولها - 100 مل",
+      "canonicalEnglish": "Sajaya Grey",
+      "canonicalArabic": "سجايا جراي",
+      "evidence": "https://www.junaidperfumes.com/products/sajaya-grey-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sadaa-for-him-and-her-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-sadaa-for-him-and-her-50-ml-2"
+      ],
+      "previousEnglishTitle": "Sadaa For Him And Her 50 Ml",
+      "previousArabicTitle": "صدى - للجنسين -عطر عربي - 50 مل",
+      "canonicalEnglish": "Sadaa",
+      "canonicalArabic": "صدى",
+      "evidence": "https://www.junaidperfumes.com/products/sadaa-for-him-and-her-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-muntaha-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-muntaha-for-him-and-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Muntaha For Him And Her 100 Ml",
+      "previousArabicTitle": "منتهى - للجنسين - عطر شرقي - 100 مل",
+      "canonicalEnglish": "Muntaha",
+      "canonicalArabic": "منتهى",
+      "evidence": "https://www.junaidperfumes.com/products/muntaha-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-iris-for-her-floral-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-iris-for-her-floral-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Iris For Her Floral Perfume 100 Ml",
+      "previousArabicTitle": "ايريس - نسائي - عطر زهري - 100 مل",
+      "canonicalEnglish": "Iris",
+      "canonicalArabic": "ايريس",
+      "evidence": "https://www.junaidperfumes.com/products/iris-for-her-floral-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-daalia-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-daalia-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Daalia For Her 100 Ml",
+      "previousArabicTitle": "داليا -  نسائي - 100 مل",
+      "canonicalEnglish": "Daalia",
+      "canonicalArabic": "داليا",
+      "evidence": "https://www.junaidperfumes.com/products/daalia-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mashmoom-women-s-100ml",
+      "mergedIds": [
+        "junaid-perfumes-mashmoom-women-s-100ml-2"
+      ],
+      "previousEnglishTitle": "Mashmoom Women S 100ml",
+      "previousArabicTitle": "مشموم - نسائي - 100 مل",
+      "canonicalEnglish": "Mashmoom Women S",
+      "canonicalArabic": "مشموم",
+      "evidence": "https://www.junaidperfumes.com/products/mashmoom-women-s-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ibdar-men-s-100ml",
+      "mergedIds": [
+        "junaid-perfumes-ibdar-men-s-100ml-2"
+      ],
+      "previousEnglishTitle": "Ibdar Men S 100ml",
+      "previousArabicTitle": "إبدار - رجالي - 100 مل",
+      "canonicalEnglish": "Ibdar Men S",
+      "canonicalArabic": "إبدار",
+      "evidence": "https://www.junaidperfumes.com/products/ibdar-men-s-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-amber-for-him-her-100ml",
+      "mergedIds": [
+        "junaid-perfumes-amber-for-him-her-100ml-2"
+      ],
+      "previousEnglishTitle": "Amber For Him Her 100ml",
+      "previousArabicTitle": "عنبر",
+      "canonicalEnglish": "Amber",
+      "canonicalArabic": "عنبر",
+      "evidence": "https://www.junaidperfumes.com/products/amber-for-him-her-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-maraim-women-s-100ml",
+      "mergedIds": [
+        "junaid-perfumes-maraim-women-s-100ml-2"
+      ],
+      "previousEnglishTitle": "Maraim Women S 100ml",
+      "previousArabicTitle": "مريم - للنساء - 100 مل",
+      "canonicalEnglish": "Maraim Women S",
+      "canonicalArabic": "مريم",
+      "evidence": "https://www.junaidperfumes.com/products/maraim-women-s-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-razji-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-razji-for-him-and-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Razji For Him And Her 100 Ml",
+      "previousArabicTitle": "رازجي - للجنسين - عطر زهري - 100 مل",
+      "canonicalEnglish": "Razji",
+      "canonicalArabic": "رازجي",
+      "evidence": "https://www.junaidperfumes.com/products/razji-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-thulooj-for-her-40-grams",
+      "mergedIds": [
+        "junaid-perfumes-thulooj-for-her-40-grams-2"
+      ],
+      "previousEnglishTitle": "Thulooj For Her 40 Grams",
+      "previousArabicTitle": "ثلوج - نسائي - 40 جم",
+      "canonicalEnglish": "Thulooj",
+      "canonicalArabic": "ثلوج",
+      "evidence": "https://www.junaidperfumes.com/products/thulooj-for-her-40-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rihan-al-mashmoom",
+      "mergedIds": [
+        "junaid-perfumes-rihan-al-mashmoom-2"
+      ],
+      "previousEnglishTitle": "Rihan Al Mashmoom",
+      "previousArabicTitle": "ریحان المشموم",
+      "canonicalEnglish": "Rihan Al Mashmoom",
+      "canonicalArabic": "ریحان المشموم",
+      "evidence": "https://www.junaidperfumes.com/products/rihan-al-mashmoom",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-shaikha-for-her-18-ml",
+      "mergedIds": [
+        "junaid-perfumes-shaikha-for-her-18-ml-2"
+      ],
+      "previousEnglishTitle": "Shaikha For Her 18 Ml",
+      "previousArabicTitle": "شيخة - لها - 18 مل",
+      "canonicalEnglish": "Shaikha",
+      "canonicalArabic": "شيخة",
+      "evidence": "https://www.junaidperfumes.com/products/shaikha-for-her-18-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-banafsaj-gel-for-her-45-grams",
+      "mergedIds": [
+        "junaid-perfumes-banafsaj-gel-for-her-45-grams-2"
+      ],
+      "previousEnglishTitle": "Banafsaj Gel For Her 45 Grams",
+      "previousArabicTitle": "بنفسج جل - عطر فرنسي للنساء - 45 جرام",
+      "canonicalEnglish": "Banafsaj Gel",
+      "canonicalArabic": "بنفسج جل",
+      "evidence": "https://www.junaidperfumes.com/products/banafsaj-gel-for-her-45-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-futaina-for-her-25-ml",
+      "mergedIds": [
+        "junaid-perfumes-futaina-for-her-25-ml-2"
+      ],
+      "previousEnglishTitle": "Futaina For Her 25 Ml",
+      "previousArabicTitle": "فتينه - نسائي - 25 مل",
+      "canonicalEnglish": "Futaina",
+      "canonicalArabic": "فتينه",
+      "evidence": "https://www.junaidperfumes.com/products/futaina-for-her-25-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-tijan-for-him-and-her-58-ml",
+      "mergedIds": [
+        "junaid-perfumes-tijan-for-him-and-her-58-ml-2"
+      ],
+      "previousEnglishTitle": "Tijan For Him And Her 58 Ml",
+      "previousArabicTitle": "تيجان - له ولها - 58 مل",
+      "canonicalEnglish": "Tijan",
+      "canonicalArabic": "تيجان",
+      "evidence": "https://www.junaidperfumes.com/products/tijan-for-him-and-her-58-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-razji-crystal-for-him-and-her-6-ml",
+      "mergedIds": [
+        "junaid-perfumes-razji-crystal-for-him-and-her-6-ml-2"
+      ],
+      "previousEnglishTitle": "Razji Crystal For Him And Her 6 Ml",
+      "previousArabicTitle": "رازجي كريستال - للجنسين - 6 مل",
+      "canonicalEnglish": "Razji Crystal",
+      "canonicalArabic": "رازجي كريستال",
+      "evidence": "https://www.junaidperfumes.com/products/razji-crystal-for-him-and-her-6-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-qaium-for-her-5-grams",
+      "mergedIds": [
+        "junaid-perfumes-qaium-for-her-5-grams-2"
+      ],
+      "previousEnglishTitle": "Qaium For Her 5 Grams",
+      "previousArabicTitle": "قيم 5 جم",
+      "canonicalEnglish": "Qaium",
+      "canonicalArabic": "قيم",
+      "evidence": "https://www.junaidperfumes.com/products/qaium-for-her-5-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-iyoon-for-her-western-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-iyoon-for-her-western-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Iyoon For Her Western Perfume 200 Ml",
+      "previousArabicTitle": "عطر عيون - نسائي - عطر غربي- 100 مل",
+      "canonicalEnglish": "Iyoon",
+      "canonicalArabic": "عيون",
+      "evidence": "https://www.junaidperfumes.com/products/iyoon-for-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aghadeer-for-him-her-western-arabic-perfume-80ml",
+      "mergedIds": [
+        "junaid-perfumes-aghadeer-for-him-her-western-arabic-perfume-80ml-2"
+      ],
+      "previousEnglishTitle": "Aghadeer For Him Her Western Arabic Perfume 80ml",
+      "previousArabicTitle": "عطر اغادير - للجنسين - عطر عربي غربي - 80 مل",
+      "canonicalEnglish": "Aghadeer",
+      "canonicalArabic": "اغادير",
+      "evidence": "https://www.junaidperfumes.com/products/aghadeer-for-him-her-western-arabic-perfume-80ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ghasaq-for-him-and-her-western-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-ghasaq-for-him-and-her-western-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Ghasaq For Him And Her Western Arabic Perfume 50 Ml",
+      "previousArabicTitle": "غسق - له ولها - عطر عربي غربي - 50 مل",
+      "canonicalEnglish": "Ghasaq",
+      "canonicalArabic": "غسق",
+      "evidence": "https://www.junaidperfumes.com/products/ghasaq-for-him-and-her-western-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nameer-for-him-her-100ml",
+      "mergedIds": [
+        "junaid-perfumes-nameer-for-him-her-100ml-2"
+      ],
+      "previousEnglishTitle": "Nameer For Him Her 100ml",
+      "previousArabicTitle": "نمير - له ولها - عطر عربي غربي - 100 مل",
+      "canonicalEnglish": "Nameer",
+      "canonicalArabic": "نمير",
+      "evidence": "https://www.junaidperfumes.com/products/nameer-for-him-her-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nameer-sport-for-him-western-perfume-100ml",
+      "mergedIds": [
+        "junaid-perfumes-nameer-sport-for-him-western-perfume-100ml-2"
+      ],
+      "previousEnglishTitle": "Nameer Sport For Him Western Perfume 100ml",
+      "previousArabicTitle": "نمير سبورت- رجالي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Nameer Sport",
+      "canonicalArabic": "نمير سبورت- رجالي",
+      "evidence": "https://www.junaidperfumes.com/products/nameer-sport-for-him-western-perfume-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-harmony-for-her-western-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-harmony-for-her-western-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Harmony For Her Western Perfume 200 Ml",
+      "previousArabicTitle": "عطر هارموني - نسائي - عطر غربي- 200 مل",
+      "canonicalEnglish": "Harmony",
+      "canonicalArabic": "هارموني",
+      "evidence": "https://www.junaidperfumes.com/products/harmony-for-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-midnight-for-him-and-her-oriental-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-midnight-for-him-and-her-oriental-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Midnight For Him And Her Oriental Perfume 200 Ml",
+      "previousArabicTitle": "ميدنايت - للجنسين - عطر شرقي - 200 مل",
+      "canonicalEnglish": "Midnight",
+      "canonicalArabic": "ميدنايت",
+      "evidence": "https://www.junaidperfumes.com/products/midnight-for-him-and-her-oriental-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-hindi-for-him-her-arabic-oil-3-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-hindi-for-him-her-arabic-oil-3-ml-2"
+      ],
+      "previousEnglishTitle": "Oud Hindi For Him Her Arabic Oil 3 Ml",
+      "previousArabicTitle": "عود هندي - له و لها - زيت عربي - 3 مل",
+      "canonicalEnglish": "Oud Hindi",
+      "canonicalArabic": "عود هندي",
+      "evidence": "https://www.junaidperfumes.com/products/oud-hindi-for-him-her-arabic-oil-3-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-burooj-for-him-and-her-western-arabic-perfume-90-ml",
+      "mergedIds": [
+        "junaid-perfumes-burooj-for-him-and-her-western-arabic-perfume-90-ml-2"
+      ],
+      "previousEnglishTitle": "Burooj For Him And Her Western Arabic Perfume 90 Ml",
+      "previousArabicTitle": "عطر بروج - للجنسين - عربي غربي - 90 مل",
+      "canonicalEnglish": "Burooj",
+      "canonicalArabic": "بروج",
+      "evidence": "https://www.junaidperfumes.com/products/burooj-for-him-and-her-western-arabic-perfume-90-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-hajar-for-him-and-her-french-arabic-perfume-130-ml",
+      "mergedIds": [
+        "junaid-perfumes-hajar-for-him-and-her-french-arabic-perfume-130-ml-2"
+      ],
+      "previousEnglishTitle": "Hajar For Him And Her French Arabic Perfume 130 Ml",
+      "previousArabicTitle": "حجر - للجنسين - عطر عربي غربي - 130 مل",
+      "canonicalEnglish": "Hajar",
+      "canonicalArabic": "حجر",
+      "evidence": "https://www.junaidperfumes.com/products/hajar-for-him-and-her-french-arabic-perfume-130-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-her-collection-for-her-western-collection-50-ml-1",
+      "mergedIds": [
+        "junaid-perfumes-her-collection-for-her-western-collection-50-ml-1-2"
+      ],
+      "previousEnglishTitle": "Her Collection For Her Western Collection 50 Ml 1",
+      "previousArabicTitle": "مجموعة تشكيلة للنساء - نسائي - عطر غربي - 50 مل",
+      "canonicalEnglish": "Her Collection",
+      "canonicalArabic": "مجموعة تشكيلة للنساء",
+      "evidence": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-mubkhar-for-him-and-her-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-mubkhar-for-him-and-her-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Oud Mubkhar For Him And Her Arabic Perfume 50 Ml",
+      "previousArabicTitle": "عود مبخر  - للجنسين - عطر عربي - 50 مل",
+      "canonicalEnglish": "Oud Mubkhar",
+      "canonicalArabic": "عود مبخر",
+      "evidence": "https://www.junaidperfumes.com/products/oud-mubkhar-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-naha-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-naha-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Naha For Her Western Perfume 100 Ml",
+      "previousArabicTitle": " عطر نهاء - للجنسين - عطر شرقي - 100 مل",
+      "canonicalEnglish": "Naha",
+      "canonicalArabic": "عطر نهاء",
+      "evidence": "https://www.junaidperfumes.com/products/naha-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sapphire-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-sapphire-for-him-and-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Sapphire For Him And Her 100 Ml",
+      "previousArabicTitle": "سفاير - للجنسين -عطر شرقي - 100 مل",
+      "canonicalEnglish": "Sapphire",
+      "canonicalArabic": "سفاير",
+      "evidence": "https://www.junaidperfumes.com/products/sapphire-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-abayer-for-him-and-her-oriental-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-abayer-for-him-and-her-oriental-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Abayer For Him And Her Oriental Perfume 100 Ml",
+      "previousArabicTitle": " عطر عباير - للجنسين - عطر شرقي - 100 مل",
+      "canonicalEnglish": "Abayer",
+      "canonicalArabic": "عطر عباير",
+      "evidence": "https://www.junaidperfumes.com/products/abayer-for-him-and-her-oriental-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-duha-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-duha-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Duha For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر ضحى - نسائي - عطر غربي - 100مل",
+      "canonicalEnglish": "Duha",
+      "canonicalArabic": "ضحى",
+      "evidence": "https://www.junaidperfumes.com/products/duha-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oriental-collection-for-him-and-her-perfume-spray-collection-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-oriental-collection-for-him-and-her-perfume-spray-collection-50-ml-2"
+      ],
+      "previousEnglishTitle": "Oriental Collection For Him And Her Perfume Spray Collection 50 Ml",
+      "previousArabicTitle": "أورينتال كولكشن - للجنسين - مجموعة عطور بخاخ - 50 مل",
+      "canonicalEnglish": "Oriental Collection",
+      "canonicalArabic": "أورينتال كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/oriental-collection-for-him-and-her-perfume-spray-collection-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-luban-fusion-for-him-and-her-perfume-spray-collection-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-luban-fusion-for-him-and-her-perfume-spray-collection-50-ml-2"
+      ],
+      "previousEnglishTitle": "Luban Fusion For Him And Her Perfume Spray Collection 50 Ml",
+      "previousArabicTitle": "لبان فيوشن - للجنسين - مجموعة عطور بخاخ - 50 مل",
+      "canonicalEnglish": "Luban Fusion",
+      "canonicalArabic": "لبان فيوشن",
+      "evidence": "https://www.junaidperfumes.com/products/luban-fusion-for-him-and-her-perfume-spray-collection-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy",
+      "mergedIds": [
+        "junaid-perfumes-oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy-2"
+      ],
+      "previousEnglishTitle": "Oud Siyoufi For Him And Her Arabic Oil 3 Ml Copy",
+      "previousArabicTitle": "عود كمبودي - للجنسين - زيت عربي - 3مل",
+      "canonicalEnglish": "Oud Siyoufi",
+      "canonicalArabic": "عود كمبودي",
+      "evidence": "https://www.junaidperfumes.com/products/oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy",
+      "mergedIds": [
+        "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy-2"
+      ],
+      "previousEnglishTitle": "Oud Junaid Oil For Him And Her Arabic Oil 3 Ml Copy",
+      "previousArabicTitle": "عود سيوفي - للجنسين - زيت عربي - 3مل",
+      "canonicalEnglish": "Oud Junaid Oil",
+      "canonicalArabic": "عود سيوفي",
+      "evidence": "https://www.junaidperfumes.com/products/oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy",
+      "mergedIds": [
+        "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy-2"
+      ],
+      "previousEnglishTitle": "Blue Luxury For Him And Her Perfume Spray Collection 200 Ml Copy",
+      "previousArabicTitle": "مجموعة عود كولكشن - للجنسين - مجموعة عطور بخاخ - 50 مل",
+      "canonicalEnglish": "Blue Luxury",
+      "canonicalArabic": "مجموعة عود كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sanaya-for-him-and-her-western-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-sanaya-for-him-and-her-western-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Sanaya For Him And Her Western Perfume 200 Ml",
+      "previousArabicTitle": "سنايا - للجنسين - عطر غربي- 200 مل",
+      "canonicalEnglish": "Sanaya",
+      "canonicalArabic": "سنايا",
+      "evidence": "https://www.junaidperfumes.com/products/sanaya-for-him-and-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-asala-for-him-and-her-arabic-collection-6-ml",
+      "mergedIds": [
+        "junaid-perfumes-asala-for-him-and-her-arabic-collection-6-ml-2"
+      ],
+      "previousEnglishTitle": "Asala For Him And Her Arabic Collection 6 Ml",
+      "previousArabicTitle": "مجموعة أصالة - للجنسين - مجموعة عربية - 6 مل",
+      "canonicalEnglish": "Asala",
+      "canonicalArabic": "مجموعة أصالة",
+      "evidence": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-collection-6-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-2"
+      ],
+      "previousEnglishTitle": "Blue Luxury For Him And Her Perfume Spray Collection 200 Ml",
+      "previousArabicTitle": "بلو لكشيري - للجنسين - مجموعة عطور بخاخ - 200 مل",
+      "canonicalEnglish": "Blue Luxury",
+      "canonicalArabic": "بلو لكشيري",
+      "evidence": "https://www.junaidperfumes.com/products/blue-luxury-for-him-and-her-perfume-spray-collection-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-table-set-for-him-and-her-perfume-oil",
+      "mergedIds": [
+        "junaid-perfumes-table-set-for-him-and-her-perfume-oil-2"
+      ],
+      "previousEnglishTitle": "Table Set For Him And Her Perfume Oil",
+      "previousArabicTitle": "طقم الطاولة - للجنسين - زيت عطري وبخور",
+      "canonicalEnglish": "Table Set",
+      "canonicalArabic": "طقم الطاولة",
+      "evidence": "https://www.junaidperfumes.com/products/table-set-for-him-and-her-perfume-oil",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ruaa-for-him-and-her-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-ruaa-for-him-and-her-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Ruaa For Him And Her Arabic Perfume 50 Ml",
+      "previousArabicTitle": "رؤى - للجنسين - عطر عربي - 50 مل",
+      "canonicalEnglish": "Ruaa",
+      "canonicalArabic": "رؤى",
+      "evidence": "https://www.junaidperfumes.com/products/ruaa-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-madakhenr-1",
+      "mergedIds": [
+        "junaid-perfumes-madakhenr-1-2"
+      ],
+      "previousEnglishTitle": "Madakhenr 1",
+      "previousArabicTitle": "مبخر مداخن",
+      "canonicalEnglish": "Madakhenr 1",
+      "canonicalArabic": "مبخر مداخن",
+      "evidence": "https://www.junaidperfumes.com/products/madakhenr-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-moattar-dhahab-gel-for-her-french-gel-35-grams",
+      "mergedIds": [
+        "junaid-perfumes-moattar-dhahab-gel-for-her-french-gel-35-grams-2"
+      ],
+      "previousEnglishTitle": "Moattar Dhahab Gel For Her French Gel 35 Grams",
+      "previousArabicTitle": "معطر ذھب - نسائي - جل فرنسي - 35 جم",
+      "canonicalEnglish": "Moattar Dhahab Gel",
+      "canonicalArabic": "معطر ذھب",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-gel-for-her-french-gel-35-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-lamsat-atfal-for-her-floral-perfumes-35-grams",
+      "mergedIds": [
+        "junaid-perfumes-lamsat-atfal-for-her-floral-perfumes-35-grams-2"
+      ],
+      "previousEnglishTitle": "Lamsat Atfal For Her Floral Perfumes 35 Grams",
+      "previousArabicTitle": "لمسة أطفال - نسائي - جل زهري - 35 جم",
+      "canonicalEnglish": "Lamsat Atfal",
+      "canonicalArabic": "لمسة أطفال",
+      "evidence": "https://www.junaidperfumes.com/products/lamsat-atfal-for-her-floral-perfumes-35-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-natural-oud-laos-super-1-5-tola",
+      "mergedIds": [
+        "junaid-perfumes-natural-oud-laos-super-1-5-tola-2"
+      ],
+      "previousEnglishTitle": "Natural Oud Laos Super 1 5 Tola",
+      "previousArabicTitle": "عود طبيعي لوسي سوبر 1.5 توله",
+      "canonicalEnglish": "Natural Oud Laos Super 1",
+      "canonicalArabic": "عود طبيعي لوسي سوبر",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-laos-super-1-5-tola",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mamool-muntaha-for-him-and-her-60-grams",
+      "mergedIds": [
+        "junaid-perfumes-mamool-muntaha-for-him-and-her-60-grams-2"
+      ],
+      "previousEnglishTitle": "Mamool Muntaha For Him And Her 60 Grams",
+      "previousArabicTitle": "معمول منتهى - للجنسين - 60 جم",
+      "canonicalEnglish": "Mamool Muntaha",
+      "canonicalArabic": "معمول منتهى",
+      "evidence": "https://www.junaidperfumes.com/products/mamool-muntaha-for-him-and-her-60-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-baha-for-him-and-her-arabic-oil-24ml",
+      "mergedIds": [
+        "junaid-perfumes-baha-for-him-and-her-arabic-oil-24ml-2"
+      ],
+      "previousEnglishTitle": "Baha For Him And Her Arabic Oil 24ml",
+      "previousArabicTitle": "عطر بهاء - للجنسين - زيت عربي - 24 مل",
+      "canonicalEnglish": "Baha",
+      "canonicalArabic": "بهاء",
+      "evidence": "https://www.junaidperfumes.com/products/baha-for-him-and-her-arabic-oil-24ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-al-oud-al-hindi-for-him-her-arabic-oil-3-ml",
+      "mergedIds": [
+        "junaid-perfumes-al-oud-al-hindi-for-him-her-arabic-oil-3-ml-2"
+      ],
+      "previousEnglishTitle": "Al Oud Al Hindi For Him Her Arabic Oil 3 Ml",
+      "previousArabicTitle": "العود الهندي - له و لها - زيت عربي - 3 مل",
+      "canonicalEnglish": "Al Oud Al Hindi",
+      "canonicalArabic": "العود الهندي",
+      "evidence": "https://www.junaidperfumes.com/products/al-oud-al-hindi-for-him-her-arabic-oil-3-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-natural-oud-laos-10-tola",
+      "mergedIds": [
+        "junaid-perfumes-natural-oud-laos-10-tola-2"
+      ],
+      "previousEnglishTitle": "Natural Oud Laos 10 Tola",
+      "previousArabicTitle": "العود الطبيعي لود",
+      "canonicalEnglish": "Natural Oud Laos",
+      "canonicalArabic": "العود الطبيعي لود",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-laos-10-tola",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-madakhan-almajalis-rose-gold",
+      "mergedIds": [
+        "junaid-perfumes-madakhan-almajalis-rose-gold-2"
+      ],
+      "previousEnglishTitle": "Madakhan Almajalis Rose Gold",
+      "previousArabicTitle": "مداخن المجالس - ذهبي وردي",
+      "canonicalEnglish": "Madakhan Almajalis Rose Gold",
+      "canonicalArabic": "مداخن المجالس",
+      "evidence": "https://www.junaidperfumes.com/products/madakhan-almajalis-rose-gold",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-madakhan-almajalis-silver",
+      "mergedIds": [
+        "junaid-perfumes-madakhan-almajalis-silver-2"
+      ],
+      "previousEnglishTitle": "Madakhan Almajalis Silver",
+      "previousArabicTitle": "مداخن المجالس - فضة",
+      "canonicalEnglish": "Madakhan Almajalis Silver",
+      "canonicalArabic": "مداخن المجالس",
+      "evidence": "https://www.junaidperfumes.com/products/madakhan-almajalis-silver",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-madakhan-aldiwan-silver",
+      "mergedIds": [
+        "junaid-perfumes-madakhan-aldiwan-silver-2"
+      ],
+      "previousEnglishTitle": "Madakhan Aldiwan Silver",
+      "previousArabicTitle": "مداخن الديوان - فضة",
+      "canonicalEnglish": "Madakhan Aldiwan Silver",
+      "canonicalArabic": "مداخن الديوان",
+      "evidence": "https://www.junaidperfumes.com/products/madakhan-aldiwan-silver",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-araik-for-him-and-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-araik-for-him-and-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Araik For Him And Her Western Perfume 100 Ml",
+      "previousArabicTitle": "عطر أرائك - للجنسين - عطر غربي - 100مل",
+      "canonicalEnglish": "Araik",
+      "canonicalArabic": "أرائك",
+      "evidence": "https://www.junaidperfumes.com/products/araik-for-him-and-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-layali-for-him-and-her-oriental-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-layali-for-him-and-her-oriental-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Layali For Him And Her Oriental Perfume 100 Ml",
+      "previousArabicTitle": "عطر ليالي - للجنسين - عطر شرقي - 100 مل",
+      "canonicalEnglish": "Layali",
+      "canonicalArabic": "ليالي",
+      "evidence": "https://www.junaidperfumes.com/products/layali-for-him-and-her-oriental-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-madakhan-aldiwan",
+      "mergedIds": [
+        "junaid-perfumes-madakhan-aldiwan-2"
+      ],
+      "previousEnglishTitle": "Madakhan Aldiwan",
+      "previousArabicTitle": "مداخن الديوان - ذهب",
+      "canonicalEnglish": "Madakhan Aldiwan",
+      "canonicalArabic": "مداخن الديوان",
+      "evidence": "https://www.junaidperfumes.com/products/madakhan-aldiwan",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-madakhan-almajalis",
+      "mergedIds": [
+        "junaid-perfumes-madakhan-almajalis-2"
+      ],
+      "previousEnglishTitle": "Madakhan Almajalis",
+      "previousArabicTitle": "مداخن المجالس - ذهب",
+      "canonicalEnglish": "Madakhan Almajalis",
+      "canonicalArabic": "مداخن المجالس",
+      "evidence": "https://www.junaidperfumes.com/products/madakhan-almajalis",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-serenity-for-him-and-her-western-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-serenity-for-him-and-her-western-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Serenity For Him And Her Western Perfume 200 Ml",
+      "previousArabicTitle": "سيرينيتي - للجنسين - عطر غربي - 200مل",
+      "canonicalEnglish": "Serenity",
+      "canonicalArabic": "سيرينيتي",
+      "evidence": "https://www.junaidperfumes.com/products/serenity-for-him-and-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-raya-for-him-and-her-western-arabic-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-raya-for-him-and-her-western-arabic-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Raya For Him And Her Western Arabic Perfume 200 Ml",
+      "previousArabicTitle": "رايا - للجنسين - عطر غربي عربي - 200مل",
+      "canonicalEnglish": "Raya",
+      "canonicalArabic": "رايا",
+      "evidence": "https://www.junaidperfumes.com/products/raya-for-him-and-her-western-arabic-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-onyx-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "mergedIds": [
+        "junaid-perfumes-onyx-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram-2"
+      ],
+      "previousEnglishTitle": "Onyx Collection For Him And Her Perfume Spray Collection 100 Ml 60 Gram",
+      "previousArabicTitle": "أونيكس كولكشن - للجنسين - مجموعة عطور بخاخ - 100 مل - 60 جرام",
+      "canonicalEnglish": "Onyx Collection",
+      "canonicalArabic": "أونيكس كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/onyx-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mamool-aldewaniya-for-him-and-her-agarwood-powder-24-grams",
+      "mergedIds": [
+        "junaid-perfumes-mamool-aldewaniya-for-him-and-her-agarwood-powder-24-grams-2"
+      ],
+      "previousEnglishTitle": "Mamool Aldewaniya For Him And Her Agarwood Powder 24 Grams",
+      "previousArabicTitle": "معمول الديوانية - للجنسين - 24 جرام",
+      "canonicalEnglish": "Mamool Aldewaniya",
+      "canonicalArabic": "معمول الديوانية",
+      "evidence": "https://www.junaidperfumes.com/products/mamool-aldewaniya-for-him-and-her-agarwood-powder-24-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-petite-for-her-western-perfume-50ml",
+      "mergedIds": [
+        "junaid-perfumes-petite-for-her-western-perfume-50ml-2"
+      ],
+      "previousEnglishTitle": "Petite For Her Western Perfume 50ml",
+      "previousArabicTitle": "بيتيت - نسائي - عطر غربي- 50 مل",
+      "canonicalEnglish": "Petite",
+      "canonicalArabic": "بيتيت",
+      "evidence": "https://www.junaidperfumes.com/products/petite-for-her-western-perfume-50ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nashmah-unisex-75-ml",
+      "mergedIds": [
+        "junaid-perfumes-nashmah-unisex-75-ml-2"
+      ],
+      "previousEnglishTitle": "Nashmah Unisex 75 Ml",
+      "previousArabicTitle": "نشمة - له ولها - عطر غربي - 75 مل",
+      "canonicalEnglish": "Nashmah Unisex",
+      "canonicalArabic": "نشمة",
+      "evidence": "https://www.junaidperfumes.com/products/nashmah-unisex-75-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sapphire-unisex-50ml",
+      "mergedIds": [
+        "junaid-perfumes-sapphire-unisex-50ml-2"
+      ],
+      "previousEnglishTitle": "Sapphire Unisex 50ml",
+      "previousArabicTitle": "سفاير - للجنسين -عطر شرقي -  50 مل",
+      "canonicalEnglish": "Sapphire Unisex",
+      "canonicalArabic": "سفاير",
+      "evidence": "https://www.junaidperfumes.com/products/sapphire-unisex-50ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nawaem-for-her-80-ml",
+      "mergedIds": [
+        "junaid-perfumes-nawaem-for-her-80-ml-2"
+      ],
+      "previousEnglishTitle": "Nawaem For Her 80 Ml",
+      "previousArabicTitle": "نواعم - للنساء - 80 مل",
+      "canonicalEnglish": "Nawaem",
+      "canonicalArabic": "نواعم",
+      "evidence": "https://www.junaidperfumes.com/products/nawaem-for-her-80-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-lilac-for-her-floral-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-lilac-for-her-floral-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Lilac For Her Floral Perfume 100 Ml",
+      "previousArabicTitle": "عطر ليلك - نسائي - عطر زهري - 100 مل",
+      "canonicalEnglish": "Lilac",
+      "canonicalArabic": "ليلك",
+      "evidence": "https://www.junaidperfumes.com/products/lilac-for-her-floral-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-khayal-for-him-and-her-arabic-oil-30-ml",
+      "mergedIds": [
+        "junaid-perfumes-khayal-for-him-and-her-arabic-oil-30-ml-2"
+      ],
+      "previousEnglishTitle": "Khayal For Him And Her Arabic Oil 30 Ml",
+      "previousArabicTitle": "عطر خيال - للجنسين - زيت عطري عربي - 30 مل",
+      "canonicalEnglish": "Khayal",
+      "canonicalArabic": "خيال",
+      "evidence": "https://www.junaidperfumes.com/products/khayal-for-him-and-her-arabic-oil-30-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-pink-musk-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-pink-musk-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Pink Musk For Her 100 Ml",
+      "previousArabicTitle": "بنك مسك - نسائي - عطر فرنسي - 100 مل",
+      "canonicalEnglish": "Pink Musk",
+      "canonicalArabic": "بنك مسك",
+      "evidence": "https://www.junaidperfumes.com/products/pink-musk-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-figi-bahrain-for-him-and-her-60-ml",
+      "mergedIds": [
+        "junaid-perfumes-figi-bahrain-for-him-and-her-60-ml-2"
+      ],
+      "previousEnglishTitle": "Figi Bahrain For Him And Her 60 Ml",
+      "previousArabicTitle": "في جي بحرين - للجنسين - زيت عربي - 60 مل",
+      "canonicalEnglish": "Figi Bahrain",
+      "canonicalArabic": "في جي بحرين",
+      "evidence": "https://www.junaidperfumes.com/products/figi-bahrain-for-him-and-her-60-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-althameen-for-him-and-her-3-5-ml-each-36-gram",
+      "mergedIds": [
+        "junaid-perfumes-althameen-for-him-and-her-3-5-ml-each-36-gram-2"
+      ],
+      "previousEnglishTitle": "Althameen For Him And Her 3 5 Ml Each 36 Gram",
+      "previousArabicTitle": "الثمين - للجنسين - 3.5 مل - 36 جم",
+      "canonicalEnglish": "Althameen",
+      "canonicalArabic": "الثمين",
+      "evidence": "https://www.junaidperfumes.com/products/althameen-for-him-and-her-3-5-ml-each-36-gram",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-tuhfa-for-him-and-her-perfume-oil",
+      "mergedIds": [
+        "junaid-perfumes-tuhfa-for-him-and-her-perfume-oil-2"
+      ],
+      "previousEnglishTitle": "Tuhfa For Him And Her Perfume Oil",
+      "previousArabicTitle": "مجموعة تحفه - للجنسين - زيت عطري وبخور",
+      "canonicalEnglish": "Tuhfa",
+      "canonicalArabic": "مجموعة تحفه",
+      "evidence": "https://www.junaidperfumes.com/products/tuhfa-for-him-and-her-perfume-oil",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-al-junaid-for-him-her-arabic-natural-oil-3-ml",
+      "mergedIds": [
+        "junaid-perfumes-al-junaid-for-him-her-arabic-natural-oil-3-ml-2"
+      ],
+      "previousEnglishTitle": "Al Junaid For Him Her Arabic Natural Oil 3 Ml",
+      "previousArabicTitle": "دهن الجنيد عود بالورد - للجنسين - زيت عربي - 3 مل",
+      "canonicalEnglish": "Al Junaid",
+      "canonicalArabic": "دهن الجنيد عود بالورد",
+      "evidence": "https://www.junaidperfumes.com/products/al-junaid-for-him-her-arabic-natural-oil-3-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-futaina-for-her-french-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-futaina-for-her-french-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Futaina For Her French Perfume 100 Ml",
+      "previousArabicTitle": "عطر فتينه - نسائي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Futaina",
+      "canonicalArabic": "فتينه",
+      "evidence": "https://www.junaidperfumes.com/products/futaina-for-her-french-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-hanako-for-her-floral-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-hanako-for-her-floral-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Hanako For Her Floral Perfume 100 Ml",
+      "previousArabicTitle": "هناكو - نسائي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Hanako",
+      "canonicalArabic": "هناكو",
+      "evidence": "https://www.junaidperfumes.com/products/hanako-for-her-floral-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ateeq-for-him-oriental-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-ateeq-for-him-oriental-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Ateeq For Him Oriental Perfume 100 Ml",
+      "previousArabicTitle": "عتيق - رجالي - عطر شرقي - 100مل",
+      "canonicalEnglish": "Ateeq",
+      "canonicalArabic": "عتيق",
+      "evidence": "https://www.junaidperfumes.com/products/ateeq-for-him-oriental-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nazeeh-for-him-and-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-nazeeh-for-him-and-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Nazeeh For Him And Her 100 Ml",
+      "previousArabicTitle": "نزيه - للجنسين - عطر شرقي - 100 مل",
+      "canonicalEnglish": "Nazeeh",
+      "canonicalArabic": "نزيه",
+      "evidence": "https://www.junaidperfumes.com/products/nazeeh-for-him-and-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-thulooj-gents-for-him-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-thulooj-gents-for-him-100-ml-2"
+      ],
+      "previousEnglishTitle": "Thulooj Gents For Him 100 Ml",
+      "previousArabicTitle": "ثلوج - رجالي - غربي - 100 مل",
+      "canonicalEnglish": "Thulooj Gents",
+      "canonicalArabic": "ثلوج",
+      "evidence": "https://www.junaidperfumes.com/products/thulooj-gents-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-hajar-aud-for-him-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-hajar-aud-for-him-100-ml-2"
+      ],
+      "previousEnglishTitle": "Hajar Aud For Him 100 Ml",
+      "previousArabicTitle": "حجر عود - رجالي - عطر عربي - 100 مل",
+      "canonicalEnglish": "Hajar Aud",
+      "canonicalArabic": "حجر عود",
+      "evidence": "https://www.junaidperfumes.com/products/hajar-aud-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-hadarah-for-her-5-5-ml",
+      "mergedIds": [
+        "junaid-perfumes-hadarah-for-her-5-5-ml-2"
+      ],
+      "previousEnglishTitle": "Hadarah For Her 5 5 Ml",
+      "previousArabicTitle": "حضارة - نسائي - زيت عطري غربي - 5.5 مل",
+      "canonicalEnglish": "Hadarah",
+      "canonicalArabic": "حضارة",
+      "evidence": "https://www.junaidperfumes.com/products/hadarah-for-her-5-5-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ghaifae-for-him-and-her-arabic-oil-24-ml",
+      "mergedIds": [
+        "junaid-perfumes-ghaifae-for-him-and-her-arabic-oil-24-ml-2"
+      ],
+      "previousEnglishTitle": "Ghaifae For Him And Her Arabic Oil 24 Ml",
+      "previousArabicTitle": "غيفاء - للجنسين - زيت عطري عربي - 24 مل",
+      "canonicalEnglish": "Ghaifae",
+      "canonicalArabic": "غيفاء",
+      "evidence": "https://www.junaidperfumes.com/products/ghaifae-for-him-and-her-arabic-oil-24-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-2"
+      ],
+      "previousEnglishTitle": "Oud Junaid Oil For Him And Her Arabic Oil 3 Ml",
+      "previousArabicTitle": "عود جنيد - للجنسين - زيت عربي - 3مل",
+      "canonicalEnglish": "Oud Junaid Oil",
+      "canonicalArabic": "عود جنيد",
+      "evidence": "https://www.junaidperfumes.com/products/oud-junaid-oil-for-him-and-her-arabic-oil-3-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-reham-for-him-and-her-60-ml",
+      "mergedIds": [
+        "junaid-perfumes-reham-for-him-and-her-60-ml-2"
+      ],
+      "previousEnglishTitle": "Reham For Him And Her 60 Ml",
+      "previousArabicTitle": "رهام - للجنسين -عطر شرقي - 60 مل",
+      "canonicalEnglish": "Reham",
+      "canonicalArabic": "رهام",
+      "evidence": "https://www.junaidperfumes.com/products/reham-for-him-and-her-60-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-natural-oud-laos-20-tola",
+      "mergedIds": [
+        "junaid-perfumes-natural-oud-laos-20-tola-2"
+      ],
+      "previousEnglishTitle": "Natural Oud Laos 20 Tola",
+      "previousArabicTitle": "عود طبيعي 20 تولا",
+      "canonicalEnglish": "Natural Oud Laos",
+      "canonicalArabic": "عود طبيعي",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-laos-20-tola",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-natural-oud-laos-super-3-tola",
+      "mergedIds": [
+        "junaid-perfumes-natural-oud-laos-super-3-tola-2"
+      ],
+      "previousEnglishTitle": "Natural Oud Laos Super 3 Tola",
+      "previousArabicTitle": "عود طبيعي لوسي سوبر 3 توله",
+      "canonicalEnglish": "Natural Oud Laos Super",
+      "canonicalArabic": "عود طبيعي لوسي سوبر",
+      "evidence": "https://www.junaidperfumes.com/products/natural-oud-laos-super-3-tola",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-taariikh-gold-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-taariikh-gold-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Taariikh Gold For Her 100 Ml",
+      "previousArabicTitle": "تاريخ ذهبي - نسائي -عطر غربي - 100 مل",
+      "canonicalEnglish": "Taariikh Gold",
+      "canonicalArabic": "تاريخ ذهبي",
+      "evidence": "https://www.junaidperfumes.com/products/taariikh-gold-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-bakhakh-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-bakhakh-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Oud Bakhakh For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عود بخاخ - للجنسين - عطر عربي -  100 مل",
+      "canonicalEnglish": "Oud Bakhakh",
+      "canonicalArabic": "عود بخاخ",
+      "evidence": "https://www.junaidperfumes.com/products/oud-bakhakh-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mamool-al-manzil-for-him-and-her-124-grams",
+      "mergedIds": [
+        "junaid-perfumes-mamool-al-manzil-for-him-and-her-124-grams-2"
+      ],
+      "previousEnglishTitle": "Mamool Al Manzil For Him And Her 124 Grams",
+      "previousArabicTitle": "معمول المنزل 124 جم",
+      "canonicalEnglish": "Mamool Al Manzil",
+      "canonicalArabic": "معمول المنزل",
+      "evidence": "https://www.junaidperfumes.com/products/mamool-al-manzil-for-him-and-her-124-grams",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-sakura-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-sakura-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Sakura For Her 100 Ml",
+      "previousArabicTitle": "سكورا - نسائي -عطر غربي -  100 مل",
+      "canonicalEnglish": "Sakura",
+      "canonicalArabic": "سكورا",
+      "evidence": "https://www.junaidperfumes.com/products/sakura-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-j-essence-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-j-essence-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "J Essence For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "جي أسنس - 100 مل - عطر غربي - نسائي",
+      "canonicalEnglish": "J Essence",
+      "canonicalArabic": "جي أسنس",
+      "evidence": "https://www.junaidperfumes.com/products/j-essence-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-junaid-for-him-and-her-9-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-junaid-for-him-and-her-9-ml-2"
+      ],
+      "previousEnglishTitle": "Oud Junaid For Him And Her 9 Ml",
+      "previousArabicTitle": "عود جنيد - للجنسين -زيت عربي - 9 مل",
+      "canonicalEnglish": "Oud Junaid",
+      "canonicalArabic": "عود جنيد",
+      "evidence": "https://www.junaidperfumes.com/products/oud-junaid-for-him-and-her-9-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-badiah-gold-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-badiah-gold-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Badiah Gold For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "باديه ذهبي - للجنسين - عطر عربي - 100 مل",
+      "canonicalEnglish": "Badiah Gold",
+      "canonicalArabic": "باديه ذهبي",
+      "evidence": "https://www.junaidperfumes.com/products/badiah-gold-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-lujje-for-him-and-her-arabic-fragrance-oil-24-ml",
+      "mergedIds": [
+        "junaid-perfumes-lujje-for-him-and-her-arabic-fragrance-oil-24-ml-2"
+      ],
+      "previousEnglishTitle": "Lujje For Him And Her Arabic Fragrance Oil 24 Ml",
+      "previousArabicTitle": "لجى - للجنسين - زيت عطري عربي - 24 مل",
+      "canonicalEnglish": "Lujje",
+      "canonicalArabic": "لجى",
+      "evidence": "https://www.junaidperfumes.com/products/lujje-for-him-and-her-arabic-fragrance-oil-24-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-athar-for-him-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-athar-for-him-100-ml-2"
+      ],
+      "previousEnglishTitle": "Athar For Him 100 Ml",
+      "previousArabicTitle": "آثار - رجالي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Athar",
+      "canonicalArabic": "آثار",
+      "evidence": "https://www.junaidperfumes.com/products/athar-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-banafsaj-night-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-banafsaj-night-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Banafsaj Night For Her 100 Ml",
+      "previousArabicTitle": "ليالي بنفسج - نسائي - غربي - 100 مل",
+      "canonicalEnglish": "Banafsaj Night",
+      "canonicalArabic": "ليالي بنفسج",
+      "evidence": "https://www.junaidperfumes.com/products/banafsaj-night-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-baidaa-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-baidaa-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Baidaa For Her 100 Ml",
+      "previousArabicTitle": "بيداء - نسائي - عطر غربي -  100 مل",
+      "canonicalEnglish": "Baidaa",
+      "canonicalArabic": "بيداء",
+      "evidence": "https://www.junaidperfumes.com/products/baidaa-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-solitaire-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-solitaire-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Solitaire For Her 100 Ml",
+      "previousArabicTitle": "سوليتير - نسائي -عطر شرقي -  100 مل",
+      "canonicalEnglish": "Solitaire",
+      "canonicalArabic": "سوليتير",
+      "evidence": "https://www.junaidperfumes.com/products/solitaire-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ful-for-her-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-ful-for-her-100-ml-2"
+      ],
+      "previousEnglishTitle": "Ful For Her 100 Ml",
+      "previousArabicTitle": "فل - نسائي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Ful",
+      "canonicalArabic": "فل",
+      "evidence": "https://www.junaidperfumes.com/products/ful-for-her-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-moattar-dhahab-for-her-french-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-moattar-dhahab-for-her-french-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Moattar Dhahab For Her French Perfume 100 Ml",
+      "previousArabicTitle": "معطر ذهب - نسائي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Moattar Dhahab",
+      "canonicalArabic": "معطر ذهب",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-french-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-collection-for-him-and-her-10-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-collection-for-him-and-her-10-ml-2"
+      ],
+      "previousEnglishTitle": "Musk Collection For Him And Her 10 Ml",
+      "previousArabicTitle": "مسك كولكشن - للجنسين - زيت عطري شرقي - 10 مل",
+      "canonicalEnglish": "Musk Collection",
+      "canonicalArabic": "مسك كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-10-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-collection-for-him-her-9-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-collection-for-him-her-9-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel Collection For Him Her 9 Ml",
+      "previousArabicTitle": "مجموعه أصيل - للجنسين - 9 مل",
+      "canonicalEnglish": "Aseel Collection",
+      "canonicalArabic": "مجموعه أصيل",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-collection-for-him-her-9-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-moattar-dhahab-for-him-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-moattar-dhahab-for-him-100-ml-2"
+      ],
+      "previousEnglishTitle": "Moattar Dhahab For Him 100 Ml",
+      "previousArabicTitle": "معطر ذهب - رجالي - عطر زهري - 100 مل",
+      "canonicalEnglish": "Moattar Dhahab",
+      "canonicalArabic": "معطر ذهب",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-him-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mokhalat-oud-for-him-and-her-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-mokhalat-oud-for-him-and-her-50-ml-2"
+      ],
+      "previousEnglishTitle": "Mokhalat Oud For Him And Her 50 Ml",
+      "previousArabicTitle": "مخلط عود - للجنسين - عطر عربي - 50مل",
+      "canonicalEnglish": "Mokhalat Oud",
+      "canonicalArabic": "مخلط عود",
+      "evidence": "https://www.junaidperfumes.com/products/mokhalat-oud-for-him-and-her-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-ocean-musk-for-him-100ml",
+      "mergedIds": [
+        "junaid-perfumes-ocean-musk-for-him-100ml-2"
+      ],
+      "previousEnglishTitle": "Ocean Musk For Him 100ml",
+      "previousArabicTitle": "اوشن مسك - رجالي - عطر غربي -  100مل",
+      "canonicalEnglish": "Ocean Musk",
+      "canonicalArabic": "اوشن مسك",
+      "evidence": "https://www.junaidperfumes.com/products/ocean-musk-for-him-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-al-oud-set-for-him-and-her",
+      "mergedIds": [
+        "junaid-perfumes-al-oud-set-for-him-and-her-2"
+      ],
+      "previousEnglishTitle": "Al Oud Set For Him And Her",
+      "previousArabicTitle": "طقم العود - للجنسين",
+      "canonicalEnglish": "Al Oud Set",
+      "canonicalArabic": "طقم العود",
+      "evidence": "https://www.junaidperfumes.com/products/al-oud-set-for-him-and-her",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-suroor-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-suroor-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Suroor For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "سرور - نسائي -عطر غربي -  100 مل",
+      "canonicalEnglish": "Suroor",
+      "canonicalArabic": "سرور",
+      "evidence": "https://www.junaidperfumes.com/products/suroor-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-razji-for-him-and-her-perfume-oil-6-ml",
+      "mergedIds": [
+        "junaid-perfumes-razji-for-him-and-her-perfume-oil-6-ml-2"
+      ],
+      "previousEnglishTitle": "Razji For Him And Her Perfume Oil 6 Ml",
+      "previousArabicTitle": "رازجي - للجنسين - زيت عربي -  6 مل",
+      "canonicalEnglish": "Razji",
+      "canonicalArabic": "رازجي",
+      "evidence": "https://www.junaidperfumes.com/products/razji-for-him-and-her-perfume-oil-6-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-banafsaj-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-banafsaj-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Banafsaj For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "بنفسج - لها - عطر غربي - 100 مل",
+      "canonicalEnglish": "Banafsaj",
+      "canonicalArabic": "بنفسج",
+      "evidence": "https://www.junaidperfumes.com/products/banafsaj-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-suhaiyah-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-suhaiyah-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Suhaiyah For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "سهية - للنساء - عطر غربي - 100 مل",
+      "canonicalEnglish": "Suhaiyah",
+      "canonicalArabic": "سهية",
+      "evidence": "https://www.junaidperfumes.com/products/suhaiyah-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-shiyam-for-him-her-21-ml",
+      "mergedIds": [
+        "junaid-perfumes-shiyam-for-him-her-21-ml-2"
+      ],
+      "previousEnglishTitle": "Shiyam For Him Her 21 Ml",
+      "previousArabicTitle": "شيام- للجنسين - زيت غربي - 21 مل",
+      "canonicalEnglish": "Shiyam",
+      "canonicalArabic": "شيام- للجنسين",
+      "evidence": "https://www.junaidperfumes.com/products/shiyam-for-him-her-21-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-asala-for-him-and-her-arabic-fragrance",
+      "mergedIds": [
+        "junaid-perfumes-asala-for-him-and-her-arabic-fragrance-2"
+      ],
+      "previousEnglishTitle": "Asala For Him And Her Arabic Fragrance",
+      "previousArabicTitle": "مجموعة أصالة - له ولها - عطر عربي - 3 مل",
+      "canonicalEnglish": "Asala",
+      "canonicalArabic": "مجموعة أصالة",
+      "evidence": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-fragrance",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-emerald-for-him-and-her-western-arabic-perfume-95ml",
+      "mergedIds": [
+        "junaid-perfumes-emerald-for-him-and-her-western-arabic-perfume-95ml-2"
+      ],
+      "previousEnglishTitle": "Emerald For Him And Her Western Arabic Perfume 95ml",
+      "previousArabicTitle": "إميرالد - للجنسين - عطر غربي عربي - 95 مل",
+      "canonicalEnglish": "Emerald",
+      "canonicalArabic": "إميرالد",
+      "evidence": "https://www.junaidperfumes.com/products/emerald-for-him-and-her-western-arabic-perfume-95ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rasikh-for-him-and-her-western-perfume-100ml",
+      "mergedIds": [
+        "junaid-perfumes-rasikh-for-him-and-her-western-perfume-100ml-2"
+      ],
+      "previousEnglishTitle": "Rasikh For Him And Her Western Perfume 100ml",
+      "previousArabicTitle": "راسخ -للجنسين -عطر غربي - 100 مل",
+      "canonicalEnglish": "Rasikh",
+      "canonicalArabic": "راسخ -للجنسين -عطر غربي",
+      "evidence": "https://www.junaidperfumes.com/products/rasikh-for-him-and-her-western-perfume-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-turath-for-him-and-her-21-ml",
+      "mergedIds": [
+        "junaid-perfumes-turath-for-him-and-her-21-ml-2"
+      ],
+      "previousEnglishTitle": "Turath For Him And Her 21 Ml",
+      "previousArabicTitle": "تراث - له ولها - 21 مل",
+      "canonicalEnglish": "Turath",
+      "canonicalArabic": "تراث",
+      "evidence": "https://www.junaidperfumes.com/products/turath-for-him-and-her-21-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rafa-for-him-and-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-rafa-for-him-and-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Rafa For Him And Her Western Perfume 100 Ml",
+      "previousArabicTitle": "رفا - للجنسين -عطر غربي - 100مل",
+      "canonicalEnglish": "Rafa",
+      "canonicalArabic": "رفا",
+      "evidence": "https://www.junaidperfumes.com/products/rafa-for-him-and-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-moattar-dhahab-for-her-150-ml",
+      "mergedIds": [
+        "junaid-perfumes-moattar-dhahab-for-her-150-ml-2"
+      ],
+      "previousEnglishTitle": "Moattar Dhahab For Her 150 Ml",
+      "previousArabicTitle": "معطر ذهب - للنساء - عطر غربي - 150 مل",
+      "canonicalEnglish": "Moattar Dhahab",
+      "canonicalArabic": "معطر ذهب",
+      "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-150-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-saja-for-him-western-arabic-perfume-75-ml",
+      "mergedIds": [
+        "junaid-perfumes-saja-for-him-western-arabic-perfume-75-ml-2"
+      ],
+      "previousEnglishTitle": "Saja For Him Western Arabic Perfume 75 Ml",
+      "previousArabicTitle": "سجى - رجالي-عطر غربي - 75 مل",
+      "canonicalEnglish": "Saja",
+      "canonicalArabic": "سجى",
+      "evidence": "https://www.junaidperfumes.com/products/saja-for-him-western-arabic-perfume-75-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-collection-for-him-and-her-western-arabic-perfume-30-ml",
+      "mergedIds": [
+        "junaid-perfumes-collection-for-him-and-her-western-arabic-perfume-30-ml-2"
+      ],
+      "previousEnglishTitle": "Collection For Him And Her Western Arabic Perfume 30 Ml",
+      "previousArabicTitle": "المجموعة - له ولها - عطر عربي غربي - 30 مل",
+      "canonicalEnglish": "Collection",
+      "canonicalArabic": "المجموعة",
+      "evidence": "https://www.junaidperfumes.com/products/collection-for-him-and-her-western-arabic-perfume-30-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-hanaya-for-him-and-her-arabic-perfume-45-ml",
+      "mergedIds": [
+        "junaid-perfumes-hanaya-for-him-and-her-arabic-perfume-45-ml-2"
+      ],
+      "previousEnglishTitle": "Hanaya For Him And Her Arabic Perfume 45 Ml",
+      "previousArabicTitle": "حنايا - له ولها - عطر عربي - 45 مل",
+      "canonicalEnglish": "Hanaya",
+      "canonicalArabic": "حنايا",
+      "evidence": "https://www.junaidperfumes.com/products/hanaya-for-him-and-her-arabic-perfume-45-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-thanae-for-him-100ml",
+      "mergedIds": [
+        "junaid-perfumes-thanae-for-him-100ml-2"
+      ],
+      "previousEnglishTitle": "Thanae For Him 100ml",
+      "previousArabicTitle": "ثناء - رجالي -عطر غربي - 100 مل",
+      "canonicalEnglish": "Thanae",
+      "canonicalArabic": "ثناء",
+      "evidence": "https://www.junaidperfumes.com/products/thanae-for-him-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-eba-gold-for-him-and-her-western-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-eba-gold-for-him-and-her-western-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Eba Gold For Him And Her Western Arabic Perfume 100 Ml",
+      "previousArabicTitle": "إباء جولد - للجنسين - عطر عربي غربي - 100 مل",
+      "canonicalEnglish": "Eba Gold",
+      "canonicalArabic": "إباء جولد",
+      "evidence": "https://www.junaidperfumes.com/products/eba-gold-for-him-and-her-western-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-azure-for-him-western-perfume-100ml",
+      "mergedIds": [
+        "junaid-perfumes-azure-for-him-western-perfume-100ml-2"
+      ],
+      "previousEnglishTitle": "Azure For Him Western Perfume 100ml",
+      "previousArabicTitle": "أزور- للرجال - عطر غربي - 100 مل",
+      "canonicalEnglish": "Azure",
+      "canonicalArabic": "أزور- للرجال",
+      "evidence": "https://www.junaidperfumes.com/products/azure-for-him-western-perfume-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rajwah-for-him-and-her-western-arabic-perfume-100ml-1",
+      "mergedIds": [
+        "junaid-perfumes-rajwah-for-him-and-her-western-arabic-perfume-100ml-1-2"
+      ],
+      "previousEnglishTitle": "Rajwah For Him And Her Western Arabic Perfume 100ml 1",
+      "previousArabicTitle": "رجوة - له ولها - عطر عربي غربي - 100 مل",
+      "canonicalEnglish": "Rajwah",
+      "canonicalArabic": "رجوة",
+      "evidence": "https://www.junaidperfumes.com/products/rajwah-for-him-and-her-western-arabic-perfume-100ml-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oudy-for-him-and-her-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-oudy-for-him-and-her-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Oudy For Him And Her Arabic Perfume 50 Ml",
+      "previousArabicTitle": "عودي - له ولها - عطر عربي - 50 مل",
+      "canonicalEnglish": "Oudy",
+      "canonicalArabic": "عودي",
+      "evidence": "https://www.junaidperfumes.com/products/oudy-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-hindi-for-him-and-her-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-hindi-for-him-and-her-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Oud Hindi For Him And Her Arabic Perfume 50 Ml",
+      "previousArabicTitle": "عود هندي  - للجنسين - عطر عربي  - 50 مل",
+      "canonicalEnglish": "Oud Hindi",
+      "canonicalArabic": "عود هندي",
+      "evidence": "https://www.junaidperfumes.com/products/oud-hindi-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-oud-for-him-and-her-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-oud-for-him-and-her-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Oud For Him And Her Arabic Perfume 50 Ml",
+      "previousArabicTitle": "عود - للجنسين - عطر عربي - 50 مل",
+      "canonicalEnglish": "Oud",
+      "canonicalArabic": "عود",
+      "evidence": "https://www.junaidperfumes.com/products/oud-for-him-and-her-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "أصيل سهيل - للجنسين - عطر عربي - 100 مل",
+      "canonicalEnglish": "Aseel",
+      "canonicalArabic": "أصيل سهيل",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-collection-for-him-and-her-perfume-spray-collection-30-ml-2"
+      ],
+      "previousEnglishTitle": "Musk Collection For Him And Her Perfume Spray Collection 30 Ml",
+      "previousArabicTitle": "مسك كولكشن - للجنسين - مجموعة عطور بخاخ - 30 مل",
+      "canonicalEnglish": "Musk Collection",
+      "canonicalArabic": "مسك كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-razeen-for-her-western-perfume-60-ml-1",
+      "mergedIds": [
+        "junaid-perfumes-razeen-for-her-western-perfume-60-ml-1-2"
+      ],
+      "previousEnglishTitle": "Razeen For Her Western Perfume 60 Ml 1",
+      "previousArabicTitle": "رزين - للجنسين - عطر غربي- 60 مل",
+      "canonicalEnglish": "Razeen",
+      "canonicalArabic": "رزين",
+      "evidence": "https://www.junaidperfumes.com/products/razeen-for-her-western-perfume-60-ml-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-the-gents-collection-for-him-perfume-spray-collection-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-the-gents-collection-for-him-perfume-spray-collection-50-ml-2"
+      ],
+      "previousEnglishTitle": "The Gents Collection For Him Perfume Spray Collection 50 Ml",
+      "previousArabicTitle": "جنتس كولكشن - مجموعة عطور بخاخ - للرجال  - 50 مل",
+      "canonicalEnglish": "The Gents Collection",
+      "canonicalArabic": "جنتس كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/the-gents-collection-for-him-perfume-spray-collection-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-alwashaq-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-alwashaq-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel Alwashaq For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر أصيل الوشق - للجنسين - عطر عربي - 100 مل",
+      "canonicalEnglish": "Aseel Alwashaq",
+      "canonicalArabic": "أصيل الوشق",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-alwashaq-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-alnasl-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-alnasl-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel Alnasl For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر أصيل النصل - له ولها - عطر عربي - 100 مل",
+      "canonicalEnglish": "Aseel Alnasl",
+      "canonicalArabic": "أصيل النصل",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-alnasl-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-rimaal-for-him-and-her-western-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-rimaal-for-him-and-her-western-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Rimaal For Him And Her Western Perfume 200 Ml",
+      "previousArabicTitle": "رمال - للجنسين - عطر غربي- 200 مل",
+      "canonicalEnglish": "Rimaal",
+      "canonicalArabic": "رمال",
+      "evidence": "https://www.junaidperfumes.com/products/rimaal-for-him-and-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-al-fard-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-al-fard-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel Al Fard For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "أصيل الفرد - له ولها - عطر عربي - 100 مل",
+      "canonicalEnglish": "Aseel Al Fard",
+      "canonicalArabic": "أصيل الفرد",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-al-fard-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-al-rasha-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-al-rasha-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel Al Rasha For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر أصيل الرشا - للجنسين - عطر عربي - 100 مل",
+      "canonicalEnglish": "Aseel Al Rasha",
+      "canonicalArabic": "أصيل الرشا",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-al-rasha-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-thulooj-for-her-western-perfume-150-ml",
+      "mergedIds": [
+        "junaid-perfumes-thulooj-for-her-western-perfume-150-ml-2"
+      ],
+      "previousEnglishTitle": "Thulooj For Her Western Perfume 150 Ml",
+      "previousArabicTitle": "ثلوج - نسائي - غربي - 150مل",
+      "canonicalEnglish": "Thulooj",
+      "canonicalArabic": "ثلوج",
+      "evidence": "https://www.junaidperfumes.com/products/thulooj-for-her-western-perfume-150-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-mashrabiyah-for-her-western-arabic-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-mashrabiyah-for-her-western-arabic-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Mashrabiyah For Her Western Arabic Perfume 50 Ml",
+      "previousArabicTitle": "مشربية - نسائي - عطر غربي عربي - 50مل",
+      "canonicalEnglish": "Mashrabiyah",
+      "canonicalArabic": "مشربية",
+      "evidence": "https://www.junaidperfumes.com/products/mashrabiyah-for-her-western-arabic-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-thulooj-intense-for-him-western-perfume-150-ml",
+      "mergedIds": [
+        "junaid-perfumes-thulooj-intense-for-him-western-perfume-150-ml-2"
+      ],
+      "previousEnglishTitle": "Thulooj Intense For Him Western Perfume 150 Ml",
+      "previousArabicTitle": "ثلوج انتنس  - رجالي - غربي - 150 مل",
+      "canonicalEnglish": "Thulooj Intense",
+      "canonicalArabic": "ثلوج انتنس",
+      "evidence": "https://www.junaidperfumes.com/products/thulooj-intense-for-him-western-perfume-150-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-huwaina-for-her-western-arabic-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-huwaina-for-her-western-arabic-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Huwaina For Her Western Arabic Perfume 200 Ml",
+      "previousArabicTitle": "هوينة - نسائي - عطر غربي عربي - 200 مل",
+      "canonicalEnglish": "Huwaina",
+      "canonicalArabic": "هوينة",
+      "evidence": "https://www.junaidperfumes.com/products/huwaina-for-her-western-arabic-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-her-collection-for-her-western-collection-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-her-collection-for-her-western-collection-50-ml-2"
+      ],
+      "previousEnglishTitle": "Her Collection For Her Western Collection 50 Ml",
+      "previousArabicTitle": "تشكيلة النساء  - نسائي - عطر غربي - 50 مل",
+      "canonicalEnglish": "Her Collection",
+      "canonicalArabic": "تشكيلة النساء",
+      "evidence": "https://www.junaidperfumes.com/products/her-collection-for-her-western-collection-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-nashwa-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-nashwa-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Nashwa For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "نشوة  - نسائي - عطر غربي- 100 مل",
+      "canonicalEnglish": "Nashwa",
+      "canonicalArabic": "نشوة",
+      "evidence": "https://www.junaidperfumes.com/products/nashwa-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-the-crown-collection-for-him-and-her-perfume-spray-collection-30-ml",
+      "mergedIds": [
+        "junaid-perfumes-the-crown-collection-for-him-and-her-perfume-spray-collection-30-ml-2"
+      ],
+      "previousEnglishTitle": "The Crown Collection For Him And Her Perfume Spray Collection 30 Ml",
+      "previousArabicTitle": "مجموعة التاج - للجنسين - مجموعة عطور بخاخ - 30 مل",
+      "canonicalEnglish": "The Crown Collection",
+      "canonicalArabic": "مجموعة التاج",
+      "evidence": "https://www.junaidperfumes.com/products/the-crown-collection-for-him-and-her-perfume-spray-collection-30-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-bareea-for-her-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-bareea-for-her-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Bareea For Her Western Perfume 100 Ml",
+      "previousArabicTitle": "بريئه - نسائي - عطر غربي- 100 مل",
+      "canonicalEnglish": "Bareea",
+      "canonicalArabic": "بريئه",
+      "evidence": "https://www.junaidperfumes.com/products/bareea-for-her-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-for-her-western-perfume-50-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-for-her-western-perfume-50-ml-2"
+      ],
+      "previousEnglishTitle": "Musk For Her Western Perfume 50 Ml",
+      "previousArabicTitle": "مسك - نسائي - عطر غربي- 50 مل",
+      "canonicalEnglish": "Musk",
+      "canonicalArabic": "مسك",
+      "evidence": "https://www.junaidperfumes.com/products/musk-for-her-western-perfume-50-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-musk-for-him-and-her-western-perfume-oil-12-ml",
+      "mergedIds": [
+        "junaid-perfumes-musk-for-him-and-her-western-perfume-oil-12-ml-2"
+      ],
+      "previousEnglishTitle": "Musk For Him And Her Western Perfume Oil 12 Ml",
+      "previousArabicTitle": "مسك - للجنسين - زيت غربي - 12مل",
+      "canonicalEnglish": "Musk",
+      "canonicalArabic": "مسك",
+      "evidence": "https://www.junaidperfumes.com/products/musk-for-him-and-her-western-perfume-oil-12-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-royal-essence-for-him-and-her-arabic-collection-5-8-ml",
+      "mergedIds": [
+        "junaid-perfumes-royal-essence-for-him-and-her-arabic-collection-5-8-ml-2"
+      ],
+      "previousEnglishTitle": "Royal Essence For Him And Her Arabic Collection 5 8 Ml",
+      "previousArabicTitle": "رويال آسنس - للجنسين - مجموعة عربية - 5.8 مل",
+      "canonicalEnglish": "Royal Essence",
+      "canonicalArabic": "رويال آسنس",
+      "evidence": "https://www.junaidperfumes.com/products/royal-essence-for-him-and-her-arabic-collection-5-8-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-fanan-for-her-western-perfume-200-ml",
+      "mergedIds": [
+        "junaid-perfumes-fanan-for-her-western-perfume-200-ml-2"
+      ],
+      "previousEnglishTitle": "Fanan For Her Western Perfume 200 Ml",
+      "previousArabicTitle": "عطر فنن- نسائي - عطر غربي - 200 مل",
+      "canonicalEnglish": "Fanan",
+      "canonicalArabic": "فنن- نسائي",
+      "evidence": "https://www.junaidperfumes.com/products/fanan-for-her-western-perfume-200-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-fiddah-for-him-western-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-fiddah-for-him-western-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Fiddah For Him Western Perfume 100 Ml",
+      "previousArabicTitle": "فضة - رجالي - عطر غربي - 100 مل",
+      "canonicalEnglish": "Fiddah",
+      "canonicalArabic": "فضة",
+      "evidence": "https://www.junaidperfumes.com/products/fiddah-for-him-western-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-aseel-al-adari-for-him-and-her-arabic-perfume-100-ml",
+      "mergedIds": [
+        "junaid-perfumes-aseel-al-adari-for-him-and-her-arabic-perfume-100-ml-2"
+      ],
+      "previousEnglishTitle": "Aseel Al Adari For Him And Her Arabic Perfume 100 Ml",
+      "previousArabicTitle": "عطر أصيل العذاري  - للجنسين - عطر عربي - 100 مل",
+      "canonicalEnglish": "Aseel Al Adari",
+      "canonicalArabic": "أصيل العذاري",
+      "evidence": "https://www.junaidperfumes.com/products/aseel-al-adari-for-him-and-her-arabic-perfume-100-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml",
+      "mergedIds": [
+        "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml-2"
+      ],
+      "previousEnglishTitle": "Classic Collection For Him Her Perfume Oil 3 Ml",
+      "previousArabicTitle": "كلاسيك كولكشن - للجنسين - زيت عطري - 3 مل",
+      "canonicalEnglish": "Classic Collection",
+      "canonicalArabic": "كلاسيك كولكشن",
+      "evidence": "https://www.junaidperfumes.com/products/classic-collection-for-him-her-perfume-oil-3-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official Junaid product URL acquired once per storefront language"
     }
   ],
   "redirects": {
@@ -332,7 +3465,248 @@
     "lattafa-la-collection-d-antiquites-1886-20ml-2": "lattafa-la-collection-d-antiquites-1886-20ml",
     "lattafa-200": "lattafa-d9-82-d8-a7-d9-8a-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
     "lattafa-250": "lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d9",
-    "lattafa-200-a": "lattafa-d8-b1-d8-a6-d9-8a-d8-b3-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8"
+    "lattafa-200-a": "lattafa-d8-b1-d8-a6-d9-8a-d8-b3-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
+    "junaid-perfumes-duja-for-him-western-perfume-100-ml-2": "junaid-perfumes-duja-for-him-western-perfume-100-ml",
+    "junaid-perfumes-tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-per-2": "junaid-perfumes-tabahy-for-him-and-her-western-arabic-perfume-100-ml-the-king-of-oud-per",
+    "junaid-perfumes-bloom-for-girls-50-ml-2": "junaid-perfumes-bloom-for-girls-50-ml",
+    "junaid-perfumes-banafsaj-spring-for-her-100ml-2": "junaid-perfumes-banafsaj-spring-for-her-100ml",
+    "junaid-perfumes-taif-for-him-her-western-perfume-oil-23-ml-2": "junaid-perfumes-taif-for-him-her-western-perfume-oil-23-ml",
+    "junaid-perfumes-sehr-al-oud-tabahy-sapphire-2": "junaid-perfumes-sehr-al-oud-tabahy-sapphire",
+    "junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool-2": "junaid-perfumes-taif-al-madinah-rasikh-tuhfat-al-mamool",
+    "junaid-perfumes-meni-lek-carbon-200ml-thulooj-gents-hajar-2": "junaid-perfumes-meni-lek-carbon-200ml-thulooj-gents-hajar",
+    "junaid-perfumes-aseel-for-him-her-western-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-for-him-her-western-arabic-perfume-100-ml",
+    "junaid-perfumes-abadia-for-him-her-western-perfume-90-ml-2": "junaid-perfumes-abadia-for-him-her-western-perfume-90-ml",
+    "junaid-perfumes-prestige-for-him-her-western-oriental-perfume-200-ml-each-2": "junaid-perfumes-prestige-for-him-her-western-oriental-perfume-200-ml-each",
+    "junaid-perfumes-truffle-oud-for-him-her-western-arabic-perfume-200-ml-2": "junaid-perfumes-truffle-oud-for-him-her-western-arabic-perfume-200-ml",
+    "junaid-perfumes-layali-al-sharq-ghuroob-albait-alkhaleeji-almalaki-2": "junaid-perfumes-layali-al-sharq-ghuroob-albait-alkhaleeji-almalaki",
+    "junaid-perfumes-sayedat-al-galb-figi-bahrain-moatar-dahab-2": "junaid-perfumes-sayedat-al-galb-figi-bahrain-moatar-dahab",
+    "junaid-perfumes-ahl-al-eiz-emerald-saja-rajwah-2": "junaid-perfumes-ahl-al-eiz-emerald-saja-rajwah",
+    "junaid-perfumes-reqah-wa-unothah-nashwa-baidaa-hanako-2": "junaid-perfumes-reqah-wa-unothah-nashwa-baidaa-hanako",
+    "junaid-perfumes-oud-al-ghawali-oud-hindi-al-junaid-oud-junaid-2": "junaid-perfumes-oud-al-ghawali-oud-hindi-al-junaid-oud-junaid",
+    "junaid-perfumes-enwan-al-fakhamah-mokhalat-oud-saja-oud-junaid-oil-2": "junaid-perfumes-enwan-al-fakhamah-mokhalat-oud-saja-oud-junaid-oil",
+    "junaid-perfumes-basmat-rajul-rafa-rasikh-carbon-100ml-2": "junaid-perfumes-basmat-rajul-rafa-rasikh-carbon-100ml",
+    "junaid-perfumes-ela-abi-sprint-carbon-200ml-hajar-2": "junaid-perfumes-ela-abi-sprint-carbon-200ml-hajar",
+    "junaid-perfumes-lahadhat-farah-araik-nazeeh-mashrabiyah-2": "junaid-perfumes-lahadhat-farah-araik-nazeeh-mashrabiyah",
+    "junaid-perfumes-lamsat-um-mint-futaina-baidaa-2": "junaid-perfumes-lamsat-um-mint-futaina-baidaa",
+    "junaid-perfumes-khayal-western-arabic-collection-1-2": "junaid-perfumes-khayal-western-arabic-collection-1",
+    "junaid-perfumes-raqa-for-him-her-western-perfume-100-ml-2": "junaid-perfumes-raqa-for-him-her-western-perfume-100-ml",
+    "junaid-perfumes-sanaya40-more-intensity-more-presence-for-him-and-her-western-perfume-10-2": "junaid-perfumes-sanaya40-more-intensity-more-presence-for-him-and-her-western-perfume-10",
+    "junaid-perfumes-bareea-bloom-for-her-western-perfume-100-ml-2": "junaid-perfumes-bareea-bloom-for-her-western-perfume-100-ml",
+    "junaid-perfumes-velour-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gra-2": "junaid-perfumes-velour-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gra",
+    "junaid-perfumes-midnight-collection-for-him-and-her-perfume-spray-collection-100-ml-60-g-2": "junaid-perfumes-midnight-collection-for-him-and-her-perfume-spray-collection-100-ml-60-g",
+    "junaid-perfumes-nafahat-al-mashaer-2": "junaid-perfumes-nafahat-al-mashaer",
+    "junaid-perfumes-bahjat-al-teeb-emerald-iyoon-2": "junaid-perfumes-bahjat-al-teeb-emerald-iyoon",
+    "junaid-perfumes-teeb-al-mawasem-tabahy-rajwah-2": "junaid-perfumes-teeb-al-mawasem-tabahy-rajwah",
+    "junaid-perfumes-nafhat-farah-hadarah-solitaire-2": "junaid-perfumes-nafhat-farah-hadarah-solitaire",
+    "junaid-perfumes-nafahat-al-eid-nashwa-hanako-ful-2": "junaid-perfumes-nafahat-al-eid-nashwa-hanako-ful",
+    "junaid-perfumes-taraf-al-eid-rajwah-oud-junaid-2": "junaid-perfumes-taraf-al-eid-rajwah-oud-junaid",
+    "junaid-perfumes-etr-al-habayeb-emerald-oud-junaid-2": "junaid-perfumes-etr-al-habayeb-emerald-oud-junaid",
+    "junaid-perfumes-karezma-al-eid-hajar-ocean-musk-2": "junaid-perfumes-karezma-al-eid-hajar-ocean-musk",
+    "junaid-perfumes-sehr-al-eid-tabahy-araik-2": "junaid-perfumes-sehr-al-eid-tabahy-araik",
+    "junaid-perfumes-abeq-al-majalis-azure-duja-2": "junaid-perfumes-abeq-al-majalis-azure-duja",
+    "junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil-2": "junaid-perfumes-eshraqat-al-eid-tabahy-hadarah-oil",
+    "junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil-2": "junaid-perfumes-rawnaq-al-eid-hajar-130ml-hadarah-oil",
+    "junaid-perfumes-roah-al-teeb-oud-junaid-moatar-dahab-2": "junaid-perfumes-roah-al-teeb-oud-junaid-moatar-dahab",
+    "junaid-perfumes-nile-for-him-100-ml-2": "junaid-perfumes-nile-for-him-100-ml",
+    "junaid-perfumes-amethyst-for-him-her-western-arabic-perfume-100-ml-2": "junaid-perfumes-amethyst-for-him-her-western-arabic-perfume-100-ml",
+    "junaid-perfumes-ghasha-for-him-western-perfume-100-ml-2": "junaid-perfumes-ghasha-for-him-western-perfume-100-ml",
+    "junaid-perfumes-musk-rose-for-her-western-perfume-50-ml-2": "junaid-perfumes-musk-rose-for-her-western-perfume-50-ml",
+    "junaid-perfumes-musk-aqua-for-him-western-perfume-50-ml-2": "junaid-perfumes-musk-aqua-for-him-western-perfume-50-ml",
+    "junaid-perfumes-chiffon-linen-collection-180-ml-2": "junaid-perfumes-chiffon-linen-collection-180-ml",
+    "junaid-perfumes-areez-for-her-western-perfume-50ml-2": "junaid-perfumes-areez-for-her-western-perfume-50ml",
+    "junaid-perfumes-rimaal-for-him-her-western-perfume-oil-21-ml-2": "junaid-perfumes-rimaal-for-him-her-western-perfume-oil-21-ml",
+    "junaid-perfumes-horizon-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gr-2": "junaid-perfumes-horizon-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gr",
+    "junaid-perfumes-ghuroob-for-him-her-oriental-perfume-100ml-2": "junaid-perfumes-ghuroob-for-him-her-oriental-perfume-100ml",
+    "junaid-perfumes-kunooz-for-him-her-3-5-ml-each-and-17-5-gram-1-2": "junaid-perfumes-kunooz-for-him-her-3-5-ml-each-and-17-5-gram-1",
+    "junaid-perfumes-sairaa-for-him-her-western-perfume-70ml-2": "junaid-perfumes-sairaa-for-him-her-western-perfume-70ml",
+    "junaid-perfumes-musk-al-aroos-for-her-western-perfume-oil-12-ml-2": "junaid-perfumes-musk-al-aroos-for-her-western-perfume-oil-12-ml",
+    "junaid-perfumes-musk-al-ward-for-her-western-perfume-oil-12-ml-2": "junaid-perfumes-musk-al-ward-for-her-western-perfume-oil-12-ml",
+    "junaid-perfumes-vanilla-musk-for-her-western-perfume-oil-12-ml-2": "junaid-perfumes-vanilla-musk-for-her-western-perfume-oil-12-ml",
+    "junaid-perfumes-natural-oud-vietnam-116-6-gram-2": "junaid-perfumes-natural-oud-vietnam-116-6-gram",
+    "junaid-perfumes-carbon-for-him-western-perfume-100-ml-2": "junaid-perfumes-carbon-for-him-western-perfume-100-ml",
+    "junaid-perfumes-oud-and-ward-for-him-and-her-arabic-oil-5-8-ml-each-2": "junaid-perfumes-oud-and-ward-for-him-and-her-arabic-oil-5-8-ml-each",
+    "junaid-perfumes-ruby-for-him-and-her-western-perfume-100-ml-2": "junaid-perfumes-ruby-for-him-and-her-western-perfume-100-ml",
+    "junaid-perfumes-ivory-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram-2": "junaid-perfumes-ivory-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+    "junaid-perfumes-atlal-men-s-100ml-2": "junaid-perfumes-atlal-men-s-100ml",
+    "junaid-perfumes-rafa-for-him-and-her-50-ml-2": "junaid-perfumes-rafa-for-him-and-her-50-ml",
+    "junaid-perfumes-taariikh-black-for-him-100-ml-2": "junaid-perfumes-taariikh-black-for-him-100-ml",
+    "junaid-perfumes-tiyoob-for-him-oriental-perfume-100ml-2": "junaid-perfumes-tiyoob-for-him-oriental-perfume-100ml",
+    "junaid-perfumes-jawharat-al-oud-al-muattar-for-him-and-her-54-grams-2": "junaid-perfumes-jawharat-al-oud-al-muattar-for-him-and-her-54-grams",
+    "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml-2": "junaid-perfumes-ateeq-for-him-french-and-oriental-perfume-50ml",
+    "junaid-perfumes-naba-for-him-and-her-50ml-2": "junaid-perfumes-naba-for-him-and-her-50ml",
+    "junaid-perfumes-murano-for-her-100-ml-2": "junaid-perfumes-murano-for-her-100-ml",
+    "junaid-perfumes-mazaya-for-him-and-her-arabic-perfume-50-ml-2": "junaid-perfumes-mazaya-for-him-and-her-arabic-perfume-50-ml",
+    "junaid-perfumes-murano-bloom-for-her-western-perfume-100ml-1-2": "junaid-perfumes-murano-bloom-for-her-western-perfume-100ml-1",
+    "junaid-perfumes-marej-oud-for-him-and-her-western-arabic-perfume-100ml-1-2": "junaid-perfumes-marej-oud-for-him-and-her-western-arabic-perfume-100ml-1",
+    "junaid-perfumes-peach-for-her-western-perfume-50ml-2": "junaid-perfumes-peach-for-her-western-perfume-50ml",
+    "junaid-perfumes-sahil-for-him-western-perfume-90ml-2": "junaid-perfumes-sahil-for-him-western-perfume-90ml",
+    "junaid-perfumes-marej-for-him-and-her-western-perfume-100ml-2": "junaid-perfumes-marej-for-him-and-her-western-perfume-100ml",
+    "junaid-perfumes-jade-western-perfume-for-her-1-2": "junaid-perfumes-jade-western-perfume-for-her-1",
+    "junaid-perfumes-sprint-for-boys-50-ml-2": "junaid-perfumes-sprint-for-boys-50-ml",
+    "junaid-perfumes-mint-50-ml-2": "junaid-perfumes-mint-50-ml",
+    "junaid-perfumes-layan-for-her-100ml-2": "junaid-perfumes-layan-for-her-100ml",
+    "junaid-perfumes-zawaya-for-him-her-100ml-2": "junaid-perfumes-zawaya-for-him-her-100ml",
+    "junaid-perfumes-utair-for-him-her-100ml-2": "junaid-perfumes-utair-for-him-her-100ml",
+    "junaid-perfumes-maeen-for-her-50-ml-2": "junaid-perfumes-maeen-for-her-50-ml",
+    "junaid-perfumes-his-collection-for-him-10-ml-2": "junaid-perfumes-his-collection-for-him-10-ml",
+    "junaid-perfumes-iris-gel-for-her-floral-perfume-40-grams-2": "junaid-perfumes-iris-gel-for-her-floral-perfume-40-grams",
+    "junaid-perfumes-baidaa-gel-for-her-french-floral-gel-50-grams-2": "junaid-perfumes-baidaa-gel-for-her-french-floral-gel-50-grams",
+    "junaid-perfumes-sahar-purple-for-her-100-ml-2": "junaid-perfumes-sahar-purple-for-her-100-ml",
+    "junaid-perfumes-floral-collection-for-her-10-ml-2": "junaid-perfumes-floral-collection-for-her-10-ml",
+    "junaid-perfumes-deher-royal-for-him-and-her-100-ml-2": "junaid-perfumes-deher-royal-for-him-and-her-100-ml",
+    "junaid-perfumes-deher-leather-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-deher-leather-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-gold-musk-unisex-10ml-2": "junaid-perfumes-gold-musk-unisex-10ml",
+    "junaid-perfumes-sajaya-grey-for-him-and-her-100-ml-2": "junaid-perfumes-sajaya-grey-for-him-and-her-100-ml",
+    "junaid-perfumes-sadaa-for-him-and-her-50-ml-2": "junaid-perfumes-sadaa-for-him-and-her-50-ml",
+    "junaid-perfumes-muntaha-for-him-and-her-100-ml-2": "junaid-perfumes-muntaha-for-him-and-her-100-ml",
+    "junaid-perfumes-iris-for-her-floral-perfume-100-ml-2": "junaid-perfumes-iris-for-her-floral-perfume-100-ml",
+    "junaid-perfumes-daalia-for-her-100-ml-2": "junaid-perfumes-daalia-for-her-100-ml",
+    "junaid-perfumes-mashmoom-women-s-100ml-2": "junaid-perfumes-mashmoom-women-s-100ml",
+    "junaid-perfumes-ibdar-men-s-100ml-2": "junaid-perfumes-ibdar-men-s-100ml",
+    "junaid-perfumes-amber-for-him-her-100ml-2": "junaid-perfumes-amber-for-him-her-100ml",
+    "junaid-perfumes-maraim-women-s-100ml-2": "junaid-perfumes-maraim-women-s-100ml",
+    "junaid-perfumes-razji-for-him-and-her-100-ml-2": "junaid-perfumes-razji-for-him-and-her-100-ml",
+    "junaid-perfumes-thulooj-for-her-40-grams-2": "junaid-perfumes-thulooj-for-her-40-grams",
+    "junaid-perfumes-rihan-al-mashmoom-2": "junaid-perfumes-rihan-al-mashmoom",
+    "junaid-perfumes-shaikha-for-her-18-ml-2": "junaid-perfumes-shaikha-for-her-18-ml",
+    "junaid-perfumes-banafsaj-gel-for-her-45-grams-2": "junaid-perfumes-banafsaj-gel-for-her-45-grams",
+    "junaid-perfumes-futaina-for-her-25-ml-2": "junaid-perfumes-futaina-for-her-25-ml",
+    "junaid-perfumes-tijan-for-him-and-her-58-ml-2": "junaid-perfumes-tijan-for-him-and-her-58-ml",
+    "junaid-perfumes-razji-crystal-for-him-and-her-6-ml-2": "junaid-perfumes-razji-crystal-for-him-and-her-6-ml",
+    "junaid-perfumes-qaium-for-her-5-grams-2": "junaid-perfumes-qaium-for-her-5-grams",
+    "junaid-perfumes-iyoon-for-her-western-perfume-200-ml-2": "junaid-perfumes-iyoon-for-her-western-perfume-200-ml",
+    "junaid-perfumes-aghadeer-for-him-her-western-arabic-perfume-80ml-2": "junaid-perfumes-aghadeer-for-him-her-western-arabic-perfume-80ml",
+    "junaid-perfumes-ghasaq-for-him-and-her-western-arabic-perfume-50-ml-2": "junaid-perfumes-ghasaq-for-him-and-her-western-arabic-perfume-50-ml",
+    "junaid-perfumes-nameer-for-him-her-100ml-2": "junaid-perfumes-nameer-for-him-her-100ml",
+    "junaid-perfumes-nameer-sport-for-him-western-perfume-100ml-2": "junaid-perfumes-nameer-sport-for-him-western-perfume-100ml",
+    "junaid-perfumes-harmony-for-her-western-perfume-200-ml-2": "junaid-perfumes-harmony-for-her-western-perfume-200-ml",
+    "junaid-perfumes-midnight-for-him-and-her-oriental-perfume-200-ml-2": "junaid-perfumes-midnight-for-him-and-her-oriental-perfume-200-ml",
+    "junaid-perfumes-oud-hindi-for-him-her-arabic-oil-3-ml-2": "junaid-perfumes-oud-hindi-for-him-her-arabic-oil-3-ml",
+    "junaid-perfumes-burooj-for-him-and-her-western-arabic-perfume-90-ml-2": "junaid-perfumes-burooj-for-him-and-her-western-arabic-perfume-90-ml",
+    "junaid-perfumes-hajar-for-him-and-her-french-arabic-perfume-130-ml-2": "junaid-perfumes-hajar-for-him-and-her-french-arabic-perfume-130-ml",
+    "junaid-perfumes-her-collection-for-her-western-collection-50-ml-1-2": "junaid-perfumes-her-collection-for-her-western-collection-50-ml-1",
+    "junaid-perfumes-oud-mubkhar-for-him-and-her-arabic-perfume-50-ml-2": "junaid-perfumes-oud-mubkhar-for-him-and-her-arabic-perfume-50-ml",
+    "junaid-perfumes-naha-for-her-western-perfume-100-ml-2": "junaid-perfumes-naha-for-her-western-perfume-100-ml",
+    "junaid-perfumes-sapphire-for-him-and-her-100-ml-2": "junaid-perfumes-sapphire-for-him-and-her-100-ml",
+    "junaid-perfumes-abayer-for-him-and-her-oriental-perfume-100-ml-2": "junaid-perfumes-abayer-for-him-and-her-oriental-perfume-100-ml",
+    "junaid-perfumes-duha-for-her-western-perfume-100-ml-2": "junaid-perfumes-duha-for-her-western-perfume-100-ml",
+    "junaid-perfumes-oriental-collection-for-him-and-her-perfume-spray-collection-50-ml-2": "junaid-perfumes-oriental-collection-for-him-and-her-perfume-spray-collection-50-ml",
+    "junaid-perfumes-luban-fusion-for-him-and-her-perfume-spray-collection-50-ml-2": "junaid-perfumes-luban-fusion-for-him-and-her-perfume-spray-collection-50-ml",
+    "junaid-perfumes-oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy-2": "junaid-perfumes-oud-siyoufi-for-him-and-her-arabic-oil-3-ml-copy",
+    "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy-2": "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-copy",
+    "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy-2": "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-copy",
+    "junaid-perfumes-sanaya-for-him-and-her-western-perfume-200-ml-2": "junaid-perfumes-sanaya-for-him-and-her-western-perfume-200-ml",
+    "junaid-perfumes-asala-for-him-and-her-arabic-collection-6-ml-2": "junaid-perfumes-asala-for-him-and-her-arabic-collection-6-ml",
+    "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml-2": "junaid-perfumes-blue-luxury-for-him-and-her-perfume-spray-collection-200-ml",
+    "junaid-perfumes-table-set-for-him-and-her-perfume-oil-2": "junaid-perfumes-table-set-for-him-and-her-perfume-oil",
+    "junaid-perfumes-ruaa-for-him-and-her-arabic-perfume-50-ml-2": "junaid-perfumes-ruaa-for-him-and-her-arabic-perfume-50-ml",
+    "junaid-perfumes-madakhenr-1-2": "junaid-perfumes-madakhenr-1",
+    "junaid-perfumes-moattar-dhahab-gel-for-her-french-gel-35-grams-2": "junaid-perfumes-moattar-dhahab-gel-for-her-french-gel-35-grams",
+    "junaid-perfumes-lamsat-atfal-for-her-floral-perfumes-35-grams-2": "junaid-perfumes-lamsat-atfal-for-her-floral-perfumes-35-grams",
+    "junaid-perfumes-natural-oud-laos-super-1-5-tola-2": "junaid-perfumes-natural-oud-laos-super-1-5-tola",
+    "junaid-perfumes-mamool-muntaha-for-him-and-her-60-grams-2": "junaid-perfumes-mamool-muntaha-for-him-and-her-60-grams",
+    "junaid-perfumes-baha-for-him-and-her-arabic-oil-24ml-2": "junaid-perfumes-baha-for-him-and-her-arabic-oil-24ml",
+    "junaid-perfumes-al-oud-al-hindi-for-him-her-arabic-oil-3-ml-2": "junaid-perfumes-al-oud-al-hindi-for-him-her-arabic-oil-3-ml",
+    "junaid-perfumes-natural-oud-laos-10-tola-2": "junaid-perfumes-natural-oud-laos-10-tola",
+    "junaid-perfumes-madakhan-almajalis-rose-gold-2": "junaid-perfumes-madakhan-almajalis-rose-gold",
+    "junaid-perfumes-madakhan-almajalis-silver-2": "junaid-perfumes-madakhan-almajalis-silver",
+    "junaid-perfumes-madakhan-aldiwan-silver-2": "junaid-perfumes-madakhan-aldiwan-silver",
+    "junaid-perfumes-araik-for-him-and-her-western-perfume-100-ml-2": "junaid-perfumes-araik-for-him-and-her-western-perfume-100-ml",
+    "junaid-perfumes-layali-for-him-and-her-oriental-perfume-100-ml-2": "junaid-perfumes-layali-for-him-and-her-oriental-perfume-100-ml",
+    "junaid-perfumes-madakhan-aldiwan-2": "junaid-perfumes-madakhan-aldiwan",
+    "junaid-perfumes-madakhan-almajalis-2": "junaid-perfumes-madakhan-almajalis",
+    "junaid-perfumes-serenity-for-him-and-her-western-perfume-200-ml-2": "junaid-perfumes-serenity-for-him-and-her-western-perfume-200-ml",
+    "junaid-perfumes-raya-for-him-and-her-western-arabic-perfume-200-ml-2": "junaid-perfumes-raya-for-him-and-her-western-arabic-perfume-200-ml",
+    "junaid-perfumes-onyx-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram-2": "junaid-perfumes-onyx-collection-for-him-and-her-perfume-spray-collection-100-ml-60-gram",
+    "junaid-perfumes-mamool-aldewaniya-for-him-and-her-agarwood-powder-24-grams-2": "junaid-perfumes-mamool-aldewaniya-for-him-and-her-agarwood-powder-24-grams",
+    "junaid-perfumes-petite-for-her-western-perfume-50ml-2": "junaid-perfumes-petite-for-her-western-perfume-50ml",
+    "junaid-perfumes-nashmah-unisex-75-ml-2": "junaid-perfumes-nashmah-unisex-75-ml",
+    "junaid-perfumes-sapphire-unisex-50ml-2": "junaid-perfumes-sapphire-unisex-50ml",
+    "junaid-perfumes-nawaem-for-her-80-ml-2": "junaid-perfumes-nawaem-for-her-80-ml",
+    "junaid-perfumes-lilac-for-her-floral-perfume-100-ml-2": "junaid-perfumes-lilac-for-her-floral-perfume-100-ml",
+    "junaid-perfumes-khayal-for-him-and-her-arabic-oil-30-ml-2": "junaid-perfumes-khayal-for-him-and-her-arabic-oil-30-ml",
+    "junaid-perfumes-pink-musk-for-her-100-ml-2": "junaid-perfumes-pink-musk-for-her-100-ml",
+    "junaid-perfumes-figi-bahrain-for-him-and-her-60-ml-2": "junaid-perfumes-figi-bahrain-for-him-and-her-60-ml",
+    "junaid-perfumes-althameen-for-him-and-her-3-5-ml-each-36-gram-2": "junaid-perfumes-althameen-for-him-and-her-3-5-ml-each-36-gram",
+    "junaid-perfumes-tuhfa-for-him-and-her-perfume-oil-2": "junaid-perfumes-tuhfa-for-him-and-her-perfume-oil",
+    "junaid-perfumes-al-junaid-for-him-her-arabic-natural-oil-3-ml-2": "junaid-perfumes-al-junaid-for-him-her-arabic-natural-oil-3-ml",
+    "junaid-perfumes-futaina-for-her-french-perfume-100-ml-2": "junaid-perfumes-futaina-for-her-french-perfume-100-ml",
+    "junaid-perfumes-hanako-for-her-floral-perfume-100-ml-2": "junaid-perfumes-hanako-for-her-floral-perfume-100-ml",
+    "junaid-perfumes-ateeq-for-him-oriental-perfume-100-ml-2": "junaid-perfumes-ateeq-for-him-oriental-perfume-100-ml",
+    "junaid-perfumes-nazeeh-for-him-and-her-100-ml-2": "junaid-perfumes-nazeeh-for-him-and-her-100-ml",
+    "junaid-perfumes-thulooj-gents-for-him-100-ml-2": "junaid-perfumes-thulooj-gents-for-him-100-ml",
+    "junaid-perfumes-hajar-aud-for-him-100-ml-2": "junaid-perfumes-hajar-aud-for-him-100-ml",
+    "junaid-perfumes-hadarah-for-her-5-5-ml-2": "junaid-perfumes-hadarah-for-her-5-5-ml",
+    "junaid-perfumes-ghaifae-for-him-and-her-arabic-oil-24-ml-2": "junaid-perfumes-ghaifae-for-him-and-her-arabic-oil-24-ml",
+    "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml-2": "junaid-perfumes-oud-junaid-oil-for-him-and-her-arabic-oil-3-ml",
+    "junaid-perfumes-reham-for-him-and-her-60-ml-2": "junaid-perfumes-reham-for-him-and-her-60-ml",
+    "junaid-perfumes-natural-oud-laos-20-tola-2": "junaid-perfumes-natural-oud-laos-20-tola",
+    "junaid-perfumes-natural-oud-laos-super-3-tola-2": "junaid-perfumes-natural-oud-laos-super-3-tola",
+    "junaid-perfumes-taariikh-gold-for-her-100-ml-2": "junaid-perfumes-taariikh-gold-for-her-100-ml",
+    "junaid-perfumes-oud-bakhakh-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-oud-bakhakh-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-mamool-al-manzil-for-him-and-her-124-grams-2": "junaid-perfumes-mamool-al-manzil-for-him-and-her-124-grams",
+    "junaid-perfumes-sakura-for-her-100-ml-2": "junaid-perfumes-sakura-for-her-100-ml",
+    "junaid-perfumes-j-essence-for-her-western-perfume-100-ml-2": "junaid-perfumes-j-essence-for-her-western-perfume-100-ml",
+    "junaid-perfumes-oud-junaid-for-him-and-her-9-ml-2": "junaid-perfumes-oud-junaid-for-him-and-her-9-ml",
+    "junaid-perfumes-badiah-gold-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-badiah-gold-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-lujje-for-him-and-her-arabic-fragrance-oil-24-ml-2": "junaid-perfumes-lujje-for-him-and-her-arabic-fragrance-oil-24-ml",
+    "junaid-perfumes-athar-for-him-100-ml-2": "junaid-perfumes-athar-for-him-100-ml",
+    "junaid-perfumes-banafsaj-night-for-her-100-ml-2": "junaid-perfumes-banafsaj-night-for-her-100-ml",
+    "junaid-perfumes-baidaa-for-her-100-ml-2": "junaid-perfumes-baidaa-for-her-100-ml",
+    "junaid-perfumes-solitaire-for-her-100-ml-2": "junaid-perfumes-solitaire-for-her-100-ml",
+    "junaid-perfumes-ful-for-her-100-ml-2": "junaid-perfumes-ful-for-her-100-ml",
+    "junaid-perfumes-moattar-dhahab-for-her-french-perfume-100-ml-2": "junaid-perfumes-moattar-dhahab-for-her-french-perfume-100-ml",
+    "junaid-perfumes-musk-collection-for-him-and-her-10-ml-2": "junaid-perfumes-musk-collection-for-him-and-her-10-ml",
+    "junaid-perfumes-aseel-collection-for-him-her-9-ml-2": "junaid-perfumes-aseel-collection-for-him-her-9-ml",
+    "junaid-perfumes-moattar-dhahab-for-him-100-ml-2": "junaid-perfumes-moattar-dhahab-for-him-100-ml",
+    "junaid-perfumes-mokhalat-oud-for-him-and-her-50-ml-2": "junaid-perfumes-mokhalat-oud-for-him-and-her-50-ml",
+    "junaid-perfumes-ocean-musk-for-him-100ml-2": "junaid-perfumes-ocean-musk-for-him-100ml",
+    "junaid-perfumes-al-oud-set-for-him-and-her-2": "junaid-perfumes-al-oud-set-for-him-and-her",
+    "junaid-perfumes-suroor-for-her-western-perfume-100-ml-2": "junaid-perfumes-suroor-for-her-western-perfume-100-ml",
+    "junaid-perfumes-razji-for-him-and-her-perfume-oil-6-ml-2": "junaid-perfumes-razji-for-him-and-her-perfume-oil-6-ml",
+    "junaid-perfumes-banafsaj-for-her-western-perfume-100-ml-2": "junaid-perfumes-banafsaj-for-her-western-perfume-100-ml",
+    "junaid-perfumes-suhaiyah-for-her-western-perfume-100-ml-2": "junaid-perfumes-suhaiyah-for-her-western-perfume-100-ml",
+    "junaid-perfumes-shiyam-for-him-her-21-ml-2": "junaid-perfumes-shiyam-for-him-her-21-ml",
+    "junaid-perfumes-asala-for-him-and-her-arabic-fragrance-2": "junaid-perfumes-asala-for-him-and-her-arabic-fragrance",
+    "junaid-perfumes-emerald-for-him-and-her-western-arabic-perfume-95ml-2": "junaid-perfumes-emerald-for-him-and-her-western-arabic-perfume-95ml",
+    "junaid-perfumes-rasikh-for-him-and-her-western-perfume-100ml-2": "junaid-perfumes-rasikh-for-him-and-her-western-perfume-100ml",
+    "junaid-perfumes-turath-for-him-and-her-21-ml-2": "junaid-perfumes-turath-for-him-and-her-21-ml",
+    "junaid-perfumes-rafa-for-him-and-her-western-perfume-100-ml-2": "junaid-perfumes-rafa-for-him-and-her-western-perfume-100-ml",
+    "junaid-perfumes-moattar-dhahab-for-her-150-ml-2": "junaid-perfumes-moattar-dhahab-for-her-150-ml",
+    "junaid-perfumes-saja-for-him-western-arabic-perfume-75-ml-2": "junaid-perfumes-saja-for-him-western-arabic-perfume-75-ml",
+    "junaid-perfumes-collection-for-him-and-her-western-arabic-perfume-30-ml-2": "junaid-perfumes-collection-for-him-and-her-western-arabic-perfume-30-ml",
+    "junaid-perfumes-hanaya-for-him-and-her-arabic-perfume-45-ml-2": "junaid-perfumes-hanaya-for-him-and-her-arabic-perfume-45-ml",
+    "junaid-perfumes-thanae-for-him-100ml-2": "junaid-perfumes-thanae-for-him-100ml",
+    "junaid-perfumes-eba-gold-for-him-and-her-western-arabic-perfume-100-ml-2": "junaid-perfumes-eba-gold-for-him-and-her-western-arabic-perfume-100-ml",
+    "junaid-perfumes-azure-for-him-western-perfume-100ml-2": "junaid-perfumes-azure-for-him-western-perfume-100ml",
+    "junaid-perfumes-rajwah-for-him-and-her-western-arabic-perfume-100ml-1-2": "junaid-perfumes-rajwah-for-him-and-her-western-arabic-perfume-100ml-1",
+    "junaid-perfumes-oudy-for-him-and-her-arabic-perfume-50-ml-2": "junaid-perfumes-oudy-for-him-and-her-arabic-perfume-50-ml",
+    "junaid-perfumes-oud-hindi-for-him-and-her-arabic-perfume-50-ml-2": "junaid-perfumes-oud-hindi-for-him-and-her-arabic-perfume-50-ml",
+    "junaid-perfumes-oud-for-him-and-her-arabic-perfume-50-ml-2": "junaid-perfumes-oud-for-him-and-her-arabic-perfume-50-ml",
+    "junaid-perfumes-aseel-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-musk-collection-for-him-and-her-perfume-spray-collection-30-ml-2": "junaid-perfumes-musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
+    "junaid-perfumes-razeen-for-her-western-perfume-60-ml-1-2": "junaid-perfumes-razeen-for-her-western-perfume-60-ml-1",
+    "junaid-perfumes-the-gents-collection-for-him-perfume-spray-collection-50-ml-2": "junaid-perfumes-the-gents-collection-for-him-perfume-spray-collection-50-ml",
+    "junaid-perfumes-aseel-alwashaq-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-alwashaq-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-aseel-alnasl-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-alnasl-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-rimaal-for-him-and-her-western-perfume-200-ml-2": "junaid-perfumes-rimaal-for-him-and-her-western-perfume-200-ml",
+    "junaid-perfumes-aseel-al-fard-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-al-fard-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-aseel-al-rasha-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-al-rasha-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-thulooj-for-her-western-perfume-150-ml-2": "junaid-perfumes-thulooj-for-her-western-perfume-150-ml",
+    "junaid-perfumes-mashrabiyah-for-her-western-arabic-perfume-50-ml-2": "junaid-perfumes-mashrabiyah-for-her-western-arabic-perfume-50-ml",
+    "junaid-perfumes-thulooj-intense-for-him-western-perfume-150-ml-2": "junaid-perfumes-thulooj-intense-for-him-western-perfume-150-ml",
+    "junaid-perfumes-huwaina-for-her-western-arabic-perfume-200-ml-2": "junaid-perfumes-huwaina-for-her-western-arabic-perfume-200-ml",
+    "junaid-perfumes-her-collection-for-her-western-collection-50-ml-2": "junaid-perfumes-her-collection-for-her-western-collection-50-ml",
+    "junaid-perfumes-nashwa-for-her-western-perfume-100-ml-2": "junaid-perfumes-nashwa-for-her-western-perfume-100-ml",
+    "junaid-perfumes-the-crown-collection-for-him-and-her-perfume-spray-collection-30-ml-2": "junaid-perfumes-the-crown-collection-for-him-and-her-perfume-spray-collection-30-ml",
+    "junaid-perfumes-bareea-for-her-western-perfume-100-ml-2": "junaid-perfumes-bareea-for-her-western-perfume-100-ml",
+    "junaid-perfumes-musk-for-her-western-perfume-50-ml-2": "junaid-perfumes-musk-for-her-western-perfume-50-ml",
+    "junaid-perfumes-musk-for-him-and-her-western-perfume-oil-12-ml-2": "junaid-perfumes-musk-for-him-and-her-western-perfume-oil-12-ml",
+    "junaid-perfumes-royal-essence-for-him-and-her-arabic-collection-5-8-ml-2": "junaid-perfumes-royal-essence-for-him-and-her-arabic-collection-5-8-ml",
+    "junaid-perfumes-fanan-for-her-western-perfume-200-ml-2": "junaid-perfumes-fanan-for-her-western-perfume-200-ml",
+    "junaid-perfumes-fiddah-for-him-western-perfume-100-ml-2": "junaid-perfumes-fiddah-for-him-western-perfume-100-ml",
+    "junaid-perfumes-aseel-al-adari-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-al-adari-for-him-and-her-arabic-perfume-100-ml",
+    "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml-2": "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml"
   },
   "rejectedRatings": [
     {
