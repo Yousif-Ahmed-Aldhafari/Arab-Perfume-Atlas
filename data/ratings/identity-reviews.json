@@ -1141,6 +1141,56 @@
       "officialEvidenceUrl": "https://swissarabian.com/collections/shaghaf/",
       "secondaryEvidence": "Swiss Arabian's official catalog lists Shaghaf Vanilla Toffee and Shaghaf Oud Ahmar as distinct Shaghaf fragrances and offers mini sizes separately; the product title combines two different variants while the cached Parfumo URL points to original Shaghaf Oud.",
       "rationale": "This is a two-fragrance bundle of distinct flankers, not the original standalone Shaghaf Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-gold-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Dirham Gold 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-gold-100-ml",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront identifies Dirham Gold with bergamot, black pepper, orange blossom, lavender, marine notes, amber, and vanilla; the Parfumo page identifies the original fresh-citrus Dirham composition.",
+      "rationale": "Dirham Gold is a distinct flanker with a different name and note structure, not the original Dirham fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-new-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Dirham New 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-new-100-ml",
+      "secondaryEvidence": "The official storefront describes the product itself as Dirham and lists bergamot and mandarin; jasmine and orris; sandalwood, amber, and musk—the same pyramid shown on the Parfumo Dirham Eau de Parfum page.",
+      "rationale": "The storefront's New suffix denotes the current 100 ml listing rather than a different scent identity; brand, canonical name, concentration, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-ramadi-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Ramadi 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/mousuf-ramadi-100-ml",
+      "secondaryEvidence": "The storefront and current Parfumo catalog identify Mousuf Ramadi with lavender and marine notes, florals, amber, oakmoss, and musk; the attached source URL identifies original Mousuf with plum, pineapple, hazelnut, pepper, and woods.",
+      "rationale": "Mousuf Ramadi is a distinct flanker and has its own Parfumo identity; the stored rating was captured from the original Mousuf page."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-riqqa-100-ml-ard",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/riqqa",
+      "decision": "verified-match",
+      "canonicalProductName": "Riqqa 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/riqqa-100-ml-ard",
+      "secondaryEvidence": "Official and Parfumo pages both identify Riqqa by Ard Al Zaafaran and share the complete bergamot/cinnamon/nutmeg, date/praline/tuberose, and resinous vanilla-amber note structure.",
+      "rationale": "Brand, fragrance name, product type, and detailed note pyramid agree; the appended size and retailer suffix do not change fragrance identity."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-shams-al-emarat-khususi-glaze-glow-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/shams-al-emarat-khususi-glaze-glow",
+      "decision": "verified-match",
+      "canonicalProductName": "Shams Al Emarat Khususi Glaze & Glow 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/shams-al-emarat-khususi-glaze-glow-100-ml",
+      "secondaryEvidence": "Official and Parfumo pages both identify Shams Al Emarat Khususi Glaze & Glow and share cinnamon/apple, pear/vanilla/sugar, and caramel/cedarwood/tonka notes.",
+      "rationale": "Brand, full flanker name, product identity, and complete note pyramid agree; the appended 100 ml size does not change identity."
     }
   ]
 }
