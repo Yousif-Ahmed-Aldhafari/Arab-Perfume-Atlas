@@ -1,5 +1,393 @@
 {
-  "generatedAt": "2026-11-30T14:57:58.271Z",
-  "merges": [],
-  "note": "No merge is recorded until identity evidence and metadata preservation are verified."
+  "generatedAt": "2026-11-30T15:08:15.494Z",
+  "merges": [
+    {
+      "canonicalId": "lattafa-badee-al-oud-oud-for-glory",
+      "mergedIds": [
+        "lattafa-badee-al-oud-oud-for-glory-2"
+      ],
+      "evidence": "https://lattafa.com/product/badee-al-oud-oud-for-glory/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-anniversary-edition-yara-and-yara-candy",
+      "mergedIds": [
+        "lattafa-anniversary-edition-yara-and-yara-candy-2"
+      ],
+      "evidence": "https://lattafa.com/product/anniversary-edition-yara-and-yara-candy/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-harlequin-cream-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-harlequin-cream-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/harlequin-cream-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-matcha-swirl-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-matcha-swirl-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/matcha-swirl-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-choco-overdose-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-choco-overdose-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/choco-overdose-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-mallow-madness-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-mallow-madness-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/mallow-madness-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-cookie-crave-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-cookie-crave-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/cookie-crave-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-whipped-pleasure-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-whipped-pleasure-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/whipped-pleasure-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-vanilla-freak-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-vanilla-freak-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/vanilla-freak-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-berry-on-top-give-me-gourmand",
+      "mergedIds": [
+        "lattafa-berry-on-top-give-me-gourmand-2"
+      ],
+      "evidence": "https://lattafa.com/product/berry-on-top-give-me-gourmand/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-esraa-concentrated-oil",
+      "mergedIds": [
+        "lattafa-esraa-concentrated-oil-2"
+      ],
+      "evidence": "https://lattafa.com/product/esraa-concentrated-oil/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-maitha-concentrated-oil",
+      "mergedIds": [
+        "lattafa-maitha-concentrated-oil-2"
+      ],
+      "evidence": "https://lattafa.com/product/maitha-concentrated-oil/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-abraaj-concentrated-oil",
+      "mergedIds": [
+        "lattafa-abraaj-concentrated-oil-2"
+      ],
+      "evidence": "https://lattafa.com/product/abraaj-concentrated-oil/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-haakim-concentrated-oil",
+      "mergedIds": [
+        "lattafa-haakim-concentrated-oil-2"
+      ],
+      "evidence": "https://lattafa.com/product/haakim-concentrated-oil/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-amoura-concentrated-oil",
+      "mergedIds": [
+        "lattafa-amoura-concentrated-oil-2"
+      ],
+      "evidence": "https://lattafa.com/product/amoura-concentrated-oil/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-peace-love",
+      "mergedIds": [
+        "lattafa-peace-love-2"
+      ],
+      "evidence": "https://lattafa.com/product/peace-love/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-ameer-al-oudh-intense",
+      "mergedIds": [
+        "lattafa-ameer-al-oudh-intense-2"
+      ],
+      "evidence": "https://lattafa.com/product/ameer-al-oudh-intense/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-opulent-collection-25ml",
+      "mergedIds": [
+        "lattafa-opulent-collection-25ml-2"
+      ],
+      "evidence": "https://lattafa.com/product/opulent-collection-25ml/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-my-yara-collection-25-ml",
+      "mergedIds": [
+        "lattafa-my-yara-collection-25-ml-2"
+      ],
+      "evidence": "https://lattafa.com/product/my-yara-collection-25-ml/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-anniversary-edition-asad-zanzibar-asad",
+      "mergedIds": [
+        "lattafa-anniversary-edition-asad-zanzibar-asad-2"
+      ],
+      "evidence": "https://lattafa.com/product/anniversary-edition-asad-zanzibar-asad/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-musk-sugar-plum-thameen-collection",
+      "mergedIds": [
+        "lattafa-musk-sugar-plum-thameen-collection-2",
+        "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9-2",
+        "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D8%B3%D9%83%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%82%D9%88%D9%82-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-musk-candy-rose-thameen-collection",
+      "mergedIds": [
+        "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9-2",
+        "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D9%83%D8%A7%D9%86%D8%AF%D9%8A-%D8%B1%D9%88%D8%B2-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-musk-so-poudree-thameen-collection",
+      "mergedIds": [
+        "lattafa-musk-so-poudree-thameen-collection-2",
+        "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9-2",
+        "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D8%B3%D9%88-%D8%A8%D9%88%D8%AF%D8%B1%D9%8A%D9%87-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-musk-wild-vanille-thameen-collection",
+      "mergedIds": [
+        "lattafa-musk-wild-vanille-thameen-collection-2",
+        "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9-2",
+        "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D8%A7%D9%84%D9%81%D8%A7%D9%86%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-la-collection-d-antiquites-1505",
+      "mergedIds": [
+        "lattafa-la-collection-d-antiquites-1505-2",
+        "lattafa-la-collection-d-antiquites-1505-20ml",
+        "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-2",
+        "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9"
+      ],
+      "evidence": "https://lattafa.com/product/la-collection-d-antiquites-1505/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-la-collection-1910",
+      "mergedIds": [
+        "lattafa-la-collection-1910-2"
+      ],
+      "evidence": "https://lattafa.com/ar/product/la-collection-1910/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-la-collection-d-antiquities-1910",
+      "mergedIds": [
+        "lattafa-la-collection-d-antiquities-1910-2"
+      ],
+      "evidence": "https://lattafa.com/product/la-collection-d-antiquities-1910/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-la-collection-d-antiquites-1886-20ml",
+      "mergedIds": [
+        "lattafa-la-collection-d-antiquites-1886-20ml-2"
+      ],
+      "evidence": "https://lattafa.com/product/la-collection-d-antiquites-1886-20ml/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-d9-82-d8-a7-d9-8a-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
+      "mergedIds": [
+        "lattafa-200"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D9%82%D8%A7%D9%8A%D8%AF-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-200-%D9%85%D9%84/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d9",
+      "mergedIds": [
+        "lattafa-250"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%84%D9%88%D9%83%D8%B3-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-250-%D9%85%D9%84/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    },
+    {
+      "canonicalId": "lattafa-d8-b1-d8-a6-d9-8a-d8-b3-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
+      "mergedIds": [
+        "lattafa-200-a"
+      ],
+      "evidence": "https://lattafa.com/ar/product/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-200-%D9%85%D9%84a/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Duplicate official Lattafa storefront records for one real-world product"
+    }
+  ],
+  "redirects": {
+    "lattafa-badee-al-oud-oud-for-glory-2": "lattafa-badee-al-oud-oud-for-glory",
+    "lattafa-anniversary-edition-yara-and-yara-candy-2": "lattafa-anniversary-edition-yara-and-yara-candy",
+    "lattafa-harlequin-cream-give-me-gourmand-2": "lattafa-harlequin-cream-give-me-gourmand",
+    "lattafa-matcha-swirl-give-me-gourmand-2": "lattafa-matcha-swirl-give-me-gourmand",
+    "lattafa-choco-overdose-give-me-gourmand-2": "lattafa-choco-overdose-give-me-gourmand",
+    "lattafa-mallow-madness-give-me-gourmand-2": "lattafa-mallow-madness-give-me-gourmand",
+    "lattafa-cookie-crave-give-me-gourmand-2": "lattafa-cookie-crave-give-me-gourmand",
+    "lattafa-whipped-pleasure-give-me-gourmand-2": "lattafa-whipped-pleasure-give-me-gourmand",
+    "lattafa-vanilla-freak-give-me-gourmand-2": "lattafa-vanilla-freak-give-me-gourmand",
+    "lattafa-berry-on-top-give-me-gourmand-2": "lattafa-berry-on-top-give-me-gourmand",
+    "lattafa-esraa-concentrated-oil-2": "lattafa-esraa-concentrated-oil",
+    "lattafa-maitha-concentrated-oil-2": "lattafa-maitha-concentrated-oil",
+    "lattafa-abraaj-concentrated-oil-2": "lattafa-abraaj-concentrated-oil",
+    "lattafa-haakim-concentrated-oil-2": "lattafa-haakim-concentrated-oil",
+    "lattafa-amoura-concentrated-oil-2": "lattafa-amoura-concentrated-oil",
+    "lattafa-peace-love-2": "lattafa-peace-love",
+    "lattafa-ameer-al-oudh-intense-2": "lattafa-ameer-al-oudh-intense",
+    "lattafa-opulent-collection-25ml-2": "lattafa-opulent-collection-25ml",
+    "lattafa-my-yara-collection-25-ml-2": "lattafa-my-yara-collection-25-ml",
+    "lattafa-anniversary-edition-asad-zanzibar-asad-2": "lattafa-anniversary-edition-asad-zanzibar-asad",
+    "lattafa-musk-sugar-plum-thameen-collection-2": "lattafa-musk-sugar-plum-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9-2": "lattafa-musk-sugar-plum-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9": "lattafa-musk-sugar-plum-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9-2": "lattafa-musk-candy-rose-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9": "lattafa-musk-candy-rose-thameen-collection",
+    "lattafa-musk-so-poudree-thameen-collection-2": "lattafa-musk-so-poudree-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9-2": "lattafa-musk-so-poudree-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9": "lattafa-musk-so-poudree-thameen-collection",
+    "lattafa-musk-wild-vanille-thameen-collection-2": "lattafa-musk-wild-vanille-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9-2": "lattafa-musk-wild-vanille-thameen-collection",
+    "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9": "lattafa-musk-wild-vanille-thameen-collection",
+    "lattafa-la-collection-d-antiquites-1505-2": "lattafa-la-collection-d-antiquites-1505",
+    "lattafa-la-collection-d-antiquites-1505-20ml": "lattafa-la-collection-d-antiquites-1505",
+    "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-2": "lattafa-la-collection-d-antiquites-1505",
+    "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9": "lattafa-la-collection-d-antiquites-1505",
+    "lattafa-la-collection-1910-2": "lattafa-la-collection-1910",
+    "lattafa-la-collection-d-antiquities-1910-2": "lattafa-la-collection-d-antiquities-1910",
+    "lattafa-la-collection-d-antiquites-1886-20ml-2": "lattafa-la-collection-d-antiquites-1886-20ml",
+    "lattafa-200": "lattafa-d9-82-d8-a7-d9-8a-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
+    "lattafa-250": "lattafa-d8-b4-d9-8a-d8-ae-d8-a7-d9-84-d8-b4-d9-8a-d9-88-d8-ae-d9-84-d9-88-d9-83-d8-b3-d9",
+    "lattafa-200-a": "lattafa-d8-b1-d8-a6-d9-8a-d8-b3-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8"
+  },
+  "rejectedRatings": [
+    {
+      "fragranceId": "lattafa-badee-al-oud-oud-for-glory-2",
+      "sourcePlatform": "Parfumo",
+      "sourceFragranceId": "4343",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/oud-for-glory",
+      "overallRating": 6.3,
+      "maximumRating": 10,
+      "normalizedRating": 3.15,
+      "voteCount": 6,
+      "reviewCount": 2,
+      "scentRating": 6.3,
+      "longevityRating": 5.5,
+      "sillageRating": null,
+      "projectionRating": null,
+      "bottleRating": 5.1,
+      "valueRating": null,
+      "popularityRank": null,
+      "collectionCount": null,
+      "wishlistCount": null,
+      "favoriteCount": null,
+      "trendScore": null,
+      "dataOrigin": "direct-parfumo-html",
+      "collectedAt": "2026-11-30",
+      "verificationStatus": "verified-source",
+      "rejectedReason": "Conflicting duplicate-source snapshot during verified identity merge",
+      "canonicalId": "lattafa-badee-al-oud-oud-for-glory"
+    },
+    {
+      "fragranceId": "lattafa-anniversary-edition-yara-and-yara-candy-2",
+      "sourcePlatform": "Parfumo",
+      "sourceFragranceId": null,
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "overallRating": 7.3,
+      "maximumRating": 10,
+      "normalizedRating": 3.65,
+      "voteCount": 2,
+      "reviewCount": 0,
+      "scentRating": null,
+      "longevityRating": null,
+      "sillageRating": null,
+      "projectionRating": null,
+      "bottleRating": null,
+      "valueRating": null,
+      "popularityRank": null,
+      "collectionCount": null,
+      "wishlistCount": null,
+      "favoriteCount": null,
+      "trendScore": null,
+      "dataOrigin": "direct-parfumo-html",
+      "collectedAt": "2026-11-30",
+      "verificationStatus": "verified-source",
+      "rejectedReason": "Conflicting duplicate-source snapshot during verified identity merge",
+      "canonicalId": "lattafa-anniversary-edition-yara-and-yara-candy"
+    }
+  ]
 }

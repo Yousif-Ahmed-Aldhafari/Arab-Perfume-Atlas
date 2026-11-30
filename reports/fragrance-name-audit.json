@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-30T15:03:12.040Z",
-  "totalFragrances": 12994,
+  "generatedAt": "2026-11-30T15:08:26.355Z",
+  "totalFragrances": 12953,
   "totalReferences": 81,
-  "inspected": 13075,
-  "suspiciousFragrances": 6946,
+  "inspected": 13034,
+  "suspiciousFragrances": 6918,
   "reasonCounts": {
     "all-caps-retailer-title": 2296,
     "ancillary-product-or-bundle-title": 1626,
     "brand-or-store-name-used-as-fragrance": 3,
     "excessive-title-length": 643,
-    "html-entity-or-markup": 128,
+    "html-entity-or-markup": 101,
     "non-product-placeholder": 8,
     "promotional-or-seo-title": 148,
-    "size-in-name": 5016
+    "size-in-name": 5012
   },
   "exactSourceCollisionGroups": 314,
-  "normalizedDuplicateCandidateGroups": 49
+  "normalizedDuplicateCandidateGroups": 14
 }

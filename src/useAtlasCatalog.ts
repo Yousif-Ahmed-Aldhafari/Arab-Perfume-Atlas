@@ -21,6 +21,7 @@ export function useAtlasCatalog() {
   const [fragrances, setFragrances] = useState<Fragrance[]>(coreFragrances);
   const [brands, setBrands] = useState<AtlasBrand[]>(CORE_BRANDS);
   const [ratings, setRatings] = useState<Record<string, RatingIntel>>({});
+  const [redirects, setRedirects] = useState<Record<string, string>>({});
   const [expandedLoaded, setExpandedLoaded] = useState(false);
 
   useEffect(() => {
@@ -36,8 +37,11 @@ export function useAtlasCatalog() {
       fetch(`${base}data/atlas-ratings.json`).then((r) =>
         r.ok ? (r.json() as Promise<Record<string, RatingIntel>>) : {},
       ),
+      fetch(`${base}data/atlas-redirects.json`).then((r) =>
+        r.ok ? (r.json() as Promise<Record<string, string>>) : {},
+      ),
     ])
-      .then(([extraFragrances, fullBrands, ratingMap]) => {
+      .then(([extraFragrances, fullBrands, ratingMap, redirectMap]) => {
         if (cancelled) return;
         if (Array.isArray(extraFragrances) && extraFragrances.length > 0) {
           const coreIds = new Set(coreFragrances.map((f) => f.id));
@@ -53,6 +57,9 @@ export function useAtlasCatalog() {
         if (ratingMap && typeof ratingMap === "object" && !Array.isArray(ratingMap)) {
           setRatings(ratingMap as Record<string, RatingIntel>);
         }
+        if (redirectMap && typeof redirectMap === "object" && !Array.isArray(redirectMap)) {
+          setRedirects(redirectMap as Record<string, string>);
+        }
         setExpandedLoaded(true);
       })
       .catch(() => {
@@ -64,5 +71,5 @@ export function useAtlasCatalog() {
     };
   }, []);
 
-  return { fragrances, brands, ratings, expandedLoaded };
+  return { fragrances, brands, ratings, redirects, expandedLoaded };
 }

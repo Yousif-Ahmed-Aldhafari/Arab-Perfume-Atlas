@@ -133,22 +133,52 @@
     "nameEn": "Badee Al Oud Oud for Glory",
     "nameAr": "بديع العود - عود فور غلوري",
     "gender": "Unisex",
-    "releaseYear": null,
+    "releaseYear": 2006,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
+    "descriptionEn": "Top: Bergamot, Pink Peppercorn, Blackcurrant Heart: Peony, Caramel, Oud Wood Base: Raspberry, Patchouly, Dry Amber",
+    "descriptionAr": "عطر بديع ال عود 8211 عود لـ غلوري من دار لطافة، نسائي، يبرز بروائح عود، عنبر، برغموت، أخشاب، ضمن العائلة العطرية (شرقي خشبي).",
     "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
+      "top": [
+        "Bergamot",
+        "Pink Peppercorn",
+        "Blackcurrant Heart Peony",
+        "Caramel",
+        "Oud Wood Base Raspberry",
+        "Patchouly",
+        "Dry Amber"
+      ],
+      "middle": [
+        "Peony",
+        "Caramel",
+        "Oud Wood Base Raspberry",
+        "Patchouly",
+        "Dry Amber"
+      ],
+      "base": [
+        "Raspberry",
+        "Patchouly",
+        "Dry Amber"
+      ]
     },
     "mainAccords": [
-      "عود وزعفران"
+      "عود وزعفران",
+      "عود",
+      "عنبر",
+      "برغموت",
+      "أخشاب",
+      "زهور",
+      "حلو"
     ],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
+    "family": "شرقي خشبي",
+    "seasons": [
+      "شتاء",
+      "خريف"
+    ],
+    "occasions": [
+      "مسائي",
+      "مناسبات"
+    ],
     "prices": [
       {
         "amount": null,
@@ -160,6 +190,17 @@
         "type": "estimated",
         "sourceUrl": null,
         "verifiedAt": null
+      },
+      {
+        "amount": 134,
+        "min": 134,
+        "max": 134,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/badee-al-oud-oud-for-glory",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -170,7 +211,8 @@
     },
     "officialUrl": "https://lattafa.com/product/badee-al-oud-oud-for-glory/",
     "sources": [
-      "https://lattafa.com/product/badee-al-oud-oud-for-glory/"
+      "https://lattafa.com/product/badee-al-oud-oud-for-glory/",
+      "https://lattafa.com/products/badee-al-oud-oud-for-glory"
     ],
     "similar": [
       {
@@ -189,7 +231,15 @@
     "alternativeResearchStatus": "widely-reported",
     "notesMode": "none",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Badee Al Oud &#8211; Oud for glory"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/badee-al-oud-oud-for-glory/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "al-haramain-amber-oud-tobacco-edition",
@@ -8372,92 +8422,6 @@
     "productCategory": "home-fragrance"
   },
   {
-    "id": "lattafa-badee-al-oud-oud-for-glory-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Badee Al Oud &#8211; Oud for glory",
-    "nameAr": "بديع ال عود 8211 عود لـ غلوري",
-    "gender": "Women",
-    "releaseYear": 2006,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Bergamot, Pink Peppercorn, Blackcurrant Heart: Peony, Caramel, Oud Wood Base: Raspberry, Patchouly, Dry Amber",
-    "descriptionAr": "عطر بديع ال عود 8211 عود لـ غلوري من دار لطافة، نسائي، يبرز بروائح عود، عنبر، برغموت، أخشاب، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [
-        "Bergamot",
-        "Pink Peppercorn",
-        "Blackcurrant Heart Peony",
-        "Caramel",
-        "Oud Wood Base Raspberry",
-        "Patchouly",
-        "Dry Amber"
-      ],
-      "middle": [
-        "Peony",
-        "Caramel",
-        "Oud Wood Base Raspberry",
-        "Patchouly",
-        "Dry Amber"
-      ],
-      "base": [
-        "Raspberry",
-        "Patchouly",
-        "Dry Amber"
-      ]
-    },
-    "mainAccords": [
-      "عود",
-      "عنبر",
-      "برغموت",
-      "أخشاب",
-      "زهور",
-      "حلو"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 134,
-        "min": 134,
-        "max": 134,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/badee-al-oud-oud-for-glory",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/2-96.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/badee-al-oud-oud-for-glory",
-    "sources": [
-      "https://lattafa.com/products/badee-al-oud-oud-for-glory"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "armaf-uniq-oud-forever-2-0-oz",
     "brand": "Armaf",
     "brandId": "armaf",
@@ -12834,6 +12798,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/anniversary-edition-yara-and-yara-candy/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 204,
+        "min": 204,
+        "max": 204,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/anniversary-edition-yara-and-yara-candy",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -12845,7 +12820,8 @@
     "officialUrl": "https://lattafa.com/product/anniversary-edition-yara-and-yara-candy/",
     "sources": [
       "https://lattafa.com/product/anniversary-edition-yara-and-yara-candy/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/anniversary-edition-yara-and-yara-candy"
     ],
     "similar": [],
     "alternatives": [],
@@ -12855,7 +12831,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Anniversary Edition &#8211; Yara and Yara Candy"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/anniversary-edition-yara-and-yara-candy/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-mayar-natural-intense-perfume-mist",
@@ -66282,168 +66266,6 @@
     "productCategory": "gift-set"
   },
   {
-    "id": "lattafa-harlequin-cream-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Harlequin Cream &#8211; Give Me Gourmand",
-    "nameAr": "هارليكوين كريم 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Strawberry Flakes Heart: Matcha Cake, Tonka Bean, Sugar Glaze Base: Vanilla Cream, White Chocolate, Ambroxan",
-    "descriptionAr": "عطر هارليكوين كريم 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، حلو، تونكا، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Strawberry Flakes Heart Matcha Cake",
-        "Tonka Bean",
-        "Sugar Glaze Base Vanilla Cream",
-        "White Chocolate",
-        "Ambroxan"
-      ],
-      "middle": [
-        "Matcha Cake",
-        "Tonka Bean",
-        "Sugar Glaze Base Vanilla Cream",
-        "White Chocolate",
-        "Ambroxan"
-      ],
-      "base": [
-        "Vanilla Cream",
-        "White Chocolate",
-        "Ambroxan"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "حلو",
-      "تونكا"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/harlequin-cream-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2026/09/LATTAFA_GMG_02_HC_KV01_1x1.png",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/harlequin-cream-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/harlequin-cream-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-matcha-swirl-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Matcha Swirl &#8211; Give Me Gourmand",
-    "nameAr": "ماتتشا سويرل 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Strawberry Flakes Heart: Matcha Cake, Tonka Bean, Sugar Glaze Base: Vanilla Cream, White Chocolate, Ambroxan",
-    "descriptionAr": "عطر ماتتشا سويرل 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، حلو، تونكا، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Strawberry Flakes Heart Matcha Cake",
-        "Tonka Bean",
-        "Sugar Glaze Base Vanilla Cream",
-        "White Chocolate",
-        "Ambroxan"
-      ],
-      "middle": [
-        "Matcha Cake",
-        "Tonka Bean",
-        "Sugar Glaze Base Vanilla Cream",
-        "White Chocolate",
-        "Ambroxan"
-      ],
-      "base": [
-        "Vanilla Cream",
-        "White Chocolate",
-        "Ambroxan"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "حلو",
-      "تونكا"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/matcha-swirl-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2026/09/LATTAFA_GMG_01_MS_KV01_1x1.png",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/matcha-swirl-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/matcha-swirl-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-asad-5ml-collection",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -68104,62 +67926,6 @@
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
     "productCategory": "gift-set"
-  },
-  {
-    "id": "lattafa-opulent-collection-25ml-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Opulent Collection &#8211; 25Ml",
-    "nameAr": "وبولينت مجموعة 8211 25مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      25
-    ],
-    "descriptionEn": "&#8216;+",
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 160,
-        "min": 160,
-        "max": 160,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": 25,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/opulent-collection-25ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2026/06/1.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/opulent-collection-25ml",
-    "sources": [
-      "https://lattafa.com/products/opulent-collection-25ml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
   },
   {
     "id": "lattafa-gift-set-his-confession-100ml12mlshower-gel",
@@ -71453,549 +71219,6 @@
     "productCategory": "gift-set"
   },
   {
-    "id": "lattafa-choco-overdose-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Choco Overdose &#8211; Give Me Gourmand",
-    "nameAr": "تشوكو وفيردوسي 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Dark Chocolate Fudge Middle Notes: Cocoa Powder, Cupcake accord Base Notes: Vanilla, Caramel, Benzoin",
-    "descriptionAr": "عطر تشوكو وفيردوسي 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، حلو، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Cupcake accord Base Notes Vanilla",
-        "Caramel",
-        "Benzoin"
-      ],
-      "middle": [
-        "Cocoa Powder",
-        "Cupcake accord Base Notes Vanilla",
-        "Caramel",
-        "Benzoin"
-      ],
-      "base": [
-        "Vanilla",
-        "Caramel",
-        "Benzoin"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "حلو"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/choco-overdose-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Choco-Overdose-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/choco-overdose-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/choco-overdose-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-mallow-madness-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Mallow Madness &#8211; Give Me Gourmand",
-    "nameAr": "ماللاو مادنيسس 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Strawberry, Raspberry Middle Notes: Marshmallow, Freesia Base Notes: Vanilla, Cream, Musk",
-    "descriptionAr": "عطر ماللاو مادنيسس 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، مسك، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Strawberry",
-        "Raspberry Middle Notes Marshmallow",
-        "Freesia Base Notes Vanilla",
-        "Cream",
-        "Musk"
-      ],
-      "middle": [
-        "Marshmallow",
-        "Freesia Base Notes Vanilla",
-        "Cream",
-        "Musk"
-      ],
-      "base": [
-        "Vanilla",
-        "Cream",
-        "Musk"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "مسك"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/mallow-madness-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Mallow-Madness-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/mallow-madness-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/mallow-madness-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-cookie-crave-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Cookie Crave &#8211; Give Me Gourmand",
-    "nameAr": "كوكيي كرافي 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Cocoa butter Middle Notes: Cookie, Sugar, Milk Base Notes: Vanilla, Whipped Cream, Sandalwood",
-    "descriptionAr": "عطر كوكيي كرافي 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، خشب الصندل، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Cocoa butter Middle Notes Cookie",
-        "Sugar",
-        "Milk Base Notes Vanilla",
-        "Whipped Cream",
-        "Sandalwood"
-      ],
-      "middle": [
-        "Cookie",
-        "Sugar",
-        "Milk Base Notes Vanilla",
-        "Whipped Cream",
-        "Sandalwood"
-      ],
-      "base": [
-        "Vanilla",
-        "Whipped Cream",
-        "Sandalwood"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "خشب الصندل"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/cookie-crave-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Cookie-Crave-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/cookie-crave-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/cookie-crave-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-whipped-pleasure-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Whipped Pleasure &#8211; Give Me Gourmand",
-    "nameAr": "وهيببيد بليسوري 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Caramel Popcorn, Salted Caramel Middle Notes : Jasmine, Milk Base Notes : Tonka, Benzoin, Musk, Ambrofix",
-    "descriptionAr": "عطر وهيببيد بليسوري 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح مسك، ياسمين، حلو، تونكا، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Caramel Popcorn",
-        "Salted Caramel Middle Notes  Jasmine",
-        "Milk Base Notes  Tonka",
-        "Benzoin",
-        "Musk",
-        "Ambrofix"
-      ],
-      "middle": [
-        "Jasmine",
-        "Milk Base Notes  Tonka",
-        "Benzoin",
-        "Musk",
-        "Ambrofix"
-      ],
-      "base": [
-        "Tonka",
-        "Benzoin",
-        "Musk",
-        "Ambrofix"
-      ]
-    },
-    "mainAccords": [
-      "مسك",
-      "ياسمين",
-      "حلو",
-      "تونكا"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/whipped-pleasure-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Whipped-Pleasure-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/whipped-pleasure-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/whipped-pleasure-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-vanilla-freak-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Vanilla Freak &#8211; Give Me Gourmand",
-    "nameAr": "فانيليا فريك 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top notes: Cupcake accord Middle Notes: Cinnamon, Almond, Sugar Frosting Base Notes: Vanilla, Musk, Butter cream",
-    "descriptionAr": "عطر فانيليا فريك 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، مسك، قرفة، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Cupcake accord Middle Notes Cinnamon",
-        "Almond",
-        "Sugar Frosting Base Notes Vanilla",
-        "Musk",
-        "Butter cream"
-      ],
-      "middle": [
-        "Cinnamon",
-        "Almond",
-        "Sugar Frosting Base Notes Vanilla",
-        "Musk",
-        "Butter cream"
-      ],
-      "base": [
-        "Vanilla",
-        "Musk",
-        "Butter cream"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "مسك",
-      "قرفة"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/vanilla-freak-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Vanilla-Freak-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/vanilla-freak-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/vanilla-freak-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-berry-on-top-give-me-gourmand-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Berry On Top &#8211; Give Me Gourmand",
-    "nameAr": "بيرري ون توب 8211 غيفي مي غاورماند",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Strawberry, Chantilly Cream Middle Notes: Cooked Sugar, Strawberry Jam, White Flowers Base Notes: Musk, Vanilla",
-    "descriptionAr": "عطر بيرري ون توب 8211 غيفي مي غاورماند من دار لطافة، يبرز بروائح فانيليا، مسك، زهور، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "give-me-gourmand"
-      ],
-      "middle": [
-        "Cooked Sugar",
-        "Strawberry Jam",
-        "White Flowers Base Notes Musk",
-        "Vanilla"
-      ],
-      "base": [
-        "Musk",
-        "Vanilla"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "مسك",
-      "زهور"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 120,
-        "min": 120,
-        "max": 120,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/berry-on-top-give-me-gourmand",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Berry-on-Top-Bottle-copy-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/berry-on-top-give-me-gourmand",
-    "sources": [
-      "https://lattafa.com/products/berry-on-top-give-me-gourmand"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-esraa-concentrated-oil-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Esraa &#8211; Concentrated Oil",
-    "nameAr": "يسراا 8211 كونسينتراتيد دهن",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": "Perfume Oil",
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes Blackcurrant, Lychee, Apple Middle Notes Rose, Red Fruits, Raspberry Base Notes Musk, Caramel, Vanilla",
-    "descriptionAr": "عطر يسراا 8211 كونسينتراتيد دهن من دار لطافة، بتركيز Perfume Oil، يبرز بروائح فانيليا، مسك، ورد، حلو، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [
-      "فانيليا",
-      "مسك",
-      "ورد",
-      "حلو",
-      "فاكهي"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 72,
-        "min": 72,
-        "max": 72,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/esraa-concentrated-oil",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/09/Esraa-Attar-Bottle.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/esraa-concentrated-oil",
-    "sources": [
-      "https://lattafa.com/products/esraa-concentrated-oil"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-lattafa-pride-gift-set-collection-no-5",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -73932,460 +73155,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-my-yara-collection-25-ml-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "My Yara Collection &#8211; 25 ML",
-    "nameAr": "مي يارا مجموعة 8211 25 مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      25
-    ],
-    "descriptionEn": "Yara Candy Top Notes : Green Mandarin, Blackcurrant. Middle Notes : Strawberry Fizz Candy, Gardenia. Base Notes : Sandalwood, Vanilla Syrup, Musk, Amber. Yara Tous Top: Coconut, Mango and Passionfruit Heart: Jasmine, Heliotrope and Orange Blossom Base: Cashmeran, Vanilla and Musk Yara Moi Top: Pear, Pink Pepper, Black Current Middle Notes: Tubercose,Jasmine, Almond Base: Vanilla, Cashmeran,Patchouli Yara Top: Tangerine, Heliotrope, Orchid Heart: Tropical Notes, Gourmand Base: Vanilla, Sandalwood",
-    "descriptionAr": "عطر مي يارا مجموعة 8211 25 مل من دار لطافة، يبرز بروائح فانيليا، عنبر، مسك، حمضيات، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Green Mandarin",
-        "Blackcurrant"
-      ],
-      "middle": [
-        "Strawberry Fizz Candy",
-        "Gardenia"
-      ],
-      "base": [
-        "Sandalwood",
-        "Vanilla Syrup",
-        "Musk",
-        "Amber"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "عنبر",
-      "مسك",
-      "حمضيات",
-      "خشب الصندل",
-      "باتشولي"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 176,
-        "min": 176,
-        "max": 176,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": 25,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/my-yara-collection-25-ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/05/My-yara-collection-.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/my-yara-collection-25-ml",
-    "sources": [
-      "https://lattafa.com/products/my-yara-collection-25-ml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-anniversary-edition-yara-and-yara-candy-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Anniversary Edition &#8211; Yara and Yara Candy",
-    "nameAr": "اننيفيرساري إصدار 8211 يارا و يارا كاندي",
-    "gender": "Women",
-    "releaseYear": null,
-    "concentration": "Eau de Parfum",
-    "bottleSizesMl": [],
-    "descriptionEn": "Celebrate elegance and sweetness with the Lattafa Yara 5th Anniversary Edition 2-Piece Gift Set for Women, featuring two captivating scents in one luxurious package. Yara Eau de Parfum opens with a soft floral blend of orchid, heliotrope, and juicy tangerine, unfolding into a rich heart of tropical fruits and creamy gourmand notes before settling into a warm embrace of vanilla, musk, and sandalwood. Yara Candy adds a playful twist, bursting with green mandarin and blackcurrant, followed by a hea",
-    "descriptionAr": "عطر اننيفيرساري إصدار 8211 يارا و يارا كاندي من دار لطافة، نسائي بتركيز Eau de Parfum، يبرز بروائح فانيليا، عنبر، مسك، حمضيات، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [
-      "فانيليا",
-      "عنبر",
-      "مسك",
-      "حمضيات",
-      "خشب الصندل",
-      "زهور"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 204,
-        "min": 204,
-        "max": 204,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/anniversary-edition-yara-and-yara-candy",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/05/Yara-Anniversay-edition.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/anniversary-edition-yara-and-yara-candy",
-    "sources": [
-      "https://lattafa.com/products/anniversary-edition-yara-and-yara-candy"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-anniversary-edition-asad-zanzibar-asad-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Anniversary Edition &#8211; Asad Zanzibar &#038; Asad",
-    "nameAr": "اننيفيرساري إصدار 8211 أسد زانزيبار 038 أسد",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "ASAD Top: Black Pepper, Pineapple, Tobacco Heart: Coffee, Iris, Patchouli Base: Amber, Vanilla, Dry Woods, Benzoin, Labdanum ASAD ZANZIBAR Top: Black Pepper & Sea lavender Heart: Salty Coconut Water & Iris Base: Vanilla & Incense",
-    "descriptionAr": "عطر اننيفيرساري إصدار 8211 أسد زانزيبار 038 أسد من دار لطافة، يبرز بروائح فانيليا، عنبر، تبغ، قهوة، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [
-        "Black Pepper",
-        "Pineapple",
-        "Tobacco Heart Coffee",
-        "Iris",
-        "Patchouli Base Amber",
-        "Vanilla",
-        "Dry Woods",
-        "Benzoin"
-      ],
-      "middle": [
-        "Coffee",
-        "Iris",
-        "Patchouli Base Amber",
-        "Vanilla",
-        "Dry Woods",
-        "Benzoin"
-      ],
-      "base": [
-        "Amber",
-        "Vanilla",
-        "Dry Woods",
-        "Benzoin"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "عنبر",
-      "تبغ",
-      "قهوة",
-      "بخور",
-      "باتشولي"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 188,
-        "min": 188,
-        "max": 188,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/anniversary-edition-asad-zanzibar-asad",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/05/Asad-Anniversay-edition.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/anniversary-edition-asad-zanzibar-asad",
-    "sources": [
-      "https://lattafa.com/products/anniversary-edition-asad-zanzibar-asad"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-maitha-concentrated-oil-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Maitha &#8211; Concentrated Oil",
-    "nameAr": "مايثا 8211 كونسينتراتيد دهن",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": "Perfume Oil",
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر مايثا 8211 كونسينتراتيد دهن من دار لطافة، بتركيز Perfume Oil.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 72,
-        "min": 72,
-        "max": 72,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/maitha-concentrated-oil",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/02/Maitha-Attar-Bottle.png",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/maitha-concentrated-oil",
-    "sources": [
-      "https://lattafa.com/products/maitha-concentrated-oil"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-abraaj-concentrated-oil-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Abraaj &#8211; Concentrated Oil",
-    "nameAr": "ابرااج 8211 كونسينتراتيد دهن",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": "Perfume Oil",
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر ابرااج 8211 كونسينتراتيد دهن من دار لطافة، بتركيز Perfume Oil.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 72,
-        "min": 72,
-        "max": 72,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/abraaj-concentrated-oil",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/02/Abraj-Attar-Bottle.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/abraaj-concentrated-oil",
-    "sources": [
-      "https://lattafa.com/products/abraaj-concentrated-oil"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-haakim-concentrated-oil-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Haakim &#8211; Concentrated Oil",
-    "nameAr": "هااكيم 8211 كونسينتراتيد دهن",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": "Perfume Oil",
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر هااكيم 8211 كونسينتراتيد دهن من دار لطافة، بتركيز Perfume Oil.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 72,
-        "min": 72,
-        "max": 72,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/haakim-concentrated-oil",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/02/Haakem-Attar-Bottle.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/haakim-concentrated-oil",
-    "sources": [
-      "https://lattafa.com/products/haakim-concentrated-oil"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-amoura-concentrated-oil-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Amoura &#8211; Concentrated Oil",
-    "nameAr": "اماورا 8211 كونسينتراتيد دهن",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": "Perfume Oil",
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر اماورا 8211 كونسينتراتيد دهن من دار لطافة، بتركيز Perfume Oil.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 72,
-        "min": 72,
-        "max": 72,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/amoura-concentrated-oil",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2025/02/Amoura-Attar-Bottle.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/amoura-concentrated-oil",
-    "sources": [
-      "https://lattafa.com/products/amoura-concentrated-oil"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-lattafa-pride-kids-play",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -74674,89 +73443,6 @@
     "officialUrl": "https://lattafa.com/products/lattafa-pride-kids-happy-brush",
     "sources": [
       "https://lattafa.com/products/lattafa-pride-kids-happy-brush"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-peace-love-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Peace &#038; Love",
-    "nameAr": "بيسي 038 حب",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top Notes: Bergamot, Almond, Blackcurrant Middle Notes: Rose, Tuberose Base Notes: Sandalwood, Heliotrope, Vanilla",
-    "descriptionAr": "عطر بيسي 038 حب من دار لطافة، يبرز بروائح فانيليا، ورد، برغموت، خشب الصندل، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Bergamot",
-        "Almond",
-        "Blackcurrant Middle Notes Rose",
-        "Tuberose Base Notes Sandalwood",
-        "Heliotrope",
-        "Vanilla"
-      ],
-      "middle": [
-        "Rose",
-        "Tuberose Base Notes Sandalwood",
-        "Heliotrope",
-        "Vanilla"
-      ],
-      "base": [
-        "Sandalwood",
-        "Heliotrope",
-        "Vanilla"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "ورد",
-      "برغموت",
-      "خشب الصندل",
-      "زهور"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 172,
-        "min": 172,
-        "max": 172,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/peace-love",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/10/Peace-Love-scaled.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/peace-love",
-    "sources": [
-      "https://lattafa.com/products/peace-love"
     ],
     "similar": [],
     "alternatives": [],
@@ -75417,449 +74103,12 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك سكر البرقوق – مجموعة ثمين",
-    "nameAr": "مسك سكر البرقوق – مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/2-15.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-    "sources": [
-      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "originalRetailerTitle": "مسك سكر البرقوق &#8211; مجموعة ثمين",
-    "officialNameAr": "مسك سكر البرقوق – مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-musk-sugar-plum-thameen-collection-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Musk Sugar Plum &#8211; Thameen Collection",
-    "nameAr": "مسك سكر بلوم 8211 ثامين مجموعة",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر مسك سكر بلوم 8211 ثامين مجموعة من دار لطافة، يبرز بروائح مسك، فاكهي، ضمن العائلة العطرية (عصري متوازن).",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [
-      "مسك",
-      "فاكهي"
-    ],
-    "family": "عصري متوازن",
-    "seasons": [
-      "ربيع",
-      "خريف"
-    ],
-    "occasions": [
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/musk-sugar-plum-thameen-collection",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/2-15.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/musk-sugar-plum-thameen-collection",
-    "sources": [
-      "https://lattafa.com/products/musk-sugar-plum-thameen-collection"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك كاندي روز – مجموعة ثمين",
-    "nameAr": "مسك كاندي روز – مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "&#8220;إفتتاحية العطر: الورد و الحمضيات قلب العطر: المسك الأبيض و نوتات الأزهار. قاعدة العطر: مسك و عنبر.&#8221;",
-    "descriptionAr": "عطر 8211 من دار لطافة.",
-    "notes": {
-      "top": [],
-      "middle": [
-        "المسك الأبيض و نوتات الأزهار"
-      ],
-      "base": [
-        "مسك و عنبر"
-      ]
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/2-13.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-    "sources": [
-      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "originalRetailerTitle": "مسك كاندي روز &#8211; مجموعة ثمين",
-    "officialNameAr": "مسك كاندي روز – مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك سو بودريه – مجموعة ثمين",
-    "nameAr": "مسك سو بودريه – مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/3-1.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-    "sources": [
-      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "originalRetailerTitle": "مسك سو بودريه &#8211; مجموعة ثمين",
-    "officialNameAr": "مسك سو بودريه – مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-musk-so-poudree-thameen-collection-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "MUSK SO POUDREE &#8211; Thameen Collection",
-    "nameAr": "مسك سو باودري 8211 ثامين مجموعة",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر مسك سو باودري 8211 ثامين مجموعة من دار لطافة، يبرز بروائح مسك، ضمن العائلة العطرية (عصري متوازن).",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [
-      "مسك"
-    ],
-    "family": "عصري متوازن",
-    "seasons": [
-      "ربيع",
-      "خريف"
-    ],
-    "occasions": [
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/musk-so-poudree-thameen-collection",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/3-1.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/musk-so-poudree-thameen-collection",
-    "sources": [
-      "https://lattafa.com/products/musk-so-poudree-thameen-collection"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك الفانيليا البرية – مجموعة ثمين",
-    "nameAr": "مسك الفانيليا البرية – مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "&#8221; إفتتاحية العطر: الشاي الأخضر و الفاكهة القلب: الليمون قاعدة العطر: المسك الأبيض و الفانيليا.&#8221;",
-    "descriptionAr": "عطر 8211 من دار لطافة.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": [
-        "المسك الأبيض و الفانيليا"
-      ]
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/3-2.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-    "sources": [
-      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "originalRetailerTitle": "مسك الفانيليا البرية &#8211; مجموعة ثمين",
-    "officialNameAr": "مسك الفانيليا البرية – مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-musk-wild-vanille-thameen-collection-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Musk Wild Vanille &#8211; Thameen Collection",
-    "nameAr": "مسك ويلد فانيللي 8211 ثامين مجموعة",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": "عطر مسك ويلد فانيللي 8211 ثامين مجموعة من دار لطافة، يبرز بروائح مسك، ضمن العائلة العطرية (عصري متوازن).",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [
-      "مسك"
-    ],
-    "family": "عصري متوازن",
-    "seasons": [
-      "ربيع",
-      "خريف"
-    ],
-    "occasions": [
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/musk-wild-vanille-thameen-collection",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/3-2.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/musk-wild-vanille-thameen-collection",
-    "sources": [
-      "https://lattafa.com/products/musk-wild-vanille-thameen-collection"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-d9-82-d8-a7-d9-8a-d8-af-d9-85-d8-b2-d9-8a-d9-84-d8-b9-d8-b1-d9-82-200-d9-85-d9-8",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "قايد مزيل عرق – 200 مل",
-    "nameAr": "قايد مزيل عرق – 200 مل",
+    "nameAr": "قايد مزيل عرق 200 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -75888,6 +74137,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 6,
+        "min": 6,
+        "max": 6,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -75898,7 +74158,9 @@
     },
     "officialUrl": "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
     "sources": [
-      "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84"
+      "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
+      "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
     "alternatives": [],
@@ -75909,7 +74171,7 @@
     "nameArOrigin": "verified-arabic",
     "productCategory": "personal-care",
     "originalRetailerTitle": "قايد مزيل عرق &#8211; 200 مل",
-    "officialNameAr": "قايد مزيل عرق – 200 مل",
+    "officialNameAr": "قايد مزيل عرق 200 مل",
     "nameVerification": {
       "status": "verified-official-arabic",
       "sourceUrl": "https://lattafa.com/products/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84",
@@ -75918,6 +74180,14 @@
     "categoryVerification": {
       "status": "verified-official-category",
       "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    },
+    "nameAliases": [
+      "قايد مزيل عرق 200 مل"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D9%82%D8%A7%D9%8A%D8%AF-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-200-%D9%85%D9%84/",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -75995,7 +74265,7 @@
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
-    "nameAr": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
+    "nameAr": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -76024,6 +74294,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 6,
+        "min": 6,
+        "max": 6,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -76034,7 +74315,9 @@
     },
     "officialUrl": "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
     "sources": [
-      "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84"
+      "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
+      "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
     "alternatives": [],
@@ -76045,7 +74328,7 @@
     "nameArOrigin": "verified-arabic",
     "productCategory": "personal-care",
     "originalRetailerTitle": "شيخ الشيوخ لوكس مزيل عرق &#8211; 250 مل",
-    "officialNameAr": "شيخ الشيوخ لوكس مزيل عرق – 250 مل",
+    "officialNameAr": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
     "nameVerification": {
       "status": "verified-official-arabic",
       "sourceUrl": "https://lattafa.com/products/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84",
@@ -76054,6 +74337,14 @@
     "categoryVerification": {
       "status": "verified-official-category",
       "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    },
+    "nameAliases": [
+      "شيخ الشيوخ لوكس مزيل عرق 250 مل"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D8%B4%D9%8A%D8%AE-%D8%A7%D9%84%D8%B4%D9%8A%D9%88%D8%AE-%D9%84%D9%88%D9%83%D8%B3-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-250-%D9%85%D9%84/",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -77237,7 +75528,7 @@
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "رئيس مزيل عرق – 200 ملa",
-    "nameAr": "رئيس مزيل عرق – 200 ملa",
+    "nameAr": "رئيس مزيل عرق 200 ملa",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -77266,6 +75557,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 7,
+        "min": 7,
+        "max": 7,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -77276,7 +75578,9 @@
     },
     "officialUrl": "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a",
     "sources": [
-      "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a"
+      "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a",
+      "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
+      "https://lattafa.com/product-sitemap.xml"
     ],
     "similar": [],
     "alternatives": [],
@@ -77287,7 +75591,7 @@
     "nameArOrigin": "verified-arabic",
     "productCategory": "personal-care",
     "originalRetailerTitle": "رئيس مزيل عرق &#8211; 200 ملa",
-    "officialNameAr": "رئيس مزيل عرق – 200 ملa",
+    "officialNameAr": "رئيس مزيل عرق 200 ملa",
     "nameVerification": {
       "status": "verified-official-arabic",
       "sourceUrl": "https://lattafa.com/products/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a",
@@ -77296,6 +75600,14 @@
     "categoryVerification": {
       "status": "verified-official-category",
       "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
+      "verifiedAt": "2026-11-30"
+    },
+    "nameAliases": [
+      "رئيس مزيل عرق 200 ملa"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%B2%D9%8A%D9%84-%D8%B9%D8%B1%D9%82-200-%D9%85%D9%84a/",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -78155,326 +76467,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
-    "nameAr": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      20
-    ],
-    "descriptionEn": "&#8220;إفتتاحية العطر: الكرز الأسود، الزعفران قلب العطر: أوسمانثوس، أوليبنانوم، أميريس قاعدة العطر: بلسم، ستيراكس، سيبريول، زيت خشب الغاياك&#8221;",
-    "descriptionAr": "عطر 8211 من دار لطافة.",
-    "notes": {
-      "top": [],
-      "middle": [
-        "أوسمانثوس",
-        "أوليبنانوم",
-        "أميريس قاعدة العطر بلسم",
-        "ستيراكس",
-        "سيبريول",
-        "زيت خشب الغاياك&#8221"
-      ],
-      "base": [
-        "بلسم",
-        "ستيراكس",
-        "سيبريول",
-        "زيت خشب الغاياك&#8221"
-      ]
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 172,
-        "min": 172,
-        "max": 172,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/2-88.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
-    "sources": [
-      "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "originalRetailerTitle": "مجموعة العصور القديمة ١٥٠٥ &#8211; ٢٠ مل",
-    "officialNameAr": "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-la-collection-d-antiquites-1505-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "La Collection D&#8217; antiquites &#8211; 1505",
-    "nameAr": "لا مجموعة د8217 انتيكويتيس 8211 1505",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Black Cherry, Saffron Heart: Osmanthus,Olibnanum, Amyris Base: Balsam,Styrax, Cypriol, Guaiacwood",
-    "descriptionAr": "عطر لا مجموعة د8217 انتيكويتيس 8211 1505 من دار لطافة، يبرز بروائح زعفران، فاكهي، ضمن العائلة العطرية (عصري متوازن).",
-    "notes": {
-      "top": [
-        "Black Cherry",
-        "Saffron Heart Osmanthus",
-        "Olibnanum",
-        "Amyris Base Balsam",
-        "Styrax",
-        "Cypriol",
-        "Guaiacwood"
-      ],
-      "middle": [
-        "Osmanthus",
-        "Olibnanum",
-        "Amyris Base Balsam",
-        "Styrax",
-        "Cypriol",
-        "Guaiacwood"
-      ],
-      "base": [
-        "Balsam",
-        "Styrax",
-        "Cypriol",
-        "Guaiacwood"
-      ]
-    },
-    "mainAccords": [
-      "زعفران",
-      "فاكهي"
-    ],
-    "family": "عصري متوازن",
-    "seasons": [
-      "ربيع",
-      "خريف"
-    ],
-    "occasions": [
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 172,
-        "min": 172,
-        "max": 172,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquites-1505",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/2-88.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/la-collection-d-antiquites-1505",
-    "sources": [
-      "https://lattafa.com/products/la-collection-d-antiquites-1505"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-la-collection-1910-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "La Collection &#8211; 1910",
-    "nameAr": "لا مجموعة 8211 1910",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Rose, Apple, Davana Heart: Osmanthus, Cedarwood Base: Tonka Bean, Vanilla Patchouli",
-    "descriptionAr": "عطر لا مجموعة 8211 1910 من دار لطافة، يبرز بروائح فانيليا، ورد، باتشولي، خشب الأرز، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Rose",
-        "Apple",
-        "Davana Heart Osmanthus",
-        "Cedarwood Base Tonka Bean",
-        "Vanilla Patchouli"
-      ],
-      "middle": [
-        "Osmanthus",
-        "Cedarwood Base Tonka Bean",
-        "Vanilla Patchouli"
-      ],
-      "base": [
-        "Tonka Bean",
-        "Vanilla Patchouli"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "ورد",
-      "باتشولي",
-      "خشب الأرز",
-      "فاكهي",
-      "تونكا"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 172,
-        "min": 172,
-        "max": 172,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/la-collection-1910",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/La-Collection-–-1910-01.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/la-collection-1910",
-    "sources": [
-      "https://lattafa.com/products/la-collection-1910"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-la-collection-d-antiquities-1910-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "La Collection D’ Antiquities &#8211; 1910",
-    "nameAr": "لا مجموعة د انتيكويتييس 8211 1910",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Rose, Apple, Davana Heart: Osmanthus, Cedarwood Base: Tonka Bean, Vanilla Patchouli",
-    "descriptionAr": "عطر لا مجموعة د انتيكويتييس 8211 1910 من دار لطافة، يبرز بروائح فانيليا، ورد، باتشولي، خشب الأرز، ضمن العائلة العطرية (شرقي غورماند).",
-    "notes": {
-      "top": [
-        "Rose",
-        "Apple",
-        "Davana Heart Osmanthus",
-        "Cedarwood Base Tonka Bean",
-        "Vanilla Patchouli"
-      ],
-      "middle": [
-        "Osmanthus",
-        "Cedarwood Base Tonka Bean",
-        "Vanilla Patchouli"
-      ],
-      "base": [
-        "Tonka Bean",
-        "Vanilla Patchouli"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "ورد",
-      "باتشولي",
-      "خشب الأرز",
-      "فاكهي",
-      "تونكا"
-    ],
-    "family": "شرقي غورماند",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 172,
-        "min": 172,
-        "max": 172,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquities-1910",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/La-Collection-–-1910-01.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/la-collection-d-antiquities-1910",
-    "sources": [
-      "https://lattafa.com/products/la-collection-d-antiquities-1910"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-la-affrican-drummer",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -78820,185 +76812,6 @@
       "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a8%d9%a8%d9%a6-%d9%a2%d9%a0-%d9%85%d9%84",
       "verifiedAt": "2026-11-30"
     }
-  },
-  {
-    "id": "lattafa-la-collection-d-antiquites-1886-20ml-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "La Collection D&#8217; Antiquitès 1886 20ML",
-    "nameAr": "لا مجموعة د8217 انتيكويتس 1886 20مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      20
-    ],
-    "descriptionEn": "Top: Bergamot, Mate Heart: Cinnamon Bark, Jasmine, Orris, Tonka Beans, Bran Base: Vanilla, White Musk, White Chocolate, White Tobacco, Patchouli",
-    "descriptionAr": "عطر لا مجموعة د8217 انتيكويتس 1886 20مل من دار لطافة، يبرز بروائح فانيليا، مسك، تبغ، قرفة، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [
-        "Bergamot",
-        "Mate Heart Cinnamon Bark",
-        "Jasmine",
-        "Orris",
-        "Tonka Beans",
-        "Bran Base Vanilla",
-        "White Musk",
-        "White Chocolate"
-      ],
-      "middle": [
-        "Cinnamon Bark",
-        "Jasmine",
-        "Orris",
-        "Tonka Beans",
-        "Bran Base Vanilla",
-        "White Musk",
-        "White Chocolate",
-        "White Tobacco"
-      ],
-      "base": [
-        "Vanilla",
-        "White Musk",
-        "White Chocolate",
-        "White Tobacco",
-        "Patchouli"
-      ]
-    },
-    "mainAccords": [
-      "فانيليا",
-      "مسك",
-      "تبغ",
-      "قرفة",
-      "برغموت",
-      "باتشولي"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 30,
-        "min": 30,
-        "max": 30,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": 20,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquites-1886-20ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/04/La-Collection-d-antiquites-1886-20ML-01.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/la-collection-d-antiquites-1886-20ml",
-    "sources": [
-      "https://lattafa.com/products/la-collection-d-antiquites-1886-20ml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-la-collection-d-antiquites-1505-20ml",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "La Collection D’ Antiquitès 1505 20ML",
-    "nameAr": "لا مجموعة د انتيكويتس 1505 20مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      20
-    ],
-    "descriptionEn": "Top: Black Cherry, Saffron Heart: Osmanthus, Olibnanum, Amyris Base: Balsam, Styrax, Cypriol, Guaiacwood",
-    "descriptionAr": "عطر لا مجموعة د انتيكويتس 1505 20مل من دار لطافة، يبرز بروائح زعفران، فاكهي، ضمن العائلة العطرية (عصري متوازن).",
-    "notes": {
-      "top": [
-        "Black Cherry",
-        "Saffron Heart Osmanthus",
-        "Olibnanum",
-        "Amyris Base Balsam",
-        "Styrax",
-        "Cypriol",
-        "Guaiacwood"
-      ],
-      "middle": [
-        "Osmanthus",
-        "Olibnanum",
-        "Amyris Base Balsam",
-        "Styrax",
-        "Cypriol",
-        "Guaiacwood"
-      ],
-      "base": [
-        "Balsam",
-        "Styrax",
-        "Cypriol",
-        "Guaiacwood"
-      ]
-    },
-    "mainAccords": [
-      "زعفران",
-      "فاكهي"
-    ],
-    "family": "عصري متوازن",
-    "seasons": [
-      "ربيع",
-      "خريف"
-    ],
-    "occasions": [
-      "يومي"
-    ],
-    "prices": [
-      {
-        "amount": 30,
-        "min": 30,
-        "max": 30,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": 20,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquites-1505-20ml",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/04/La-Collection-d-antiquites-1505-20ML-01.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/la-collection-d-antiquites-1505-20ml",
-    "sources": [
-      "https://lattafa.com/products/la-collection-d-antiquites-1505-20ml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
   },
   {
     "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9-4",
@@ -79760,91 +77573,6 @@
       "https://lattafa.com/products/antique",
       "https://lattafa.com/product/antique-20-ml/",
       "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "verified-official",
-    "dataTier": "expanded-verified",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-ameer-al-oudh-intense-2",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Ameer Al Oudh &#8211; Intense",
-    "nameAr": "أمير ال عود 8211 إنتنس",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "Top: Saffron, Nutmeg Heart: Geranium, Woody Notes, Labdanum Base: Oud, Vanilla, Leather",
-    "descriptionAr": "عطر أمير ال عود 8211 إنتنس من دار لطافة، يبرز بروائح عود، فانيليا، زعفران، جلد، ضمن العائلة العطرية (شرقي خشبي).",
-    "notes": {
-      "top": [
-        "Saffron",
-        "Nutmeg Heart Geranium",
-        "Woody Notes",
-        "Labdanum Base Oud",
-        "Vanilla",
-        "Leather"
-      ],
-      "middle": [
-        "Geranium",
-        "Woody Notes",
-        "Labdanum Base Oud",
-        "Vanilla",
-        "Leather"
-      ],
-      "base": [
-        "Oud",
-        "Vanilla",
-        "Leather"
-      ]
-    },
-    "mainAccords": [
-      "عود",
-      "فانيليا",
-      "زعفران",
-      "جلد",
-      "أخشاب",
-      "توابل"
-    ],
-    "family": "شرقي خشبي",
-    "seasons": [
-      "شتاء",
-      "خريف"
-    ],
-    "occasions": [
-      "مسائي",
-      "مناسبات"
-    ],
-    "prices": [
-      {
-        "amount": 64,
-        "min": 64,
-        "max": 64,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/products/ameer-al-oudh-intense",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/04/Ameer-Al-Oudh-–-Intense-01.jpg",
-      "licenseStatus": "official-cdn",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/products/ameer-al-oudh-intense",
-    "sources": [
-      "https://lattafa.com/products/ameer-al-oudh-intense"
     ],
     "similar": [],
     "alternatives": [],
@@ -265590,7 +263318,12 @@
       ]
     },
     "mainAccords": [
-      "عود"
+      "عود",
+      "فانيليا",
+      "زعفران",
+      "جلد",
+      "أخشاب",
+      "توابل"
     ],
     "family": "شرقي خشبي",
     "seasons": [
@@ -265612,6 +263345,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 64,
+        "min": 64,
+        "max": 64,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/ameer-al-oudh-intense",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -265623,7 +263367,8 @@
     "officialUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
     "sources": [
       "https://lattafa.com/product/ameer-al-oudh-intense/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/ameer-al-oudh-intense"
     ],
     "similar": [],
     "alternatives": [],
@@ -265633,7 +263378,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Ameer Al Oudh &#8211; Intense"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/ameer-al-oudh-intense/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-a3-d9-85-d9-8a-d8-b1-d8-a7-d9-84-d8-b9-d9-88-d8-af-d9-85-d9-83-d8-ab-d9-81-d8",
@@ -271201,87 +268954,12 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-d9-85-d8-ac-d9-85-d9-88-d8-b9-d8-a9-d8-a7-d9-84-d8-b9-d8-b5-d9-88-d8-b1-d8-a7-d9",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
-    "nameAr": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      20
-    ],
-    "descriptionEn": "&#8220;إفتتاحية العطر: الكرز الأسود، الزعفران قلب العطر: أوسمانثوس، أوليبنانوم، أميريس قاعدة العطر: بلسم، ستيراكس، سيبريول، زيت خشب الغاياك&#8221;",
-    "descriptionAr": "عطر مجموعة العصور القديمة ١٥٠٥ ٢٠ مل من دار لطافة.",
-    "notes": {
-      "top": [],
-      "middle": [
-        "أوسمانثوس",
-        "أوليبنانوم",
-        "أميريس قاعدة العطر بلسم",
-        "ستيراكس",
-        "سيبريول",
-        "زيت خشب الغاياك&#8221"
-      ],
-      "base": [
-        "بلسم",
-        "ستيراكس",
-        "سيبريول",
-        "زيت خشب الغاياك&#8221"
-      ]
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 172,
-        "min": 172,
-        "max": 172,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/2-88.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "officialNameAr": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
     "id": "lattafa-la-collection-d-antiquites-1505",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "La Collection D Antiquites 1505",
-    "nameAr": "لا مجموعة د انتيكويتيس 1505",
+    "nameAr": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -271306,13 +268984,23 @@
         "Amyris Base Balsam",
         "Styrax",
         "Cypriol",
-        "Guaiacwood"
+        "Guaiacwood",
+        "أوسمانثوس",
+        "أوليبنانوم",
+        "أميريس قاعدة العطر بلسم",
+        "ستيراكس",
+        "سيبريول",
+        "زيت خشب الغاياك&#8221"
       ],
       "base": [
         "Balsam",
         "Styrax",
         "Cypriol",
-        "Guaiacwood"
+        "Guaiacwood",
+        "بلسم",
+        "ستيراكس",
+        "سيبريول",
+        "زيت خشب الغاياك&#8221"
       ]
     },
     "mainAccords": [
@@ -271338,6 +269026,50 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/la-collection-d-antiquites-1505/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 172,
+        "min": 172,
+        "max": 172,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquites-1505",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 30,
+        "min": 30,
+        "max": 30,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": 20,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquites-1505-20ml",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 172,
+        "min": 172,
+        "max": 172,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 172,
+        "min": 172,
+        "max": 172,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -271349,7 +269081,11 @@
     "officialUrl": "https://lattafa.com/product/la-collection-d-antiquites-1505/",
     "sources": [
       "https://lattafa.com/product/la-collection-d-antiquites-1505/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/la-collection-d-antiquites-1505",
+      "https://lattafa.com/products/la-collection-d-antiquites-1505-20ml",
+      "https://lattafa.com/products/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84",
+      "https://lattafa.com/ar/product/%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%a7%d9%84%d8%b9%d8%b5%d9%88%d8%b1-%d8%a7%d9%84%d9%82%d8%af%d9%8a%d9%85%d8%a9-%d9%a1%d9%a5%d9%a0%d9%a5-%d9%a2%d9%a0-%d9%85%d9%84/"
     ],
     "similar": [],
     "alternatives": [],
@@ -271358,8 +269094,20 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "La Collection D&#8217; antiquites &#8211; 1505",
+      "La Collection D’ Antiquitès 1505 20ML",
+      "مجموعة العصور القديمة ١٥٠٥ – ٢٠ مل",
+      "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل"
+    ],
+    "officialNameAr": "مجموعة العصور القديمة ١٥٠٥ ٢٠ مل",
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/la-collection-d-antiquites-1505/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-1910",
@@ -271420,6 +269168,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/ar/product/la-collection-1910/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 172,
+        "min": 172,
+        "max": 172,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/la-collection-1910",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -271431,7 +269190,8 @@
     "officialUrl": "https://lattafa.com/ar/product/la-collection-1910/",
     "sources": [
       "https://lattafa.com/ar/product/la-collection-1910/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/la-collection-1910"
     ],
     "similar": [],
     "alternatives": [],
@@ -271441,7 +269201,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "La Collection &#8211; 1910"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/la-collection-1910/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-la-collection-d-antiquities-1910",
@@ -271502,6 +269270,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/la-collection-d-antiquities-1910/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 172,
+        "min": 172,
+        "max": 172,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquities-1910",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -271513,7 +269292,8 @@
     "officialUrl": "https://lattafa.com/product/la-collection-d-antiquities-1910/",
     "sources": [
       "https://lattafa.com/product/la-collection-d-antiquities-1910/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/la-collection-d-antiquities-1910"
     ],
     "similar": [],
     "alternatives": [],
@@ -271523,7 +269303,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "La Collection D’ Antiquities &#8211; 1910"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/la-collection-d-antiquities-1910/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-embrace",
@@ -271902,6 +269690,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/la-collection-d-antiquites-1886-20ml/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 30,
+        "min": 30,
+        "max": 30,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": 20,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/la-collection-d-antiquites-1886-20ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -271913,7 +269712,8 @@
     "officialUrl": "https://lattafa.com/product/la-collection-d-antiquites-1886-20ml/",
     "sources": [
       "https://lattafa.com/product/la-collection-d-antiquites-1886-20ml/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/la-collection-d-antiquites-1886-20ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -271923,7 +269723,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "La Collection D&#8217; Antiquitès 1886 20ML"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/la-collection-d-antiquites-1886-20ml/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-2",
@@ -276288,7 +274096,7 @@
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "Musk Sugar Plum Thameen Collection",
-    "nameAr": "مسك سكر بلوم ثامين مجموعة",
+    "nameAr": "مسك سكر البرقوق مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -276323,52 +274131,29 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/musk-sugar-plum-thameen-collection/",
         "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/2-15.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product/musk-sugar-plum-thameen-collection/",
-    "sources": [
-      "https://lattafa.com/product/musk-sugar-plum-thameen-collection/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-83-d8-b1-d8-a7-d9-84-d8-a8-d8-b1-d9-82-d9-88-d9-82-d9",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك سكر البرقوق مجموعة ثمين",
-    "nameAr": "مسك سكر البرقوق مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/musk-sugar-plum-thameen-collection",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+        "verifiedAt": "2026-11-29"
+      },
       {
         "amount": 68,
         "min": 68,
@@ -276387,10 +274172,13 @@
       "licenseStatus": "official-sitemap-indexed",
       "verified": true
     },
-    "officialUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+    "officialUrl": "https://lattafa.com/product/musk-sugar-plum-thameen-collection/",
     "sources": [
-      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product/musk-sugar-plum-thameen-collection/",
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/musk-sugar-plum-thameen-collection",
+      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/"
     ],
     "similar": [],
     "alternatives": [],
@@ -276398,77 +274186,18 @@
     "dataTier": "sitemap-acquired",
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
+    "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "verified-arabic",
     "productCategory": "fragrance",
+    "nameAliases": [
+      "Musk Sugar Plum &#8211; Thameen Collection",
+      "مسك سكر البرقوق – مجموعة ثمين",
+      "مسك سكر البرقوق مجموعة ثمين"
+    ],
     "officialNameAr": "مسك سكر البرقوق مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%83%d8%b1-%d8%a7%d9%84%d8%a8%d8%b1%d9%82%d9%88%d9%82-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d9-83-d8-a7-d9-86-d8-af-d9-8a-d8-b1-d9-88-d8-b2-d9-85-d8-ac-d9",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك كاندي روز مجموعة ثمين",
-    "nameAr": "مسك كاندي روز مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "&#8220;إفتتاحية العطر: الورد و الحمضيات قلب العطر: المسك الأبيض و نوتات الأزهار. قاعدة العطر: مسك و عنبر.&#8221;",
-    "descriptionAr": "عطر مسك كاندي روز مجموعة ثمين من دار لطافة.",
-    "notes": {
-      "top": [],
-      "middle": [
-        "المسك الأبيض و نوتات الأزهار"
-      ],
-      "base": [
-        "مسك و عنبر"
-      ]
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/2-13.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "officialNameAr": "مسك كاندي روز مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D8%B3%D9%83%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%82%D9%88%D9%82-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -276478,17 +274207,21 @@
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "Musk Candy Rose Thameen Collection",
-    "nameAr": "مسك كاندي ورد ثامين مجموعة",
+    "nameAr": "مسك كاندي روز مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
+    "descriptionEn": "&#8220;إفتتاحية العطر: الورد و الحمضيات قلب العطر: المسك الأبيض و نوتات الأزهار. قاعدة العطر: مسك و عنبر.&#8221;",
     "descriptionAr": "عطر مسك كاندي ورد ثامين مجموعة من دار لطافة، يبرز بروائح مسك، ورد، ضمن العائلة العطرية (زهري).",
     "notes": {
       "top": [],
-      "middle": [],
-      "base": []
+      "middle": [
+        "المسك الأبيض و نوتات الأزهار"
+      ],
+      "base": [
+        "مسك و عنبر"
+      ]
     },
     "mainAccords": [
       "مسك",
@@ -276514,6 +274247,28 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/musk-candy-rose-thameen-collection/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -276525,7 +274280,9 @@
     "officialUrl": "https://lattafa.com/product/musk-candy-rose-thameen-collection/",
     "sources": [
       "https://lattafa.com/product/musk-candy-rose-thameen-collection/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d9%83%d8%a7%d9%86%d8%af%d9%8a-%d8%b1%d9%88%d8%b2-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/"
     ],
     "similar": [],
     "alternatives": [],
@@ -276534,8 +274291,18 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "مسك كاندي روز – مجموعة ثمين",
+      "مسك كاندي روز مجموعة ثمين"
+    ],
+    "officialNameAr": "مسك كاندي روز مجموعة ثمين",
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D9%83%D8%A7%D9%86%D8%AF%D9%8A-%D8%B1%D9%88%D8%B2-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-hayatim",
@@ -278202,73 +275969,12 @@
     }
   },
   {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d8-b3-d9-88-d8-a8-d9-88-d8-af-d8-b1-d9-8a-d9-87-d9-85-d8-ac-d9",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك سو بودريه مجموعة ثمين",
-    "nameAr": "مسك سو بودريه مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/3-1.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance",
-    "officialNameAr": "مسك سو بودريه مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
     "id": "lattafa-musk-so-poudree-thameen-collection",
     "brand": "Lattafa",
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "Musk So Poudree Thameen Collection",
-    "nameAr": "مسك سو باودري ثامين مجموعة",
+    "nameAr": "مسك سو بودريه مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
@@ -278302,6 +276008,39 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/musk-so-poudree-thameen-collection/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/musk-so-poudree-thameen-collection",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -278313,7 +276052,10 @@
     "officialUrl": "https://lattafa.com/product/musk-so-poudree-thameen-collection/",
     "sources": [
       "https://lattafa.com/product/musk-so-poudree-thameen-collection/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/musk-so-poudree-thameen-collection",
+      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%b3%d9%88-%d8%a8%d9%88%d8%af%d8%b1%d9%8a%d9%87-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/"
     ],
     "similar": [],
     "alternatives": [],
@@ -278322,69 +276064,17 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-d9-85-d8-b3-d9-83-d8-a7-d9-84-d9-81-d8-a7-d9-86-d9-8a-d9-84-d9-8a-d8-a7-d8-a7-d9",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "مسك الفانيليا البرية مجموعة ثمين",
-    "nameAr": "مسك الفانيليا البرية مجموعة ثمين",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": "&#8221; إفتتاحية العطر: الشاي الأخضر و الفاكهة القلب: الليمون قاعدة العطر: المسك الأبيض و الفانيليا.&#8221;",
-    "descriptionAr": "عطر مسك الفانيليا البرية مجموعة ثمين من دار لطافة.",
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": [
-        "المسك الأبيض و الفانيليا"
-      ]
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 68,
-        "min": 68,
-        "max": 68,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/06/3-2.jpg",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "pyramid",
     "nameArOrigin": "verified-arabic",
     "productCategory": "fragrance",
-    "officialNameAr": "مسك الفانيليا البرية مجموعة ثمين",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+    "nameAliases": [
+      "MUSK SO POUDREE &#8211; Thameen Collection",
+      "مسك سو بودريه – مجموعة ثمين",
+      "مسك سو بودريه مجموعة ثمين"
+    ],
+    "officialNameAr": "مسك سو بودريه مجموعة ثمين",
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D8%B3%D9%88-%D8%A8%D9%88%D8%AF%D8%B1%D9%8A%D9%87-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -278394,17 +276084,19 @@
     "brandId": "lattafa",
     "countryCode": "AE",
     "nameEn": "Musk Wild Vanille Thameen Collection",
-    "nameAr": "مسك ويلد فانيللي ثامين مجموعة",
+    "nameAr": "مسك الفانيليا البرية مجموعة ثمين",
     "gender": "Unknown",
     "releaseYear": null,
     "concentration": null,
     "bottleSizesMl": [],
-    "descriptionEn": null,
+    "descriptionEn": "&#8221; إفتتاحية العطر: الشاي الأخضر و الفاكهة القلب: الليمون قاعدة العطر: المسك الأبيض و الفانيليا.&#8221;",
     "descriptionAr": "عطر مسك ويلد فانيللي ثامين مجموعة من دار لطافة، يبرز بروائح مسك، ضمن العائلة العطرية (عصري متوازن).",
     "notes": {
       "top": [],
       "middle": [],
-      "base": []
+      "base": [
+        "المسك الأبيض و الفانيليا"
+      ]
     },
     "mainAccords": [
       "مسك"
@@ -278428,6 +276120,39 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/musk-wild-vanille-thameen-collection/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/musk-wild-vanille-thameen-collection",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+        "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 68,
+        "min": 68,
+        "max": 68,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -278439,7 +276164,10 @@
     "officialUrl": "https://lattafa.com/product/musk-wild-vanille-thameen-collection/",
     "sources": [
       "https://lattafa.com/product/musk-wild-vanille-thameen-collection/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/musk-wild-vanille-thameen-collection",
+      "https://lattafa.com/products/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86",
+      "https://lattafa.com/ar/product/%d9%85%d8%b3%d9%83-%d8%a7%d9%84%d9%81%d8%a7%d9%86%d9%8a%d9%84%d9%8a%d8%a7-%d8%a7%d9%84%d8%a8%d8%b1%d9%8a%d8%a9-%d9%85%d8%ac%d9%85%d9%88%d8%b9%d8%a9-%d8%ab%d9%85%d9%8a%d9%86/"
     ],
     "similar": [],
     "alternatives": [],
@@ -278448,8 +276176,19 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "nameArOrigin": "verified-arabic",
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Musk Wild Vanille &#8211; Thameen Collection",
+      "مسك الفانيليا البرية – مجموعة ثمين",
+      "مسك الفانيليا البرية مجموعة ثمين"
+    ],
+    "officialNameAr": "مسك الفانيليا البرية مجموعة ثمين",
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/ar/product/%D9%85%D8%B3%D9%83-%D8%A7%D9%84%D9%81%D8%A7%D9%86%D9%8A%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%A9-%D9%85%D8%AC%D9%85%D9%88%D8%B9%D8%A9-%D8%AB%D9%85%D9%8A%D9%86/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-d8-b1-d9-88-d8-a7-d8-a9-d8-a7-d9-84-d9-85-d8-b3-d9-83",
@@ -278677,210 +276416,6 @@
     "nameVerification": {
       "status": "verified-official-arabic",
       "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a7%d8%a6%d8%af-%d8%b9%d9%88%d8%af/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-200",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "قايد مزيل عرق 200 مل",
-    "nameAr": "قايد مزيل عرق 200 مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      200
-    ],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 6,
-        "min": 6,
-        "max": 6,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/Qaaed.png",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "personal-care",
-    "officialNameAr": "قايد مزيل عرق 200 مل",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d9%82%d8%a7%d9%8a%d8%af-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84/",
-      "verifiedAt": "2026-11-30"
-    },
-    "categoryVerification": {
-      "status": "verified-official-category",
-      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-250",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
-    "nameAr": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      250
-    ],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 6,
-        "min": 6,
-        "max": 6,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/Sheikh-Al-Shuyukh-lux-ed-200ml.png",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "personal-care",
-    "officialNameAr": "شيخ الشيوخ لوكس مزيل عرق 250 مل",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d8%b4%d9%8a%d8%ae-%d8%a7%d9%84%d8%b4%d9%8a%d9%88%d8%ae-%d9%84%d9%88%d9%83%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-250-%d9%85%d9%84/",
-      "verifiedAt": "2026-11-30"
-    },
-    "categoryVerification": {
-      "status": "verified-official-category",
-      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
-      "verifiedAt": "2026-11-30"
-    }
-  },
-  {
-    "id": "lattafa-200-a",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "رئيس مزيل عرق 200 ملa",
-    "nameAr": "رئيس مزيل عرق 200 ملa",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [
-      200
-    ],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 7,
-        "min": 7,
-        "max": 7,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://lattafa.com/wp-content/uploads/2024/05/Raees-200ml-Deo.png",
-      "licenseStatus": "official-sitemap-indexed",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
-    "sources": [
-      "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "personal-care",
-    "officialNameAr": "رئيس مزيل عرق 200 ملa",
-    "nameVerification": {
-      "status": "verified-official-arabic",
-      "sourceUrl": "https://lattafa.com/ar/product/%d8%b1%d8%a6%d9%8a%d8%b3-%d9%85%d8%b2%d9%8a%d9%84-%d8%b9%d8%b1%d9%82-200-%d9%85%d9%84a/",
-      "verifiedAt": "2026-11-30"
-    },
-    "categoryVerification": {
-      "status": "verified-official-category",
-      "sourceUrl": "https://lattafa.com/ar/product-category/%D8%B9%D8%B7%D9%88%D8%B1-%D8%A7%D9%84%D8%B9%D9%86%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9/",
       "verifiedAt": "2026-11-30"
     }
   },
@@ -288238,6 +285773,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/amoura-concentrated-oil/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 72,
+        "min": 72,
+        "max": 72,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/amoura-concentrated-oil",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -288249,7 +285795,8 @@
     "officialUrl": "https://lattafa.com/product/amoura-concentrated-oil/",
     "sources": [
       "https://lattafa.com/product/amoura-concentrated-oil/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/amoura-concentrated-oil"
     ],
     "similar": [],
     "alternatives": [],
@@ -288258,7 +285805,15 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Amoura &#8211; Concentrated Oil"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/amoura-concentrated-oil/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-haakim-concentrated-oil",
@@ -288293,6 +285848,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/haakim-concentrated-oil/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 72,
+        "min": 72,
+        "max": 72,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/haakim-concentrated-oil",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -288304,7 +285870,8 @@
     "officialUrl": "https://lattafa.com/product/haakim-concentrated-oil/",
     "sources": [
       "https://lattafa.com/product/haakim-concentrated-oil/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/haakim-concentrated-oil"
     ],
     "similar": [],
     "alternatives": [],
@@ -288313,7 +285880,15 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Haakim &#8211; Concentrated Oil"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/haakim-concentrated-oil/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-abraaj-concentrated-oil",
@@ -288348,6 +285923,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/abraaj-concentrated-oil/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 72,
+        "min": 72,
+        "max": 72,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/abraaj-concentrated-oil",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -288359,7 +285945,8 @@
     "officialUrl": "https://lattafa.com/product/abraaj-concentrated-oil/",
     "sources": [
       "https://lattafa.com/product/abraaj-concentrated-oil/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/abraaj-concentrated-oil"
     ],
     "similar": [],
     "alternatives": [],
@@ -288368,7 +285955,15 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Abraaj &#8211; Concentrated Oil"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/abraaj-concentrated-oil/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-maitha-concentrated-oil",
@@ -288403,6 +285998,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/maitha-concentrated-oil/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 72,
+        "min": 72,
+        "max": 72,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/maitha-concentrated-oil",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -288414,7 +286020,8 @@
     "officialUrl": "https://lattafa.com/product/maitha-concentrated-oil/",
     "sources": [
       "https://lattafa.com/product/maitha-concentrated-oil/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/maitha-concentrated-oil"
     ],
     "similar": [],
     "alternatives": [],
@@ -288423,7 +286030,15 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Maitha &#8211; Concentrated Oil"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/maitha-concentrated-oil/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-atheeri",
@@ -289019,6 +286634,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/anniversary-edition-asad-zanzibar-asad/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 188,
+        "min": 188,
+        "max": 188,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/anniversary-edition-asad-zanzibar-asad",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -289030,7 +286656,8 @@
     "officialUrl": "https://lattafa.com/product/anniversary-edition-asad-zanzibar-asad/",
     "sources": [
       "https://lattafa.com/product/anniversary-edition-asad-zanzibar-asad/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/anniversary-edition-asad-zanzibar-asad"
     ],
     "similar": [],
     "alternatives": [],
@@ -289040,7 +286667,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Anniversary Edition &#8211; Asad Zanzibar &#038; Asad"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/anniversary-edition-asad-zanzibar-asad/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-my-yara-collection-25-ml",
@@ -289101,6 +286736,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/my-yara-collection-25-ml/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 176,
+        "min": 176,
+        "max": 176,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": 25,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/my-yara-collection-25-ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -289112,7 +286758,8 @@
     "officialUrl": "https://lattafa.com/product/my-yara-collection-25-ml/",
     "sources": [
       "https://lattafa.com/product/my-yara-collection-25-ml/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/my-yara-collection-25-ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -289122,7 +286769,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "My Yara Collection &#8211; 25 ML"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/my-yara-collection-25-ml/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-taraf",
@@ -292195,6 +289850,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/esraa-concentrated-oil/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 72,
+        "min": 72,
+        "max": 72,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/esraa-concentrated-oil",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292206,7 +289872,8 @@
     "officialUrl": "https://lattafa.com/product/esraa-concentrated-oil/",
     "sources": [
       "https://lattafa.com/product/esraa-concentrated-oil/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/esraa-concentrated-oil"
     ],
     "similar": [],
     "alternatives": [],
@@ -292216,7 +289883,15 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Esraa &#8211; Concentrated Oil"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/esraa-concentrated-oil/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-nebras-elixir",
@@ -292373,21 +290048,35 @@
     "descriptionAr": "عطر بيرري ون توب غيفي مي غاورماند من دار لطافة، يبرز بروائح فاكهي، ضمن العائلة العطرية (عصري متوازن).",
     "notes": {
       "top": [
-        "give-me-gourmand/"
+        "give-me-gourmand/",
+        "give-me-gourmand"
       ],
-      "middle": [],
-      "base": []
+      "middle": [
+        "Cooked Sugar",
+        "Strawberry Jam",
+        "White Flowers Base Notes Musk",
+        "Vanilla"
+      ],
+      "base": [
+        "Musk",
+        "Vanilla"
+      ]
     },
     "mainAccords": [
-      "فاكهي"
+      "فاكهي",
+      "فانيليا",
+      "مسك",
+      "زهور"
     ],
     "family": "عصري متوازن",
     "seasons": [
       "ربيع",
-      "خريف"
+      "خريف",
+      "شتاء"
     ],
     "occasions": [
-      "يومي"
+      "يومي",
+      "مسائي"
     ],
     "prices": [
       {
@@ -292400,6 +290089,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/berry-on-top-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/berry-on-top-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292411,7 +290111,8 @@
     "officialUrl": "https://lattafa.com/product/berry-on-top-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/berry-on-top-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/berry-on-top-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -292421,7 +290122,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Berry On Top &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/berry-on-top-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-vanilla-freak-give-me-gourmand",
@@ -292458,7 +290167,9 @@
       ]
     },
     "mainAccords": [
-      "فانيليا"
+      "فانيليا",
+      "مسك",
+      "قرفة"
     ],
     "family": "شرقي غورماند",
     "seasons": [
@@ -292480,6 +290191,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/vanilla-freak-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/vanilla-freak-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292491,7 +290213,8 @@
     "officialUrl": "https://lattafa.com/product/vanilla-freak-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/vanilla-freak-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/vanilla-freak-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -292501,7 +290224,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Vanilla Freak &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/vanilla-freak-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-whipped-pleasure-give-me-gourmand",
@@ -292565,6 +290296,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/whipped-pleasure-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/whipped-pleasure-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292576,7 +290318,8 @@
     "officialUrl": "https://lattafa.com/product/whipped-pleasure-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/whipped-pleasure-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/whipped-pleasure-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -292586,7 +290329,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Whipped Pleasure &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/whipped-pleasure-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-cookie-crave-give-me-gourmand",
@@ -292646,6 +290397,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/cookie-crave-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/cookie-crave-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292657,7 +290419,8 @@
     "officialUrl": "https://lattafa.com/product/cookie-crave-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/cookie-crave-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/cookie-crave-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -292667,7 +290430,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Cookie Crave &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/cookie-crave-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-mallow-madness-give-me-gourmand",
@@ -292726,6 +290497,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/mallow-madness-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/mallow-madness-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292737,7 +290519,8 @@
     "officialUrl": "https://lattafa.com/product/mallow-madness-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/mallow-madness-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/mallow-madness-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -292747,7 +290530,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Mallow Madness &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/mallow-madness-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-choco-overdose-give-me-gourmand",
@@ -292805,6 +290596,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/choco-overdose-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/choco-overdose-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -292816,7 +290618,8 @@
     "officialUrl": "https://lattafa.com/product/choco-overdose-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/choco-overdose-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/choco-overdose-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -292826,7 +290629,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Choco Overdose &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/choco-overdose-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-sherif",
@@ -294838,7 +292649,7 @@
     "bottleSizesMl": [
       25
     ],
-    "descriptionEn": null,
+    "descriptionEn": "&#8216;+",
     "descriptionAr": null,
     "notes": {
       "top": [],
@@ -294860,6 +292671,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/opulent-collection-25ml/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 160,
+        "min": 160,
+        "max": 160,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": 25,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/opulent-collection-25ml",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -294871,7 +292693,8 @@
     "officialUrl": "https://lattafa.com/product/opulent-collection-25ml/",
     "sources": [
       "https://lattafa.com/product/opulent-collection-25ml/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/opulent-collection-25ml"
     ],
     "similar": [],
     "alternatives": [],
@@ -294880,7 +292703,15 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Opulent Collection &#8211; 25Ml"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/opulent-collection-25ml/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-petra-viola",
@@ -295645,6 +293476,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/harlequin-cream-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/harlequin-cream-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -295656,7 +293498,8 @@
     "officialUrl": "https://lattafa.com/product/harlequin-cream-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/harlequin-cream-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/harlequin-cream-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -295666,7 +293509,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Harlequin Cream &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/harlequin-cream-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-matcha-swirl-give-me-gourmand",
@@ -295727,6 +293578,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/matcha-swirl-give-me-gourmand/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 120,
+        "min": 120,
+        "max": 120,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/matcha-swirl-give-me-gourmand",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -295738,7 +293600,8 @@
     "officialUrl": "https://lattafa.com/product/matcha-swirl-give-me-gourmand/",
     "sources": [
       "https://lattafa.com/product/matcha-swirl-give-me-gourmand/",
-      "https://lattafa.com/product-sitemap.xml"
+      "https://lattafa.com/product-sitemap.xml",
+      "https://lattafa.com/products/matcha-swirl-give-me-gourmand"
     ],
     "similar": [],
     "alternatives": [],
@@ -295748,7 +293611,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Matcha Swirl &#8211; Give Me Gourmand"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/matcha-swirl-give-me-gourmand/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-beyond-precious",
@@ -297607,6 +295478,17 @@
         "type": "verified-retailer",
         "sourceUrl": "https://lattafa.com/product/peace-love/",
         "verifiedAt": "2026-11-29"
+      },
+      {
+        "amount": 172,
+        "min": 172,
+        "max": 172,
+        "currency": "AED",
+        "region": "UAE",
+        "sizeMl": null,
+        "type": "verified-retailer",
+        "sourceUrl": "https://lattafa.com/products/peace-love",
+        "verifiedAt": "2026-11-29"
       }
     ],
     "image": {
@@ -297619,7 +295501,8 @@
     "sources": [
       "https://lattafa.com/product/peace-love/",
       "https://lattafa.com/product-sitemap.xml",
-      "https://tripletraders.com/products/peace-love-eau-de-parfum-by-lattafa-100ml-3-4-fl-oz"
+      "https://tripletraders.com/products/peace-love-eau-de-parfum-by-lattafa-100ml-3-4-fl-oz",
+      "https://lattafa.com/products/peace-love"
     ],
     "similar": [],
     "alternatives": [],
@@ -297629,7 +295512,15 @@
     "notesMode": "pyramid",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "Peace &#038; Love"
+    ],
+    "identityVerification": {
+      "status": "verified-merged-duplicate",
+      "sourceUrl": "https://lattafa.com/product/peace-love/",
+      "verifiedAt": "2026-11-30"
+    }
   },
   {
     "id": "lattafa-khamrah-mira",

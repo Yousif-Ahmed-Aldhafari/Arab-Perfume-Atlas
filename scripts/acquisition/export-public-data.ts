@@ -5,6 +5,9 @@ async function main() {
   const fragrances = JSON.parse(
     await readFile("data/fragrances/fragrances.json", "utf8"),
   ) as Record<string, unknown>[];
+  const redirects = JSON.parse(
+    await readFile("data/fragrances/id-redirects.json", "utf8"),
+  ) as Record<string, string>;
   const inScope = fragrances.filter(
     (f) => (f.productCategory ?? "fragrance") === "fragrance",
   );
@@ -73,6 +76,11 @@ async function main() {
   await writeFile(
     "public/data/atlas-brands.json",
     JSON.stringify(compactBrands),
+    "utf8",
+  );
+  await writeFile(
+    "public/data/atlas-redirects.json",
+    JSON.stringify(redirects),
     "utf8",
   );
 
