@@ -581,6 +581,46 @@
       "officialEvidenceUrl": "https://lattafa.com/product/rouat-al-musk-hair-mist/",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Rouat Al Musk Eau de Parfum.",
       "rationale": "Official Lattafa identifies this as a 50 ml hair mist in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ana-abiyedh-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/ana-abiyedh-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ana Abiyedh - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/ana-abiyedh-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ana Abiyedh Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 200 ml deodorant in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ana-abiyedh-hair-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/ana-abiyedh-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ana Abiyedh Hair Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/ana-abiyedh-hair-mist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ana Abiyedh Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 50 ml hair mist in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-asad-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/asad-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Asad - Air Freshener",
+      "officialEvidenceUrl": "https://lattafa.com/product/asad-air-freshener/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Asad perfume.",
+      "rationale": "Official Lattafa identifies this as a 300 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-atheeri-air-freshener-200ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/atheeri-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Atheeri - Air Freshener 200ML",
+      "officialEvidenceUrl": "https://lattafa.com/product/atheeri-air-freshener-200ml/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Atheeri perfume.",
+      "rationale": "Official Lattafa identifies this as a 200 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
     }
   ]
 }
