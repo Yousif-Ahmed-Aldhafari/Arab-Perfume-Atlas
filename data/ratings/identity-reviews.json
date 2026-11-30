@@ -101,6 +101,26 @@
       "officialEvidenceUrl": "https://en-ae.ajmal.com/purely-orient-saffron-unisex",
       "secondaryEvidence": "Cached Parfumo page identifies Saffron, not Purely Orient Saffron.",
       "rationale": "Official Ajmal identifies Purely Orient Saffron as a distinct 75 ml EDP in the Purely Orient line; the attached Parfumo identity is the separately named Saffron."
+    },
+    {
+      "fragranceId": "ajmal-blu-femme-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blu Femme",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blu-femme-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the masculine Blu Eau de Parfum, not Blu Femme.",
+      "rationale": "Official Ajmal identifies Blu Femme as a distinct 50 ml women's EDP with its own floral, woody, and musky composition."
+    },
+    {
+      "fragranceId": "ajmal-oudh-blue",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Oudh Blue",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/oudh-blue",
+      "secondaryEvidence": "Cached Parfumo page identifies Blu Eau de Parfum, not Oudh Blue.",
+      "rationale": "Official Ajmal identifies Oudh Blue as a distinct concentrated perfume oil offered in 12, 24, and 60 gram formats with oud, leather, and amyris."
     }
   ]
 }
