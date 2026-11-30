@@ -501,6 +501,46 @@
       "officialEvidenceUrl": "https://en-ae.ajmal.com/blu-duo-pack",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Blu Eau de Parfum.",
       "rationale": "Official Ajmal classifies Blu Duo Pack as a male Gift Set with bundled items; it is not the standalone Blu fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-miniature-gift-set-i",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-for-men",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Mini Gift Set - I",
+      "officialEvidenceUrl": "https://ksa.swissarabian.com/products/shaghaf-miniature-gift-set-i",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Shaghaf for Men perfume.",
+      "rationale": "Official Swiss Arabian states that this set contains four distinct 25 ml miniatures—Shaghaf Oud Ahmar, Oud Azraq, Oud Elixir, and Amber Infusion; it is not the standalone Shaghaf for Men identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-ahmar-edp-body-lotion-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Ahmar EDP + Body Lotion Gift Set",
+      "officialEvidenceUrl": "https://ksa.swissarabian.com/products/shaghaf-oud-ahmar-edp-body-lotion-gift",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Shaghaf Oud Eau de Parfum, not Shaghaf Oud Ahmar.",
+      "rationale": "Official Swiss Arabian identifies this as a Shaghaf Oud Ahmar perfume-and-body-lotion duo; it is a bundled set and a different flanker from the attached rating identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-tonka-edp-body-lotion-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Tonka EDP + Body Lotion Gift Set",
+      "officialEvidenceUrl": "https://ksa.swissarabian.com/products/shaghaf-oud-tonka-edp-body-lotion-gift",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Shaghaf Oud Eau de Parfum, not Shaghaf Oud Tonka.",
+      "rationale": "Official Swiss Arabian identifies this as a Shaghaf Oud Tonka perfume-and-body-lotion duo; it is a bundled set and a different flanker from the attached rating identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-rose-01-edp-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/rose-01-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Rose 01 EDP + Body Lotion",
+      "officialEvidenceUrl": "https://swissarabian.com/collections/giftsets-gifts",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Rose 01 Eau de Parfum.",
+      "rationale": "Official Swiss Arabian lists Rose 01 EDP + Body Lotion in its gift-set collection as a bundled retail product; it is not the standalone Rose 01 identity represented by the rating."
     }
   ]
 }
