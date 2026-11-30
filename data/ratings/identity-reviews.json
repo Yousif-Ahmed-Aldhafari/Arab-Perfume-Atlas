@@ -481,6 +481,26 @@
       "officialEvidenceUrl": "https://amouage.com/en-africa/products/reflection-man-body-lotion",
       "secondaryEvidence": "Cached Parfumo page identifies the standalone Reflection Man perfume.",
       "rationale": "Official Amouage identifies this as a 360 ml moisturising body lotion; it is not the standalone Reflection Man fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-decision-bath-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/decision",
+      "decision": "rejected-match",
+      "canonicalProductName": "Decision Bath & Shower Gel",
+      "officialEvidenceUrl": "https://amouage.com/collections/decision-collection",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Decision Eau de Parfum.",
+      "rationale": "Official Amouage lists Decision Bath & Shower Gel in the Decision body collection separately from Decision Eau de Parfum; it is a cleansing body product, not the rated perfume."
+    },
+    {
+      "fragranceId": "ajmal-blu-duo-pack",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blu Duo Pack",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blu-duo-pack",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Blu Eau de Parfum.",
+      "rationale": "Official Ajmal classifies Blu Duo Pack as a male Gift Set with bundled items; it is not the standalone Blu fragrance identity represented by the rating."
     }
   ]
 }
