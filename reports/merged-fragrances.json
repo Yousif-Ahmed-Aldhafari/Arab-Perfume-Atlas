@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:26:48.148Z",
+  "generatedAt": "2026-11-30T15:30:59.688Z",
   "merges": [
     {
       "canonicalId": "lattafa-badee-al-oud-oud-for-glory",
@@ -4707,6 +4707,14 @@
       "verificationStatus": "verified-source",
       "rejectedReason": "Conflicting duplicate-source snapshot during verified identity merge",
       "canonicalId": "lattafa-anniversary-edition-yara-and-yara-candy"
+    },
+    {
+      "fragranceId": "lattafa-lattafa",
+      "sourcePlatform": "Parfumo",
+      "sourceFragranceId": "396172",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/fakhar-lattafa-men",
+      "canonicalId": "lattafa-fakhar-black",
+      "rejectedReason": "Taxonomy-page record carried a conflicting duplicate-source rating for Fakhar Lattafa Men; canonical snapshot already exists"
     }
   ],
   "exclusions": [
@@ -4721,6 +4729,78 @@
       "reason": "Product-tag index ingested as a fragrance rather than a real-world product",
       "evidence": "https://www.alrehab.com/product-tag/unisex-perfume/",
       "verifiedAt": "2026-11-30"
+    },
+    {
+      "id": "lattafa-shop",
+      "brandId": "lattafa",
+      "title": "Shop",
+      "evidence": "https://lattafa.com/shop/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "lattafa-test",
+      "brandId": "lattafa",
+      "title": "Test",
+      "evidence": "https://lattafa.com/product/test/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "lattafa-newtest",
+      "brandId": "lattafa",
+      "title": "Newtest",
+      "evidence": "https://lattafa.com/product/newtest/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "lattafa-lattafa",
+      "brandId": "lattafa",
+      "title": "Lattafa",
+      "evidence": "https://lattafa.com/product-category/lattafa/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "lattafa-pride-lattafa-pride",
+      "brandId": "lattafa-pride",
+      "title": "Lattafa Pride",
+      "evidence": "https://lattafa.com/ar/product-category/lattafa-pride/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "niche-emarati-niche-emarati",
+      "brandId": "niche-emarati",
+      "title": "Niche Emarati",
+      "evidence": "https://lattafa.com/product-category/niche-emarati/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "lattafa-perfumes",
+      "brandId": "lattafa",
+      "title": "Perfumes",
+      "evidence": "https://lattafa.com/product-category/perfumes/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "nusuk-shop",
+      "brandId": "nusuk",
+      "title": "Shop",
+      "evidence": "https://nusukperfumes.com/shop/",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
+    },
+    {
+      "id": "sapil-test",
+      "brandId": "sapil",
+      "title": "Test",
+      "evidence": "https://sapil.com/products/test",
+      "verifiedAt": "2026-11-30",
+      "reason": "Store, taxonomy, or test index URL acquired as a product; no real-world fragrance identity"
     }
   ]
 }

@@ -243963,49 +243963,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-shop",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Shop",
-    "nameAr": "شوب",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://lattafa.com/shop/",
-    "sources": [
-      "https://lattafa.com/shop/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-24-carat-white-gold",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -271879,116 +271836,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-test",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Test",
-    "nameAr": "تيست",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 10000,
-        "min": 10000,
-        "max": 10000,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/test/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://lattafa.com/product/test/",
-    "sources": [
-      "https://lattafa.com/product/test/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-newtest",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Newtest",
-    "nameAr": "نيوتيست",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 10000,
-        "min": 10000,
-        "max": 10000,
-        "currency": "AED",
-        "region": "UAE",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://lattafa.com/product/newtest/",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://lattafa.com/product/newtest/",
-    "sources": [
-      "https://lattafa.com/product/newtest/",
-      "https://lattafa.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-badee-al-oud-collection-25ml-set",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -277607,49 +277454,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "lattafa-lattafa",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Lattafa",
-    "nameAr": "لاتتافا",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": "https://media.parfumo.com/perfume_social/94/94d61d_sana-risala_1200.jpg?format=jpg&quality=90",
-      "licenseStatus": "parfumo-og-image",
-      "verified": true
-    },
-    "officialUrl": "https://lattafa.com/product-category/lattafa/",
-    "sources": [
-      "https://lattafa.com/product-category/lattafa/",
-      "https://lattafa.com/product_cat-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "lattafa-lattafa-all-over-spray",
     "brand": "Lattafa",
     "brandId": "lattafa",
@@ -277810,49 +277614,6 @@
     "officialUrl": "https://lattafa.com/ar/product-category/lattafa-perfumes/",
     "sources": [
       "https://lattafa.com/ar/product-category/lattafa-perfumes/",
-      "https://lattafa.com/product_cat-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "verified-arabic",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-pride-lattafa-pride",
-    "brand": "Lattafa Pride",
-    "brandId": "lattafa-pride",
-    "countryCode": "AE",
-    "nameEn": "Lattafa Pride",
-    "nameAr": "لاتتافا بريدي",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://lattafa.com/ar/product-category/lattafa-pride/",
-    "sources": [
-      "https://lattafa.com/ar/product-category/lattafa-pride/",
       "https://lattafa.com/product_cat-sitemap.xml"
     ],
     "similar": [],
@@ -278037,49 +277798,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "niche-emarati-niche-emarati",
-    "brand": "Niche Emarati",
-    "brandId": "niche-emarati",
-    "countryCode": "AE",
-    "nameEn": "Niche Emarati",
-    "nameAr": "نيتشي يماراتي",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://lattafa.com/product-category/niche-emarati/",
-    "sources": [
-      "https://lattafa.com/product-category/niche-emarati/",
-      "https://lattafa.com/product_cat-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "niche-emarati-niche-emarati-perfumes",
     "brand": "Niche Emarati",
     "brandId": "niche-emarati",
@@ -278154,49 +277872,6 @@
     "officialUrl": "https://lattafa.com/product-category/perfume-mist/",
     "sources": [
       "https://lattafa.com/product-category/perfume-mist/",
-      "https://lattafa.com/product_cat-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "lattafa-perfumes",
-    "brand": "Lattafa",
-    "brandId": "lattafa",
-    "countryCode": "AE",
-    "nameEn": "Perfumes",
-    "nameAr": "بيرفوميس",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://lattafa.com/product-category/perfumes/",
-    "sources": [
-      "https://lattafa.com/product-category/perfumes/",
       "https://lattafa.com/product_cat-sitemap.xml"
     ],
     "similar": [],
@@ -522698,49 +522373,6 @@
     "productCategory": "fragrance"
   },
   {
-    "id": "nusuk-shop",
-    "brand": "Nusuk",
-    "brandId": "nusuk",
-    "countryCode": "AE",
-    "nameEn": "Shop",
-    "nameAr": "شوب",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://nusukperfumes.com/shop/",
-    "sources": [
-      "https://nusukperfumes.com/shop/",
-      "https://nusukperfumes.com/product-sitemap.xml"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
     "id": "nusuk-taraf-al-oud",
     "brand": "Nusuk",
     "brandId": "nusuk",
@@ -609471,7 +609103,7 @@
     "brand": "Yas Perfumes",
     "brandId": "yas-perfumes",
     "countryCode": "AE",
-    "nameEn": "COLLECTION",
+    "nameEn": "MUKH Collection",
     "nameAr": "مجموعة",
     "gender": "Unknown",
     "releaseYear": null,
@@ -609527,7 +609159,18 @@
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
     "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
+    "productCategory": "fragrance",
+    "nameAliases": [
+      "COLLECTION",
+      "MUKH Collection"
+    ],
+    "officialNameEn": "MUKH Collection",
+    "identityResolution": {
+      "status": "verified-corrected-identity",
+      "evidence": "https://yasperfumes.com/products/mukh-collection",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official description names the product MUKH-collection; generic heading COLLECTION is not a sufficient canonical identity"
+    }
   },
   {
     "id": "yas-perfumes-mukh-misk-al-ward",
@@ -621818,61 +621461,6 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "classificationOrigin": "derived-from-accords",
-    "nameArOrigin": "transliterated-from-en",
-    "productCategory": "fragrance"
-  },
-  {
-    "id": "sapil-test",
-    "brand": "Sapil",
-    "brandId": "sapil",
-    "countryCode": "AE",
-    "nameEn": "Test",
-    "nameAr": "تيست",
-    "gender": "Unknown",
-    "releaseYear": null,
-    "concentration": null,
-    "bottleSizesMl": [],
-    "descriptionEn": null,
-    "descriptionAr": null,
-    "notes": {
-      "top": [],
-      "middle": [],
-      "base": []
-    },
-    "mainAccords": [],
-    "family": null,
-    "seasons": [],
-    "occasions": [],
-    "prices": [
-      {
-        "amount": 1,
-        "min": 1,
-        "max": 1,
-        "currency": "USD",
-        "region": "Global",
-        "sizeMl": null,
-        "type": "verified-retailer",
-        "sourceUrl": "https://sapil.com/products/test",
-        "verifiedAt": "2026-11-29"
-      }
-    ],
-    "image": {
-      "localPath": null,
-      "sourceUrl": null,
-      "licenseStatus": "unavailable",
-      "verified": false
-    },
-    "officialUrl": "https://sapil.com/products/test",
-    "sources": [
-      "https://sapil.com/products/test",
-      "https://sapil.com/sitemap_products_1.xml?from=6897573265502&to=7706298253406"
-    ],
-    "similar": [],
-    "alternatives": [],
-    "verificationStatus": "official-sitemap-verified",
-    "dataTier": "sitemap-acquired",
-    "alternativeResearchStatus": "pending-research",
-    "notesMode": "none",
     "nameArOrigin": "transliterated-from-en",
     "productCategory": "fragrance"
   },
@@ -651207,8 +650795,8 @@
     "brand": "Junaid Perfumes",
     "brandId": "junaid-perfumes",
     "countryCode": "BH",
-    "nameEn": "Collection",
-    "nameAr": "المجموعة",
+    "nameEn": "Junaid Perfume Collection",
+    "nameAr": "مجموعة عطور جنيد",
     "gender": "Unisex",
     "releaseYear": null,
     "concentration": null,
@@ -651268,18 +650856,26 @@
     "alternativeResearchStatus": "pending-research",
     "notesMode": "none",
     "nameArOrigin": "official-arabic",
-    "productCategory": "fragrance",
-    "officialNameEn": "Collection",
-    "officialNameAr": "المجموعة",
+    "productCategory": "gift-set",
+    "officialNameEn": "Junaid Perfume Collection",
+    "officialNameAr": "مجموعة عطور جنيد",
     "originalRetailerTitle": "Collection For Him And Her Western Arabic Perfume 30 Ml",
     "nameAliases": [
       "Collection For Him And Her Western Arabic Perfume 30 Ml",
-      "المجموعة - له ولها - عطر عربي غربي - 30 مل"
+      "المجموعة - له ولها - عطر عربي غربي - 30 مل",
+      "Collection",
+      "Junaid Perfume Collection"
     ],
     "identityVerification": {
       "status": "verified-merged-bilingual-duplicate",
       "sourceUrl": "https://www.junaidperfumes.com/products/collection-for-him-and-her-western-arabic-perfume-30-ml",
       "verifiedAt": "2026-11-30"
+    },
+    "identityResolution": {
+      "status": "verified-corrected-identity",
+      "evidence": "https://www.junaidperfumes.com/products/collection-for-him-and-her-western-arabic-perfume-30-ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Official description identifies a four-fragrance Junaid collection rather than an unnamed perfume"
     }
   },
   {
