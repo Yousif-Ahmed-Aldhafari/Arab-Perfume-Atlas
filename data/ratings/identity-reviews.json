@@ -1041,6 +1041,66 @@
       "officialEvidenceUrl": "https://lattafa.com/product/yara-perfume-mist/",
       "secondaryEvidence": "Lattafa's official page specifies a 250 ml Yara Perfume Mist; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
       "rationale": "This is a perfume mist, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "al-wataniah-perfumed-body-mist-250ml-attar-al-wesal",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Wataniah/attar-al-wesal",
+      "decision": "rejected-match",
+      "canonicalProductName": "Perfumed Body Mist 250ml - Attar Al Wesal",
+      "officialEvidenceUrl": "https://www.alwataniah.com/products/perfumed-body-mist-250ml-attar-al-wesal",
+      "secondaryEvidence": "Al Wataniah's official page identifies this product as a 250 ml perfumed body mist; the cached Parfumo page identifies the standalone Attar Al Wesal fragrance.",
+      "rationale": "This is a body mist product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "al-wataniah-perfumed-body-mist-250ml-sabah-al-ward",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Wataniah/sabah-al-ward",
+      "decision": "rejected-match",
+      "canonicalProductName": "Perfumed Body Mist 250ml - Sabah Al Ward",
+      "officialEvidenceUrl": "https://www.alwataniah.com/collections/body-mist",
+      "secondaryEvidence": "Al Wataniah's official Body Mist collection lists this as a 250 ml perfumed body mist; the cached Parfumo page identifies the standalone Sabah Al Ward fragrance.",
+      "rationale": "This is a body mist product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-armaf-club-de-nuit-bling-travel-buddy-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-bling",
+      "decision": "rejected-match",
+      "canonicalProductName": "Armaf Club De Nuit Bling Travel Buddy Set",
+      "officialEvidenceUrl": "https://armaf.com/products/armaf-club-de-nuit-bling-travel-buddy-set",
+      "secondaryEvidence": "Armaf's official page classifies this as a Gift Set containing a 12 ml EDP spray, 12 ml oil roll-on, case, and pouch; the cached Parfumo page identifies the standalone Club de Nuit Bling fragrance.",
+      "rationale": "This is a multi-item travel gift set, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-odyssey-wheel-mandarin-sky-mandarin-elixir-mandarin-vintage-30ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/elixir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Wheel Mandarin Sky + Mandarin Elixir + Mandarin Vintage 30ml",
+      "officialEvidenceUrl": "https://armaf.com/collections/armaf-collection-for-travel-gifts",
+      "secondaryEvidence": "Armaf's official Travel Gifts collection lists this as a wheel containing three named Odyssey variants; the cached Parfumo page identifies only the separate Elixir fragrance.",
+      "rationale": "This is a multi-fragrance travel assortment, not the standalone Elixir identity represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-ajmal-musk-silk-oil-vision-premium-scent-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Vision",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ajmal Musk Silk Oil & Vision Premium Scent Set",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/ajmal-musk-silk-oil-vision-premium-scent-set",
+      "secondaryEvidence": "Ajmal's official page identifies this as a bundle pairing Musk Silk Oil and Vision and labels its contents as Bundle Items; the cached Parfumo page identifies only the standalone Vision fragrance.",
+      "rationale": "This is a two-fragrance bundle, not the standalone Vision identity represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-blanche-collection-and-song-of-oud-fragrance-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/song-of-oud",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blanche Collection And Song Of Oud Fragrance Set",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blanche-collection-and-song-of-oud-fragrance-set",
+      "secondaryEvidence": "Ajmal's official page identifies this as a bundle of Blanche Collection and Song of Oud; corroborating catalog evidence specifies one 100 ml and one 75 ml fragrance.",
+      "rationale": "This is a two-fragrance bundle, not the standalone Song of Oud identity represented by the rating."
     }
   ]
 }
