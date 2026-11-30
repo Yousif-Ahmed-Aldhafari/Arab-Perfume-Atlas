@@ -1,5 +1,6 @@
 import { readdir, readFile, writeFile } from "node:fs/promises";
 import { parseParfumoPage } from "./acquire-parfumo";
+import type { RatingIdentityQuarantine } from "./identity-policy";
 
 type Target = { id: string; brand: string; nameEn: string; kind: "arabian" | "reference" };
 type Method = "exact" | "exact-brand-stripped" | "index-contains-query" | "query-contains-index";
@@ -27,7 +28,7 @@ async function main() {
   const [fragrances, references, snapshots, acquisitionSource, files] = await Promise.all([
     readFile("data/fragrances/fragrances.json", "utf8").then((x) => JSON.parse(x) as Array<{ id: string; brand: string; nameEn: string }>),
     readFile("data/reference-fragrances/references.json", "utf8").then((x) => JSON.parse(x) as Array<{ id: string; nameEn: string }>),
-    readFile("data/ratings/snapshots.json", "utf8").then((x) => JSON.parse(x) as Array<{ fragranceId: string; sourceUrl?: string }>),
+    readFile("data/ratings/snapshots.json", "utf8").then((x) => JSON.parse(x) as Array<{ fragranceId: string; sourcePlatform: string; sourceUrl: string; sourceFragranceId: string | null }>),
     readFile("scripts/ratings/acquire-parfumo.ts", "utf8"),
     readdir(CACHE),
   ]);
@@ -90,12 +91,42 @@ async function main() {
   }
 
   const matchById = new Map(matches.map((x) => [x.id, x]));
-  const fuzzySnapshots = snapshots.map((snapshot) => ({ snapshot, match: matchById.get(snapshot.fragranceId) })).filter((x) => x.match && !x.match.method.startsWith("exact"));
-  const lowTokenOverlap = fuzzySnapshots.map(({ snapshot, match }) => {
-    const targetTokens = new Set(norm(match!.nameEn).split(" ").filter(Boolean));
-    const urlTokens = new Set(norm(match!.url.split("/").pop() || "").split(" ").filter(Boolean));
+  const fuzzySnapshotCandidates = snapshots.map((snapshot) => ({ snapshot, match: matchById.get(snapshot.fragranceId) })).filter((x) => x.match && !x.match.method.startsWith("exact"));
+  const normalizeUrl = (value: string) => value.trim().replace(/\/+$/, "");
+  const fuzzySnapshots = fuzzySnapshotCandidates.filter(({ snapshot, match }) => normalizeUrl(snapshot.sourceUrl) === normalizeUrl(match!.url));
+  const reconstructionConflicts = fuzzySnapshotCandidates.filter(({ snapshot, match }) => normalizeUrl(snapshot.sourceUrl) !== normalizeUrl(match!.url)).map(({ snapshot, match }) => ({
+    fragranceId: snapshot.fragranceId,
+    storedSourceUrl: snapshot.sourceUrl,
+    reconstructedSourceUrl: match!.url,
+    reconstructedMethod: match!.method,
+  }));
+  const auditTime = new Date().toISOString();
+  const tokenOverlapFor = (match: Match) => {
+    const targetTokens = new Set(norm(match.nameEn).split(" ").filter(Boolean));
+    const urlTokens = new Set(norm(match.url.split("/").pop() || "").split(" ").filter(Boolean));
     const intersection = [...targetTokens].filter((x) => urlTokens.has(x)).length;
-    return { fragranceId: snapshot.fragranceId, nameEn: match!.nameEn, url: match!.url, method: match!.method, tokenOverlap: targetTokens.size ? Number((intersection / targetTokens.size).toFixed(3)) : 0 };
+    return targetTokens.size ? Number((intersection / targetTokens.size).toFixed(3)) : 0;
+  };
+  const identityQuarantine: RatingIdentityQuarantine = {
+    schemaVersion: "atlas-rating-identity-quarantine-v1",
+    matcherVersion: "parfumo-normalized-name-v1",
+    generatedAt: auditTime,
+    entries: fuzzySnapshots.map(({ snapshot, match }) => ({
+      fragranceId: snapshot.fragranceId,
+      sourcePlatform: snapshot.sourcePlatform,
+      sourceUrl: snapshot.sourceUrl,
+      sourceFragranceId: snapshot.sourceFragranceId,
+      matchMethod: match!.method,
+      targetName: match!.nameEn,
+      targetBrand: match!.brand,
+      tokenOverlap: tokenOverlapFor(match!),
+      reason: "Substring-derived candidate requires individual fragrance identity verification.",
+      status: "pending-identity-review" as const,
+      auditedAt: auditTime,
+    })).sort((a, b) => a.fragranceId.localeCompare(b.fragranceId) || a.sourceUrl.localeCompare(b.sourceUrl)),
+  };
+  const lowTokenOverlap = fuzzySnapshots.map(({ snapshot, match }) => {
+    return { fragranceId: snapshot.fragranceId, nameEn: match!.nameEn, url: match!.url, method: match!.method, tokenOverlap: tokenOverlapFor(match!) };
   }).filter((x) => x.tokenOverlap < 0.5).sort((a, b) => a.tokenOverlap - b.tokenOverlap);
 
   const cacheNameGroups = new Map<string, string[]>();
@@ -114,7 +145,8 @@ async function main() {
     targets: { total: targets.length, arabian: fragrances.length, references: references.length },
     matching: { matched: matches.length, unmatched: unmatched.length, methodCounts, uncachedMatched: uncachedMatches.length },
     cache: { perfumePages: perfumeFiles.length, challengePages, ratedPages, validPagesWithoutRatingMetadata: unratedPages, filenameCollisions: collisions },
-    snapshots: { total: snapshots.length, fuzzyDerivedRequiringIdentityReview: fuzzySnapshots.length, lowTokenOverlapRequiringPriorityReview: lowTokenOverlap.length },
+    snapshots: { total: snapshots.length, fuzzyDerivedRequiringIdentityReview: fuzzySnapshots.length, lowTokenOverlapRequiringPriorityReview: lowTokenOverlap.length, reconstructionConflicts: reconstructionConflicts.length },
+    reconstructionConflicts,
     missingBrandMappings, riskySnapshotCandidates: lowTokenOverlap,
     conclusions: [
       "Historical indexed/matched/snapshot populations cannot be reconstructed without persisted per-run manifests.",
@@ -129,6 +161,7 @@ async function main() {
       "Quarantine fuzzy-derived snapshots before using them for rankings or fame.",
     ],
   };
+  await writeFile("data/ratings/identity-quarantine.json", JSON.stringify(identityQuarantine, null, 2));
   await writeFile("reports/parfumo-acquisition-gap-audit.json", JSON.stringify(report, null, 2));
   console.log(JSON.stringify({ indexed: report.indexed, matching: report.matching, cache: { ...report.cache, filenameCollisions: collisions.length }, snapshots: report.snapshots, unmappedBrands: missingBrandMappings.length }, null, 2));
 }

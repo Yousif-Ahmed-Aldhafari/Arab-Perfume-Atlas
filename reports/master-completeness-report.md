@@ -17,7 +17,9 @@
 | English descriptions | 11,223 | Non-empty canonical field |
 | Records with prices | 10,884 | 10,805 have at least one price source URL |
 | Verified gender classification | 6,906 | Excludes `Unknown` |
-| Parfumo snapshots | 453 | 414 Arabian and 39 reference IDs; fuzzy-derived items require identity review |
+| Raw Parfumo snapshots | 453 | Preserved as acquisition evidence; not all are identity-eligible |
+| Identity-eligible rating intelligence | 193 | 159 Arabian and 34 reference IDs after source-specific quarantine |
+| Identity-quarantined snapshots | 260 | Retained raw, excluded from ratings, fame, rankings, and public output pending individual review |
 | Canonical alternative classifications completed | 110 | All other records remain pending unless individually evidenced |
 
 ## Identity and scope audit
@@ -61,7 +63,7 @@ The earlier 3,468 / 2,651 / 349 narrative is not a reproducible current populati
 | Brands without a configured mapping | 43 |
 | Truncated cache filename collisions | 6, affecting multiple target IDs |
 
-Only 530 matches are exact or exact after removing a brand prefix. The remaining 1,812 matches use substring rules and are not sufficient proof of identity. The audit flags 260 current snapshots associated with fuzzy match paths; 119 have token overlap below 0.5 and require priority review. These snapshots must not be silently deleted or trusted: each needs identity evidence.
+Only 530 target matches are exact or exact after removing a brand prefix. The remaining 1,812 target matches use substring rules and are not sufficient proof of identity. Among the 453 stored rating snapshots, 193 have exact-method identity matches and 260 are associated with fuzzy match paths; 119 of the fuzzy group have token overlap below 0.5 and require priority review. All 260 remain in the immutable raw snapshot collection but are now source-specifically quarantined from rating intelligence, fame, rankings, and public output until individually verified.
 
 The replacement auditor is read-only. It no longer mutates `data/ratings/snapshots.json` while claiming to audit it.
 
@@ -73,7 +75,7 @@ All returned valid PNG assets from official storefront HTML. They remain `authen
 
 ## Active blockers and next controls
 
-1. Quarantine and individually verify fuzzy-derived rating matches before they influence rankings or fame.
+1. Individually verify the 260 quarantined fuzzy-derived rating matches and remove entries from quarantine only when fragrance identity evidence is recorded.
 2. Replace substring acceptance with brand-aware, category-compatible scored candidates.
 3. Persist a collision-safe per-run Parfumo manifest containing target ID, URL, match method, score, page title, outcome, and timestamp.
 4. Reconcile the 431 product-scope conflicts before further catalog growth.
@@ -85,7 +87,8 @@ All returned valid PNG assets from official storefront HTML. They remain `authen
 
 - Identity report generator: passed ESLint and produced parseable JSON/CSV artifacts.
 - Parfumo audit: passed ESLint and reproduced the counts above from current cache and canonical data.
-- Unit tests: 10 passed.
+- Unit tests: 12 passed, including source-specific identity quarantine behavior.
+- Ratings validator: 453 raw snapshots, 260 quarantine entries, and 193 intelligence items checked with zero errors.
 - Database validator: 176 brands, 12,994 fragrances, 81 references, 110 relationships, zero reported structural errors.
 
 The final acceptance gate is **not met**. Research reports are checkpoints, not substitutes for completing the underlying investigations.
