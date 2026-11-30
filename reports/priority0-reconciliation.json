@@ -1,0 +1,140 @@
+{
+  "auditedAt": "2026-11-30T01:42:40.006Z",
+  "startingCount": 13849,
+  "endingUniqueCount": 12994,
+  "removedPromoDummy": 9,
+  "mergedSizeAndRetailerDuplicates": 846,
+  "categoryCounts": {
+    "fragrance": 11283,
+    "gift-set": 1084,
+    "sample-tester": 127,
+    "home-fragrance": 500
+  },
+  "mergedSamples": [
+    {
+      "keptId": "zakat-copy-of-michael-kors-type",
+      "mergedId": "zakat-michael-kors-type",
+      "name": "Michael Kors Women Inspired Oil"
+    },
+    {
+      "keptId": "zakat-reaction-type-men-copy",
+      "mergedId": "zakat-reaction-type-men",
+      "name": "Reaction Inspired Oil for Men"
+    },
+    {
+      "keptId": "zakat-fendi-fan-di-type-m-copy",
+      "mergedId": "zakat-fendi-fan-di-type-m",
+      "name": "Fendi Fan Di Inspired Oil for Men"
+    },
+    {
+      "keptId": "zakat-miracle-type-m-copy-1",
+      "mergedId": "zakat-miracle-type-m-copy",
+      "name": "Miracle Inspired Oil for Women"
+    },
+    {
+      "keptId": "zakat-hanae-mori-hanae-type-copy-1",
+      "mergedId": "zakat-hanae-mori-hanae-type-copy",
+      "name": "Hanae Mori Inspired Oil for Women"
+    },
+    {
+      "keptId": "zakat-fire-ice-type-m-copy",
+      "mergedId": "zakat-fire-ice-type-m",
+      "name": "Fire & Ice Inspired Oil for Men"
+    },
+    {
+      "keptId": "zakat-born-in-roma-type-1",
+      "mergedId": "zakat-born-in-roma-type",
+      "name": "Born in Roma Inspired Luxury Oil for Men"
+    },
+    {
+      "keptId": "zakat-happy-type-1",
+      "mergedId": "zakat-happy-type",
+      "name": "Happy Inspired Oil for Women"
+    },
+    {
+      "keptId": "zakat-romance-inspired-luxury-oil-for-men",
+      "mergedId": "zakat-romance-type",
+      "name": "Romance Inspired Luxury Oil for Women"
+    },
+    {
+      "keptId": "zakat-copy-of-perry-ellis-360-type",
+      "mergedId": "zakat-perry-ellis-360-type",
+      "name": "Perry Ellis 360 Inspired Oil for Men"
+    },
+    {
+      "keptId": "zakat-copy-of-paris-hilton-type",
+      "mergedId": "zakat-paris-hilton-type",
+      "name": "Paris Hilton Inspired Oil"
+    },
+    {
+      "keptId": "zakat-copy-of-issey-miyake-type",
+      "mergedId": "zakat-issey-miyake-type",
+      "name": "Issey Miyake Inspired Oil for Men"
+    },
+    {
+      "keptId": "zakat-light-blue-type",
+      "mergedId": "zakat-light-blue",
+      "name": "Light Blue Inspired Oil for Men"
+    },
+    {
+      "keptId": "lattafa-fakhar-lattafa-men-air-freshener",
+      "mergedId": "lattafa-fakhar-lattafa-women-air-freshener",
+      "name": "Fakhar Lattafa Women Air Freshener"
+    },
+    {
+      "keptId": "afnan-supremacy-silver",
+      "mergedId": "afnan-supremacy-silver-150ml",
+      "name": "SUPREMACY SILVER - 150 ML"
+    },
+    {
+      "keptId": "armaf-odyssey-mega-man",
+      "mergedId": "armaf-odyssey-mega-3-4-oz",
+      "name": "ODYSSEY MEGA 3.4 OZ"
+    },
+    {
+      "keptId": "armaf-club-de-nuit-milestone",
+      "mergedId": "armaf-club-de-nuit-milestone-6-7-oz",
+      "name": "CLUB DE NUIT MILESTONE 6.8 OZ"
+    },
+    {
+      "keptId": "armaf-club-de-nuit-milestone",
+      "mergedId": "armaf-club-de-nuit-milestone-3-6-oz",
+      "name": "CLUB DE NUIT MILESTONE 3.6 OZ"
+    },
+    {
+      "keptId": "armaf-club-de-nuit-sillage",
+      "mergedId": "armaf-club-de-nuit-sillage-8-4-oz",
+      "name": "CLUB DE NUIT SILLAGE 8.4 OZ"
+    },
+    {
+      "keptId": "armaf-club-de-nuit-intense-man-body-spray",
+      "mergedId": "armaf-club-de-nuit-intense-man-perfume-body-spray",
+      "name": "CLUB DE NUIT INTENSE MAN PERFUME BODY SPRAY"
+    },
+    {
+      "keptId": "hamidi-bakhoor-oud-50g",
+      "mergedId": "hamidi-bakhoor-oud-70g",
+      "name": "BAKHOOR OUD - 70G"
+    },
+    {
+      "keptId": "hamidi-fatima-bakhoor-55gm",
+      "mergedId": "hamidi-fatima-bakhoor-70-gm-hamidi-series",
+      "name": "FATIMA BAKHOOR - 70G"
+    },
+    {
+      "keptId": "ard-al-zaafaran-midnight-oud",
+      "mergedId": "ard-al-zaafaran-midnight-oud-100-ml",
+      "name": "MIDNIGHT OUD 100 ML"
+    },
+    {
+      "keptId": "emper-4in1-genius-gift-set-1",
+      "mergedId": "emper-4in1-genius-gift-set",
+      "name": "4in1 Genius Men's Gift Set"
+    },
+    {
+      "keptId": "emper-4in1-arabia-gift-set-1",
+      "mergedId": "emper-4in1-arabia-gift-set",
+      "name": "4in1 Arabia Men's Gift Set"
+    }
+  ]
+}
