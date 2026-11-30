@@ -781,6 +781,106 @@
       "officialEvidenceUrl": "https://www.anfasic.ae/products/body-spray-mr-shay-150ml",
       "secondaryEvidence": "Official Anfasic catalog lists Mr. Shay Body Spray at 150 ml and separately sells Mr. Shay Parfum at 75 ml; the cached Parfumo page identifies Mr. Shay as the standalone fragrance.",
       "rationale": "The official product is a 150 ml multi-use body spray, distinct from the standalone 75 ml parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-al-dirgham-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/al-dirgham",
+      "decision": "rejected-match",
+      "canonicalProductName": "Al Dirgham Air Freshener",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/air-freshener",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists Al Dirgham Air Freshener separately in its Air Freshener collection; the cached Parfumo page identifies the wearable Al Dirgham fragrance.",
+      "rationale": "This is a home-fragrance product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Dirham Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists this product as Dirham Deodorant; the cached Parfumo page identifies Dirham Eau de Parfum.",
+      "rationale": "This is a deodorant product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-gold-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Dirham Gold Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-gold-deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists this as the separate Dirham Gold Deodorant; the cached Parfumo page identifies the original Dirham Eau de Parfum.",
+      "rationale": "This is both a deodorant format and a different Dirham variant from the rated standalone fragrance."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Air Freshener",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/mousuf-air-freshener",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront classifies this product as an Air Freshener; the cached Parfumo page identifies Mousuf Eau de Parfum.",
+      "rationale": "This is a home-fragrance product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists Mousuf Deodorant in its deodorant collection; the cached Parfumo page identifies Mousuf Eau de Parfum.",
+      "rationale": "This is a deodorant product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-wardi-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Wardi Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/mousuf-wardi-deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront identifies this as Mousuf Wardi Deodorant; the cached Parfumo page identifies the original Mousuf Eau de Parfum.",
+      "rationale": "This is a deodorant in the Wardi variant, not the standalone original Mousuf fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-shams-al-emarat-khususi-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/shams-al-emarat-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shams Al Emarat Khususi Gift Set",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/shams-al-emarat-khususi-gift-set",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront classifies this product under Airfreshener, Deo & Gift Sets; retailer corroboration identifies a multi-piece set containing perfume, body mist, and air freshener.",
+      "rationale": "This is a multi-product gift set, not the standalone perfume identity represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-100ml-with-deo-50ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "decision": "rejected-match",
+      "canonicalProductName": "Turab Al Dhahab 100ml with Deo 50ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/turab-al-dhahab-100ml-with-deo-50ml",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront title explicitly identifies a 100 ml perfume bundled with a 50 ml deodorant; the cached Parfumo page identifies the standalone Turab Al Dhahab fragrance.",
+      "rationale": "This record represents a two-product bundle rather than the standalone fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "decision": "rejected-match",
+      "canonicalProductName": "Turab Al Dhahab Air Freshener",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/turab-al-dhahab-air-freshener",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront classifies this product as an Air Freshener; the cached Parfumo page identifies the standalone Turab Al Dhahab fragrance.",
+      "rationale": "This is a home-fragrance product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "decision": "rejected-match",
+      "canonicalProductName": "Turab Al Dhahab Gift Set",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/gift-sets",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists Turab Al Dhahab Gift Set in its dedicated Gift Sets collection; the cached Parfumo page identifies the standalone fragrance.",
+      "rationale": "This is a multi-product gift set, not the standalone perfume represented by the rating."
     }
   ]
 }
