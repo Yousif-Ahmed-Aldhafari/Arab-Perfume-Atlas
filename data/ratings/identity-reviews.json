@@ -741,6 +741,46 @@
       "officialEvidenceUrl": "https://armaf.com/products/odyssey-aoud-body-spray",
       "secondaryEvidence": "Cached Parfumo page identifies the separate Armaf Oud perfume.",
       "rationale": "Official Armaf classifies Odyssey Aoud Body Spray under Bath & Body with concentration Body Spray; it is neither a standalone perfume nor the Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-pour-femme-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Pour Femme Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-pour-femme-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Lotion; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-shadow-duo-pack",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Shadow",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shadow Duo Pack",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/sitemap_en_ae/product.xml",
+      "secondaryEvidence": "Ajmal's official product sitemap records Shadow Duo Pack as a separate gift-set product; the cached Parfumo page identifies the standalone Shadow fragrance.",
+      "rationale": "The canonical Ajmal record is an official-sitemap-verified gift set and explicitly named Duo Pack; it is not the standalone Shadow fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-vision-duo-pack",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Vision",
+      "decision": "rejected-match",
+      "canonicalProductName": "Vision Duo Pack",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/sitemap_en_ae/product.xml",
+      "secondaryEvidence": "Ajmal's official product sitemap records Vision Duo Pack as a separate gift-set product; the cached Parfumo page identifies the standalone Vision fragrance.",
+      "rationale": "The canonical Ajmal record is an official-sitemap-verified gift set and explicitly named Duo Pack; it is not the standalone Vision fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "anfasic-dokhoon-body-spray-mr-shay-150ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Anfasic_Dokhoon/mr-shay",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mr. Shay Body Spray",
+      "officialEvidenceUrl": "https://www.anfasic.ae/products/body-spray-mr-shay-150ml",
+      "secondaryEvidence": "Official Anfasic catalog lists Mr. Shay Body Spray at 150 ml and separately sells Mr. Shay Parfum at 75 ml; the cached Parfumo page identifies Mr. Shay as the standalone fragrance.",
+      "rationale": "The official product is a 150 ml multi-use body spray, distinct from the standalone 75 ml parfum represented by the rating."
     }
   ]
 }
