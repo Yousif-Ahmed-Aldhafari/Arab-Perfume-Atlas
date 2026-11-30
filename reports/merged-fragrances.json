@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:14:39.934Z",
+  "generatedAt": "2026-11-30T15:18:02.306Z",
   "merges": [
     {
       "canonicalId": "lattafa-badee-al-oud-oud-for-glory",
@@ -3422,6 +3422,699 @@
       "evidence": "https://www.junaidperfumes.com/products/classic-collection-for-him-her-perfume-oil-3-ml",
       "verifiedAt": "2026-11-30",
       "reason": "Same official Junaid product URL acquired once per storefront language"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-nile-whispers",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-nile-whispers"
+      ],
+      "previousName": "MINISTRY OF OUD – NILE WHISPERS",
+      "canonicalName": "Nile Whispers",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-nile-whispers",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-romance-reverie",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-romance-reverie"
+      ],
+      "previousName": "MINISTRY OF OUD – ROMANCE REVERIE",
+      "canonicalName": "Romance Reverie",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-romance-reverie",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-maestro-s-symphony",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-maestro-s-symphony"
+      ],
+      "previousName": "MINISTRY OF OUD – MAESTRO’S SYMPHONY",
+      "canonicalName": "Maestro’S Symphony",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-maestro-s-symphony",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-gladiators-oath",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-gladiators-oath"
+      ],
+      "previousName": "MINISTRY OF OUD – GLADIATORS OATH",
+      "canonicalName": "Gladiators Oath",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-gladiators-oath",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-oud-beyond-the-wall",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-oud-beyond-the-wall"
+      ],
+      "previousName": "MINISTRY OF OUD – OUD BEYOND THE WALL",
+      "canonicalName": "Oud Beyond The Wall",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-oud-beyond-the-wall",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-quatre-iv-expressions-north-stag",
+      "mergedIds": [
+        "paris-corner-quatre-iv-expressions-north-stag"
+      ],
+      "previousName": "QUATRE IV EXPRESSIONS , NORTH STAG",
+      "canonicalName": "Quatre IV Expressions",
+      "evidence": "https://www.pariscornerperfumes.com/products/quatre-iv-expressions-north-stag",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-trois-iii-expressions-north-stag",
+      "mergedIds": [
+        "paris-corner-trois-iii-expressions-north-stag"
+      ],
+      "previousName": "TROIS III EXPRESSIONS , NORTH STAG",
+      "canonicalName": "Trois III Expressions",
+      "evidence": "https://www.pariscornerperfumes.com/products/trois-iii-expressions-north-stag",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-deux-ii-expressions-north-stag-100ml",
+      "mergedIds": [
+        "paris-corner-deux-ii-expressions-north-stag-100ml"
+      ],
+      "previousName": "DEUX II EXPRESSIONS , NORTH STAG 100ML",
+      "canonicalName": "Deux II Expressions",
+      "evidence": "https://www.pariscornerperfumes.com/products/deux-ii-expressions-north-stag-100ml",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-un-i-expressions-north-stag",
+      "mergedIds": [
+        "paris-corner-un-i-expressions-north-stag"
+      ],
+      "previousName": "UN I EXPRESSIONS , NORTH STAG",
+      "canonicalName": "Un I Expressions",
+      "evidence": "https://www.pariscornerperfumes.com/products/un-i-expressions-north-stag",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-north-stag-hypnotic-oud-quinze-xv",
+      "mergedIds": [
+        "paris-corner-north-stag-hypnotic-oud-quinze-xv"
+      ],
+      "previousName": "NORTH STAG HYPNOTIC OUD QUINZE XV",
+      "canonicalName": "Hypnotic Oud Quinze XV",
+      "evidence": "https://www.pariscornerperfumes.com/products/north-stag-hypnotic-oud-quinze-xv",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-north-stag-phenomenal-quatorze-xiv",
+      "mergedIds": [
+        "paris-corner-north-stag-phenomenal-quatorze-xiv"
+      ],
+      "previousName": "NORTH STAG PHENOMENAL QUATORZE XIV",
+      "canonicalName": "Phenomenal Quatorze XIV",
+      "evidence": "https://www.pariscornerperfumes.com/products/north-stag-phenomenal-quatorze-xiv",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-north-stag-set-of-three",
+      "mergedIds": [
+        "paris-corner-north-stag-set-of-three"
+      ],
+      "previousName": "NORTH STAG SET OF THREE",
+      "canonicalName": "Set Of Three",
+      "evidence": "https://www.pariscornerperfumes.com/products/north-stag-set-of-three",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-wayward-charlie-emir",
+      "mergedIds": [
+        "paris-corner-wayward-charlie-emir"
+      ],
+      "previousName": "WAYWARD CHARLIE EMIR",
+      "canonicalName": "Wayward Charlie",
+      "evidence": "https://www.pariscornerperfumes.com/products/wayward-charlie-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-forbidden-sugar-emir",
+      "mergedIds": [
+        "paris-corner-forbidden-sugar-emir"
+      ],
+      "previousName": "FORBIDDEN SUGAR EMIR",
+      "canonicalName": "Forbidden Sugar",
+      "evidence": "https://www.pariscornerperfumes.com/products/forbidden-sugar-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-vibrant-sensual-saffron-emir",
+      "mergedIds": [
+        "paris-corner-vibrant-sensual-saffron-emir"
+      ],
+      "previousName": "VIBRANT SENSUAL SAFFRON EMIR",
+      "canonicalName": "Vibrant Sensual Saffron",
+      "evidence": "https://www.pariscornerperfumes.com/products/vibrant-sensual-saffron-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-vibrant-spicy-tobacco-emir",
+      "mergedIds": [
+        "paris-corner-vibrant-spicy-tobacco-emir"
+      ],
+      "previousName": "VIBRANT SPICY TOBACCO EMIR",
+      "canonicalName": "Vibrant Spicy Tobacco",
+      "evidence": "https://www.pariscornerperfumes.com/products/vibrant-spicy-tobacco-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-elania-emir",
+      "mergedIds": [
+        "paris-corner-elania-emir"
+      ],
+      "previousName": "ELANIA EMIR",
+      "canonicalName": "Elania",
+      "evidence": "https://www.pariscornerperfumes.com/products/elania-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-acadia-intenso-emir",
+      "mergedIds": [
+        "paris-corner-acadia-intenso-emir"
+      ],
+      "previousName": "Acadia Intenso Emir.",
+      "canonicalName": "Acadia Intenso",
+      "evidence": "https://www.pariscornerperfumes.com/products/acadia-intenso-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-opulentia-inverno-emir",
+      "mergedIds": [
+        "paris-corner-opulentia-inverno-emir"
+      ],
+      "previousName": "OPULENTIA INVERNO EMIR",
+      "canonicalName": "Opulentia Inverno",
+      "evidence": "https://www.pariscornerperfumes.com/products/opulentia-inverno-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-opulentia-primus-emir",
+      "mergedIds": [
+        "paris-corner-opulentia-primus-emir"
+      ],
+      "previousName": "OPULENTIA PRIMUS EMIR",
+      "canonicalName": "Opulentia Primus",
+      "evidence": "https://www.pariscornerperfumes.com/products/opulentia-primus-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-opulentia-flame-emir",
+      "mergedIds": [
+        "paris-corner-opulentia-flame-emir"
+      ],
+      "previousName": "OPULENTIA FLAME EMIR",
+      "canonicalName": "Opulentia Flame",
+      "evidence": "https://www.pariscornerperfumes.com/products/opulentia-flame-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-opulentia-empyreal-emir",
+      "mergedIds": [
+        "paris-corner-opulentia-empyreal-emir"
+      ],
+      "previousName": "OPULENTIA EMPYREAL EMIR",
+      "canonicalName": "Opulentia Empyreal",
+      "evidence": "https://www.pariscornerperfumes.com/products/opulentia-empyreal-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-metalico-emir",
+      "mergedIds": [
+        "paris-corner-metalico-emir"
+      ],
+      "previousName": "METALICO EMIR",
+      "canonicalName": "Metalico",
+      "evidence": "https://www.pariscornerperfumes.com/products/metalico-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-fascination",
+      "mergedIds": [
+        "paris-corner-fascination"
+      ],
+      "previousName": "FASCINATION EMIR",
+      "canonicalName": "Fascination",
+      "evidence": "https://www.pariscornerperfumes.com/products/fascination",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-celestial",
+      "mergedIds": [
+        "paris-corner-celestial"
+      ],
+      "previousName": "CELESTIAL EMIR",
+      "canonicalName": "Celestial",
+      "evidence": "https://www.pariscornerperfumes.com/products/celestial",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-la-charme-emir",
+      "mergedIds": [
+        "paris-corner-la-charme-emir"
+      ],
+      "previousName": "LE CHARME",
+      "canonicalName": "Le Charme",
+      "evidence": "https://www.pariscornerperfumes.com/products/la-charme-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-la-serpiente-emir",
+      "mergedIds": [
+        "paris-corner-la-serpiente-emir"
+      ],
+      "previousName": "LA SERPIENTE EMIR",
+      "canonicalName": "La Serpiente",
+      "evidence": "https://www.pariscornerperfumes.com/products/la-serpiente-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-voux-violette-emir",
+      "mergedIds": [
+        "paris-corner-voux-violette-emir"
+      ],
+      "previousName": "VOUX VIOLETTE EMIR",
+      "canonicalName": "Voux Violette",
+      "evidence": "https://www.pariscornerperfumes.com/products/voux-violette-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-voux-elegante-emir",
+      "mergedIds": [
+        "paris-corner-voux-elegante-emir"
+      ],
+      "previousName": "VOUX ELEGANTE EMIR",
+      "canonicalName": "Voux Elegante",
+      "evidence": "https://www.pariscornerperfumes.com/products/voux-elegante-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-voux-spices-emir",
+      "mergedIds": [
+        "paris-corner-voux-spices-emir"
+      ],
+      "previousName": "VOUX SPICES EMIR",
+      "canonicalName": "Voux Spices",
+      "evidence": "https://www.pariscornerperfumes.com/products/voux-spices-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-voux-blue-oud-emir",
+      "mergedIds": [
+        "paris-corner-voux-blue-oud-emir"
+      ],
+      "previousName": "VOUX  BLUE OUD EMIR",
+      "canonicalName": "Voux Blue Oud",
+      "evidence": "https://www.pariscornerperfumes.com/products/voux-blue-oud-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-voux-turquoise-emir",
+      "mergedIds": [
+        "paris-corner-voux-turquoise-emir"
+      ],
+      "previousName": "VOUX TURQUOISE EMIR",
+      "canonicalName": "Voux Turquoise",
+      "evidence": "https://www.pariscornerperfumes.com/products/voux-turquoise-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-when-soul-gets-high-emir",
+      "mergedIds": [
+        "paris-corner-when-soul-gets-high-emir"
+      ],
+      "previousName": "WHEN SOUL GETS HIGH EMIR",
+      "canonicalName": "When Soul Gets High",
+      "evidence": "https://www.pariscornerperfumes.com/products/when-soul-gets-high-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-fire-your-desire-emir",
+      "mergedIds": [
+        "paris-corner-fire-your-desire-emir"
+      ],
+      "previousName": "FIRE YOUR DESIRE EMIR",
+      "canonicalName": "Fire Your Desire",
+      "evidence": "https://www.pariscornerperfumes.com/products/fire-your-desire-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-youre-drugged-emir",
+      "mergedIds": [
+        "paris-corner-youre-drugged-emir"
+      ],
+      "previousName": "YOU'RE DRUGGED EMIR",
+      "canonicalName": "You'Re Drugged",
+      "evidence": "https://www.pariscornerperfumes.com/products/youre-drugged-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-camp-fire-emir-factory-edition",
+      "mergedIds": [
+        "paris-corner-camp-fire-emir-factory-edition"
+      ],
+      "previousName": "CAMP FIRE EMIR FACTORY EDITION",
+      "canonicalName": "Camp Fire",
+      "evidence": "https://www.pariscornerperfumes.com/products/camp-fire-emir-factory-edition",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-warm-leather-emir-factory-edition",
+      "mergedIds": [
+        "paris-corner-warm-leather-emir-factory-edition"
+      ],
+      "previousName": "WARM LEATHER EMIR FACTORY EDITION",
+      "canonicalName": "Warm Leather",
+      "evidence": "https://www.pariscornerperfumes.com/products/warm-leather-emir-factory-edition",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-just-bergamot-emir-factory-edition",
+      "mergedIds": [
+        "paris-corner-just-bergamot-emir-factory-edition"
+      ],
+      "previousName": "JUST BERGAMOT EMIR FACTORY EDITION",
+      "canonicalName": "Just Bergamot",
+      "evidence": "https://www.pariscornerperfumes.com/products/just-bergamot-emir-factory-edition",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-ultra-citrus-emir-factory-edition",
+      "mergedIds": [
+        "paris-corner-ultra-citrus-emir-factory-edition"
+      ],
+      "previousName": "ULTRA CITRUS EMIR FACTORY EDITION",
+      "canonicalName": "Ultra Citrus",
+      "evidence": "https://www.pariscornerperfumes.com/products/ultra-citrus-emir-factory-edition",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-rich-santal-emir-factory-edition",
+      "mergedIds": [
+        "paris-corner-rich-santal-emir-factory-edition"
+      ],
+      "previousName": "RICH SANTAL EMIR FACTORY EDITION",
+      "canonicalName": "Rich Santal",
+      "evidence": "https://www.pariscornerperfumes.com/products/rich-santal-emir-factory-edition",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-vibrant-vetiver-delight-emir-1",
+      "mergedIds": [
+        "paris-corner-vibrant-vetiver-delight-emir-1"
+      ],
+      "previousName": "VIBRANT VETIVER DELIGHT EMIR",
+      "canonicalName": "Vibrant Vetiver Delight",
+      "evidence": "https://www.pariscornerperfumes.com/products/vibrant-vetiver-delight-emir-1",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "pendora-scents-la-nuit-pendora",
+      "mergedIds": [
+        "paris-corner-la-nuit-pendora"
+      ],
+      "previousName": "LA NUIT PENDORA",
+      "canonicalName": "La Nuit",
+      "evidence": "https://www.pariscornerperfumes.com/products/la-nuit-pendora",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-amber-oud",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-amber-oud"
+      ],
+      "previousName": "MINISTRY OF OUD - AMBER OUD",
+      "canonicalName": "Amber Oud",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-amber-oud",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-oud-satin",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-oud-satin"
+      ],
+      "previousName": "MINISTRY OF OUD - OUD SATIN",
+      "canonicalName": "Oud Satin",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-oud-satin",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-oud-royal",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-oud-royal"
+      ],
+      "previousName": "MINISTRY OF OUD - OUD ROYAL",
+      "canonicalName": "Oud Royal",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-oud-royal",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-oud-indonesian",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-oud-indonesian"
+      ],
+      "previousName": "MINISTRY OF OUD - OUD INDONESIAN",
+      "canonicalName": "Oud Indonesian",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-oud-indonesian",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-greatest",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-greatest"
+      ],
+      "previousName": "MINISTRY OF OUD GREATEST",
+      "canonicalName": "Greatest",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-greatest",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-strictly-oud",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-strictly-oud"
+      ],
+      "previousName": "MINISTRY OF OUD - STRICTLY OUD",
+      "canonicalName": "Strictly Oud",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-strictly-oud",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-thailand-oud-in-cairo",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-thailand-oud-in-cairo"
+      ],
+      "previousName": "MINISTRY OF OUD - THAILAND OUD IN CAIRO",
+      "canonicalName": "Thailand Oud In Cairo",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-thailand-oud-in-cairo",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ministry-of-oud-ministry-of-oud-50ml-signature-set",
+      "mergedIds": [
+        "paris-corner-ministry-of-oud-50ml-signature-set"
+      ],
+      "previousName": "MINISTRY OF OUD 50ML SIGNATURE SET",
+      "canonicalName": "50ml Signature Set",
+      "evidence": "https://www.pariscornerperfumes.com/products/ministry-of-oud-50ml-signature-set",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-north-stag-neuf-ix",
+      "mergedIds": [
+        "paris-corner-north-stag-neuf-ix"
+      ],
+      "previousName": "NORTH STAG NEUF IX",
+      "canonicalName": "Neuf IX",
+      "evidence": "https://www.pariscornerperfumes.com/products/north-stag-neuf-ix",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-north-stag-huit-viii",
+      "mergedIds": [
+        "paris-corner-north-stag-huit-viii"
+      ],
+      "previousName": "NORTH STAG HUIT VIII",
+      "canonicalName": "Huit VIII",
+      "evidence": "https://www.pariscornerperfumes.com/products/north-stag-huit-viii",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-vibrant-orange-and-neroli-emir",
+      "mergedIds": [
+        "paris-corner-vibrant-orange-and-neroli-emir"
+      ],
+      "previousName": "VIBRANT ORANGE AND NEROLI EMIR",
+      "canonicalName": "Vibrant Orange And Neroli",
+      "evidence": "https://www.pariscornerperfumes.com/products/vibrant-orange-and-neroli-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-wild-and-tobacco-emir",
+      "mergedIds": [
+        "paris-corner-wild-and-tobacco-emir"
+      ],
+      "previousName": "WILD AND TOBACCO EMIR",
+      "canonicalName": "Wild And Tobacco",
+      "evidence": "https://www.pariscornerperfumes.com/products/wild-and-tobacco-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-vanilla-and-roses-emir",
+      "mergedIds": [
+        "paris-corner-vanilla-and-roses-emir"
+      ],
+      "previousName": "VANILLA AND ROSES EMIR",
+      "canonicalName": "Vanilla And Roses",
+      "evidence": "https://www.pariscornerperfumes.com/products/vanilla-and-roses-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-super-crush-emir",
+      "mergedIds": [
+        "paris-corner-super-crush-emir"
+      ],
+      "previousName": "SUPER CRUSH EMIR",
+      "canonicalName": "Super Crush",
+      "evidence": "https://www.pariscornerperfumes.com/products/super-crush-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-oud-and-vanille-emir",
+      "mergedIds": [
+        "paris-corner-oud-and-vanille-emir"
+      ],
+      "previousName": "OUD AND VANILLE EMIR",
+      "canonicalName": "Oud And Vanille",
+      "evidence": "https://www.pariscornerperfumes.com/products/oud-and-vanille-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "emir-cedart-essence-emir",
+      "mergedIds": [
+        "paris-corner-cedart-essence-emir"
+      ],
+      "previousName": "CEDRAT ESSENCE EMIR",
+      "canonicalName": "Cedrat Essence",
+      "evidence": "https://www.pariscornerperfumes.com/products/cedart-essence-emir",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "north-stag-north-stag-sept-vii",
+      "mergedIds": [
+        "paris-corner-north-stag-sept-vii"
+      ],
+      "previousName": "NORTH STAG SEPT VII",
+      "canonicalName": "Sept VII",
+      "evidence": "https://www.pariscornerperfumes.com/products/north-stag-sept-vii",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ithra-dubai-pomegranate-100ml-ithra-dubai-musk",
+      "mergedIds": [
+        "ard-al-zaafaran-pomegranate-100ml-ithra-dubai-musk"
+      ],
+      "previousName": "POMEGRANATE 100ML - ITHRA DUBAI MUSK",
+      "canonicalName": "Pomegranate",
+      "evidence": "https://ardalzaafaranshop.com/products/pomegranate-100ml-ithra-dubai-musk",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ithra-dubai-cotton-candy-100ml-ithra-dubai-musk",
+      "mergedIds": [
+        "ard-al-zaafaran-cotton-candy-100ml-ithra-dubai-musk"
+      ],
+      "previousName": "COTTON CANDY 100ML - ITHRA DUBAI MUSK",
+      "canonicalName": "Cotton Candy",
+      "evidence": "https://ardalzaafaranshop.com/products/cotton-candy-100ml-ithra-dubai-musk",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ithra-dubai-pistachio-100ml-ithra-dubai-musk",
+      "mergedIds": [
+        "ard-al-zaafaran-pistachio-100ml-ithra-dubai-musk"
+      ],
+      "previousName": "PISTACHIO 100ML - ITHRA DUBAI MUSK",
+      "canonicalName": "Pistachio",
+      "evidence": "https://ardalzaafaranshop.com/products/pistachio-100ml-ithra-dubai-musk",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
+    },
+    {
+      "canonicalId": "ithra-dubai-mango-100ml-ithra-dubai-musk",
+      "mergedIds": [
+        "ard-al-zaafaran-mango-100ml-ithra-dubai-musk"
+      ],
+      "previousName": "MANGO 100ML - ITHRA DUBAI MUSK",
+      "canonicalName": "Mango",
+      "evidence": "https://ardalzaafaranshop.com/products/mango-100ml-ithra-dubai-musk",
+      "verifiedAt": "2026-11-30",
+      "reason": "Same official storefront product acquired under both parent company and named sub-brand"
     }
   ],
   "redirects": {
@@ -3706,7 +4399,70 @@
     "junaid-perfumes-fanan-for-her-western-perfume-200-ml-2": "junaid-perfumes-fanan-for-her-western-perfume-200-ml",
     "junaid-perfumes-fiddah-for-him-western-perfume-100-ml-2": "junaid-perfumes-fiddah-for-him-western-perfume-100-ml",
     "junaid-perfumes-aseel-al-adari-for-him-and-her-arabic-perfume-100-ml-2": "junaid-perfumes-aseel-al-adari-for-him-and-her-arabic-perfume-100-ml",
-    "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml-2": "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml"
+    "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml-2": "junaid-perfumes-classic-collection-for-him-her-perfume-oil-3-ml",
+    "paris-corner-ministry-of-oud-nile-whispers": "ministry-of-oud-ministry-of-oud-nile-whispers",
+    "paris-corner-ministry-of-oud-romance-reverie": "ministry-of-oud-ministry-of-oud-romance-reverie",
+    "paris-corner-ministry-of-oud-maestro-s-symphony": "ministry-of-oud-ministry-of-oud-maestro-s-symphony",
+    "paris-corner-ministry-of-oud-gladiators-oath": "ministry-of-oud-ministry-of-oud-gladiators-oath",
+    "paris-corner-ministry-of-oud-oud-beyond-the-wall": "ministry-of-oud-ministry-of-oud-oud-beyond-the-wall",
+    "paris-corner-quatre-iv-expressions-north-stag": "north-stag-quatre-iv-expressions-north-stag",
+    "paris-corner-trois-iii-expressions-north-stag": "north-stag-trois-iii-expressions-north-stag",
+    "paris-corner-deux-ii-expressions-north-stag-100ml": "north-stag-deux-ii-expressions-north-stag-100ml",
+    "paris-corner-un-i-expressions-north-stag": "north-stag-un-i-expressions-north-stag",
+    "paris-corner-north-stag-hypnotic-oud-quinze-xv": "north-stag-north-stag-hypnotic-oud-quinze-xv",
+    "paris-corner-north-stag-phenomenal-quatorze-xiv": "north-stag-north-stag-phenomenal-quatorze-xiv",
+    "paris-corner-north-stag-set-of-three": "north-stag-north-stag-set-of-three",
+    "paris-corner-wayward-charlie-emir": "emir-wayward-charlie-emir",
+    "paris-corner-forbidden-sugar-emir": "emir-forbidden-sugar-emir",
+    "paris-corner-vibrant-sensual-saffron-emir": "emir-vibrant-sensual-saffron-emir",
+    "paris-corner-vibrant-spicy-tobacco-emir": "emir-vibrant-spicy-tobacco-emir",
+    "paris-corner-elania-emir": "emir-elania-emir",
+    "paris-corner-acadia-intenso-emir": "emir-acadia-intenso-emir",
+    "paris-corner-opulentia-inverno-emir": "emir-opulentia-inverno-emir",
+    "paris-corner-opulentia-primus-emir": "emir-opulentia-primus-emir",
+    "paris-corner-opulentia-flame-emir": "emir-opulentia-flame-emir",
+    "paris-corner-opulentia-empyreal-emir": "emir-opulentia-empyreal-emir",
+    "paris-corner-metalico-emir": "emir-metalico-emir",
+    "paris-corner-fascination": "emir-fascination",
+    "paris-corner-celestial": "emir-celestial",
+    "paris-corner-la-charme-emir": "emir-la-charme-emir",
+    "paris-corner-la-serpiente-emir": "emir-la-serpiente-emir",
+    "paris-corner-voux-violette-emir": "emir-voux-violette-emir",
+    "paris-corner-voux-elegante-emir": "emir-voux-elegante-emir",
+    "paris-corner-voux-spices-emir": "emir-voux-spices-emir",
+    "paris-corner-voux-blue-oud-emir": "emir-voux-blue-oud-emir",
+    "paris-corner-voux-turquoise-emir": "emir-voux-turquoise-emir",
+    "paris-corner-when-soul-gets-high-emir": "emir-when-soul-gets-high-emir",
+    "paris-corner-fire-your-desire-emir": "emir-fire-your-desire-emir",
+    "paris-corner-youre-drugged-emir": "emir-youre-drugged-emir",
+    "paris-corner-camp-fire-emir-factory-edition": "emir-camp-fire-emir-factory-edition",
+    "paris-corner-warm-leather-emir-factory-edition": "emir-warm-leather-emir-factory-edition",
+    "paris-corner-just-bergamot-emir-factory-edition": "emir-just-bergamot-emir-factory-edition",
+    "paris-corner-ultra-citrus-emir-factory-edition": "emir-ultra-citrus-emir-factory-edition",
+    "paris-corner-rich-santal-emir-factory-edition": "emir-rich-santal-emir-factory-edition",
+    "paris-corner-vibrant-vetiver-delight-emir-1": "emir-vibrant-vetiver-delight-emir-1",
+    "paris-corner-la-nuit-pendora": "pendora-scents-la-nuit-pendora",
+    "paris-corner-ministry-of-oud-amber-oud": "ministry-of-oud-ministry-of-oud-amber-oud",
+    "paris-corner-ministry-of-oud-oud-satin": "ministry-of-oud-ministry-of-oud-oud-satin",
+    "paris-corner-ministry-of-oud-oud-royal": "ministry-of-oud-ministry-of-oud-oud-royal",
+    "paris-corner-ministry-of-oud-oud-indonesian": "ministry-of-oud-ministry-of-oud-oud-indonesian",
+    "paris-corner-ministry-of-oud-greatest": "ministry-of-oud-ministry-of-oud-greatest",
+    "paris-corner-ministry-of-oud-strictly-oud": "ministry-of-oud-ministry-of-oud-strictly-oud",
+    "paris-corner-ministry-of-oud-thailand-oud-in-cairo": "ministry-of-oud-ministry-of-oud-thailand-oud-in-cairo",
+    "paris-corner-ministry-of-oud-50ml-signature-set": "ministry-of-oud-ministry-of-oud-50ml-signature-set",
+    "paris-corner-north-stag-neuf-ix": "north-stag-north-stag-neuf-ix",
+    "paris-corner-north-stag-huit-viii": "north-stag-north-stag-huit-viii",
+    "paris-corner-vibrant-orange-and-neroli-emir": "emir-vibrant-orange-and-neroli-emir",
+    "paris-corner-wild-and-tobacco-emir": "emir-wild-and-tobacco-emir",
+    "paris-corner-vanilla-and-roses-emir": "emir-vanilla-and-roses-emir",
+    "paris-corner-super-crush-emir": "emir-super-crush-emir",
+    "paris-corner-oud-and-vanille-emir": "emir-oud-and-vanille-emir",
+    "paris-corner-cedart-essence-emir": "emir-cedart-essence-emir",
+    "paris-corner-north-stag-sept-vii": "north-stag-north-stag-sept-vii",
+    "ard-al-zaafaran-pomegranate-100ml-ithra-dubai-musk": "ithra-dubai-pomegranate-100ml-ithra-dubai-musk",
+    "ard-al-zaafaran-cotton-candy-100ml-ithra-dubai-musk": "ithra-dubai-cotton-candy-100ml-ithra-dubai-musk",
+    "ard-al-zaafaran-pistachio-100ml-ithra-dubai-musk": "ithra-dubai-pistachio-100ml-ithra-dubai-musk",
+    "ard-al-zaafaran-mango-100ml-ithra-dubai-musk": "ithra-dubai-mango-100ml-ithra-dubai-musk"
   },
   "rejectedRatings": [
     {

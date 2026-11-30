@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-30T15:13:58.400Z",
-  "missingApplicableFieldInstances": 56817,
+  "generatedAt": "2026-11-30T15:18:05.177Z",
+  "missingApplicableFieldInstances": 56638,
   "missingByField": {
-    "bottleSizesMl": 4974,
-    "concentration": 6409,
+    "bottleSizesMl": 4971,
+    "concentration": 6398,
     "descriptionAr": 1387,
     "descriptionEn": 1753,
     "family": 2022,
     "mainAccords": 1896,
-    "notes": 7029,
+    "notes": 7014,
     "occasions": 2022,
     "officialUrl": 60,
-    "prices": 2110,
-    "releaseYear": 12531,
+    "prices": 2086,
+    "releaseYear": 12468,
     "seasons": 2022,
-    "similar": 12602
+    "similar": 12539
   },
   "recordsWithoutAnySource": 0,
   "recordsWithVerifiedArabicOrigin": 418,
-  "recordsWithTransliteratedArabicOrigin": 12053
+  "recordsWithTransliteratedArabicOrigin": 11990
 }
