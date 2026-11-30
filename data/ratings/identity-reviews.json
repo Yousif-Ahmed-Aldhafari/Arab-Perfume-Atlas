@@ -121,6 +121,46 @@
       "officialEvidenceUrl": "https://en-ae.ajmal.com/oudh-blue",
       "secondaryEvidence": "Cached Parfumo page identifies Blu Eau de Parfum, not Oudh Blue.",
       "rationale": "Official Ajmal identifies Oudh Blue as a distinct concentrated perfume oil offered in 12, 24, and 60 gram formats with oud, leather, and amyris."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-iconic-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-iconic",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Iconic Shower Gel",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic-shower-gel",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Iconic perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Shower Gel; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-imperiale-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-imperiale",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Imperiale Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-imperiale-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Imperiale perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Body Lotion; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-maleka-luxury-handcrafted-soap",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Maleka Luxury Handcrafted Soap",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-luxury-handcrafted-soap",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Maleka perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Soap; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-milestone-deodorant-stick",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-milestone-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Milestone Deodorant Stick",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-milestone-deodorant-stick",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Milestone Eau de Parfum.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Deodorant Stick; it is not the perfume represented by the Parfumo rating."
     }
   ]
 }
