@@ -611,12 +611,37 @@ function Catalog(ctx: Ctx) {
   const [params, setParams] = useSearchParams();
   const brand = routeBrand || params.get("brand") || "";
   const q = params.get("q") || "";
+  const [searchValue, setSearchValue] = useState(q);
   const gender = params.get("gender") || "";
   const accord = params.get("accord") || "";
   const country = params.get("country") || "";
   const sort = params.get("sort") || "name";
+  const normalizedQuery = q.trim().toLocaleLowerCase("ar");
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
+  const accordOptions = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const fragrance of ctx.fragrances) {
+      for (const item of splitAccords(fragrance.mainAccords)) {
+        counts.set(item, (counts.get(item) ?? 0) + 1);
+      }
+    }
+    return [...counts.entries()]
+      .sort((left, right) => right[1] - left[1] || left[0].localeCompare(right[0], "ar"))
+      .map(([value]) => ({ value, label: value }));
+  }, [ctx.fragrances]);
+
+  useEffect(() => {
+    if (searchValue === q) return;
+    const timeout = window.setTimeout(() => {
+      const next = new URLSearchParams(params);
+      if (searchValue) next.set("q", searchValue);
+      else next.delete("q");
+      next.delete("page");
+      setParams(next, { replace: true });
+    }, 180);
+    return () => window.clearTimeout(timeout);
+  }, [params, q, searchValue, setParams]);
 
   const list = useMemo(
     () =>
@@ -624,7 +649,7 @@ function Catalog(ctx: Ctx) {
         .filter(
           (f) =>
             (!brand || f.brand === brand) &&
-            (!q || searchText(f).includes(q.toLocaleLowerCase("ar"))) &&
+            (!normalizedQuery || searchText(f).includes(normalizedQuery)) &&
             (!gender || f.gender === gender) &&
             (!country || f.countryCode === country) &&
             (!accord || f.mainAccords.some((x) => x.includes(accord))),
@@ -643,15 +668,15 @@ function Catalog(ctx: Ctx) {
           if (sort === "sillage") return (rb?.sg ?? -1) - (ra?.sg ?? -1);
           return a.nameEn.localeCompare(b.nameEn);
         }),
-    [ctx.fragrances, ctx.ratings, brand, q, gender, country, accord, sort],
+    [ctx.fragrances, ctx.ratings, brand, normalizedQuery, gender, country, accord, sort],
   );
 
-  const set = (k: string, v: string) => {
+  const set = (k: string, v: string, replace = false) => {
     const n = new URLSearchParams(params);
     if (v) n.set(k, v);
     else n.delete(k);
     n.delete("page");
-    setParams(n);
+    setParams(n, { replace });
   };
 
   const totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
@@ -684,16 +709,16 @@ function Catalog(ctx: Ctx) {
         <label className="search">
           <Search size={18} aria-hidden="true" />
           <input
-            value={q}
-            onChange={(e) => set("q", e.target.value)}
+            value={searchValue}
+            onChange={(e) => setSearchValue(e.target.value)}
             placeholder={t.catalog.searchPlaceholder}
             aria-label={t.catalog.searchPlaceholder}
           />
-          {q && (
+          {searchValue && (
             <button
               type="button"
               className="search-clear"
-              onClick={() => set("q", "")}
+              onClick={() => setSearchValue("")}
               aria-label={t.viewer.close}
             >
               <X size={16} aria-hidden="true" />
@@ -717,18 +742,7 @@ function Catalog(ctx: Ctx) {
           onChange={(v) => set("accord", v)}
           options={[
             { value: "", label: t.catalog.allAccords },
-            ...[
-              "عود",
-              "فانيليا",
-              "عنبر",
-              "جلد",
-              "بخور",
-              "مسك",
-              "ورد",
-              "حمضيات",
-              "قهوة",
-              "قرفة",
-            ].map((x) => ({ value: x, label: x })),
+            ...accordOptions,
           ]}
         />
         <FilterSelect
@@ -763,7 +777,10 @@ function Catalog(ctx: Ctx) {
           <button
             type="button"
             className="secondary"
-            onClick={() => setParams(new URLSearchParams())}
+            onClick={() => {
+              setSearchValue("");
+              setParams(new URLSearchParams());
+            }}
           >
             {t.catalog.clearFilters}
           </button>
@@ -1581,6 +1598,18 @@ function Brands(ctx: Ctx) {
   const [params, setParams] = useSearchParams();
   const country = params.get("country") || "";
   const q = params.get("q") || "";
+  const [searchValue, setSearchValue] = useState(q);
+
+  useEffect(() => {
+    if (searchValue === q) return;
+    const timeout = window.setTimeout(() => {
+      const next = new URLSearchParams(params);
+      if (searchValue) next.set("q", searchValue);
+      else next.delete("q");
+      setParams(next, { replace: true });
+    }, 180);
+    return () => window.clearTimeout(timeout);
+  }, [params, q, searchValue, setParams]);
 
   const filteredBrands = useMemo(() => {
     const ql = q.toLowerCase().trim();
@@ -1593,11 +1622,11 @@ function Brands(ctx: Ctx) {
     );
   }, [ctx.brands, country, q]);
 
-  const set = (k: string, v: string) => {
+  const set = (k: string, v: string, replace = false) => {
     const n = new URLSearchParams(params);
     if (v) n.set(k, v);
     else n.delete(k);
-    setParams(n);
+    setParams(n, { replace });
   };
 
   return (
@@ -1611,16 +1640,16 @@ function Brands(ctx: Ctx) {
         <label className="search">
           <Search size={18} aria-hidden="true" />
           <input
-            value={q}
-            onChange={(e) => set("q", e.target.value)}
+            value={searchValue}
+            onChange={(e) => setSearchValue(e.target.value)}
             placeholder={t.catalog.searchPlaceholder}
             aria-label={t.catalog.searchPlaceholder}
           />
-          {q && (
+          {searchValue && (
             <button
               type="button"
               className="search-clear"
-              onClick={() => set("q", "")}
+              onClick={() => setSearchValue("")}
               aria-label={t.viewer.close}
             >
               <X size={16} aria-hidden="true" />

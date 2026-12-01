@@ -24,6 +24,8 @@ A continuation pass also verified the brand journey reached from fragrance cards
 | Data validators | Passed with zero errors |
 | Production build | Passed |
 | Brand route suite | 3/3 Chromium; 3/3 Firefox |
+| Search/filter suite | 5/5 Chromium; 4/4 Firefox (touch sizing is Chromium-only) |
+| Current full Chromium regression | 18/18 passed |
 
 ## Tested interactions
 
@@ -37,6 +39,10 @@ A continuation pass also verified the brand journey reached from fragrance cards
 - Brand identity, facts, collections state, rankings, and catalog rendering.
 - Brand-to-catalog filtering, unknown-brand recovery, and responsive overflow.
 - Currency-aware price ordering that never compares unlike currency amounts directly.
+- Debounced catalog and brand search with useful browser Back behavior.
+- Case-insensitive and whitespace-tolerant catalog queries.
+- All 89 canonical normalized accords exposed through a data-driven filter.
+- Critical catalog touch targets measured at a minimum of 44×44 CSS pixels.
 
 ## Evidence
 
@@ -48,6 +54,7 @@ A continuation pass also verified the brand journey reached from fragrance cards
 - Brand desktop: `reports/qa/screenshots/brand-details/lattafa-desktop.png`
 - Brand mobile: `reports/qa/screenshots/brand-details/lattafa-mobile.png`
 - Brand regression suite: `e2e/brand-detail.spec.ts`
+- Search/filter regression suite: `e2e/search-filters.spec.ts`
 
 ## Limitations
 

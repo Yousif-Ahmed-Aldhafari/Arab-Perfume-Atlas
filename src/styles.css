@@ -598,8 +598,8 @@ h3 {
   z-index: 2;
   top: var(--space-3);
   inset-inline-end: var(--space-3);
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   background: var(--bg-surface);
   color: var(--text-secondary);
   border: 1px solid var(--border);
@@ -738,7 +738,7 @@ h3 {
 }
 
 .compare-toggle {
-  min-height: 36px;
+  min-height: 44px;
   padding: var(--space-1) var(--space-3);
   border-radius: var(--radius-sm);
   border: 1px solid var(--border-strong);
@@ -854,7 +854,9 @@ h3 {
   border: 0;
   background: transparent;
   color: var(--text-muted);
-  padding: var(--space-1);
+  width: 44px;
+  height: 44px;
+  padding: 0;
   display: grid;
   place-items: center;
   border-radius: var(--radius-full);
@@ -962,13 +964,13 @@ h3 {
 }
 
 .pagination-page {
-  min-width: 42px;
-  min-height: 42px;
+  min-width: 44px;
+  min-height: 44px;
   padding: var(--space-2) var(--space-3);
 }
 
 .pagination-nav {
-  min-height: 42px;
+  min-height: 44px;
   padding: var(--space-2) var(--space-4);
 }
 
@@ -2842,7 +2844,7 @@ body {
 @media (max-width: 640px) {
   .brand-text { display: none; }
   .header-inner { padding-inline: var(--space-3); }
-  .icon-btn { min-width: 42px; padding-inline: var(--space-2); }
+  .icon-btn { min-width: 44px; min-height: 44px; padding-inline: var(--space-2); }
   .hero { min-height: auto; padding-inline: var(--space-4); }
   .hero-copy h1 { font-size: clamp(2.75rem, 14vw, 4.5rem); }
   .hero-search form { grid-template-columns: auto 1fr; padding: var(--space-2) var(--space-3); }

@@ -15,3 +15,9 @@ BD-003,Filtering,Open the full catalog from a brand profile,All visible cards be
 BD-004,Error state,Open an unknown brand route,404 state and recovery action render,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
 BD-005,Responsive,Horizontal overflow at 320 390 768 and 1440 pixels,Document scroll width equals client width,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
 BD-006,Visual,Desktop and mobile brand screenshot review,No clipping overlap or incorrect RTL hierarchy,Manual screenshots,Pass Chromium
+SF-001,Search,Rapid catalog typing,Full query remains intact and updates results,e2e/search-filters.spec.ts,Pass Chromium and Firefox
+SF-002,History,Catalog typing and browser back,Typing replaces URL state and Back returns to the preceding route,e2e/search-filters.spec.ts,Pass Chromium and Firefox
+SF-003,Search,Outer whitespace and case differences,Normalized query returns matching catalog records,e2e/search-filters.spec.ts,Pass Chromium and Firefox
+SF-004,Filters,Data-driven accord discovery,All 89 canonical normalized accord values plus the all option are available,e2e/search-filters.spec.ts,Pass Chromium and Firefox
+SF-005,History,Brand search and browser back,Typing preserves one useful back step,e2e/search-filters.spec.ts,Pass Chromium and Firefox
+SF-006,Accessibility,Mobile touch target dimensions,Critical catalog controls are at least 44 by 44 CSS pixels,e2e/search-filters.spec.ts,Pass Chromium
