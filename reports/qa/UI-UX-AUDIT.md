@@ -22,7 +22,7 @@ The router currently exposes `/`, `/catalog`, `/brands`, `/brand/:brand`, `/frag
 | UI-005 Description missing | Already resolved | Arabic/English description section remains visible with an honest fallback. |
 | UI-006 Rankings route missing | Not reproducible | `/rankings` exists and is covered by browser regression. |
 | UI-007 Viewer focus lifecycle missing | Resolved in `dc3269d` | Focus trap, Escape, scroll lock, and opener restoration pass in Chromium and Firefox. |
-| UI-008 Only first alternative shown | Reproduced | Detail maps all relationships, but the alternatives index still reads `similar[0]`; open as P1. |
+| UI-008 Only first alternative shown | Resolved | The index now flattens and renders every canonical relationship; all 110 pass in Chromium and Firefox. |
 | UI-009 Price sort assumes a price | Already resolved | Missing prices sort last. |
 | UI-010 Brand details missing | Resolved in `fd168d3` | Dedicated data-backed brand route and regression suite added. |
 | UI-011 Hardcoded scent filters | Resolved in current batch | 89 normalized catalog accords are now derived from canonical data. |
@@ -38,7 +38,7 @@ The router currently exposes `/`, `/catalog`, `/brands`, `/brand/:brand`, `/frag
 | UI-022 Search history flooding | Resolved in current batch | Debounced replace-state synchronization passes Chromium and Firefox. |
 | UI-023 Small touch targets | Resolved in current batch | Critical catalog controls now meet 44×44 CSS pixels and have a bounding-box regression. |
 | UI-024 Missing Arabic brand names | Requires data audit | UI falls back without fabrication; canonical Arabic-name coverage must be measured separately. |
-| UI-025 Relationship classifications missing | Reproduced | Canonical relationship type is not mapped into the UI; open as P1. |
+| UI-025 Relationship classifications missing | Resolved | Localized type, verification state, and available source count render on index and detail cards. |
 | QA-001 Browser coverage insufficient | Partially resolved | Chromium and Firefox suites expanded; WebKit is blocked by a host dependency and mobile emulation coverage remains incomplete. |
 
 ## Current visual assessment

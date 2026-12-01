@@ -25,7 +25,8 @@ A continuation pass also verified the brand journey reached from fragrance cards
 | Production build | Passed |
 | Brand route suite | 3/3 Chromium; 3/3 Firefox |
 | Search/filter suite | 5/5 Chromium; 4/4 Firefox (touch sizing is Chromium-only) |
-| Current full Chromium regression | 18/18 passed |
+| Current full Chromium regression | 21/21 passed |
+| Alternatives suite | 3/3 Chromium; 3/3 Firefox |
 
 ## Tested interactions
 
@@ -43,6 +44,7 @@ A continuation pass also verified the brand journey reached from fragrance cards
 - Case-insensitive and whitespace-tolerant catalog queries.
 - All 89 canonical normalized accords exposed through a data-driven filter.
 - Critical catalog touch targets measured at a minimum of 44×44 CSS pixels.
+- All 110 canonical alternative relationships rendered with localized classification and verification state.
 
 ## Evidence
 
@@ -55,6 +57,7 @@ A continuation pass also verified the brand journey reached from fragrance cards
 - Brand mobile: `reports/qa/screenshots/brand-details/lattafa-mobile.png`
 - Brand regression suite: `e2e/brand-detail.spec.ts`
 - Search/filter regression suite: `e2e/search-filters.spec.ts`
+- Alternatives regression suite: `e2e/alternatives.spec.ts`
 
 ## Limitations
 

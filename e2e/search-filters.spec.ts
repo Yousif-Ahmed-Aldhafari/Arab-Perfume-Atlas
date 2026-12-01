@@ -58,8 +58,11 @@ test("critical catalog controls retain touch-friendly targets on mobile", async 
   for (const selector of [".heart", ".compare-toggle", ".filter-select-trigger", ".pagination-page"]) {
     const control = page.locator(selector).first();
     await expect(control).toBeVisible();
-    const box = await control.boundingBox();
-    expect(box?.width ?? 0).toBeGreaterThanOrEqual(44);
-    expect(box?.height ?? 0).toBeGreaterThanOrEqual(44);
+    await expect
+      .poll(() => control.evaluate((element) => element.getBoundingClientRect().width))
+      .toBeGreaterThanOrEqual(44);
+    await expect
+      .poll(() => control.evaluate((element) => element.getBoundingClientRect().height))
+      .toBeGreaterThanOrEqual(44);
   }
 });

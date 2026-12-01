@@ -21,3 +21,7 @@ SF-003,Search,Outer whitespace and case differences,Normalized query returns mat
 SF-004,Filters,Data-driven accord discovery,All 89 canonical normalized accord values plus the all option are available,e2e/search-filters.spec.ts,Pass Chromium and Firefox
 SF-005,History,Brand search and browser back,Typing preserves one useful back step,e2e/search-filters.spec.ts,Pass Chromium and Firefox
 SF-006,Accessibility,Mobile touch target dimensions,Critical catalog controls are at least 44 by 44 CSS pixels,e2e/search-filters.spec.ts,Pass Chromium
+ALT-001,Data integration,Canonical relationship coverage,All 110 relationship records render as distinct cards,e2e/alternatives.spec.ts,Pass Chromium and Firefox
+ALT-002,Provenance,Relationship classification and verification state,Every alternative card exposes its canonical relationship type and status,e2e/alternatives.spec.ts,Pass Chromium and Firefox
+ALT-003,Details,Relationship evidence on fragrance page,Comparison card identifies commonly reported and unverified status,e2e/alternatives.spec.ts,Pass Chromium and Firefox
+ALT-004,Responsive,Alternatives at 390 pixels,No horizontal overflow and reference dialog opens and closes,e2e/alternatives.spec.ts,Pass Chromium and Firefox

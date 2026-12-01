@@ -1416,6 +1416,7 @@ function Detail(ctx: Ctx) {
                           {simIntel.v !== null && <small>({simIntel.v})</small>}
                         </div>
                       )}
+                      <RelationshipEvidence item={x} locale={ctx.locale} />
                       <p>{t.detail.comparisonNote}</p>
                     </div>
                   </div>
@@ -1877,8 +1878,65 @@ function refKey(name: string) {
   );
 }
 
+function relationshipLabel(
+  relationship: Fragrance["similar"][number]["relationship"],
+  locale: Locale,
+) {
+  const labels = {
+    "official-inspiration": {
+      ar: "إلهام مؤكد رسميًا",
+      en: "Officially confirmed inspiration",
+    },
+    "commonly-reported": {
+      ar: "تشابه متداول مجتمعيًا",
+      en: "Commonly reported similarity",
+    },
+    "similar-profile": {
+      ar: "بصمة عطرية متشابهة",
+      en: "Similar scent profile",
+    },
+  } as const;
+  return labels[relationship][locale];
+}
+
+function RelationshipEvidence({
+  item,
+  locale,
+}: {
+  item: Fragrance["similar"][number];
+  locale: Locale;
+}) {
+  const verified = item.status === "verified";
+  return (
+    <div className="relationship-evidence">
+      <span className={`relationship-type ${verified ? "verified" : "pending"}`}>
+        {relationshipLabel(item.relationship, locale)}
+      </span>
+      <small>
+        {verified
+          ? locale === "ar"
+            ? "علاقة موثقة"
+            : "Verified relationship"
+          : locale === "ar"
+            ? "غير موثقة — قيد التحقق"
+            : "Unverified — pending research"}
+      </small>
+      {item.sources.length > 0 && (
+        <small>
+          {locale === "ar"
+            ? `${item.sources.length.toLocaleString("ar")} مصدر داعم`
+            : `${item.sources.length.toLocaleString("en")} supporting source${item.sources.length === 1 ? "" : "s"}`}
+        </small>
+      )}
+    </div>
+  );
+}
+
 function Alternatives(ctx: Ctx) {
   const list = ctx.fragrances.filter((x) => x.similar.length);
+  const relationships = list.flatMap((fragrance) =>
+    fragrance.similar.map((similar) => ({ fragrance, similar })),
+  );
   const t = copy[ctx.locale];
   const [selectedRef, setSelectedRef] = useState<string | null>(null);
 
@@ -1904,12 +1962,12 @@ function Alternatives(ctx: Ctx) {
         text={t.alternatives.subtitle}
       />
       <div className="alternative-grid">
-        {list.map((f) => {
+        {relationships.map(({ fragrance: f, similar }) => {
           const isCompare = ctx.compare.includes(f.id);
           const arabIntel = ctx.ratings[f.id];
-          const refIntel = ctx.ratings[refKey(f.similar[0].name)];
+          const refIntel = ctx.ratings[refKey(similar.name)];
           return (
-            <article className="alternative-card" key={f.id}>
+            <article className="alternative-card" key={`${f.id}:${similar.name}`}>
               <div className="alternative-pair">
                 <Link className="alternative-side" to={`/fragrance/${f.id}`}>
                   <div className="alternative-media">
@@ -1945,21 +2003,21 @@ function Alternatives(ctx: Ctx) {
                 <button
                   type="button"
                   className="alternative-side alternative-target alternative-target-btn"
-                  onClick={() => setSelectedRef(f.similar[0].name)}
-                  aria-label={`${t.alternatives.referenceDetails}: ${f.similar[0].name}`}
+                  onClick={() => setSelectedRef(similar.name)}
+                  aria-label={`${t.alternatives.referenceDetails}: ${similar.name}`}
                 >
                   <div className="alternative-media">
                     <img
-                      src={alternativeImage(f.similar[0].name)}
+                      src={alternativeImage(similar.name)}
                       onError={onImgError}
-                      alt={f.similar[0].name}
+                      alt={similar.name}
                       width={220}
                       height={240}
                       loading="lazy"
                     />
                   </div>
                   <div className="alternative-meta">
-                    <h3>{f.similar[0].name}</h3>
+                    <h3>{similar.name}</h3>
                     {refIntel && refIntel.r !== null && (
                       <div className="alt-rating-badge">
                         <Star size={12} fill="currentColor" aria-hidden="true" />
@@ -1967,6 +2025,7 @@ function Alternatives(ctx: Ctx) {
                         {refIntel.v !== null && <small>({refIntel.v})</small>}
                       </div>
                     )}
+                    <RelationshipEvidence item={similar} locale={ctx.locale} />
                   </div>
                 </button>
               </div>
