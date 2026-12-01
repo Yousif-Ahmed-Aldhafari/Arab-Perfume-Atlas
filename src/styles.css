@@ -1821,7 +1821,7 @@ h3 {
 }
 
 .ref-match-meta small {
-  color: var(--text-muted);
+  color: var(--text-secondary);
   font-family: var(--font-body-en);
   text-align: start;
 }
@@ -2729,7 +2729,17 @@ body {
 .section-band-forest .eyebrow { color: var(--p-brass-300); }
 .section-band-forest .section-link { color: var(--p-alabaster-100); }
 .section-band-forest .card { color: var(--p-alabaster-50); }
-.section-band-forest .card-media { background: #203c31; }
+.section-band-forest .photo { background: #203c31; }
+.section-band-forest .card-name,
+.section-band-forest .price-row strong { color: var(--p-alabaster-50); }
+.section-band-forest .overline { color: var(--p-brass-300); }
+.section-band-forest .name-en,
+.section-band-forest .card-sub { color: var(--p-alabaster-300); }
+.section-band-forest .compare-toggle {
+  color: var(--p-alabaster-100);
+  border-color: #5f796d;
+}
+.section-band-forest .price-row { border-color: #365247; }
 .section-band-forest .card p,
 .section-band-forest .card small,
 .section-band-forest .card .muted { color: #b8c7bf; }

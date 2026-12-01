@@ -237,7 +237,7 @@ export default function App() {
               type="button"
               className="icon-btn"
               onClick={ctx.toggleLocale}
-              aria-label={t.langToggle}
+              aria-label={`${locale === "ar" ? "EN" : "AR"} — ${t.langToggle}`}
               title={t.langToggle}
             >
               <Languages size={17} aria-hidden="true" />
@@ -572,7 +572,7 @@ function HomeSearch(ctx: Ctx) {
           placeholder={ctx.locale === "ar" ? "ابحث باسم العطر، العلامة، أو النوتة" : "Search fragrance, house or note"}
           aria-label={ctx.locale === "ar" ? "البحث في الأطلس" : "Search the atlas"}
           aria-autocomplete="list"
-          aria-controls="hero-search-results"
+          aria-controls={results.length > 0 ? "hero-search-results" : undefined}
           aria-activedescendant={active >= 0 ? `hero-result-${active}` : undefined}
         />
         <button type="submit">{ctx.locale === "ar" ? "اكتشف" : "Discover"}</button>
@@ -1939,14 +1939,50 @@ function Alternatives(ctx: Ctx) {
   );
   const t = copy[ctx.locale];
   const [selectedRef, setSelectedRef] = useState<string | null>(null);
+  const refModal = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (!selectedRef) return;
+    const oldOverflow = document.body.style.overflow;
+    const previousFocus = document.activeElement instanceof HTMLElement
+      ? document.activeElement
+      : null;
+    document.body.style.overflow = "hidden";
+    const focusFrame = window.requestAnimationFrame(() => refModal.current?.focus());
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") setSelectedRef(null);
+      if (e.key === "Tab" && refModal.current) {
+        const focusable = Array.from(
+          refModal.current.querySelectorAll<HTMLElement>(
+            'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+          ),
+        );
+        if (!focusable.length) {
+          e.preventDefault();
+          refModal.current.focus();
+          return;
+        }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && (document.activeElement === first || document.activeElement === refModal.current)) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        } else if (!refModal.current.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = oldOverflow;
+      window.removeEventListener("keydown", onKey);
+      window.cancelAnimationFrame(focusFrame);
+      window.requestAnimationFrame(() => previousFocus?.focus());
+    };
   }, [selectedRef]);
 
   const selectedRefIntel = selectedRef ? ctx.ratings[refKey(selectedRef)] : undefined;
@@ -2004,7 +2040,7 @@ function Alternatives(ctx: Ctx) {
                   type="button"
                   className="alternative-side alternative-target alternative-target-btn"
                   onClick={() => setSelectedRef(similar.name)}
-                  aria-label={`${t.alternatives.referenceDetails}: ${similar.name}`}
+                  title={`${t.alternatives.referenceDetails}: ${similar.name}`}
                 >
                   <div className="alternative-media">
                     <img
@@ -2065,6 +2101,8 @@ function Alternatives(ctx: Ctx) {
             role="dialog"
             aria-modal="true"
             aria-label={selectedRef}
+            tabIndex={-1}
+            ref={refModal}
             onClick={(e) => e.stopPropagation()}
           >
             <button

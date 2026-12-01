@@ -30,8 +30,17 @@ test("alternatives remain usable without horizontal overflow on mobile", async (
     .poll(() => page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth))
     .toBe(0);
 
-  await page.locator(".alternative-target-btn").first().click();
-  await expect(page.getByRole("dialog")).toBeVisible();
+  const trigger = page.locator(".alternative-target-btn").first();
+  await trigger.focus();
+  await trigger.click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog).toBeVisible();
+  await expect(dialog).toBeFocused();
+  await expect(page.locator("body")).toHaveCSS("overflow", "hidden");
+  await page.keyboard.press("Tab");
+  await expect(dialog.getByRole("button", { name: "إغلاق" })).toBeFocused();
   await page.keyboard.press("Escape");
-  await expect(page.getByRole("dialog")).toHaveCount(0);
+  await expect(dialog).toHaveCount(0);
+  await expect(trigger).toBeFocused();
+  await expect(page.locator("body")).not.toHaveCSS("overflow", "hidden");
 });

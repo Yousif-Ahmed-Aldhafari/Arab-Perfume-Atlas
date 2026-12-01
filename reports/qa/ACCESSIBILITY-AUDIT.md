@@ -1,7 +1,7 @@
-# Fragrance Details Accessibility Audit
+# Accessibility Audit
 
 Date: 2026-12-01
-Target: `#/fragrance/lattafa-khamrah`
+Targets: every discovered route, image viewer, and reference details dialog
 
 ## Verified
 
@@ -15,13 +15,15 @@ Target: `#/fragrance/lattafa-khamrah`
 - Body scrolling is locked only while the viewer is open.
 - Required missing fields use readable Arabic copy instead of raw null-like values.
 - Controls tested at mobile width remain reachable without horizontal scrolling.
+- Axe-core scans cover WCAG 2 A/AA, WCAG 2.1 A/AA, and WCAG 2.2 AA tags on the homepage, catalog, brands, brand detail, fragrance detail, alternatives, rankings, comparison, favorites, 404, image viewer, and reference dialog.
+- The scan found and resolved invalid `aria-controls`, accessible-name/content mismatch, and inverse-surface contrast failures.
+- The alternatives reference dialog now receives focus, traps Tab/Shift+Tab, locks body scroll, closes with Escape, and restores the originating trigger.
+- Small reference-match metadata now uses the semantic secondary text color after axe measured the former combination at 4.45:1.
 
 ## Remaining verification
 
-- Run axe-core or an equivalent scanner when available.
 - Perform NVDA or VoiceOver reading-order testing.
-- Measure all text and UI-component contrast ratios against WCAG 2.2 AA thresholds.
 - Test browser zoom and text-only zoom at 200%.
 - Execute the same keyboard checks in WebKit after the missing host dependency is restored.
 
-No unmeasured WCAG conformance score is claimed.
+Axe detects only a subset of accessibility defects. No complete WCAG conformance claim is made without assistive-technology and 200% zoom verification.

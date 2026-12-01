@@ -25,3 +25,8 @@ ALT-001,Data integration,Canonical relationship coverage,All 110 relationship re
 ALT-002,Provenance,Relationship classification and verification state,Every alternative card exposes its canonical relationship type and status,e2e/alternatives.spec.ts,Pass Chromium and Firefox
 ALT-003,Details,Relationship evidence on fragrance page,Comparison card identifies commonly reported and unverified status,e2e/alternatives.spec.ts,Pass Chromium and Firefox
 ALT-004,Responsive,Alternatives at 390 pixels,No horizontal overflow and reference dialog opens and closes,e2e/alternatives.spec.ts,Pass Chromium and Firefox
+A11Y-001,Automated accessibility,All discovered routes,No axe-detectable WCAG A or AA violations,e2e/accessibility.spec.ts,Pass Chromium
+A11Y-002,Automated accessibility,Image viewer dialog,No axe-detectable WCAG A or AA violations,e2e/accessibility.spec.ts,Pass Chromium
+A11Y-003,Automated accessibility,Reference details dialog,No axe-detectable WCAG A or AA violations,e2e/accessibility.spec.ts,Pass Chromium
+A11Y-004,Keyboard,Reference-dialog focus lifecycle,Focus enters stays inside and returns to trigger after Escape,e2e/alternatives.spec.ts,Pass Chromium and Firefox
+A11Y-005,Visual accessibility,Homepage inverse-card contrast,Card metadata and controls meet automated WCAG AA contrast,e2e/accessibility.spec.ts,Pass Chromium

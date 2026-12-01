@@ -25,8 +25,9 @@ A continuation pass also verified the brand journey reached from fragrance cards
 | Production build | Passed |
 | Brand route suite | 3/3 Chromium; 3/3 Firefox |
 | Search/filter suite | 5/5 Chromium; 4/4 Firefox (touch sizing is Chromium-only) |
-| Current full Chromium regression | 21/21 passed |
+| Current full Chromium regression | 33/33 passed |
 | Alternatives suite | 3/3 Chromium; 3/3 Firefox |
+| Axe route/dialog suite | 12/12 Chromium after remediation |
 
 ## Tested interactions
 
@@ -45,6 +46,8 @@ A continuation pass also verified the brand journey reached from fragrance cards
 - All 89 canonical normalized accords exposed through a data-driven filter.
 - Critical catalog touch targets measured at a minimum of 44×44 CSS pixels.
 - All 110 canonical alternative relationships rendered with localized classification and verification state.
+- Automated WCAG A/AA checks across every discovered route and both dialogs.
+- Reference-dialog focus containment, scroll locking, Escape close, and opener restoration.
 
 ## Evidence
 
@@ -58,6 +61,7 @@ A continuation pass also verified the brand journey reached from fragrance cards
 - Brand regression suite: `e2e/brand-detail.spec.ts`
 - Search/filter regression suite: `e2e/search-filters.spec.ts`
 - Alternatives regression suite: `e2e/alternatives.spec.ts`
+- Accessibility regression suite: `e2e/accessibility.spec.ts`
 
 ## Limitations
 
