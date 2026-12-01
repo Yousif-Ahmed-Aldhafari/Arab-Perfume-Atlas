@@ -1039,7 +1039,6 @@ function Detail(ctx: Ctx) {
 
   if (!f) return <NotFound {...ctx} />;
 
-  const p = f.prices[0];
   const intel = ctx.ratings[f.id];
   const hasImage = Boolean(f.image.localPath || f.image.sourceUrl);
   const isFav = ctx.favorites.includes(f.id);
@@ -1150,11 +1149,26 @@ function Detail(ctx: Ctx) {
             <div>
               <dt>{t.detail.price}</dt>
               <dd>
-                <span dir="ltr">{priceLabel(p, ctx.locale)}</span>{" "}
-                {p && (
-                  <small>
-                    ({p.type === "estimated" ? t.detail.estimated : t.detail.verified})
-                  </small>
+                {f.prices.length ? (
+                  <ul className="variant-price-list" aria-label={t.detail.price}>
+                    {f.prices.map((price, index) => (
+                      <li key={`${price.currency}-${price.sizeMl ?? "any"}-${index}`}>
+                        <span dir="ltr">{priceLabel(price, ctx.locale)}</span>
+                        {price.sizeMl !== null && <small>{price.sizeMl} ml</small>}
+                        {price.region && price.region.toLowerCase() !== "unknown" && (
+                          <small>{price.region}</small>
+                        )}
+                        {price.sourceUrl && (
+                          <a href={price.sourceUrl} target="_blank" rel="noreferrer">
+                            {ctx.locale === "ar" ? "المصدر" : "Source"}
+                            <ExternalLink size={12} aria-hidden="true" />
+                          </a>
+                        )}
+                      </li>
+                    ))}
+                  </ul>
+                ) : (
+                  t.detail.unknown
                 )}
               </dd>
             </div>
@@ -1174,20 +1188,19 @@ function Detail(ctx: Ctx) {
           <h2 className="detail-section-title">{ctx.locale === "ar" ? "وصف العطر" : "Fragrance description"}</h2>
           <p className="detail-description">{(ctx.locale === "ar" ? f.descriptionAr : f.descriptionEn) || unavailable}</p>
 
-          {f.mainAccords.length > 0 && (
-            <>
-              <h2 className="detail-section-title">{t.detail.mainAccords}</h2>
+          <h2 className="detail-section-title">{t.detail.mainAccords}</h2>
+          {f.mainAccords.length > 0 ? (
               <div className="chips">
                 {splitAccords(f.mainAccords).map((x) => (
                   <span key={x}>{x}</span>
                 ))}
               </div>
-            </>
+          ) : (
+            <p className="muted">{unavailable}</p>
           )}
 
-          {hasNotes && (
-            <>
-              <h2 className="detail-section-title">{t.detail.notesPyramid}</h2>
+          <h2 className="detail-section-title">{t.detail.notesPyramid}</h2>
+          {hasNotes ? (
               <div className="pyramid-grid">
                 {f.notes.top.length > 0 && (
                   <div className="pyramid-tier">
@@ -1208,8 +1221,26 @@ function Detail(ctx: Ctx) {
                   </div>
                 )}
               </div>
-            </>
+          ) : (
+            <p className="muted">{unavailable}</p>
           )}
+
+          <h2 className="detail-section-title">{ctx.locale === "ar" ? "الأداء" : "Performance"}</h2>
+          <div className="performance-grid">
+            {[
+              { label: ctx.locale === "ar" ? "الثبات" : "Longevity", value: intel?.lg ?? null },
+              { label: ctx.locale === "ar" ? "الفوحان" : "Sillage", value: intel?.sg ?? null },
+              { label: ctx.locale === "ar" ? "الانتشار" : "Projection", value: null },
+            ].map((metric) => (
+              <div key={metric.label}>
+                <small>{metric.label}</small>
+                <strong>{metric.value !== null ? `${metric.value.toFixed(1)} / 10` : unavailable}</strong>
+                {metric.value !== null && (
+                  <span>{ctx.locale === "ar" ? "تقييم مجتمعي موثق" : "Verified community rating"}</span>
+                )}
+              </div>
+            ))}
+          </div>
 
           <h2 className="detail-section-title">{ctx.locale === "ar" ? "الاستخدام" : "Usage"}</h2>
           {(f.seasons.length || f.occasions.length) ? (
@@ -1243,6 +1274,11 @@ function Detail(ctx: Ctx) {
                     {intel.fs !== null ? `${intel.fs} / 100` : t.ratings.unavailable}
                   </strong>
                   <span>{ctx.locale === "ar" ? intel.fa : intel.fe}</span>
+                </div>
+                <div className="kpi-box">
+                  <small>{ctx.locale === "ar" ? "ترتيب الشعبية" : "Popularity rank"}</small>
+                  <strong>{t.ratings.unavailable}</strong>
+                  <span>{ctx.locale === "ar" ? "لا يتوفر ترتيب موثق" : "No verified rank is available"}</span>
                 </div>
               </div>
 
@@ -1310,6 +1346,13 @@ function Detail(ctx: Ctx) {
             <p className="muted">{t.ratings.unavailable}</p>
           )}
 
+          <h2 className="detail-section-title">{ctx.locale === "ar" ? "المراجعات المجتمعية" : "Community reviews"}</h2>
+          <p className="muted">
+            {ctx.locale === "ar"
+              ? "لم تتوفر نصوص مراجعات مرخصة للعرض حتى الآن"
+              : "No licensed review text is available for display yet"}
+          </p>
+
           <h2 className="detail-section-title">{t.detail.comparisons}</h2>
           {f.similar.length ? (
             <div className="detail-comparisons-list">
@@ -1351,9 +1394,16 @@ function Detail(ctx: Ctx) {
             <ul className="source-list">
               {f.sources.map((x) => (
                 <li key={x}>
-                  <a href={x} target="_blank" rel="noreferrer">
+                  <a href={x} target="_blank" rel="noreferrer" title={x}>
                     <ExternalLink size={14} aria-hidden="true" />
-                    <span>{hostLabel(x)}</span>
+                    <span>
+                      <strong>{hostLabel(x)}</strong>
+                      <small>
+                        {x === f.officialUrl
+                          ? (ctx.locale === "ar" ? "مصدر المنتج الرسمي" : "Official product source")
+                          : (ctx.locale === "ar" ? "مصدر داعم مسجل" : "Recorded supporting source")}
+                      </small>
+                    </span>
                   </a>
                 </li>
               ))}
@@ -1401,17 +1451,46 @@ function Viewer({
 
   useEffect(() => {
     const old = document.body.style.overflow;
+    const previousFocus = document.activeElement instanceof HTMLElement
+      ? document.activeElement
+      : null;
     document.body.style.overflow = "hidden";
-    ref.current?.focus();
+    const focusFrame = window.requestAnimationFrame(() => ref.current?.focus());
     const key = (e: KeyboardEvent) => {
       if (e.key === "Escape") close();
       if (e.key === "ArrowLeft") move(1);
       if (e.key === "ArrowRight") move(-1);
+      if (e.key === "Tab" && ref.current) {
+        const focusable = Array.from(
+          ref.current.querySelectorAll<HTMLElement>(
+            'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+          ),
+        );
+        if (!focusable.length) {
+          e.preventDefault();
+          ref.current.focus();
+          return;
+        }
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        } else if (!ref.current.contains(document.activeElement)) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
     addEventListener("keydown", key);
     return () => {
       document.body.style.overflow = old;
       removeEventListener("keydown", key);
+      window.cancelAnimationFrame(focusFrame);
+      window.requestAnimationFrame(() => previousFocus?.focus());
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [f.id]);

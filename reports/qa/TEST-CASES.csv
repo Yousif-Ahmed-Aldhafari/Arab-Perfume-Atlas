@@ -1,0 +1,11 @@
+Test Case ID,Area,Scenario,Expected result,Automation,Result
+FD-001,Content,Required Arabic sections on rated fragrance,All required headings and honest missing-data states remain visible,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-002,State,Favorites active state,Button sets aria-pressed true and changes label,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-003,State,Comparison active state,Button sets aria-pressed true and changes label,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-004,Data safety,Raw missing values,Main content never renders undefined null or NaN,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-005,Viewer,Open and close with Escape,Dialog opens and closes without leaving body scroll locked,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-006,Viewer,Keyboard focus containment,Tab and Shift+Tab remain inside dialog,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-007,Viewer,Focus restoration,Closing viewer returns focus to photograph trigger,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-008,Responsive,Horizontal overflow at 320 390 768 and 1440 pixels,Document scroll width equals client width,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-009,RTL,Arabic document direction,Root document remains dir=rtl,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
+FD-010,Visual,Desktop and mobile screenshot review,No clipping overlap or malformed section layout,Manual screenshots,Pass Chromium
