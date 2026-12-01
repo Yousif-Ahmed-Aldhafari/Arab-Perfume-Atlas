@@ -81,6 +81,26 @@ const COUNTRY_NAMES: Record<string, { ar: string; en: string }> = {
 
 const PAGE_SIZE = 24;
 
+function comparePricesWithinCurrency(a: Fragrance, b: Fragrance) {
+  const firstComparable = (fragrance: Fragrance) =>
+    [...fragrance.prices]
+      .filter((price) => Number.isFinite(price.min))
+      .sort(
+        (left, right) =>
+          left.currency.localeCompare(right.currency) || left.min - right.min,
+      )[0];
+  const left = firstComparable(a);
+  const right = firstComparable(b);
+  if (!left && !right) return a.nameEn.localeCompare(b.nameEn);
+  if (!left) return 1;
+  if (!right) return -1;
+  return (
+    left.currency.localeCompare(right.currency) ||
+    left.min - right.min ||
+    a.nameEn.localeCompare(b.nameEn)
+  );
+}
+
 function getInitialLocale(): Locale {
   try {
     const saved = localStorage.getItem("apa-locale-v1");
@@ -261,7 +281,7 @@ export default function App() {
           <Route path="/" element={<Home {...ctx} />} />
           <Route path="/catalog" element={<Catalog {...ctx} />} />
           <Route path="/brands" element={<Brands {...ctx} />} />
-          <Route path="/brand/:brand" element={<Catalog {...ctx} />} />
+          <Route path="/brand/:brand" element={<BrandDetail {...ctx} />} />
           <Route path="/fragrance/:id" element={<Detail {...ctx} />} />
           <Route path="/alternatives" element={<Alternatives {...ctx} />} />
           <Route path="/rankings" element={<Rankings {...ctx} />} />
@@ -587,8 +607,9 @@ function getPageItems(current: number, total: number): Array<number | "ellipsis"
 }
 
 function Catalog(ctx: Ctx) {
-  const { brand } = useParams();
+  const { brand: routeBrand } = useParams();
   const [params, setParams] = useSearchParams();
+  const brand = routeBrand || params.get("brand") || "";
   const q = params.get("q") || "";
   const gender = params.get("gender") || "";
   const accord = params.get("accord") || "";
@@ -611,8 +632,7 @@ function Catalog(ctx: Ctx) {
         .sort((a, b) => {
           const ra = ctx.ratings[a.id];
           const rb = ctx.ratings[b.id];
-          if (sort === "price")
-            return (a.prices[0]?.min ?? 999999) - (b.prices[0]?.min ?? 999999);
+          if (sort === "price") return comparePricesWithinCurrency(a, b);
           if (sort === "brand") return a.brand.localeCompare(b.brand);
           if (sort === "rating") return (rb?.wr ?? rb?.r ?? -1) - (ra?.wr ?? ra?.r ?? -1);
           if (sort === "rating-asc") return (ra?.r ?? 99) - (rb?.r ?? 99);
@@ -1664,6 +1684,155 @@ function Brands(ctx: Ctx) {
           );
         })}
       </div>
+    </section>
+  );
+}
+
+function BrandDetail(ctx: Ctx) {
+  const { brand: brandParam = "" } = useParams();
+  const brand = ctx.brands.find(
+    (item) => item.nameEn === brandParam || item.id === brandParam,
+  );
+
+  if (!brand) return <NotFound {...ctx} />;
+
+  const fragrances = ctx.fragrances.filter(
+    (fragrance) => fragrance.brand === brand.nameEn,
+  );
+  const ranked = fragrances
+    .map((fragrance) => ({ fragrance, intel: ctx.ratings[fragrance.id] }))
+    .filter((item) => item.intel?.r !== null && item.intel !== undefined);
+  const highestRated = [...ranked]
+    .sort(
+      (left, right) =>
+        (right.intel.wr ?? right.intel.r ?? -1) -
+        (left.intel.wr ?? left.intel.r ?? -1),
+    )
+    .slice(0, 4)
+    .map((item) => item.fragrance);
+  const popular = [...ranked]
+    .sort(
+      (left, right) =>
+        (right.intel.fs ?? -1) - (left.intel.fs ?? -1) ||
+        (right.intel.v ?? -1) - (left.intel.v ?? -1),
+    )
+    .slice(0, 4)
+    .map((item) => item.fragrance);
+  const logo = brandLogo(brand.nameEn);
+  const unavailable =
+    ctx.locale === "ar"
+      ? "لم تتوفر معلومات موثوقة حتى الآن"
+      : "No reliable information is available yet";
+
+  return (
+    <section className="page brand-detail-page">
+      <Link className="breadcrumb" to="/brands">
+        {ctx.locale === "ar" ? (
+          <ArrowRight size={16} aria-hidden="true" />
+        ) : (
+          <ArrowLeft size={16} aria-hidden="true" />
+        )}
+        <span>{ctx.locale === "ar" ? "العودة للعلامات التجارية" : "Back to brands"}</span>
+      </Link>
+
+      <header className="brand-profile">
+        <div className="brand-profile-logo">
+          {logo ? (
+            <img
+              src={logo}
+              alt={`${brand.nameEn} logo`}
+              width={240}
+              height={120}
+              onError={onImgError}
+            />
+          ) : (
+            <span className="brand-monogram" aria-hidden="true">
+              {brand.nameEn.slice(0, 2).toUpperCase()}
+            </span>
+          )}
+        </div>
+        <div className="brand-profile-copy">
+          <span className="eyebrow">{ctx.locale === "ar" ? "هوية العلامة" : "Brand identity"}</span>
+          <h1>{ctx.locale === "ar" ? brand.nameAr || brand.nameEn : brand.nameEn}</h1>
+          {ctx.locale === "ar" && brand.nameAr && brand.nameAr !== brand.nameEn && (
+            <p className="brand-profile-en" dir="ltr">{brand.nameEn}</p>
+          )}
+          <p className="brand-profile-description">{unavailable}</p>
+          {brand.officialUrl && (
+            <a className="secondary brand-official-link" href={brand.officialUrl} target="_blank" rel="noreferrer">
+              <span>{ctx.locale === "ar" ? "الموقع الرسمي" : "Official website"}</span>
+              <ExternalLink size={15} aria-hidden="true" />
+            </a>
+          )}
+        </div>
+      </header>
+
+      <dl className="brand-facts">
+        <div>
+          <dt>{ctx.locale === "ar" ? "بلد المنشأ" : "Country of origin"}</dt>
+          <dd>{ctx.locale === "ar" ? brand.countryAr : brand.countryEn}</dd>
+        </div>
+        <div>
+          <dt>{ctx.locale === "ar" ? "الشركة الأم" : "Parent company"}</dt>
+          <dd>{brand.parentCompany || unavailable}</dd>
+        </div>
+        <div>
+          <dt>{ctx.locale === "ar" ? "عدد العطور" : "Fragrances"}</dt>
+          <dd>{fragrances.length.toLocaleString(ctx.locale === "ar" ? "ar" : "en")}</dd>
+        </div>
+        <div>
+          <dt>{ctx.locale === "ar" ? "حالة التغطية" : "Coverage status"}</dt>
+          <dd>{brand.coverageStatus}</dd>
+        </div>
+      </dl>
+
+      <section className="brand-collections" aria-labelledby="brand-collections-title">
+        <h2 id="brand-collections-title">{ctx.locale === "ar" ? "المجموعات" : "Collections"}</h2>
+        <p className="muted">{unavailable}</p>
+      </section>
+
+      {popular.length > 0 && (
+        <section className="brand-detail-section" aria-labelledby="brand-popular-title">
+          <div className="section-title">
+            <h2 id="brand-popular-title">{ctx.locale === "ar" ? "الأكثر شهرة" : "Most popular"}</h2>
+          </div>
+          <div className="cards">
+            {popular.map((fragrance) => <Card key={fragrance.id} fragrance={fragrance} {...ctx} />)}
+          </div>
+        </section>
+      )}
+
+      {highestRated.length > 0 && (
+        <section className="brand-detail-section" aria-labelledby="brand-rated-title">
+          <div className="section-title">
+            <h2 id="brand-rated-title">{ctx.locale === "ar" ? "الأعلى تقييمًا" : "Highest rated"}</h2>
+          </div>
+          <div className="cards">
+            {highestRated.map((fragrance) => <Card key={fragrance.id} fragrance={fragrance} {...ctx} />)}
+          </div>
+        </section>
+      )}
+
+      <section className="brand-detail-section" aria-labelledby="brand-catalog-title">
+        <div className="section-title">
+          <div>
+            <h2 id="brand-catalog-title">{ctx.locale === "ar" ? "كتالوج العطور" : "Fragrance catalog"}</h2>
+            <p>{ctx.locale === "ar" ? `عرض أول ${Math.min(12, fragrances.length)} عطر` : `Showing the first ${Math.min(12, fragrances.length)} fragrances`}</p>
+          </div>
+          <Link className="secondary" to={`/catalog?brand=${encodeURIComponent(brand.nameEn)}`}>
+            {ctx.locale === "ar" ? "عرض الكتالوج الكامل" : "View full catalog"}
+          </Link>
+        </div>
+        {fragrances.length ? (
+          <div className="cards">
+            {fragrances.slice(0, 12).map((fragrance) => (
+              <Card key={fragrance.id} fragrance={fragrance} {...ctx} />
+            ))}
+          </div>
+        ) : (
+          <p className="muted">{unavailable}</p>
+        )}
+      </section>
     </section>
   );
 }

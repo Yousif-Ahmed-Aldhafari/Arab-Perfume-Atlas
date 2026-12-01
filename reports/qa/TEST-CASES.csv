@@ -9,3 +9,9 @@ FD-007,Viewer,Focus restoration,Closing viewer returns focus to photograph trigg
 FD-008,Responsive,Horizontal overflow at 320 390 768 and 1440 pixels,Document scroll width equals client width,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
 FD-009,RTL,Arabic document direction,Root document remains dir=rtl,e2e/fragrance-detail.spec.ts,Pass Chromium and Firefox
 FD-010,Visual,Desktop and mobile screenshot review,No clipping overlap or malformed section layout,Manual screenshots,Pass Chromium
+BD-001,Routing,Open a known brand route,Brand profile renders instead of the generic catalog,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
+BD-002,Content,Brand identity and honest missing states,Arabic and English identity facts collections and catalog remain visible,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
+BD-003,Filtering,Open the full catalog from a brand profile,All visible cards belong to the selected brand,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
+BD-004,Error state,Open an unknown brand route,404 state and recovery action render,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
+BD-005,Responsive,Horizontal overflow at 320 390 768 and 1440 pixels,Document scroll width equals client width,e2e/brand-detail.spec.ts,Pass Chromium and Firefox
+BD-006,Visual,Desktop and mobile brand screenshot review,No clipping overlap or incorrect RTL hierarchy,Manual screenshots,Pass Chromium

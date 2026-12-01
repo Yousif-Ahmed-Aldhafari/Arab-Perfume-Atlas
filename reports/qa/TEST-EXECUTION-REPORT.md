@@ -8,6 +8,8 @@ Commit tested before changes: `447fbe5`
 
 This execution targeted the production fragrance details page and its full-screen image viewer. It used the real Khamrah catalog record because it includes ratings, fame, a documented comparison, a product photograph, a price, and several intentionally unavailable fields.
 
+A continuation pass also verified the brand journey reached from fragrance cards. It corrected the generic `/brand/:brand` route and the catalog's cross-currency price ordering without introducing exchange-rate estimates.
+
 ## Results
 
 | Check | Result |
@@ -21,6 +23,7 @@ This execution targeted the production fragrance details page and its full-scree
 | TypeScript | Passed |
 | Data validators | Passed with zero errors |
 | Production build | Passed |
+| Brand route suite | 3/3 Chromium; 3/3 Firefox |
 
 ## Tested interactions
 
@@ -31,6 +34,9 @@ This execution targeted the production fragrance details page and its full-scree
 - RTL document direction.
 - Horizontal overflow at 320×568, 390×844, 768×1024, and 1440×900.
 - Raw missing-value leak scan for `undefined`, `null`, and `NaN`.
+- Brand identity, facts, collections state, rankings, and catalog rendering.
+- Brand-to-catalog filtering, unknown-brand recovery, and responsive overflow.
+- Currency-aware price ordering that never compares unlike currency amounts directly.
 
 ## Evidence
 
@@ -39,6 +45,9 @@ This execution targeted the production fragrance details page and its full-scree
 - After: `reports/qa/screenshots/fragrance-details/khamrah-desktop-after.png`
 - After mobile: `reports/qa/screenshots/fragrance-details/khamrah-mobile-after.png`
 - Regression suite: `e2e/fragrance-detail.spec.ts`
+- Brand desktop: `reports/qa/screenshots/brand-details/lattafa-desktop.png`
+- Brand mobile: `reports/qa/screenshots/brand-details/lattafa-mobile.png`
+- Brand regression suite: `e2e/brand-detail.spec.ts`
 
 ## Limitations
 
