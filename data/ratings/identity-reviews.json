@@ -1,0 +1,1306 @@
+{
+  "schemaVersion": "atlas-rating-identity-review-v1",
+  "reviewedAt": "2026-12-01T00:00:00.000Z",
+  "entries": [
+    {
+      "fragranceId": "ajmal-ajmal-mizyaan-concentrated-oriental-perfumes",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Mizyaan",
+      "decision": "verified-match",
+      "canonicalProductName": "Mizyaan",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/ajmal-mizyaan-concentrated-oriental-perfumes",
+      "secondaryEvidence": "Cached Parfumo canonical page and h1 both identify Mizyaan by Ajmal.",
+      "rationale": "Official Ajmal product identity, brand, oil format, and canonical fragrance name agree with the Parfumo page; remaining title words are retailer metadata."
+    },
+    {
+      "fragranceId": "ajmal-ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Rose_Wood",
+      "decision": "verified-match",
+      "canonicalProductName": "Rose Wood",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/ajmal-rose-wood-edp-100ml-long-lasting-scent-spray-woody-perfume-gift-for-man-and-women-made-in-dubai",
+      "secondaryEvidence": "Cached Parfumo canonical page and h1 both identify Rose Wood by Ajmal.",
+      "rationale": "Official Ajmal identity, EDP concentration, 100 ml size, brand, and canonical name agree with the Parfumo page; the extra database title text is marketing metadata."
+    },
+    {
+      "fragranceId": "ajmal-amir-two-edp-50ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/amir-two",
+      "decision": "verified-match",
+      "canonicalProductName": "Amir Two",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/amir-two-edp-50ml",
+      "secondaryEvidence": "Cached Parfumo canonical page and h1 both identify Amir Two by Ajmal.",
+      "rationale": "Official Ajmal identity, EDP concentration, 50 ml size, brand, and canonical name agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "ajmal-amber-in-love",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/amber-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Amber In Love",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/amber-in-love",
+      "secondaryEvidence": "Cached Parfumo page identifies Amber Eau de Parfum, not Amber In Love.",
+      "rationale": "Official Ajmal identifies Amber In Love as a distinct oil-and-EDP gift set; the attached Parfumo URL is a different Ajmal fragrance."
+    },
+    {
+      "fragranceId": "ajmal-artic-blue",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Artic Blue",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/artic-blue",
+      "secondaryEvidence": "Cached Parfumo page identifies Blu Eau de Parfum, not Artic Blue.",
+      "rationale": "Official Ajmal identifies Artic Blue as a distinct perfume oil in 12, 24, and 60 ml sizes; Blu EDP is a different fragrance."
+    },
+    {
+      "fragranceId": "ajmal-aristocrat-coastal",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Aristocrat",
+      "decision": "rejected-match",
+      "canonicalProductName": "Aristocrat Coastal",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/aristocrat-coastal",
+      "secondaryEvidence": "Cached Parfumo page identifies Aristocrat, not the Coastal flanker.",
+      "rationale": "Official Ajmal identifies Aristocrat Coastal as a distinct 2024 75 ml EDP; the attached Parfumo URL is the separate Aristocrat fragrance."
+    },
+    {
+      "fragranceId": "ajmal-chapter-3-by-benjamin-belizon",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/chapter-4",
+      "decision": "rejected-match",
+      "canonicalProductName": "Chapter 3 By Benjamin Belizon",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/chapter-3-by-benjamin-belizon",
+      "secondaryEvidence": "Cached Parfumo page identifies Chapter 4, not Chapter 3.",
+      "rationale": "Official Ajmal identifies Chapter 3 as its own 50 ml EDP; the attached Parfumo URL and page title explicitly identify Chapter 4."
+    },
+    {
+      "fragranceId": "ajmal-cashmere-musc-edp",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/musc",
+      "decision": "rejected-match",
+      "canonicalProductName": "Cashmere Musc",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/cashmere-musc-edp",
+      "secondaryEvidence": "Cached Parfumo page identifies Musc, not Cashmere Musc.",
+      "rationale": "Official Ajmal identifies Cashmere Musc as a distinct 2019 100 ml EDP; the attached Parfumo identity is the separately named Musc."
+    },
+    {
+      "fragranceId": "ajmal-blue-hawk-edp-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blue Hawk",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blue-hawk-edp-100-ml",
+      "secondaryEvidence": "Cached Parfumo page identifies Blu, not Blue Hawk.",
+      "rationale": "Official Ajmal identifies Blue Hawk as a distinct 100 ml EDP with its own bottle and scent composition; Blu is a different fragrance."
+    },
+    {
+      "fragranceId": "ajmal-purely-orient-saffron-unisex",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/saffron",
+      "decision": "rejected-match",
+      "canonicalProductName": "Purely Orient Saffron",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/purely-orient-saffron-unisex",
+      "secondaryEvidence": "Cached Parfumo page identifies Saffron, not Purely Orient Saffron.",
+      "rationale": "Official Ajmal identifies Purely Orient Saffron as a distinct 75 ml EDP in the Purely Orient line; the attached Parfumo identity is the separately named Saffron."
+    },
+    {
+      "fragranceId": "ajmal-blu-femme-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blu Femme",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blu-femme-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the masculine Blu Eau de Parfum, not Blu Femme.",
+      "rationale": "Official Ajmal identifies Blu Femme as a distinct 50 ml women's EDP with its own floral, woody, and musky composition."
+    },
+    {
+      "fragranceId": "ajmal-oudh-blue",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Oudh Blue",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/oudh-blue",
+      "secondaryEvidence": "Cached Parfumo page identifies Blu Eau de Parfum, not Oudh Blue.",
+      "rationale": "Official Ajmal identifies Oudh Blue as a distinct concentrated perfume oil offered in 12, 24, and 60 gram formats with oud, leather, and amyris."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-iconic-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-iconic",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Iconic Shower Gel",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic-shower-gel",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Iconic perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Shower Gel; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-imperiale-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-imperiale",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Imperiale Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-imperiale-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Imperiale perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Body Lotion; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-maleka-luxury-handcrafted-soap",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Maleka Luxury Handcrafted Soap",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-luxury-handcrafted-soap",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Maleka perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Soap; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-milestone-deodorant-stick",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-milestone-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Milestone Deodorant Stick",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-milestone-deodorant-stick",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Milestone Eau de Parfum.",
+      "rationale": "Official Armaf classifies this product under Bath & Body with concentration Deodorant Stick; it is not the perfume represented by the Parfumo rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Man Shower Gel",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-man-shower-gel",
+      "secondaryEvidence": "Cached Parfumo page identifies Club de Nuit Intense Man Eau de Toilette.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Shower Gel; it is not the rated perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-woman-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-woman-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Woman All Over Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-woman-all-over-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies Club de Nuit Intense Woman Eau de Parfum.",
+      "rationale": "Official Armaf classifies this item under Bath & Body as an All Over Spray; it is not the rated Eau de Parfum."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-man-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Man Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-man-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies Club de Nuit Man Eau de Toilette.",
+      "rationale": "Official Armaf identifies this product as a Body Spray; it is not the rated Eau de Toilette."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-maleka-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Maleka Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Maleka perfume.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Lotion; it is not the rated perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-imperiale-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-imperiale",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Imperiale All Over Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-imperiale-all-over-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the Club de Nuit Imperiale perfume.",
+      "rationale": "Official Armaf classifies this product under Bath & Body as an All Over Spray; it is not the rated perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-maleka-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-maleka",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Maleka Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-maleka-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Maleka perfume.",
+      "rationale": "Official Armaf identifies this as a four-piece gift set containing EDP, body spray, body lotion, and body mist; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Man Gift Set + Body Spray 4 PCS",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-man-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Intense Man Eau de Toilette.",
+      "rationale": "Official Armaf identifies this as a four-piece set containing EDP, travel spray, shower gel, and body spray; it is not the standalone EDT represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-iconic-2pcs-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-iconic",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Iconic 2PCS Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic-2pcs-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Iconic perfume.",
+      "rationale": "Official Armaf identifies this as a two-piece gift set containing EDP and body spray; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "ajmal-sacrifice-for-her-edp",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Sacrifice_for_Her_Eau_de_Parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Sacrifice for Her",
+      "officialEvidenceUrl": "https://en-kwt.ajmal.com/sacrifice-for-her",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Sacrifice for Her Eau de Parfum by Ajmal.",
+      "rationale": "Official Ajmal identifies Sacrifice for Her as a women's Eau de Parfum; brand, canonical identity, concentration, and gender agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "al-haramain-amber-oud-aqua-dubai",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Haramain/haramain-amber-oud-aqua-dubai",
+      "decision": "verified-match",
+      "canonicalProductName": "Haramain Amber Oud Aqua Dubai",
+      "officialEvidenceUrl": "https://shop.alharamainperfumes.com/eu/haramain-amber-oud-aqua-dubai-200ml-extrait-de-parfum.html",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Aqua Dubai by Al Haramain.",
+      "rationale": "The official Al Haramain listing names the fragrance Amber Oud Aqua Dubai and classifies it as Extrait de Parfum; the added Haramain brand prefix in the Parfumo slug does not change identity."
+    },
+    {
+      "fragranceId": "al-haramain-amber-oud-gold-edition",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Haramain/haramain-amber-oud-gold-edition",
+      "decision": "verified-match",
+      "canonicalProductName": "Haramain Amber Oud Gold Edition",
+      "officialEvidenceUrl": "https://dev.alharamainperfumes.com/E-Catalog/e-catalog.pdf#page=9",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Gold Edition by Al Haramain.",
+      "rationale": "The official Al Haramain catalog names Amber Oud Gold Edition and provides product code AHP1171; the Parfumo page represents the same brand and edition."
+    },
+    {
+      "fragranceId": "al-haramain-amber-oud-tobacco-edition",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Haramain/haramain-amber-oud-tobacco-edition",
+      "decision": "verified-match",
+      "canonicalProductName": "Haramain Amber Oud Tobacco Edition",
+      "officialEvidenceUrl": "https://shop.alharamainperfumes.com/bangladesh/product/haramain-amber-oud-60-ml-spray-tobacco-edition",
+      "secondaryEvidence": "Cached Parfumo canonical page identifies Haramain Amber Oud Tobacco Edition by Al Haramain.",
+      "rationale": "The official Al Haramain listing and catalog identify Amber Oud Tobacco Edition with product code AHP1217; brand and edition agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "armaf-hunter",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/hunter-killer",
+      "decision": "rejected-match",
+      "canonicalProductName": "Hunter",
+      "officialEvidenceUrl": "https://armaf.com/products/hunter",
+      "secondaryEvidence": "Cached Parfumo page identifies Hunter Killer, not Hunter.",
+      "rationale": "Official Armaf identifies Hunter as its own fragrance with a distinct product page and scent composition; the attached Parfumo URL explicitly belongs to Hunter Killer."
+    },
+    {
+      "fragranceId": "lattafa-musamam",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/musamam-black-intense",
+      "decision": "rejected-match",
+      "canonicalProductName": "Musamam",
+      "officialEvidenceUrl": "https://lattafa.com/product/musamam/",
+      "secondaryEvidence": "Cached Parfumo page identifies Musamam Black Intense, not Musamam.",
+      "rationale": "Official Lattafa identifies Musamam as a standalone 100 ml unisex fragrance launched in 2022; Musamam Black Intense is a differently named edition."
+    },
+    {
+      "fragranceId": "zimaya-oscar",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/zimaya/oscar-platinum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Oscar",
+      "officialEvidenceUrl": "https://us.zimayaperfumes.com/products/oscar-perfume",
+      "secondaryEvidence": "Cached Parfumo page identifies Oscar Platinum, not Oscar.",
+      "rationale": "Official Zimaya identifies Oscar as a standalone 100 ml Eau de Parfum for men; the attached Parfumo URL explicitly belongs to the distinct Oscar Platinum fragrance."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-iconic1",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-iconic",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Iconic 4PC Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-iconic1",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Iconic perfume.",
+      "rationale": "Official Armaf classifies this record as a four-piece gift set; it is not the standalone fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-untold-2pcs-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-untold",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Untold 2PCS Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-untold-2pcs-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Untold perfume.",
+      "rationale": "Official Armaf states that this set contains a 3.4 oz Eau de Parfum spray and a 6.8 oz body spray; it is a multi-product gift set, not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-urban-man-elixir-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-urban-man-elixir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Urban Man Elixir All Over Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-urban-man-elixir-all-over-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Urban Man Elixir perfume.",
+      "rationale": "Official Armaf classifies this 8.4 oz product under Bath & Body as an All Over Spray; it is not the rated standalone perfume."
+    },
+    {
+      "fragranceId": "armaf-odyssey-mandarin-sky-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-mandarin-sky",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Mandarin Sky Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-mandarin-sky-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mandarin Sky perfume.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Spray; it is not the rated standalone perfume."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-intense-man-gift-set-2",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-intense-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Intense Man Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-intense-man-gift-set-2",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Intense Man Eau de Toilette.",
+      "rationale": "Official Armaf classifies this record as a two-piece gift set; it is not the standalone Eau de Toilette identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-man-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-man-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Man Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-man-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Man Eau de Toilette.",
+      "rationale": "Official Armaf states that this four-piece set contains EDT spray, shower gel, body spray, and shampoo; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-313544",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-mega",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Mega Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/313544",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mega perfume.",
+      "rationale": "Official Armaf identifies this as a four-piece set containing EDP, travel spray, shower gel, and body spray; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-4-pcs-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Tyrant 4 PCS Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-4-pcs-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Tyrant perfume.",
+      "rationale": "Official Armaf states that this set contains EDP, travel EDP, shower gel, and body spray; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-urban-man-elixir",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-urban-man-elixir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Club de Nuit Urban Man Elixir Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/collections/gift-sets-for-him",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Club de Nuit Urban Man Elixir perfume.",
+      "rationale": "The canonical database title identifies a gift set and Armaf's official gift catalog lists Club de Nuit Urban Man Elixir Gift Set separately from the standalone fragrance."
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Tyrant Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Tyrant perfume.",
+      "rationale": "Official Armaf classifies this item under Bath & Body with concentration Body Spray; it is not the rated standalone perfume."
+    },
+    {
+      "fragranceId": "armaf-tag-him-uomo-rosso-gift-set-for-men",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/tag-him-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Tag Him Uomo Rosso Gift Set for Men",
+      "officialEvidenceUrl": "https://armaf.com/products/tag-him-uomo-rosso-gift-set-for-men",
+      "secondaryEvidence": "Cached Parfumo page identifies Tag Him Pour Homme Eau de Toilette, not the Uomo Rosso set.",
+      "rationale": "Official Armaf states that this four-piece set contains Uomo Rosso EDP, shower gel, body spray, and shampoo; it is neither a standalone fragrance nor the Tag Him Pour Homme identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-ventana-gift-set-for-men",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/ventana",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ventana Gift Set for Men",
+      "officialEvidenceUrl": "https://armaf.com/products/ventana-gift-set-for-men",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ventana perfume.",
+      "rationale": "Official Armaf states that this four-piece set contains fragrance spray, shower gel, body spray, and shampoo; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-odyssey-mandarin-sky-elixir-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-mandarin-sky",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Mandarin Sky Elixir Gift Set",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-mandarin-sky-elixir-gift-set",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Odyssey Mandarin Sky perfume.",
+      "rationale": "Official Armaf states that this four-piece Elixir set contains EDP, shower gel, body spray, and shampoo; it is not the standalone Mandarin Sky fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-love-delight-giftset",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/love-delight-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Love Delight Gift Set",
+      "officialEvidenceUrl": "https://amouage.com/products/love-delight-giftset",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Love Delight Eau de Parfum.",
+      "rationale": "Official Amouage states that this gift set contains a 100 ml EDP, 60 ml bath and shower gel, and 60 ml body lotion; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "amouage-purpose-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/purpose-50",
+      "decision": "rejected-match",
+      "canonicalProductName": "Purpose Body Lotion",
+      "officialEvidenceUrl": "https://amouage.com/products/purpose-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Purpose 50 perfume.",
+      "rationale": "Official Amouage identifies this as a 360 ml moisturising body lotion; it is neither a standalone perfume nor the Purpose 50 identity represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-purpose-giftset",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/purpose-50",
+      "decision": "rejected-match",
+      "canonicalProductName": "Purpose Gift Set",
+      "officialEvidenceUrl": "https://amouage.com/collections/giftsets",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Purpose 50 perfume.",
+      "rationale": "Official Amouage lists Purpose Gift Set in its gift-set collection as a separate multi-product retail identity; it is not the standalone Purpose 50 perfume represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-reflection-man-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/Reflection_Man",
+      "decision": "rejected-match",
+      "canonicalProductName": "Reflection Man Body Lotion",
+      "officialEvidenceUrl": "https://amouage.com/en-africa/products/reflection-man-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Reflection Man perfume.",
+      "rationale": "Official Amouage identifies this as a 360 ml moisturising body lotion; it is not the standalone Reflection Man fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "amouage-decision-bath-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Amouage/decision",
+      "decision": "rejected-match",
+      "canonicalProductName": "Decision Bath & Shower Gel",
+      "officialEvidenceUrl": "https://amouage.com/collections/decision-collection",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Decision Eau de Parfum.",
+      "rationale": "Official Amouage lists Decision Bath & Shower Gel in the Decision body collection separately from Decision Eau de Parfum; it is a cleansing body product, not the rated perfume."
+    },
+    {
+      "fragranceId": "ajmal-blu-duo-pack",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/blu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blu Duo Pack",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blu-duo-pack",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Blu Eau de Parfum.",
+      "rationale": "Official Ajmal classifies Blu Duo Pack as a male Gift Set with bundled items; it is not the standalone Blu fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-miniature-gift-set-i",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-for-men",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Mini Gift Set - I",
+      "officialEvidenceUrl": "https://ksa.swissarabian.com/products/shaghaf-miniature-gift-set-i",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Shaghaf for Men perfume.",
+      "rationale": "Official Swiss Arabian states that this set contains four distinct 25 ml miniatures—Shaghaf Oud Ahmar, Oud Azraq, Oud Elixir, and Amber Infusion; it is not the standalone Shaghaf for Men identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-ahmar-edp-body-lotion-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Ahmar EDP + Body Lotion Gift Set",
+      "officialEvidenceUrl": "https://ksa.swissarabian.com/products/shaghaf-oud-ahmar-edp-body-lotion-gift",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Shaghaf Oud Eau de Parfum, not Shaghaf Oud Ahmar.",
+      "rationale": "Official Swiss Arabian identifies this as a Shaghaf Oud Ahmar perfume-and-body-lotion duo; it is a bundled set and a different flanker from the attached rating identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-tonka-edp-body-lotion-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Tonka EDP + Body Lotion Gift Set",
+      "officialEvidenceUrl": "https://ksa.swissarabian.com/products/shaghaf-oud-tonka-edp-body-lotion-gift",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Shaghaf Oud Eau de Parfum, not Shaghaf Oud Tonka.",
+      "rationale": "Official Swiss Arabian identifies this as a Shaghaf Oud Tonka perfume-and-body-lotion duo; it is a bundled set and a different flanker from the attached rating identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-rose-01-edp-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/rose-01-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Rose 01 EDP + Body Lotion",
+      "officialEvidenceUrl": "https://swissarabian.com/collections/giftsets-gifts",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Rose 01 Eau de Parfum.",
+      "rationale": "Official Swiss Arabian lists Rose 01 EDP + Body Lotion in its gift-set collection as a bundled retail product; it is not the standalone Rose 01 identity represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ana-abiyedh-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/ana-abiyedh-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ana Abiyedh Air Freshener",
+      "officialEvidenceUrl": "https://lattafa.com/product/ana-abiyedh-air-freshener/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ana Abiyedh Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 300 ml air freshener in its home-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-fakhar-lattafa-men-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/fakhar-lattafa-men",
+      "decision": "rejected-match",
+      "canonicalProductName": "Fakhar Lattafa Men Air Freshener",
+      "officialEvidenceUrl": "https://lattafa.com/product/fakhar-lattafa-men-air-freshener/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Fakhar Lattafa Men perfume.",
+      "rationale": "Official Lattafa identifies this as a 300 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ramz-lattafa-silver-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/Ramz_Lattafa_Silver",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ramz Lattafa Silver - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/ramz-lattafa-silver-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ramz Lattafa Silver perfume.",
+      "rationale": "Official Lattafa identifies this as a 200 ml deodorant in its personal-care range; it is not the standalone fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-rouat-al-musk-hair-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/rouat-al-musk-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Rouat Al Musk Hair Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/rouat-al-musk-hair-mist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Rouat Al Musk Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 50 ml hair mist in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ana-abiyedh-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/ana-abiyedh-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ana Abiyedh - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/ana-abiyedh-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ana Abiyedh Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 200 ml deodorant in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-ana-abiyedh-hair-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/ana-abiyedh-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ana Abiyedh Hair Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/ana-abiyedh-hair-mist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Ana Abiyedh Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 50 ml hair mist in its personal-care range; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-asad-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/asad-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Asad - Air Freshener",
+      "officialEvidenceUrl": "https://lattafa.com/product/asad-air-freshener/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Asad perfume.",
+      "rationale": "Official Lattafa identifies this as a 300 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-atheeri-air-freshener-200ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/atheeri-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Atheeri - Air Freshener 200ML",
+      "officialEvidenceUrl": "https://lattafa.com/product/atheeri-air-freshener-200ml/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Atheeri perfume.",
+      "rationale": "Official Lattafa identifies this as a 200 ml air freshener in its home-care range; it is not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-khamrah-qahwa-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/khamrah",
+      "decision": "rejected-match",
+      "canonicalProductName": "Khamrah Qahwa - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/khamrah-qahwa-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Khamrah perfume, not Khamrah Qahwa deodorant.",
+      "rationale": "Official Lattafa identifies this as a 200 ml men's deodorant; it is a personal-care product and a different Khamrah variant from the attached perfume rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/yara-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "Official Lattafa identifies this as a 200 ml women's deodorant; it is not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-tous-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara Tous - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product/yara-tous-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone original Yara Eau de Parfum, not Yara Tous.",
+      "rationale": "Official Lattafa identifies this as a 200 ml women's deodorant in the Yara Tous variant; it is neither a standalone perfume nor the original Yara identity represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-gift-set-maahir-3-pcs-spray-deo-af",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/maahir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Gift Set Maahir - 3 Pcs (Spray - Deo - AF)",
+      "officialEvidenceUrl": "https://lattafa.com/product/gift-set-maahir-3-pcs-spray-deo-af/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Maahir perfume.",
+      "rationale": "Official Lattafa states that this set contains 100 ml Eau de Parfum, 200 ml perfumed spray, and 300 ml air freshener; it is a multi-product set, not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-mayar-100ml-12ml-hairmist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Lattafa Gift Set - Mayar 100ml - 12ml - Hairmist",
+      "officialEvidenceUrl": "https://lattafa.com/product/lattafa-gift-set-mayar-100ml-12ml-hairmist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Mayar Eau de Parfum.",
+      "rationale": "Official Lattafa classifies this as a multi-item gift set containing full-size and travel fragrance plus hair mist; it is not the standalone Mayar perfume identity."
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-musamam-white-intense-100ml-12ml-hairmist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/musamam-white-intense-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Lattafa Gift Set - Musamam White Intense 100ml - 12ml - Hairmist",
+      "officialEvidenceUrl": "https://lattafa.com/product/lattafa-gift-set-musamam-white-intense-100ml-12ml-hairmist/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Musamam White Intense perfume.",
+      "rationale": "Official Lattafa classifies this as a multi-item gift set containing full-size and travel fragrance plus hair mist; it is not a standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-lattafa-gift-set-the-kingdom-man-100ml-12ml-shower-gel",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/the-kingdom-for-men",
+      "decision": "rejected-match",
+      "canonicalProductName": "Lattafa Gift Set - The Kingdom Man 100ml - 12ml - Shower Gel",
+      "officialEvidenceUrl": "https://lattafa.com/product/lattafa-gift-set-the-kingdom-man-100ml-12ml-shower-gel/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone The Kingdom for Men perfume.",
+      "rationale": "Official Lattafa classifies this as a multi-item gift set containing full-size and travel fragrance plus shower gel; it is not the standalone perfume identity."
+    },
+    {
+      "fragranceId": "lattafa-maahir-deo",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/maahir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Maahir - Deo",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-deo/",
+      "secondaryEvidence": "Cached Parfumo page identifies the standalone Maahir perfume.",
+      "rationale": "Official Lattafa lists Maahir - Deo in its deodorant category separately from the standalone Maahir perfume; it is a personal-care product, not the rated fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-azure-pour-femme-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Azure Pour Femme Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-azure-pour-femme-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Lotion; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-femme-1",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Femme Woman Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-femme-1",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Spray; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-panache-pour-femme-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Panache Pour Femme Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-panache-pour-femme-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Lotion; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-odyssey-aoud-body-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/oud",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Aoud Body Spray",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-aoud-body-spray",
+      "secondaryEvidence": "Cached Parfumo page identifies the separate Armaf Oud perfume.",
+      "rationale": "Official Armaf classifies Odyssey Aoud Body Spray under Bath & Body with concentration Body Spray; it is neither a standalone perfume nor the Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-le-parfait-pour-femme-body-lotion",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/le-parfait-pour-homme-eau-de-toilette",
+      "decision": "rejected-match",
+      "canonicalProductName": "Le Parfait Pour Femme Body Lotion",
+      "officialEvidenceUrl": "https://armaf.com/products/le-parfait-pour-femme-body-lotion",
+      "secondaryEvidence": "Cached Parfumo page identifies Le Parfait Pour Homme Eau de Toilette.",
+      "rationale": "Official Armaf classifies this women's product under Bath & Body with concentration Body Lotion; it is neither a standalone perfume nor the men's fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-shadow-duo-pack",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Shadow",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shadow Duo Pack",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/sitemap_en_ae/product.xml",
+      "secondaryEvidence": "Ajmal's official product sitemap records Shadow Duo Pack as a separate gift-set product; the cached Parfumo page identifies the standalone Shadow fragrance.",
+      "rationale": "The canonical Ajmal record is an official-sitemap-verified gift set and explicitly named Duo Pack; it is not the standalone Shadow fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-vision-duo-pack",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Vision",
+      "decision": "rejected-match",
+      "canonicalProductName": "Vision Duo Pack",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/sitemap_en_ae/product.xml",
+      "secondaryEvidence": "Ajmal's official product sitemap records Vision Duo Pack as a separate gift-set product; the cached Parfumo page identifies the standalone Vision fragrance.",
+      "rationale": "The canonical Ajmal record is an official-sitemap-verified gift set and explicitly named Duo Pack; it is not the standalone Vision fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "anfasic-dokhoon-body-spray-mr-shay-150ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Anfasic_Dokhoon/mr-shay",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mr. Shay Body Spray",
+      "officialEvidenceUrl": "https://www.anfasic.ae/products/body-spray-mr-shay-150ml",
+      "secondaryEvidence": "Official Anfasic catalog lists Mr. Shay Body Spray at 150 ml and separately sells Mr. Shay Parfum at 75 ml; the cached Parfumo page identifies Mr. Shay as the standalone fragrance.",
+      "rationale": "The official product is a 150 ml multi-use body spray, distinct from the standalone 75 ml parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-al-dirgham-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/al-dirgham",
+      "decision": "rejected-match",
+      "canonicalProductName": "Al Dirgham Air Freshener",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/air-freshener",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists Al Dirgham Air Freshener separately in its Air Freshener collection; the cached Parfumo page identifies the wearable Al Dirgham fragrance.",
+      "rationale": "This is a home-fragrance product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Dirham Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists this product as Dirham Deodorant; the cached Parfumo page identifies Dirham Eau de Parfum.",
+      "rationale": "This is a deodorant product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-gold-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Dirham Gold Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-gold-deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists this as the separate Dirham Gold Deodorant; the cached Parfumo page identifies the original Dirham Eau de Parfum.",
+      "rationale": "This is both a deodorant format and a different Dirham variant from the rated standalone fragrance."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Air Freshener",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/mousuf-air-freshener",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront classifies this product as an Air Freshener; the cached Parfumo page identifies Mousuf Eau de Parfum.",
+      "rationale": "This is a home-fragrance product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists Mousuf Deodorant in its deodorant collection; the cached Parfumo page identifies Mousuf Eau de Parfum.",
+      "rationale": "This is a deodorant product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-wardi-deodorant",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Wardi Deodorant",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/mousuf-wardi-deodorant",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront identifies this as Mousuf Wardi Deodorant; the cached Parfumo page identifies the original Mousuf Eau de Parfum.",
+      "rationale": "This is a deodorant in the Wardi variant, not the standalone original Mousuf fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-shams-al-emarat-khususi-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/shams-al-emarat-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shams Al Emarat Khususi Gift Set",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/shams-al-emarat-khususi-gift-set",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront classifies this product under Airfreshener, Deo & Gift Sets; retailer corroboration identifies a multi-piece set containing perfume, body mist, and air freshener.",
+      "rationale": "This is a multi-product gift set, not the standalone perfume identity represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-100ml-with-deo-50ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "decision": "rejected-match",
+      "canonicalProductName": "Turab Al Dhahab 100ml with Deo 50ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/turab-al-dhahab-100ml-with-deo-50ml",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront title explicitly identifies a 100 ml perfume bundled with a 50 ml deodorant; the cached Parfumo page identifies the standalone Turab Al Dhahab fragrance.",
+      "rationale": "This record represents a two-product bundle rather than the standalone fragrance identity represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-air-freshener",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "decision": "rejected-match",
+      "canonicalProductName": "Turab Al Dhahab Air Freshener",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/turab-al-dhahab-air-freshener",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront classifies this product as an Air Freshener; the cached Parfumo page identifies the standalone Turab Al Dhahab fragrance.",
+      "rationale": "This is a home-fragrance product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-turab-al-dhahab-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/Turab_Al_Dhahab",
+      "decision": "rejected-match",
+      "canonicalProductName": "Turab Al Dhahab Gift Set",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/collections/gift-sets",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront lists Turab Al Dhahab Gift Set in its dedicated Gift Sets collection; the cached Parfumo page identifies the standalone fragrance.",
+      "rationale": "This is a multi-product gift set, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-amber-noir-gift-set-1",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/amber-noir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Amber Noir Gift Set",
+      "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
+      "secondaryEvidence": "Orientica's official UK gifting catalog states that this set contains 80 ml Eau de Parfum, 115 ml body mist, 115 ml body lotion, and a 10 ml travel spray; the cached Parfumo page identifies the standalone Amber Noir fragrance.",
+      "rationale": "This is a four-product gift set, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-amber-rouge-body-mist-8oz-236ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/amber-rouge-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Amber Rouge Body Mist",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/collections/body-mist/products/amber-rouge-body-mist-8oz-236ml",
+      "secondaryEvidence": "Orientica's official page specifies concentration Body Mist and size 8 oz / 236 ml; the cached Parfumo page identifies Amber Rouge Eau de Parfum.",
+      "rationale": "This is a body mist product, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-nardo-oud-30ml-7-5ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/nardo-oud",
+      "decision": "rejected-match",
+      "canonicalProductName": "Nardo Oud 30ml + 7.5ml",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/products/nardo-oud-30ml-7-5ml",
+      "secondaryEvidence": "Orientica's official page calls this a 30 ml + 7.5 ml gift set; the cached Parfumo page identifies the underlying standalone Nardo Oud fragrance.",
+      "rationale": "This dual-size presentation is a product variant/set and must not remain a separately rated real-world fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-oud-saffron-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/oud-saffron",
+      "decision": "rejected-match",
+      "canonicalProductName": "Oud Saffron Gift Set",
+      "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
+      "secondaryEvidence": "Orientica's official gifting catalog identifies Oud Saffron Premium Gift Set; authorized retailer evidence lists 80 ml Eau de Parfum, 7.5 ml travel spray, atomizer, and bag.",
+      "rationale": "This is a multi-item gift set, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-pack-of-3-royal-bleu-amber-rouge-royal-amber",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/royal-bleu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Pack of 3 (Royal Bleu, Amber Rouge, Royal Amber)",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/products/pack-of-3-royal-bleu-amber-rouge-royal-amber",
+      "secondaryEvidence": "Orientica's official page classifies this as a Gift Set containing three different 30 ml fragrances; the cached Parfumo page identifies only Royal Bleu Eau de Parfum.",
+      "rationale": "This is a three-fragrance assortment, not the standalone Royal Bleu fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-pack-of-3-velvet-gold-amber-rouge-royal-amber",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/velvet-gold",
+      "decision": "rejected-match",
+      "canonicalProductName": "Pack of 3 (Velvet Gold, Amber Rouge, Royal Amber)",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/products/pack-of-3-velvet-gold-amber-rouge-royal-amber",
+      "secondaryEvidence": "Orientica's official page classifies this as a Gift Set containing three different 30 ml fragrances; the cached Parfumo page identifies only Velvet Gold.",
+      "rationale": "This is a three-fragrance assortment, not the standalone Velvet Gold fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "orientica-pistache-absolu-30ml-7-5ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/pistache-absolu",
+      "decision": "rejected-match",
+      "canonicalProductName": "Pistache Absolu 30ml + 7.5ml",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/en-us/products/pistache-absolu-30ml-7-5ml",
+      "secondaryEvidence": "Orientica's official page calls this a Luxury Collection gift set with 30 ml spray plus 7.5 ml splash; the cached Parfumo page identifies the underlying standalone Pistache Absolu fragrance.",
+      "rationale": "This dual-size presentation is a product variant/set and must not remain a separately rated real-world fragrance identity."
+    },
+    {
+      "fragranceId": "orientica-royal-bleu-gift-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/royal-bleu-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Royal Bleu Gift Set",
+      "officialEvidenceUrl": "https://www.orientica.co.uk/collections/gifting",
+      "secondaryEvidence": "Orientica's official gifting catalog identifies Royal Bleu Premium Gift Set; catalog evidence shows a full-size bottle, miniature, atomizer, and presentation bag.",
+      "rationale": "This is a multi-item gift set, not the standalone Royal Bleu Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-asad-5ml-collection",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/asad-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Asad 5ml Collection",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/gift-sets/",
+      "secondaryEvidence": "Lattafa lists Asad 5ml Collection in its official Gift Sets category and on a separate 5 ml collection product page; the cached Parfumo page identifies the standalone Asad fragrance.",
+      "rationale": "This is a miniature collection/gift-set presentation, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-badee-al-oud-sublime-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/sublime-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Badee Al Oud Sublime All Over Spray",
+      "officialEvidenceUrl": "https://lattafa.com/product/badee-al-oud-sublime-all-over-spray/",
+      "secondaryEvidence": "Lattafa's official page specifies a 150 ml All Over Spray and lists it in the personal-care spray category; the cached Parfumo page identifies Sublime Eau de Parfum.",
+      "rationale": "This is an all-over body spray, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-mayar-cherry-intense-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mayar Cherry Intense Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/mayar-cherry-intense-perfume-mist/",
+      "secondaryEvidence": "Lattafa's official page identifies this as a 250 ml perfume mist in the Cherry Intense variant; the cached Parfumo page identifies the original Mayar Eau de Parfum.",
+      "rationale": "This is both a personal-care mist and a different Mayar variant from the rated standalone fragrance."
+    },
+    {
+      "fragranceId": "lattafa-mayar-natural-intense-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/mayar-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mayar Natural Intense Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-perfume-mist/",
+      "secondaryEvidence": "Lattafa lists this product in its official Perfume Mist category and identifies the Natural Intense variant; the cached Parfumo page identifies the original Mayar Eau de Parfum.",
+      "rationale": "This is both a personal-care mist and a different Mayar variant from the rated standalone fragrance."
+    },
+    {
+      "fragranceId": "lattafa-sehr-lattafa-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/sehr-lattafa-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Sehr Lattafa Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/lattafa-perfume-mist/",
+      "secondaryEvidence": "Lattafa lists Sehr Lattafa in its official Perfume Mist category; the cached Parfumo page identifies Sehr Lattafa Eau de Parfum.",
+      "rationale": "This is a perfume mist, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-5ml-collection",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara 5ml Collection",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/gift-sets/",
+      "secondaryEvidence": "Lattafa's official Gift Sets category establishes miniature collections as set products; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "This is a miniature collection/gift-set presentation, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "lattafa-yara-all-over-spray",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara All Over Spray",
+      "officialEvidenceUrl": "https://lattafa.com/product-category/all-over-spray/",
+      "secondaryEvidence": "Lattafa lists Yara All Over Spray in its official All Over Spray category; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "This is an all-over body spray, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "lattafa-yara-perfume-mist",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Lattafa/yara-eau-de-parfum-1",
+      "decision": "rejected-match",
+      "canonicalProductName": "Yara Perfume Mist",
+      "officialEvidenceUrl": "https://lattafa.com/product/yara-perfume-mist/",
+      "secondaryEvidence": "Lattafa's official page specifies a 250 ml Yara Perfume Mist; the cached Parfumo page identifies the standalone Yara Eau de Parfum.",
+      "rationale": "This is a perfume mist, not the standalone Eau de Parfum represented by the rating."
+    },
+    {
+      "fragranceId": "al-wataniah-perfumed-body-mist-250ml-attar-al-wesal",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Wataniah/attar-al-wesal",
+      "decision": "rejected-match",
+      "canonicalProductName": "Perfumed Body Mist 250ml - Attar Al Wesal",
+      "officialEvidenceUrl": "https://www.alwataniah.com/products/perfumed-body-mist-250ml-attar-al-wesal",
+      "secondaryEvidence": "Al Wataniah's official page identifies this product as a 250 ml perfumed body mist; the cached Parfumo page identifies the standalone Attar Al Wesal fragrance.",
+      "rationale": "This is a body mist product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "al-wataniah-perfumed-body-mist-250ml-sabah-al-ward",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Wataniah/sabah-al-ward",
+      "decision": "rejected-match",
+      "canonicalProductName": "Perfumed Body Mist 250ml - Sabah Al Ward",
+      "officialEvidenceUrl": "https://www.alwataniah.com/collections/body-mist",
+      "secondaryEvidence": "Al Wataniah's official Body Mist collection lists this as a 250 ml perfumed body mist; the cached Parfumo page identifies the standalone Sabah Al Ward fragrance.",
+      "rationale": "This is a body mist product, not the standalone perfume represented by the rating."
+    },
+    {
+      "fragranceId": "armaf-armaf-club-de-nuit-bling-travel-buddy-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-bling",
+      "decision": "rejected-match",
+      "canonicalProductName": "Armaf Club De Nuit Bling Travel Buddy Set",
+      "officialEvidenceUrl": "https://armaf.com/products/armaf-club-de-nuit-bling-travel-buddy-set",
+      "secondaryEvidence": "Armaf's official page classifies this as a Gift Set containing a 12 ml EDP spray, 12 ml oil roll-on, case, and pouch; the cached Parfumo page identifies the standalone Club de Nuit Bling fragrance.",
+      "rationale": "This is a multi-item travel gift set, not an independent standalone fragrance identity."
+    },
+    {
+      "fragranceId": "armaf-odyssey-wheel-mandarin-sky-mandarin-elixir-mandarin-vintage-30ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/elixir",
+      "decision": "rejected-match",
+      "canonicalProductName": "Odyssey Wheel Mandarin Sky + Mandarin Elixir + Mandarin Vintage 30ml",
+      "officialEvidenceUrl": "https://armaf.com/collections/armaf-collection-for-travel-gifts",
+      "secondaryEvidence": "Armaf's official Travel Gifts collection lists this as a wheel containing three named Odyssey variants; the cached Parfumo page identifies only the separate Elixir fragrance.",
+      "rationale": "This is a multi-fragrance travel assortment, not the standalone Elixir identity represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-ajmal-musk-silk-oil-vision-premium-scent-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/Vision",
+      "decision": "rejected-match",
+      "canonicalProductName": "Ajmal Musk Silk Oil & Vision Premium Scent Set",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/ajmal-musk-silk-oil-vision-premium-scent-set",
+      "secondaryEvidence": "Ajmal's official page identifies this as a bundle pairing Musk Silk Oil and Vision and labels its contents as Bundle Items; the cached Parfumo page identifies only the standalone Vision fragrance.",
+      "rationale": "This is a two-fragrance bundle, not the standalone Vision identity represented by the rating."
+    },
+    {
+      "fragranceId": "ajmal-blanche-collection-and-song-of-oud-fragrance-set",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ajmal/song-of-oud",
+      "decision": "rejected-match",
+      "canonicalProductName": "Blanche Collection And Song Of Oud Fragrance Set",
+      "officialEvidenceUrl": "https://en-ae.ajmal.com/blanche-collection-and-song-of-oud-fragrance-set",
+      "secondaryEvidence": "Ajmal's official page identifies this as a bundle of Blanche Collection and Song of Oud; corroborating catalog evidence specifies one 100 ml and one 75 ml fragrance.",
+      "rationale": "This is a two-fragrance bundle, not the standalone Song of Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-azraq-miniature",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Azraq Mini - 25 ml",
+      "officialEvidenceUrl": "https://uae.swissarabian.com/collections/shaghaf-mini",
+      "secondaryEvidence": "Swiss Arabian's official Mini Perfumes collection identifies this as the 25 ml miniature of Shaghaf Oud Azraq; the cached Parfumo URL points to the separate original Shaghaf Oud Eau de Parfum.",
+      "rationale": "This is a size variant of Shaghaf Oud Azraq and a different flanker from the original Shaghaf Oud rating; it must not remain a separately rated fragrance identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-royale-75-ml-shaghaf-amber-infusion-25-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Royale 75 ml + Shaghaf Amber Infusion 25 ml",
+      "officialEvidenceUrl": "https://us.swissarabian.com/products/shaghaf-oud-royale-75-ml-shaghaf-amber-infusion-25-ml",
+      "secondaryEvidence": "Swiss Arabian's official page describes this pairing as 75 ml Shaghaf Oud Royale plus 25 ml Shaghaf Amber Infusion; the cached Parfumo URL points to the separate original Shaghaf Oud fragrance.",
+      "rationale": "This is a two-fragrance bundle containing different Shaghaf flankers, not the original standalone Shaghaf Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-oud-royale-miniature",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Oud Royale Mini - 25 ml",
+      "officialEvidenceUrl": "https://uae.swissarabian.com/collections/shaghaf-mini",
+      "secondaryEvidence": "Swiss Arabian's official Mini Perfumes collection identifies this as the 25 ml miniature of Shaghaf Oud Royale; the cached Parfumo URL points to the separate original Shaghaf Oud Eau de Parfum.",
+      "rationale": "This is a size variant of Shaghaf Oud Royale and a different flanker from the original Shaghaf Oud rating; it must not remain a separately rated fragrance identity."
+    },
+    {
+      "fragranceId": "swiss-arabian-shaghaf-vanilla-toffee-75-ml-shaghaf-oud-ahmar-25-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/shaghaf-oud-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Shaghaf Vanilla Toffee 75 ml + Shaghaf Oud Ahmar 25 ml",
+      "officialEvidenceUrl": "https://swissarabian.com/collections/shaghaf/",
+      "secondaryEvidence": "Swiss Arabian's official catalog lists Shaghaf Vanilla Toffee and Shaghaf Oud Ahmar as distinct Shaghaf fragrances and offers mini sizes separately; the product title combines two different variants while the cached Parfumo URL points to original Shaghaf Oud.",
+      "rationale": "This is a two-fragrance bundle of distinct flankers, not the original standalone Shaghaf Oud identity represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-gold-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Dirham Gold 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-gold-100-ml",
+      "secondaryEvidence": "The Ard Al Zaafaran storefront identifies Dirham Gold with bergamot, black pepper, orange blossom, lavender, marine notes, amber, and vanilla; the Parfumo page identifies the original fresh-citrus Dirham composition.",
+      "rationale": "Dirham Gold is a distinct flanker with a different name and note structure, not the original Dirham fragrance represented by the rating."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-dirham-new-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/dirham-eau-de-parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Dirham New 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/dirham-new-100-ml",
+      "secondaryEvidence": "The official storefront describes the product itself as Dirham and lists bergamot and mandarin; jasmine and orris; sandalwood, amber, and musk—the same pyramid shown on the Parfumo Dirham Eau de Parfum page.",
+      "rationale": "The storefront's New suffix denotes the current 100 ml listing rather than a different scent identity; brand, canonical name, concentration, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-mousuf-ramadi-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/mousuf-eau-de-parfum",
+      "decision": "rejected-match",
+      "canonicalProductName": "Mousuf Ramadi 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/mousuf-ramadi-100-ml",
+      "secondaryEvidence": "The storefront and current Parfumo catalog identify Mousuf Ramadi with lavender and marine notes, florals, amber, oakmoss, and musk; the attached source URL identifies original Mousuf with plum, pineapple, hazelnut, pepper, and woods.",
+      "rationale": "Mousuf Ramadi is a distinct flanker and has its own Parfumo identity; the stored rating was captured from the original Mousuf page."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-riqqa-100-ml-ard",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/riqqa",
+      "decision": "verified-match",
+      "canonicalProductName": "Riqqa 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/riqqa-100-ml-ard",
+      "secondaryEvidence": "Official and Parfumo pages both identify Riqqa by Ard Al Zaafaran and share the complete bergamot/cinnamon/nutmeg, date/praline/tuberose, and resinous vanilla-amber note structure.",
+      "rationale": "Brand, fragrance name, product type, and detailed note pyramid agree; the appended size and retailer suffix do not change fragrance identity."
+    },
+    {
+      "fragranceId": "ard-al-zaafaran-shams-al-emarat-khususi-glaze-glow-100-ml",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Ard_Al_Zaafaran/shams-al-emarat-khususi-glaze-glow",
+      "decision": "verified-match",
+      "canonicalProductName": "Shams Al Emarat Khususi Glaze & Glow 100 ml",
+      "officialEvidenceUrl": "https://ardalzaafaranshop.com/products/shams-al-emarat-khususi-glaze-glow-100-ml",
+      "secondaryEvidence": "Official and Parfumo pages both identify Shams Al Emarat Khususi Glaze & Glow and share cinnamon/apple, pear/vanilla/sugar, and caramel/cedarwood/tonka notes.",
+      "rationale": "Brand, full flanker name, product identity, and complete note pyramid agree; the appended 100 ml size does not change identity."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-woman",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/Club_de_Nuit_Woman_Eau_de_Parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Club de Nuit Woman",
+      "officialEvidenceUrl": "https://armaf.com/products/club-de-nuit-w",
+      "secondaryEvidence": "Armaf and Parfumo both identify Club de Nuit Woman Eau de Parfum and share the citrus/peach opening, rose/jasmine/litchi/geranium heart, and patchouli/musk/vanilla/vetiver base.",
+      "rationale": "Brand, full fragrance name, concentration, gender, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "armaf-armaf-niche-black-onyx",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/black-onyx",
+      "decision": "verified-match",
+      "canonicalProductName": "Niche Black Onyx",
+      "officialEvidenceUrl": "https://armaf.com/products/armaf-niche-black-onyx",
+      "secondaryEvidence": "Armaf's official page identifies Niche Black Onyx as a unisex Eau de Toilette and provides its cardamom/lemon/cinnamon, myrrh/oud/rose, and amber/musk/patchouli pyramid.",
+      "rationale": "The Niche collection prefix is present in the official product name; brand and distinctive Black Onyx identity agree with the Parfumo page."
+    },
+    {
+      "fragranceId": "armaf-club-de-nuit-sillage-3-6",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/club-de-nuit-sillage-eau-de-parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Club de Nuit Sillage 3.6",
+      "officialEvidenceUrl": "https://armaf.com/products/armaf-club-de-nuit-silage-men",
+      "secondaryEvidence": "Armaf identifies Club de Nuit Sillage Eau de Parfum in multiple sizes including 3.6 oz, with the same citrus/ginger/blackcurrant, floral, sandalwood/cedar/musk/ambroxan structure represented by Parfumo.",
+      "rationale": "The trailing 3.6 is only the official bottle-size variant; brand, fragrance, concentration, and note pyramid agree."
+    },
+    {
+      "fragranceId": "armaf-odyssey-aqua-34767",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-aqua",
+      "decision": "verified-match",
+      "canonicalProductName": "Odyssey Aqua 34767",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-aqua-34767",
+      "secondaryEvidence": "Armaf and Parfumo both identify Odyssey Aqua and share grapefruit/orange/artemisia, lavender/mint, and cypress/patchouli/ambroxan notes.",
+      "rationale": "The trailing 34767 is Armaf's storefront identifier; brand, fragrance name, concentration, gender, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "armaf-odyssey-tyrant-34766",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Armaf/odyssey-tyrant",
+      "decision": "verified-match",
+      "canonicalProductName": "Odyssey Tyrant 34766",
+      "officialEvidenceUrl": "https://armaf.com/products/odyssey-tyrant-34766",
+      "secondaryEvidence": "Armaf and Parfumo both identify Odyssey Tyrant and share grapefruit/citrus, pepper/lavender/geranium/elemi, and vetiver/cedar/woody/ambroxan notes.",
+      "rationale": "The trailing 34766 is Armaf's storefront identifier; brand, fragrance name, concentration, gender, and complete note pyramid agree."
+    },
+    {
+      "fragranceId": "al-wataniah-kayaan-terra",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Al_Wataniah/kayaan-terra-terra",
+      "decision": "verified-match",
+      "canonicalProductName": "Kayaan Terra",
+      "officialEvidenceUrl": "https://www.alwataniah.com/products/kayaan-terra",
+      "secondaryEvidence": "Al Wataniah and Parfumo both identify Kayaan Terra and share the incense/leather, myrrh/patchouli, and cedarwood/davana note pyramid.",
+      "rationale": "Brand, full fragrance name, Eternal collection identity, and complete note pyramid agree; the repeated Terra token in the source slug does not represent a different edition."
+    },
+    {
+      "fragranceId": "orientica-fleur-de-orientica",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Orientica/fleur-de-orientica",
+      "decision": "verified-match",
+      "canonicalProductName": "Fleur de Orientica",
+      "officialEvidenceUrl": "https://www.orienticaperfumes.com/products/fleur-de-orientica",
+      "secondaryEvidence": "Orientica's official Fleur page calls the composition Fleur de Orientica and matches Parfumo's water blossom/bergamot/tangerine, white peach/fruit tea, and white rose/musk/tonka pyramid.",
+      "rationale": "Brand, full fragrance identity, 90 ml Eau de Parfum format, and complete note pyramid agree; the official storefront shortens the display heading to Fleur."
+    },
+    {
+      "fragranceId": "swiss-arabian-rakaan-2",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/Rakaan_Eau_de_Parfum",
+      "decision": "verified-match",
+      "canonicalProductName": "Rakaan Eau de Parfum",
+      "officialEvidenceUrl": "https://us.swissarabian.com/products/rakaan-2",
+      "secondaryEvidence": "Swiss Arabian and Parfumo both identify the men's Rakaan Eau de Parfum and share grapefruit/lime, lotus, and cedarwood/sandalwood/oud/amber notes.",
+      "rationale": "Brand, fragrance name, Eau de Parfum format, gender, 50 ml size, and complete note pyramid agree; the storefront's trailing 2 is only a route identifier."
+    },
+    {
+      "fragranceId": "swiss-arabian-vanilla-01",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/vanilla-01",
+      "decision": "rejected-match",
+      "canonicalProductName": "Vanilla 01",
+      "officialEvidenceUrl": "https://swissarabian.com/collections/heritage/products/vanilla-01",
+      "secondaryEvidence": "The acquisition-time Parfumo cache identifies a 2010 unisex Vanilla 01 with bergamot/petitgrain, aquatic notes/black pepper, and cedarwood/vetiver, while Swiss Arabian's current Heritage Collection product is a 2025 feminine Honorine Blanc composition with coconut/florals/cappuccino/caramel and a vanilla-tonka base.",
+      "rationale": "The shared brand/name and reused source URL conceal distinct historical and current compositions. The canonical record itself merges the 2010 year and notes with the 2025 official description, image, and URL, so the historical rating must remain quarantined until the identities are split."
+    },
+    {
+      "fragranceId": "swiss-arabian-jasmine-and-vanilla",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Swiss_Arabian/vanilla-01",
+      "decision": "rejected-match",
+      "canonicalProductName": "Jasmine and Vanilla",
+      "officialEvidenceUrl": "https://swissarabian.com/products/jasmine-and-vanilla",
+      "secondaryEvidence": "The acquisition-time Parfumo cache labels the source page Vanilla 01 (2011), while Swiss Arabian's official product is named Jasmine and Vanilla; a second raw snapshot also maps the same normalized source URL to another canonical Vanilla 01 record.",
+      "rationale": "The source name does not match Jasmine and Vanilla, and retaining this mapping would double-count a reused Parfumo URL across distinct Swiss Arabian products."
+    },
+    {
+      "fragranceId": "yas-perfumes-huboob",
+      "sourcePlatform": "Parfumo",
+      "sourceUrl": "https://www.parfumo.com/Perfumes/Yas_Perfumes/Huboob_Yas",
+      "decision": "rejected-match",
+      "canonicalProductName": "Huboob",
+      "officialEvidenceUrl": "https://yasperfumes.com/products/huboob",
+      "secondaryEvidence": "The current official Huboob is a 100 ml perfume described around sandalwood, jasmine, vanilla, and iris, while the acquisition-time Parfumo cache presents a synthetic-citrusy pyramid of bergamot/mandarin/nutmeg, Petalia/musk/Taif rose/cashmere, and bakhoor plus an unidentified note.",
+      "rationale": "The shared brand and root name are insufficient because the documented scent structures conflict materially and the cached page has since changed again; treat the rating as an unresolved historical edition or volatile source identity rather than attaching it to the current canonical product."
+    }
+  ]
+}

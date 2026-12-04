@@ -4,6 +4,10 @@ import {
   fameClassification,
   sampleSizeTier,
 } from "../../src/ratingsMath";
+import {
+  partitionIdentityEligibleSnapshots,
+  type RatingIdentityQuarantine,
+} from "./identity-policy";
 
 export type RatingSnapshot = {
   fragranceId: string;
@@ -32,9 +36,14 @@ export type RatingSnapshot = {
 };
 
 async function main() {
-  const snapshots = JSON.parse(
+  const rawSnapshots = JSON.parse(
     await readFile("data/ratings/snapshots.json", "utf8"),
   ) as RatingSnapshot[];
+  const quarantine = JSON.parse(
+    await readFile("data/ratings/identity-quarantine.json", "utf8"),
+  ) as RatingIdentityQuarantine;
+  const { eligible: snapshots, quarantined: quarantinedSnapshots } =
+    partitionIdentityEligibleSnapshots(rawSnapshots, quarantine);
 
   const allFragrances = JSON.parse(
     await readFile("data/fragrances/fragrances.json", "utf8"),
@@ -202,6 +211,12 @@ async function main() {
   const coverage = {
     generatedAt: new Date().toISOString(),
     totalFragrancesInCatalog: allFragrances.length,
+    rawSnapshots: rawSnapshots.length,
+    identityEligibleSnapshots: snapshots.length,
+    identityQuarantinedSnapshots: quarantinedSnapshots.length,
+    identityQuarantinedFragrances: new Set(
+      quarantinedSnapshots.map((snapshot) => snapshot.fragranceId),
+    ).size,
     totalRatedEntries: Object.keys(intelligence).length,
     arabianFragrancesRated: arabianRated.length,
     referenceFragrancesRated: refRated.length,
