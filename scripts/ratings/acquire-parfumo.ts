@@ -370,7 +370,7 @@ async function main() {
       await stat(file);
       html = await readFile(file, "utf8");
     } catch {
-      if (freshFetches < 400) {
+      if (freshFetches < 600) {
         freshFetches += 1;
         await sleep(450);
         html = await fetchCurlCached(safeFile, t.url);
