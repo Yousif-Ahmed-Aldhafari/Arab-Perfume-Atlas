@@ -1,0 +1,379 @@
+{
+  "generatedAt": "2026-11-30T15:30:22.180Z",
+  "exactSourceCollisions": [],
+  "normalizedIdentityCandidates": [],
+  "reviewedDistinctIdentityGroups": [
+    {
+      "identityKey": "ajmal::amber santal",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "ajmal-ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-",
+          "nameEn": "Amber Santal",
+          "evidence": "https://en-ae.ajmal.com/ajmal-amber-santal-eau-de-perfume-100ml-long-lasting-scent-spray-perfume-gift-for-men-women-made-in-dubai",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "ajmal-amber-santal",
+          "nameEn": "Amber Santal",
+          "evidence": "https://en-ae.ajmal.com/amber-santal",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "zakat::acqua di gio inspired oil",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "zakat-acqua-di-gio-eau-de-parfum-type",
+          "nameEn": "Acqua di Gio Eau de Parfum Inspired Oil",
+          "evidence": "https://zakatfragrances.net/products/acqua-di-gio-eau-de-parfum-type",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "zakat-acqua-di-gio-type",
+          "nameEn": "Acqua di Gio Inspired Oil for Men",
+          "evidence": "https://zakatfragrances.net/products/acqua-di-gio-type",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "zakat-copy-of-acqua-di-gio-type",
+          "nameEn": "Acqua di Gio inspired oil for women",
+          "evidence": "https://zakatfragrances.net/products/copy-of-acqua-di-gio-type",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "al-rehab::oud rose",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "al-rehab-oud-rose-air-freshener",
+          "nameEn": "Oud Rose",
+          "evidence": "https://www.alrehab.com/products/oud-rose-air-freshener",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "al-rehab-oud-rose",
+          "nameEn": "OUD &#038; ROSE",
+          "evidence": "https://www.alrehab.com/products/oud-rose",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "ajmal::mystic wave",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "ajmal-mystic-wave-for-her-edp",
+          "nameEn": "Mystic Wave For Her Edp",
+          "evidence": "https://en-ae.ajmal.com/mystic-wave-for-her-edp",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "ajmal-mystic-wave-for-him-edp",
+          "nameEn": "Mystic Wave For Him Edp",
+          "evidence": "https://en-ae.ajmal.com/mystic-wave-for-him-edp",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "ajmal::enchanted",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "ajmal-enchanted-for-her-edp",
+          "nameEn": "Enchanted For Her Edp",
+          "evidence": "https://en-ae.ajmal.com/enchanted-for-her-edp",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "ajmal-enchanted-for-him-edp",
+          "nameEn": "Enchanted For Him Edp",
+          "evidence": "https://en-ae.ajmal.com/enchanted-for-him-edp",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "ajmal::delightful musk gift pack",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "ajmal-delightful-musk-gift-pack-for-her",
+          "nameEn": "Delightful Musk Gift Pack For Her",
+          "evidence": "https://en-ae.ajmal.com/delightful-musk-gift-pack-for-her",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "ajmal-delightful-musk-gift-pack-for-him",
+          "nameEn": "Delightful Musk Gift Pack For Him",
+          "evidence": "https://en-ae.ajmal.com/delightful-musk-gift-pack-for-him",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "ajmal::ajmal best seller gift pack",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "ajmal-ajmal-best-seller-gift-pack-for-her",
+          "nameEn": "Ajmal Best Seller Gift Pack For Her",
+          "evidence": "https://en-ae.ajmal.com/ajmal-best-seller-gift-pack-for-her",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "ajmal-ajmal-best-seller-gift-pack-for-him",
+          "nameEn": "Ajmal Best Seller Gift Pack For Him",
+          "evidence": "https://en-ae.ajmal.com/ajmal-best-seller-gift-pack-for-him",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "arabiyat-prestige::marasi",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "arabiyat-prestige-marasi-for-her-edp-100ml",
+          "nameEn": "Marasi For Her EDP 100ml",
+          "evidence": "https://arabiyatprestige.com/products/marasi-for-her-edp-100ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "arabiyat-prestige-marasi-for-him-eau-de-parfum-100-ml",
+          "nameEn": "Marasi for Him Eau de Parfum 100 ml",
+          "evidence": "https://arabiyatprestige.com/products/marasi-for-him-eau-de-parfum-100-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::musk",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-musk-for-him-and-her-western-perfume-oil-12-ml",
+          "nameEn": "Musk",
+          "evidence": "https://www.junaidperfumes.com/products/musk-for-him-and-her-western-perfume-oil-12-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-musk-for-her-western-perfume-50-ml",
+          "nameEn": "Musk",
+          "evidence": "https://www.junaidperfumes.com/products/musk-for-her-western-perfume-50-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::thulooj",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-thulooj-for-her-western-perfume-150-ml",
+          "nameEn": "Thulooj",
+          "evidence": "https://www.junaidperfumes.com/products/thulooj-for-her-western-perfume-150-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-thulooj-for-her-40-grams",
+          "nameEn": "Thulooj",
+          "evidence": "https://www.junaidperfumes.com/products/thulooj-for-her-40-grams",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::asala",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-asala-for-him-and-her-arabic-collection-6-ml",
+          "nameEn": "Asala",
+          "evidence": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-collection-6-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-asala-for-him-and-her-arabic-fragrance",
+          "nameEn": "Asala",
+          "evidence": "https://www.junaidperfumes.com/products/asala-for-him-and-her-arabic-fragrance",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::rimaal",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-rimaal-for-him-and-her-western-perfume-200-ml",
+          "nameEn": "Rimaal",
+          "evidence": "https://www.junaidperfumes.com/products/rimaal-for-him-and-her-western-perfume-200-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-rimaal-for-him-her-western-perfume-oil-21-ml",
+          "nameEn": "Rimaal",
+          "evidence": "https://www.junaidperfumes.com/products/rimaal-for-him-her-western-perfume-oil-21-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::musk collection",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
+          "nameEn": "Musk Collection",
+          "evidence": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-perfume-spray-collection-30-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-musk-collection-for-him-and-her-10-ml",
+          "nameEn": "Musk Collection",
+          "evidence": "https://www.junaidperfumes.com/products/musk-collection-for-him-and-her-10-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::aseel",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-aseel-for-him-and-her-arabic-perfume-100-ml",
+          "nameEn": "Aseel",
+          "evidence": "https://www.junaidperfumes.com/products/aseel-for-him-and-her-arabic-perfume-100-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-aseel-for-him-her-western-arabic-perfume-100-ml",
+          "nameEn": "Aseel",
+          "evidence": "https://www.junaidperfumes.com/products/aseel-for-him-her-western-arabic-perfume-100-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::oud hindi",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-oud-hindi-for-him-and-her-arabic-perfume-50-ml",
+          "nameEn": "Oud Hindi",
+          "evidence": "https://www.junaidperfumes.com/products/oud-hindi-for-him-and-her-arabic-perfume-50-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-oud-hindi-for-him-her-arabic-oil-3-ml",
+          "nameEn": "Oud Hindi",
+          "evidence": "https://www.junaidperfumes.com/products/oud-hindi-for-him-her-arabic-oil-3-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::moattar dhahab",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-moattar-dhahab-for-her-150-ml",
+          "nameEn": "Moattar Dhahab",
+          "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-150-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-moattar-dhahab-for-him-100-ml",
+          "nameEn": "Moattar Dhahab",
+          "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-him-100-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-moattar-dhahab-for-her-french-perfume-100-ml",
+          "nameEn": "Moattar Dhahab",
+          "evidence": "https://www.junaidperfumes.com/products/moattar-dhahab-for-her-french-perfume-100-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::razji",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-razji-for-him-and-her-perfume-oil-6-ml",
+          "nameEn": "Razji",
+          "evidence": "https://www.junaidperfumes.com/products/razji-for-him-and-her-perfume-oil-6-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "junaid-perfumes-razji-for-him-and-her-100-ml",
+          "nameEn": "Razji",
+          "evidence": "https://www.junaidperfumes.com/products/razji-for-him-and-her-100-ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "junaid-perfumes::futaina",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "junaid-perfumes-futaina-for-her-french-perfume-100-ml",
+          "nameEn": "Futaina",
+          "evidence": "https://www.junaidperfumes.com/products/futaina-for-her-french-perfume-100-ml",
+          "reason": "Official pages distinguish the 100 ml spray from the 25 ml perfume oil"
+        },
+        {
+          "id": "junaid-perfumes-futaina-for-her-25-ml",
+          "nameEn": "Futaina",
+          "evidence": "https://www.junaidperfumes.com/products/futaina-for-her-25-ml",
+          "reason": "Official pages distinguish the 100 ml spray from the 25 ml perfume oil"
+        }
+      ]
+    },
+    {
+      "identityKey": "janan::janan wasim akram 502",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "janan-jannan-wasim-akram-502-eau-de-parfum-100ml",
+          "nameEn": "Janan Wasim Akram 502 Eau De Parfum - 100ml",
+          "evidence": "https://www.mydubaifragrances.com/products/jannan-wasim-akram-502-eau-de-parfum-100ml",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "janan-janan-wasim-akram-502-for-her",
+          "nameEn": "Janan Wasim Akram 502 For Her",
+          "evidence": "https://www.mydubaifragrances.com/products/janan-wasim-akram-502-for-her",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    },
+    {
+      "identityKey": "arabiyat-prestige::la di da by arabiyat prestige 3 4oz",
+      "status": "verified-distinct-variants",
+      "records": [
+        {
+          "id": "arabiyat-prestige-la-di-da-for-her-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz",
+          "nameEn": "La-Di-Da for Her Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz",
+          "evidence": "https://tripletraders.com/products/la-di-da-for-her-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        },
+        {
+          "id": "arabiyat-prestige-la-di-da-for-him-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz",
+          "nameEn": "La-Di-Da for Him Eau De Parfum Spray by Arabiyat Prestige 100ml/3.4oz",
+          "evidence": "https://tripletraders.com/products/la-di-da-for-him-eau-de-parfum-spray-by-arabiyat-prestige-100ml-3-4oz",
+          "reason": "Distinct official URL with gender, concentration, product form, or edition evidence"
+        }
+      ]
+    }
+  ]
+}

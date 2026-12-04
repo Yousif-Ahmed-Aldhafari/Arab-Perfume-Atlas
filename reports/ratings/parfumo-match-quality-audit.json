@@ -1,0 +1,32 @@
+{
+  "auditedAt": "2026-11-30T20:40:00.000Z",
+  "scope": "32 new Parfumo source keys produced by the 2026-11-30 capped reconciliation pass",
+  "acceptedExactIdentityMatches": 14,
+  "rejectedFalsePositiveMatches": 18,
+  "rejectionPolicy": "Reject ancillary forms mapped to parent perfumes and loose substring matches that do not establish the same real-world fragrance identity.",
+  "rejectedFragranceIds": [
+    "mirada-mirada-perfumes-perla-passion-eau-de-parfum-100ml-copy",
+    "zakat-azzaro-forever-wanted-elixir-type",
+    "lattafa-hayaati-deo",
+    "lattafa-fakhar-lattafa-women-deo",
+    "lattafa-maahir-black-edition-deo",
+    "lattafa-qaed-al-fursan-unlimited-deo",
+    "lattafa-mayar-cherry-intense-deo",
+    "lattafa-eclaire-deo",
+    "lattafa-asad-zanzibar-deo",
+    "lattafa-asad-bourbon-deo",
+    "lattafa-badee-al-oud-noble-blush-deo",
+    "lattafa-velvet-oud-hair-mist",
+    "lattafa-oud-mood-hair-mist",
+    "lattafa-pure-oudi-hair-mist",
+    "lattafa-rouat-al-oud-hair-mist",
+    "lattafa-najdia-deodorant-200ml",
+    "lattafa-khamrah-deo",
+    "armaf-odyssey-toffee-coffee-6-8-can-body-spray"
+  ],
+  "correctiveActions": [
+    "Removed all 18 rejected snapshots before intelligence generation.",
+    "Replaced substring matching with normalized exact-name matching.",
+    "Excluded ancillary name markers even where legacy productCategory is fragrance."
+  ]
+}

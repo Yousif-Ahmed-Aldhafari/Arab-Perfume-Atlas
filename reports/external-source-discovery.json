@@ -1,0 +1,57 @@
+{
+  "generatedAt": "2026-11-30T15:30:22.296Z",
+  "sources": [
+    {
+      "domain": "lattafa.com",
+      "type": "official-manufacturer",
+      "access": "public",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "fieldsObserved": [
+        "canonical name",
+        "size",
+        "gender",
+        "notes",
+        "release year",
+        "official customer rating",
+        "review count"
+      ]
+    },
+    {
+      "domain": "en-ae.ajmal.com",
+      "type": "official-manufacturer-store",
+      "access": "public",
+      "languages": [
+        "English",
+        "Arabic"
+      ],
+      "fieldsObserved": [
+        "canonical name",
+        "concentration",
+        "gender",
+        "size",
+        "notes",
+        "performance",
+        "rating"
+      ]
+    },
+    {
+      "domain": "uk.ajmal.com",
+      "type": "official-regional-store",
+      "access": "public",
+      "languages": [
+        "English"
+      ],
+      "fieldsObserved": [
+        "canonical name",
+        "size",
+        "description",
+        "manufacturer",
+        "country",
+        "review count"
+      ]
+    }
+  ]
+}

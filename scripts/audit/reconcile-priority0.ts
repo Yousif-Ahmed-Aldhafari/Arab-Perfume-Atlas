@@ -31,7 +31,7 @@ type Fragrance = {
   officialUrl: string | null;
   sources: string[];
   similar: unknown[];
-  productCategory?: "fragrance" | "gift-set" | "sample-tester" | "home-fragrance";
+  productCategory?: "fragrance" | "gift-set" | "sample-tester" | "home-fragrance" | "personal-care";
   verificationStatus: string;
   dataTier?: string;
 };
@@ -50,14 +50,18 @@ function stripIdentity(name: string): string {
 
 function classifyProduct(name: string): Fragrance["productCategory"] {
   const t = name.toLowerCase();
-  if (/\b(gift\s*set|discovery\s*set|bundle|duo|trio|coffret)\b/.test(t)) return "gift-set";
+  if (/\b(gift\s*set|discovery\s*set|bundle|duo|trio|coffret)\b|طقم هدايا|مجموعة هدايا/.test(t)) return "gift-set";
   if (/\b(sample|tester|decant|vial|miniature|2ml|3ml|5ml)\b/.test(t)) return "sample-tester";
   if (
     /\b(bakhoor|bakhour|bukhoor|incense|room\s*spray|air\s*freshener|diffuser|candle|muattar|mabkhara|oud\s*chips)\b/.test(
       t,
     )
+    || /معطر جو|بخور|مبخرة|فواحة/.test(t)
   ) {
     return "home-fragrance";
+  }
+  if (/\b(body\s*(?:mist|spray|lotion)|hair\s*(?:mist|spray)|deodorant|deo|roll[ -]?on|shower\s*gel|hand\s*cream)\b|مزيل عرق|بخاخ الشعر|لوشن|جل الاستحمام|كريم اليد/.test(t)) {
+    return "personal-care";
   }
   return "fragrance";
 }
@@ -82,6 +86,7 @@ async function main() {
     "gift-set": 0,
     "sample-tester": 0,
     "home-fragrance": 0,
+    "personal-care": 0,
   };
   const mergedSamples: Array<{ keptId: string; mergedId: string; name: string }> = [];
 

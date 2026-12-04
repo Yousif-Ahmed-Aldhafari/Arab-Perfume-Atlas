@@ -12,7 +12,7 @@
     "officialUrl": "https://lattafa.com",
     "descriptionAr": "لطافة (Lattafa) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": "src/assets/brands/lattafa.svg",
-    "totalFragrances": 1174,
+    "totalFragrances": 1121,
     "imageIndexedCount": 509,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -30,7 +30,7 @@
     "officialUrl": "https://lattafa.com",
     "descriptionAr": "لطافة برايد (Lattafa Pride) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 59,
+    "totalFragrances": 58,
     "imageIndexedCount": 5,
     "coverageStatus": "partial",
     "lastResearchDate": "2026-11-29"
@@ -157,7 +157,7 @@
     "officialUrl": "https://armaf.com",
     "descriptionAr": "أرماف (Armaf) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": "src/assets/brands/armaf.png",
-    "totalFragrances": 826,
+    "totalFragrances": 825,
     "imageIndexedCount": 365,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -314,7 +314,7 @@
     "officialUrl": "https://www.pariscornerperfumes.com",
     "descriptionAr": "باريس كورنر (Paris Corner) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": "src/assets/brands/paris-corner.png",
-    "totalFragrances": 317,
+    "totalFragrances": 258,
     "imageIndexedCount": 196,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -441,7 +441,7 @@
     "officialUrl": "https://ardalzaafaranshop.com",
     "descriptionAr": "أرض الزعفران (Ard Al Zaafaran) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": "src/assets/brands/ard-al-zaafaran.png",
-    "totalFragrances": 388,
+    "totalFragrances": 384,
     "imageIndexedCount": 136,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -704,7 +704,7 @@
     "officialUrl": "https://nusukperfumes.com",
     "descriptionAr": "نسك (Nusuk) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 32,
+    "totalFragrances": 31,
     "imageIndexedCount": 22,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -984,7 +984,7 @@
     "officialUrl": "https://lattafa.com",
     "descriptionAr": "نيش إماراتي (Niche Emarati) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 2,
+    "totalFragrances": 1,
     "imageIndexedCount": 0,
     "coverageStatus": "partial",
     "lastResearchDate": "2026-11-29"
@@ -1396,7 +1396,7 @@
     "officialUrl": "https://sapil.com",
     "descriptionAr": "سابيل (Sapil) دار عطور من الإمارات العربية المتحدة.",
     "logoLocalPath": null,
-    "totalFragrances": 62,
+    "totalFragrances": 61,
     "imageIndexedCount": 60,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -1765,7 +1765,7 @@
     "officialUrl": "https://alrehab.com",
     "descriptionAr": "الرحاب (Al Rehab) دار عطور من المملكة العربية السعودية.",
     "logoLocalPath": null,
-    "totalFragrances": 576,
+    "totalFragrances": 574,
     "imageIndexedCount": 0,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"
@@ -2363,7 +2363,7 @@
     "officialUrl": "https://junaidperfumes.com",
     "descriptionAr": "جنيد للعطور (Junaid Perfumes) دار عطور من البحرين.",
     "logoLocalPath": null,
-    "totalFragrances": 532,
+    "totalFragrances": 286,
     "imageIndexedCount": 246,
     "coverageStatus": "verified-catalog",
     "lastResearchDate": "2026-11-29"

@@ -1,20 +1,27 @@
 {
-  "auditedAt": "2026-11-30T00:05:58.784Z",
-  "totalCatalogFragrances": 13849,
-  "ratedArabianFragrances": 240,
-  "ratedReferenceFragrances": 28,
-  "totalRatedSnapshots": 268,
-  "arabianRatingCoveragePct": 1.73,
+  "auditedAt": "2026-11-30T20:40:00.000Z",
+  "totalCanonicalRecords": 12625,
+  "inScopeArabianFragrances": 10862,
+  "ratedArabianFragrances": 417,
+  "ratedReferenceFragrances": 51,
+  "totalRatedSnapshots": 475,
+  "uniqueRatedItems": 468,
+  "arabianRatingCoveragePct": 3.84,
   "sourcesAttempted": [
     {
       "source": "Parfumo",
-      "snapshotsAcquired": 268,
-      "status": "active-polite-cache"
+      "snapshotsAcquired": 464,
+      "status": "active-polite-cache; 7,117 indexed URLs, 2,965 candidate matches, 2,565 candidates not fetched in capped pass"
+    },
+    {
+      "source": "Official product pages (Ajmal and Lattafa)",
+      "snapshotsAcquired": 11,
+      "status": "verified exact canonical product URL"
     },
     {
       "source": "WooCommerce Official Stores",
       "snapshotsAcquired": 0,
-      "status": "0-reviews-on-store"
+      "status": "946 products observed; Al Rehab and RiiFFS complete with 0 positive aggregates, French Avenue partial after page failure"
     },
     {
       "source": "Shopify Official Stores (/products/*.html)",

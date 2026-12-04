@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-11-30T15:30:22.159Z",
+  "totalFragrances": 12625,
+  "totalReferences": 81,
+  "inspected": 12706,
+  "suspiciousFragrances": 6598,
+  "reasonCounts": {
+    "all-caps-retailer-title": 2175,
+    "ancillary-product-or-bundle-title": 1625,
+    "excessive-title-length": 643,
+    "html-entity-or-markup": 100,
+    "promotional-or-seo-title": 146,
+    "size-in-name": 4813
+  },
+  "exactSourceCollisionGroups": 0,
+  "normalizedDuplicateCandidateGroups": 0
+}

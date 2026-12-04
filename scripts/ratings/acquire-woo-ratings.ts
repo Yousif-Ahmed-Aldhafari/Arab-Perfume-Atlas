@@ -1,5 +1,5 @@
 import { execFile } from "node:child_process";
-import { readFile, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { promisify } from "node:util";
 
 const execFileAsync = promisify(execFile);
@@ -70,17 +70,38 @@ async function main() {
 
   const today = new Date().toISOString().slice(0, 10);
   let added = 0;
+  const hostAudit: Array<Record<string, unknown>> = [];
 
   for (const w of wooHosts) {
+    let pagesFetched = 0;
+    let productsObserved = 0;
+    let ratedProductsObserved = 0;
+    let matchedRatedProducts = 0;
+    const unmatchedRatedProducts: Array<Record<string, unknown>> = [];
+    let endpointStatus = "accessible";
+    let enumerationComplete = false;
+    let terminationReason = "page-limit-reached";
     for (let page = 1; page <= 16; page += 1) {
       const items = await fetchWooPage(w.host, page);
-      if (!items || items.length === 0) break;
+      if (!items) {
+        endpointStatus = page === 1 ? "unavailable-or-non-json" : "partial-after-page-failure";
+        terminationReason = "request-timeout-or-non-json-response";
+        break;
+      }
+      if (items.length === 0) {
+        enumerationComplete = true;
+        terminationReason = "empty-page";
+        break;
+      }
+      pagesFetched += 1;
+      productsObserved += items.length;
       for (const p of items) {
         const avg = Number(p.average_rating || 0);
         const count = Number(p.review_count || 0);
         if (!Number.isFinite(avg) || avg <= 0 || !Number.isFinite(count) || count <= 0) {
           continue;
         }
+        ratedProductsObserved += 1;
         const permalink = String(p.permalink || "");
         let slug = "";
         try {
@@ -93,7 +114,11 @@ async function main() {
         const fragId =
           fragByHostSlug.get(`${w.host}::${slug}`) ||
           fragByBrandNorm.get(`${w.brandId}::${norm(title)}`);
-        if (!fragId) continue;
+        if (!fragId) {
+          unmatchedRatedProducts.push({ title, permalink, averageRating: avg, reviewCount: count });
+          continue;
+        }
+        matchedRatedProducts += 1;
         if (existingKeys.has(`${fragId}::${w.platform}`)) continue;
 
         snapshots.push({
@@ -124,12 +149,53 @@ async function main() {
         existingKeys.add(`${fragId}::${w.platform}`);
         added += 1;
       }
-      if (items.length < 50) break;
+      if (items.length < 50) {
+        enumerationComplete = true;
+        terminationReason = "short-final-page";
+        break;
+      }
     }
+    hostAudit.push({
+      host: w.host,
+      brandId: w.brandId,
+      sourcePlatform: w.platform,
+      endpointStatus,
+      enumerationComplete,
+      terminationReason,
+      pagesFetched,
+      productsObserved,
+      ratedProductsObserved,
+      matchedRatedProducts,
+      unmatchedRatedProducts,
+      checkedAt: today,
+    });
   }
 
-  await writeFile("data/ratings/snapshots.json", JSON.stringify(snapshots, null, 2), "utf8");
-  console.log({ addedOfficialWooRatings: added, totalSnapshots: snapshots.length });
+  if (added > 0) {
+    await writeFile(
+      "data/ratings/snapshots.json",
+      `${JSON.stringify(snapshots, null, 2)}\n`,
+      "utf8",
+    );
+  }
+  await mkdir("reports/ratings", { recursive: true });
+  await writeFile(
+    "reports/ratings/woo-store-acquisition-audit.json",
+    `${JSON.stringify(
+      {
+        generatedAt: new Date().toISOString(),
+        policy:
+          "Public WooCommerce Store API aggregates only; no written review text acquired and no access restrictions bypassed.",
+        addedOfficialWooRatings: added,
+        totalSnapshots: snapshots.length,
+        hosts: hostAudit,
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
+  console.log({ addedOfficialWooRatings: added, totalSnapshots: snapshots.length, hosts: hostAudit });
 }
 
 main();

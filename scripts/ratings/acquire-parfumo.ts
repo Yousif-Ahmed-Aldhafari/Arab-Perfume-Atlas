@@ -157,6 +157,12 @@ function norm(s: string): string {
     .trim();
 }
 
+function isRatingEligibleName(name: string): boolean {
+  return !/\b(deo(?:dorant)?|hair mist|body spray|room spray|air freshener|diffuser|nail polish|gift set|discovery set|sample|tester)\b/i.test(
+    name.replace(/&#8211;|&ndash;/gi, "-"),
+  );
+}
+
 export function parseParfumoPage(html: string, url: string) {
   const pid = html.match(/data-p_id=["'](\d+)["']/)?.[1] || null;
   const ratingStr =
@@ -254,11 +260,14 @@ async function indexBrandOnParfumo(slug: string): Promise<Map<string, string>> {
 async function main() {
   const allFragrances = JSON.parse(
     await readFile("data/fragrances/fragrances.json", "utf8"),
-  ) as { id: string; brand: string; nameEn: string }[];
+  ) as { id: string; brand: string; nameEn: string; productCategory: string }[];
 
   const refFragrances = JSON.parse(
     await readFile("data/reference-fragrances/references.json", "utf8"),
   ) as { id: string; nameEn: string }[];
+  const existingSnapshots = JSON.parse(
+    await readFile("data/ratings/snapshots.json", "utf8"),
+  ) as Record<string, unknown>[];
 
   // 1. Index Parfumo brand directories
   const brandIndices = new Map<string, Map<string, string>>();
@@ -283,6 +292,25 @@ async function main() {
     }
   }
   console.log(`Indexed ${globalIndex.size} Parfumo perfume URLs.`);
+  await mkdir("reports/ratings", { recursive: true });
+  await writeFile(
+    "reports/ratings/parfumo-url-index.json",
+    `${JSON.stringify(
+      {
+        generatedAt: new Date().toISOString(),
+        uniqueNormalizedUrls: globalIndex.size,
+        brands: Object.fromEntries(
+          [...brandIndices.entries()].map(([slug, index]) => [
+            slug,
+            [...index.entries()].map(([normalizedName, url]) => ({ normalizedName, url })),
+          ]),
+        ),
+      },
+      null,
+      2,
+    )}\n`,
+    "utf8",
+  );
 
   const findBrandKey = (nameEn: string): string => {
     for (const k of Object.keys(PARFUMO_BRAND_SLUGS)) {
@@ -304,7 +332,11 @@ async function main() {
     });
   }
 
-  for (const f of allFragrances) {
+  const eligibleArabianFragrances = allFragrances.filter(
+    (item) =>
+      item.productCategory === "fragrance" && isRatingEligibleName(item.nameEn),
+  );
+  for (const f of eligibleArabianFragrances) {
     targets.push({
       id: f.id,
       brand: f.brand,
@@ -336,17 +368,8 @@ async function main() {
         matchedUrl = idx.get(qStripped);
         break;
       }
-      for (const [k, u] of idx.entries()) {
-        if (
-          k === qNorm ||
-          k === qStripped ||
-          (qStripped.length > 4 && (k.includes(qStripped) || qStripped.includes(k)))
-        ) {
-          matchedUrl = u;
-          break;
-        }
-      }
-      if (matchedUrl) break;
+      // Do not use substring matching here: it confuses ancillary variants,
+      // flankers, and inspired oils with shorter parent-fragrance names.
     }
 
     if (matchedUrl) {
@@ -361,6 +384,7 @@ async function main() {
   const snapshots: Record<string, unknown>[] = [];
   const toFetch = matchedTargets;
   let freshFetches = 0;
+  const fetchOutcomes: Array<Record<string, unknown>> = [];
 
   for (const t of toFetch) {
     const safeFile = `perf_${t.id.replace(/[^a-z0-9_-]/gi, "_").slice(0, 80)}.html`;
@@ -376,27 +400,93 @@ async function main() {
         html = await fetchCurlCached(safeFile, t.url);
       }
     }
-    if (!html) continue;
+    if (!html) {
+      fetchOutcomes.push({
+        fragranceId: t.id,
+        nameEn: t.nameEn,
+        matchedUrl: t.url,
+        outcome: freshFetches >= 400 ? "not-fetched-session-cap" : "restricted-or-unavailable",
+      });
+      continue;
+    }
     const parsed = parseParfumoPage(html, t.url);
-    if (!parsed) continue;
+    if (!parsed) {
+      fetchOutcomes.push({
+        fragranceId: t.id,
+        nameEn: t.nameEn,
+        matchedUrl: t.url,
+        outcome: "accessible-no-rating-or-parse-failure",
+      });
+      continue;
+    }
     snapshots.push({ fragranceId: t.id, ...parsed });
+    fetchOutcomes.push({
+      fragranceId: t.id,
+      nameEn: t.nameEn,
+      matchedUrl: t.url,
+      outcome: "verified-rating-snapshot",
+    });
   }
 
   await mkdir("data/ratings", { recursive: true });
   await mkdir("reports/ratings", { recursive: true });
+  const acquiredByKey = new Map(
+    snapshots.map((snapshot) => [
+      `${String(snapshot.fragranceId)}::Parfumo`,
+      snapshot,
+    ]),
+  );
+  const existingKeys = new Set(
+    existingSnapshots.map(
+      (snapshot) =>
+        `${String(snapshot.fragranceId)}::${String(snapshot.sourcePlatform)}`,
+    ),
+  );
+  const mergedSnapshots = existingSnapshots.map((snapshot) => {
+    const key = `${String(snapshot.fragranceId)}::${String(snapshot.sourcePlatform)}`;
+    return acquiredByKey.get(key) ?? snapshot;
+  });
+  for (const [key, snapshot] of acquiredByKey) {
+    if (!existingKeys.has(key)) mergedSnapshots.push(snapshot);
+  }
   await writeFile(
     "data/ratings/snapshots.json",
-    JSON.stringify(snapshots, null, 2),
+    `${JSON.stringify(mergedSnapshots, null, 2)}\n`,
     "utf8",
   );
   await writeFile(
     "reports/ratings/unresolved.json",
-    JSON.stringify({ total: unresolved.length, items: unresolved }, null, 2),
+    `${JSON.stringify({ total: unresolved.length, items: unresolved }, null, 2)}\n`,
+    "utf8",
+  );
+  await writeFile(
+    "reports/ratings/parfumo-reconciliation.json",
+    `${JSON.stringify(
+      {
+        generatedAt: new Date().toISOString(),
+        indexedUniqueNormalizedUrls: globalIndex.size,
+        eligibleArabianTargets: eligibleArabianFragrances.length,
+        excludedByAncillaryNameMarker:
+          allFragrances.filter((item) => item.productCategory === "fragrance").length -
+          eligibleArabianFragrances.length,
+        referenceTargets: refFragrances.length,
+        matchedTargets: matchedTargets.length,
+        unmatchedTargets: unresolved.length,
+        freshFetches,
+        verifiedSnapshotsThisRun: snapshots.length,
+        preservedSnapshotsFromOtherSources: existingSnapshots.filter(
+          (snapshot) => snapshot.sourcePlatform !== "Parfumo",
+        ).length,
+        outcomes: fetchOutcomes,
+      },
+      null,
+      2,
+    )}\n`,
     "utf8",
   );
 
   console.log(
-    `Acquired ${snapshots.length} verified Parfumo rating snapshots (${unresolved.length} unresolved).`,
+    `Acquired ${snapshots.length} verified Parfumo rating snapshots without replacing other sources (${unresolved.length} unmatched).`,
   );
 }
 

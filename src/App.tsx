@@ -49,6 +49,7 @@ type Ctx = {
   fragrances: Fragrance[];
   brands: AtlasBrand[];
   ratings: Record<string, RatingIntel>;
+  redirects: Record<string, string>;
   favorites: string[];
   toggleFavorite: (id: string) => void;
   compare: string[];
@@ -138,10 +139,10 @@ export default function App() {
   const [toast, setToast] = useState<string | null>(null);
   const toastTimer = useRef<number | null>(null);
 
-  const { fragrances, brands, ratings } = useAtlasCatalog();
+  const { fragrances, brands, ratings, redirects } = useAtlasCatalog();
   const [favorites, setFavorites, toggleFavorite] =
     useStoredList("apa-favorites-v1");
-  const [compare, , toggleCompareRaw] = useStoredList("apa-compare-v1");
+  const [compare, setCompare, toggleCompareRaw] = useStoredList("apa-compare-v1");
 
   const t = copy[locale];
 
@@ -164,6 +165,14 @@ export default function App() {
     }
   }, [theme]);
 
+  useEffect(() => {
+    const canonicalize = (ids: string[]) => [
+      ...new Set(ids.map((id) => redirects[id] ?? id)),
+    ];
+    setFavorites((current) => canonicalize(current));
+    setCompare((current) => canonicalize(current));
+  }, [redirects, setCompare, setFavorites]);
+
   const notify = (msg: string) => {
     setToast(msg);
     if (toastTimer.current) window.clearTimeout(toastTimer.current);
@@ -178,6 +187,7 @@ export default function App() {
     fragrances,
     brands,
     ratings,
+    redirects,
     favorites,
     toggleFavorite,
     compare,
@@ -1068,11 +1078,19 @@ function Card({
 
 function Detail(ctx: Ctx) {
   const { id } = useParams();
-  const f = ctx.fragrances.find((x) => x.id === id);
+  const navigate = useNavigate();
+  const canonicalId = id ? (ctx.redirects[id] ?? id) : id;
+  const f = ctx.fragrances.find((x) => x.id === canonicalId);
   const [viewer, setViewer] = useState(false);
   const t = copy[ctx.locale];
   const gLabel = genderLabel[ctx.locale];
   const unavailable = ctx.locale === "ar" ? "لم تتوفر معلومات موثوقة حتى الآن" : "No reliable information is available yet";
+
+  useEffect(() => {
+    if (id && canonicalId !== id) {
+      navigate(`/fragrance/${canonicalId}`, { replace: true });
+    }
+  }, [canonicalId, id, navigate]);
 
   if (!f) return <NotFound {...ctx} />;
 

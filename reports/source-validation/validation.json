@@ -1,9 +1,9 @@
 {
-  "validatedAt": "2026-11-29T01:31:44.834Z",
-  "brands": 151,
-  "fragrances": 6574,
-  "referenceFragrances": 61,
-  "relationships": 82,
+  "validatedAt": "2026-11-30T15:30:40.055Z",
+  "brands": 176,
+  "fragrances": 12625,
+  "referenceFragrances": 81,
+  "relationships": 110,
   "errors": 0,
   "sampleErrors": []
 }
